@@ -87504,5 +87504,35 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://www.umbrella-oonomuranouen.com/",
     "officialUrl": "https://www.umbrella-oonomuranouen.com/"
+  },
+  {
+    "id": "manual-fukushima-paradise-hills",
+    "name": "あだたら温泉ホテルパラダイスヒルズ GLAMPING RESORT",
+    "prefecture": "福島県",
+    "address": "福島県二本松市岳温泉1-274-3",
+    "addressSource": "公式ページ",
+    "addressCheckedAt": "2026-11-29",
+    "city": "二本松市",
+    "trait": "岳温泉のグランピングリゾート。プライベートサウナ付きテントがある",
+    "tags": [],
+    "features": [],
+    "source": "公式",
+    "sourceUrl": "https://kuriyama-sakura.com/glamping.html",
+    "officialUrl": "https://kuriyama-sakura.com/glamping.html"
+  },
+  {
+    "id": "manual-fukushima-oyado-furaibo",
+    "name": "おやど風来坊",
+    "prefecture": "福島県",
+    "address": "福島県耶麻郡北塩原村大字桧原字曽原山1096-461",
+    "addressSource": "公式ページ",
+    "addressCheckedAt": "2026-11-29",
+    "city": "北塩原村",
+    "trait": "磐梯山一望の貸切プライベートサウナがある一棟貸しの宿",
+    "tags": [],
+    "features": [],
+    "source": "公式",
+    "sourceUrl": "https://furaibou.com/",
+    "officialUrl": "https://furaibou.com/"
   }
 ];
