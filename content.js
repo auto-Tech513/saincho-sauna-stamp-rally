@@ -39,9 +39,10 @@ export const GEAR_PRODUCTS = [
     "category": "水分補給",
     "title": "オロポ用 オロナミンC まとめ買い",
     "reason": "ポカリと合わせる定番サウナドリンク用。飲み過ぎず、帰宅後のご褒美として使いやすい。",
-    "proof": "楽天はレビュー評価順、Amazonはレビュー順検索で比較",
+    "proof": "「オロナミンC 120ml×30本」ケース商品へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "オロナミンC 30本",
-    "rakutenQuery": "オロナミンC 30本"
+    "rakutenQuery": "オロナミンC 30本",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0F4JZ98LM",
   },
   {
     "category": "サウナハット",
@@ -127,25 +128,28 @@ export const GEAR_PRODUCTS = [
     "category": "水分補給",
     "title": "ブルポ用 レッドブル ケース",
     "reason": "BE-PALでも紹介されているブルポ用。ポカリと割る前提で、気分を切り替えたい日に向く。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「レッドブル エナジードリンク 250ml×24本（Amazon.co.jp限定）」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "レッドブル 250ml ケース",
-    "rakutenQuery": "レッドブル 250ml ケース"
+    "rakutenQuery": "レッドブル 250ml ケース",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0C64XBSTX",
   },
   {
     "category": "水分補給",
     "title": "マッポ用 MATCH ケース",
     "reason": "BE-PAL紹介のマッポ用。炭酸系の甘さが欲しい人向けで、サウナ後の満足感を作りやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「大塚食品 MATCH 500ml×24本」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "MATCH 500ml ケース",
-    "rakutenQuery": "MATCH 500ml ケース"
+    "rakutenQuery": "MATCH 500ml ケース",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B08XPC1N8Z",
   },
   {
     "category": "水分補給",
     "title": "アクリ用 アクエリアス ケース",
     "reason": "リアルゴールドと合わせるアクリ用。家で割り方を試したい人の常備ドリンクにしやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「アクエリアス エアーボトル 500ml×24本」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "アクエリアス 500ml ケース",
-    "rakutenQuery": "アクエリアス 500ml ケース"
+    "rakutenQuery": "アクエリアス 500ml ケース",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B003UTTPTK",
   },
   {
     "category": "ボトル",
