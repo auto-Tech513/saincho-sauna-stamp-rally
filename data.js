@@ -58046,7 +58046,7 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "si-682",
-    "name": "メルキュール宮城蔵王リゾート&スパ(旧Active Resorts 宮城蔵王)",
+    "name": "メルキュール宮城蔵王リゾート＆スパ",
     "prefecture": "宮城県",
     "city": "刈田郡蔵王町 宿泊者限定",
     "trait": "private",
