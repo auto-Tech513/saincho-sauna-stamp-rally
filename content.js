@@ -27,6 +27,15 @@ export const GEAR_PRODUCTS = [
     "rakutenQuery": "ポカリスエット 500ml 24本"
   },
   {
+    "category": "計測",
+    "title": "サウナ専用ウォッチ サウォッチ",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4057508643",
+    "reason": "心拍などから「ととのい」を数値で見せるサウナ専用デバイス。雑誌とのセットで、計測を始める最初の一台に。",
+    "proof": "Amazonは学研「大人の科学マガジン Special サウナウォッチ」への直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "大人の科学 サウナウォッチ",
+    "rakutenQuery": "大人の科学マガジン サウナウォッチ"
+  },
+  {
     "category": "水分補給",
     "title": "オロポ用 オロナミンC まとめ買い",
     "reason": "ポカリと合わせる定番サウナドリンク用。飲み過ぎず、帰宅後のご褒美として使いやすい。",
@@ -241,6 +250,24 @@ export const GEAR_PRODUCTS = [
     "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
     "amazonQuery": "ロウリュ アロマ",
     "rakutenQuery": "ロウリュ アロマ"
+  },
+  {
+    "category": "水分補給",
+    "title": "真空断熱スポーツボトル 0.5L",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0BSPMKCZC",
+    "reason": "サウナ前後の水分補給にちょうどいい0.5Lの保冷専用ボトル。冷たいまま持ち歩ける真空断熱。",
+    "proof": "Amazonはサーモス真空断熱スポーツボトル0.5L（ミッドナイトブルー）への直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "サーモス 真空断熱スポーツボトル 0.5L",
+    "rakutenQuery": "サーモス 真空断熱スポーツボトル 0.5L"
+  },
+  {
+    "category": "香り",
+    "title": "サウナフレグランス 白樺",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B00EPMLXQ4",
+    "reason": "ロウリュの香りづけに使うサウナ用フレグランス。白樺の香りで、自宅・貸切・テントサウナ向け。",
+    "proof": "AmazonはRENTOサウナフレグランス白樺400mlへの直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "Rento サウナ フレグランス 白樺",
+    "rakutenQuery": "レント サウナフレグランス 白樺"
   }
 ];
 
