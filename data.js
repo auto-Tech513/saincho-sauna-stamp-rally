@@ -47865,7 +47865,9 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/5436"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/5436",
+    "address": "佐賀県唐津市東唐津4-182",
+    "officialUrl": "https://www.seaside.karatsu.saga.jp/"
   },
   {
     "id": "si-3952",
@@ -56058,7 +56060,9 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/9479"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/9479",
+    "address": "佐賀県唐津市東唐津4-182",
+    "officialUrl": "https://www.seaside.karatsu.saga.jp/"
   },
   {
     "id": "si-105004",
