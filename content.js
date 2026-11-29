@@ -56,9 +56,10 @@ export const GEAR_PRODUCTS = [
     "category": "サウナハット",
     "title": "洗えるメッシュサウナハット",
     "reason": "汗抜けと洗いやすさ重視。週に何度も通う人やジムサウナ派に向く。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「ZEVANOX サウナハット（メッシュ・洗濯機対応）」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "洗える メッシュ サウナハット",
-    "rakutenQuery": "洗える メッシュ サウナハット"
+    "rakutenQuery": "洗える メッシュ サウナハット",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0H74QY7SV"
   },
   {
     "category": "タオル",
@@ -72,33 +73,37 @@ export const GEAR_PRODUCTS = [
     "category": "タオル",
     "title": "今治フェイスタオル 速乾",
     "reason": "肌ざわりを重視したい人向け。施設タオルより満足感を上げやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「hiorie 今治タオル認定 ワッフルフェイスタオル 3枚セット」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "今治タオル フェイスタオル 速乾",
-    "rakutenQuery": "今治タオル フェイスタオル 速乾"
+    "rakutenQuery": "今治タオル フェイスタオル 速乾",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B078HBRQYS"
   },
   {
     "category": "マット",
     "title": "厚手EVAサウナマット",
     "reason": "硬い座面や屋外サウナで便利。薄手より安定感が欲しい人に合う。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「H Tokyo サウナマット（EVA・厚さ7mm）」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "厚手 EVA サウナマット",
-    "rakutenQuery": "厚手 EVA サウナマット"
+    "rakutenQuery": "厚手 EVA サウナマット",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0G6YNGDNR"
   },
   {
     "category": "マット",
     "title": "大判サウナマット",
     "reason": "あぐら派や体格が大きい人向け。座面との接触を広くカバーできる。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「lowliu サウナマット 大判45×40cm」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "大判 サウナマット",
-    "rakutenQuery": "大判 サウナマット"
+    "rakutenQuery": "大判 サウナマット",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0BSRRZ8Q9"
   },
   {
     "category": "バッグ",
     "title": "水切れスパバッグ",
     "reason": "濡れたボトル、タオル、マットをまとめられる。浴室内に持ち込みやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「WOMLEX メッシュトートバッグ（スパバッグ）」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "スパバッグ 水切れ サウナ",
-    "rakutenQuery": "スパバッグ 水切れ サウナ"
+    "rakutenQuery": "スパバッグ 水切れ サウナ",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B09ZF3FY71"
   },
   {
     "category": "バッグ",
@@ -120,9 +125,10 @@ export const GEAR_PRODUCTS = [
     "category": "水分補給",
     "title": "ラベルレス炭酸水",
     "reason": "外気浴後や帰宅後に飲みやすい。常備しやすく、ゴミ分別も楽。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「VOX 強炭酸水 500ml×24本（ラベルレスも選べる）」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "炭酸水 ラベルレス 500ml 24本",
-    "rakutenQuery": "炭酸水 ラベルレス 500ml 24本"
+    "rakutenQuery": "炭酸水 ラベルレス 500ml 24本",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B01AA8OZVQ"
   },
   {
     "category": "水分補給",
@@ -163,25 +169,28 @@ export const GEAR_PRODUCTS = [
     "category": "ケア",
     "title": "洗い流さないヘアオイル",
     "reason": "サウナ後の髪の乾燥対策。ハットと組み合わせると髪の満足度が上がりやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「COCONSUPER シルキーリッチモイストオイル」へのAmazon直接リンク（2026-11-29に商品ページで販売中を確認）。",
     "amazonQuery": "洗い流さない ヘアオイル 高評価",
-    "rakutenQuery": "洗い流さない ヘアオイル 高評価"
+    "rakutenQuery": "洗い流さない ヘアオイル 高評価",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0DTG4LDMY"
   },
   {
     "category": "ケア",
     "title": "オールインワン保湿ジェル",
     "reason": "荷物を増やさず肌の乾燥をケア。男性にも女性にも提案しやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「肌ラボ 極潤 パーフェクトゲル」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "オールインワン 保湿ジェル 高評価",
-    "rakutenQuery": "オールインワン 保湿ジェル 高評価"
+    "rakutenQuery": "オールインワン 保湿ジェル 高評価",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0GCHHQRC6"
   },
   {
     "category": "ケア",
     "title": "ボディシート 無香料",
     "reason": "帰り道や移動前の汗ケアに便利。香りが強すぎないものが使いやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「SEA BREEZE フェイス&ボディシート 無香料」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "ボディシート 無香料",
-    "rakutenQuery": "ボディシート 無香料"
+    "rakutenQuery": "ボディシート 無香料",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0BS9JCDMZ"
   },
   {
     "category": "リラックス",
@@ -195,9 +204,10 @@ export const GEAR_PRODUCTS = [
     "category": "ウェア",
     "title": "サウナポンチョ",
     "reason": "テントサウナ、海辺、川沿いで便利。休憩中の冷えを防ぎやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「MORGEN SKY お着替えポンチョ（サウナポンチョ）」へのAmazon直接リンク（2026-11-29に商品ページで販売中を確認）。",
     "amazonQuery": "サウナポンチョ",
-    "rakutenQuery": "サウナポンチョ"
+    "rakutenQuery": "サウナポンチョ",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0B4NT2661"
   },
   {
     "category": "ウェア",
@@ -211,25 +221,28 @@ export const GEAR_PRODUCTS = [
     "category": "足元",
     "title": "滑りにくいシャワーサンダル",
     "reason": "テントサウナやキャンプ場で便利。濡れた床でも歩きやすいものを選びたい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「emptio シャワーサンダル」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "滑りにくい シャワーサンダル",
-    "rakutenQuery": "滑りにくい シャワーサンダル"
+    "rakutenQuery": "滑りにくい シャワーサンダル",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0GS4NBSM1"
   },
   {
     "category": "遠征",
     "title": "圧縮トラベルポーチ",
     "reason": "サウナ旅の着替え整理に。濡れ物と乾いた衣類を分ける導線が作りやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「トラベルポーチ 圧縮袋 4枚セット」へのAmazon直接リンク（2026-11-29に商品ページで販売中を確認）。",
     "amazonQuery": "圧縮 トラベルポーチ",
-    "rakutenQuery": "圧縮 トラベルポーチ"
+    "rakutenQuery": "圧縮 トラベルポーチ",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0G19SN1YL"
   },
   {
     "category": "バッグ",
     "title": "サウナハットケース・洗濯ネット",
     "reason": "ハットの型崩れと持ち帰りの湿気対策に便利。洗えるハットを清潔に回しやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「サワフジ 洗濯ネット 帽子洗い専用」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "サウナハット ケース 洗濯ネット",
-    "rakutenQuery": "サウナハット ケース 洗濯ネット"
+    "rakutenQuery": "サウナハット ケース 洗濯ネット",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0G6YM2MRS"
   },
   {
     "category": "視界",
@@ -243,9 +256,10 @@ export const GEAR_PRODUCTS = [
     "category": "計測",
     "title": "砂時計・サウナタイマー",
     "reason": "スマホを見ずに時間管理したい人向け。無理な長居を避ける目安になる。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "「砂時計 4個セット（5分・10分・15分・30分）」へのAmazon直接リンク（2026-11-29に商品ページで在庫ありを確認）。",
     "amazonQuery": "サウナ 砂時計 タイマー",
-    "rakutenQuery": "サウナ 砂時計 タイマー"
+    "rakutenQuery": "サウナ 砂時計 タイマー",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0DJV7NB2V"
   },
   {
     "category": "香り",
