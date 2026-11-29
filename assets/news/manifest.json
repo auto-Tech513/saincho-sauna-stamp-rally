@@ -526,5 +526,23 @@
     "og": "/assets/news/spa-eas-baystars-talk-event-2026-og.png",
     "thumb": "/assets/news/spa-eas-baystars-talk-event-2026-thumb.webp",
     "generatedAt": "2026-11-28"
+  },
+  "anytime-sauna-fukushima-iizaka-opening-2026": {
+    "hero": "/assets/news/anytime-sauna-fukushima-iizaka-opening-2026-hero.webp",
+    "og": "/assets/news/anytime-sauna-fukushima-iizaka-opening-2026-og.png",
+    "thumb": "/assets/news/anytime-sauna-fukushima-iizaka-opening-2026-thumb.webp",
+    "generatedAt": "2026-11-29"
+  },
+  "ofuro-no-ousama-hanakoganei-renewal-2026": {
+    "hero": "/assets/news/ofuro-no-ousama-hanakoganei-renewal-2026-hero.webp",
+    "og": "/assets/news/ofuro-no-ousama-hanakoganei-renewal-2026-og.png",
+    "thumb": "/assets/news/ofuro-no-ousama-hanakoganei-renewal-2026-thumb.webp",
+    "generatedAt": "2026-11-29"
+  },
+  "shakenoko-hokuo-yoshidaya-sannoukaku-2026": {
+    "hero": "/assets/news/shakenoko-hokuo-yoshidaya-sannoukaku-2026-hero.webp",
+    "og": "/assets/news/shakenoko-hokuo-yoshidaya-sannoukaku-2026-og.png",
+    "thumb": "/assets/news/shakenoko-hokuo-yoshidaya-sannoukaku-2026-thumb.webp",
+    "generatedAt": "2026-11-29"
   }
 }
