@@ -1671,7 +1671,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-hokkaido-409"], name: "スパ・イン メープルロッジ", officialUrl: "http://www.maplelodge.or.jp/",
+    ids: ["st-hokkaido-409", "si-hokkaido-131"], name: "スパ・イン メープルロッジ", officialUrl: "http://www.maplelodge.or.jp/",
     features: ["ロウリュあり", "水風呂あり", "温泉付き", "宿泊可"],
     facts: [
       factNov14("料金", "日帰り入浴料 大人 平日1,000円・土日祝1,200円、小人300円、幼児無料（消費税・入湯税込）", "https://www.maplelodge.or.jp/hot/"),
@@ -1679,10 +1679,10 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "本格的フィンランド式サウナ 約80℃。熱したサウナストーンへの散水（ロウリュ）で蒸気を発生させる", "https://www.maplelodge.or.jp/hot/"),
       factNov14("水風呂", "あり。源泉をそのまま利用した露天水風呂で約14℃", "https://www.maplelodge.or.jp/hot/"),
       factNov14("利用条件", "日帰り入浴可（宿泊者以外も利用可）。入浴料等の支払いは現金のみ", "https://www.maplelodge.or.jp/hot/"),
-    ],
+     {"label":"住所","value":"北海道岩見沢市毛陽町183番地2","sourceUrl":"http://www.maplelodge.or.jp/","checkedAt":"2026-11-29"}, {"label":"電話","value":"0126-46-2222","sourceUrl":"http://www.maplelodge.or.jp/","checkedAt":"2026-11-29"}],
   },
   {
-    ids: ["st-hokkaido-4551"], name: "スパアルパ", officialUrl: "https://www.hotel-emisia.com/sapporo/spa/",
+    ids: ["st-hokkaido-4551", "si-5697"], name: "スパアルパ", officialUrl: "https://www.hotel-emisia.com/sapporo/spa/",
     features: ["ドライサウナ", "スチーム(ミスト)サウナ", "水風呂あり", "宿泊可", "サ飯あり"],
     facts: [
       factNov14("料金", "日帰り 大人2,600円・小学生以下1,700円、3歳以下無料。宿泊者 大人1,300円（朝風呂1,000円）。税・サービス料込", "https://www.hotel-emisia.com/sapporo/spa/"),
@@ -1691,7 +1691,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "遠赤外線サウナとミストサウナ。水風呂やクナイプトシャワーなど多彩なお風呂あり", "https://www.hotel-emisia.com/sapporo/facilities/"),
       factNov14("水風呂", "あり（温度の表記なし）", "https://www.hotel-emisia.com/sapporo/spa/facilities/"),
       factNov14("利用条件", "日帰り利用可。タトゥーはカバー1枚（8cm×12cm）で隠せる場合のみ入浴可、それ以外は利用不可", "https://www.hotel-emisia.com/sapporo/spa/"),
-    ],
+     {"label":"営業状況","value":"改修工事のため休業していたが、2025年12月27日（土）12:00より営業を再開した","sourceUrl":"https://www.hotel-emisia.com/sapporo/spa/","checkedAt":"2026-11-29"}],
   },
   {
     ids: ["st-hokkaido-15"], name: "ニコーリフレ", officialUrl: "http://www.nikoh.info/",
@@ -3707,14 +3707,14 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["manual-gifu-kaizu-onsen"], name: "海津温泉", officialUrl: "https://kaizuonsen.com/",
+    ids: ["manual-gifu-kaizu-onsen", "si-2494"], name: "海津温泉", officialUrl: "https://kaizuonsen.com/",
     features: ["温泉付き", "水風呂あり", "宿泊可"],
     facts: [
       factNov14("料金", "日帰り入浴料 大人580円・小人200円（いやしの湯・長寿の湯・ふくしの湯共通、入湯税含む）", "https://kaizuonsen.com/onsen"),
       factNov14("営業時間", "日帰り入浴 10:00〜21:30", "https://kaizuonsen.com/"),
       factNov14("定休日", "休館日は毎月10日（祝祭日または土日の場合はその翌平日）", "https://kaizuonsen.com/"),
       factNov14("設備", "源泉掛け流しの19のお風呂。北館・南館とも内風呂にサウナ・水風呂、露天に箱サウナ", "https://kaizuonsen.com/onsen"),
-    ],
+     {"label":"住所","value":"岐阜県海津市海津町福江560-1","sourceUrl":"https://kaizuonsen.com/","checkedAt":"2026-11-29"}, {"label":"電話","value":"0584-54-5220","sourceUrl":"https://kaizuonsen.com/","checkedAt":"2026-11-29"}],
   },
   {
     ids: ["manual-gifu-meguminoyu"], name: "恵みの湯", officialUrl: "https://www.meguminoyu.jp/",
@@ -3830,7 +3830,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["manual-gifu-yunohana-island"], name: "湯の華アイランド", officialUrl: "https://www.spa-yunohana.com/",
+    ids: ["manual-gifu-yunohana-island", "si-gifu-2275"], name: "湯の華アイランド", officialUrl: "https://www.spa-yunohana.com/",
     features: ["ドライサウナ", "スチーム(ミスト)サウナ", "温泉付き", "サ飯あり", "水風呂あり"],
     facts: [
       factNov14("設備", "乾式・湿式サウナ、全10種類の岩盤スパ（日本最大級『発汗洞』）、天然温泉『美肌の湯』、湯の華食堂・湯の華亭", "https://www.spa-yunohana.com/"),
@@ -3838,7 +3838,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "設備", value: "男性側のバレルサウナ・水風呂と女性側の炭酸風呂・寝湯は改修中で、2026年12月中旬頃にリニューアルオープン予定（公式サイトで2026年11月22日に確認）", sourceUrl: "https://www.spa-yunohana.com/", checkedAt: "2026-11-22" },
       {"label": "営業時間", "value": "温泉スパ施設 全日 9:00〜深夜1:00（受付0:00まで）、年中無休", "sourceUrl": "http://www.spa-yunohana.com/", "checkedAt": "2026-11-26"},
       {"label": "電話", "value": "0574-26-1187", "sourceUrl": "http://www.spa-yunohana.com/", "checkedAt": "2026-11-26"},
-    ],
+     {"label":"営業状況","value":"湯の華温泉は冬季休館（12月初旬〜3月中旬頃まで）がある","sourceUrl":"http://www.spa-yunohana.com/","checkedAt":"2026-11-29"}],
   },
   {
     ids: ["manual-gifu-mugegawa-onsen"], name: "武芸川温泉", officialUrl: "https://www.mugegawa.jp/",
@@ -66850,8 +66850,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   {
     "ids": [
       "st-saga-3938",
-      "si-79202"
-    ],
+      "si-79202", "si-saga-3953"],
     "name": "和多屋別荘",
     "officialUrl": "https://www.wataya.co.jp/",
     "status": "suspended",
@@ -66893,7 +66892,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.wataya.co.jp/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"設備","value":"河畔サウナがあります。","sourceUrl":"https://www.wataya.co.jp/","checkedAt":"2026-11-29"}]
   },
   {
     "ids": [
@@ -67883,6 +67882,2226 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "営業状況",
         "value": "2025年9月30日をもって閉場",
         "sourceUrl": "https://www.taito-beachbbqcamp.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78096"
+    ],
+    "name": "旅館 大田家 Healing Stay",
+    "officialUrl": "http://www.ryokan-ohtaya.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "プライベートサウナと展望風呂付きの客室がある（2023年2月25日誕生）",
+        "sourceUrl": "http://www.ryokan-ohtaya.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "三重県鳥羽市相差町1411",
+        "sourceUrl": "http://www.ryokan-ohtaya.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0599-33-6203",
+        "sourceUrl": "http://www.ryokan-ohtaya.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-93934"
+    ],
+    "name": "明司湯",
+    "officialUrl": "https://meijiyu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "ボナサウナ（全長7m・約20人収容）と縦長の水風呂（16℃）がある",
+        "sourceUrl": "https://meijiyu.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日14:00〜26:00、土日祝8:00〜26:00",
+        "sourceUrl": "https://meijiyu.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人880円（レディースデイ780円）、中人（6歳〜12歳）440円、小人（〜5歳）220円",
+        "sourceUrl": "https://meijiyu.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "京都府京都市北区紫野西藤ノ森町1-2",
+        "sourceUrl": "https://meijiyu.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3365"
+    ],
+    "name": "楽天風呂 祥福の湯",
+    "officialUrl": "http://www.syofukunoyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "癒しがテーマのサウナを完備し、ロウリュウも行っている",
+        "sourceUrl": "http://www.syofukunoyu.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00〜深夜2:00（最終受付深夜1:00）。土・日・祝は朝6時から深夜2時",
+        "sourceUrl": "http://www.syofukunoyu.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "大阪府堺市西区浜寺船尾町東3丁301",
+        "sourceUrl": "http://www.syofukunoyu.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "072-266-8126",
+        "sourceUrl": "http://www.syofukunoyu.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3156"
+    ],
+    "name": "湯元花乃井スーパーホテル大阪天然温泉",
+    "officialUrl": "https://www.superhotel.co.jp/s_hotels/osakaspa/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "天然温泉とオートロウリュウ付きサウナ、水深90センチの水風呂がある。温泉だけの外来利用も可能",
+        "sourceUrl": "https://www.superhotel.co.jp/s_hotels/osakaspa/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "大阪府大阪市西区江戸堀3-6-35",
+        "sourceUrl": "https://www.superhotel.co.jp/s_hotels/osakaspa/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "06-6447-9000",
+        "sourceUrl": "https://www.superhotel.co.jp/s_hotels/osakaspa/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-100447"
+    ],
+    "name": "個室温泉 おふゆ (家族風呂)",
+    "officialUrl": "https://www.off-yu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "個室サウナ（スウェーデンのティーロ製、かぼすのロウリュ水あり）と温泉内湯・露天・外気浴スペースを備えた貸切の家族風呂",
+        "sourceUrl": "https://www.off-yu.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:30〜22:30（最終受付21:30）",
+        "sourceUrl": "https://www.off-yu.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "部屋タイプごとの1室あたり料金（大人2名まで定額）。60分の料金目安はおふろとサウナ3,400円〜",
+        "sourceUrl": "https://www.off-yu.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0977-76-6007",
+        "sourceUrl": "https://www.off-yu.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "大分県別府市堀田町24-37",
+        "sourceUrl": "https://www.off-yu.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-nara-2839"
+    ],
+    "name": "大塔温泉 夢乃湯",
+    "officialUrl": "http://yamatoji.nara-kankou.or.jp/08onsen/01onsen/04south_area/otofureaikoryukan-yumenoyu",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "40人が利用できる大浴場（古代檜の湯）をはじめ、露天風呂、ジャグジー風呂、サウナ風呂がある",
+        "sourceUrl": "http://yamatoji.nara-kankou.or.jp/08onsen/01onsen/04south_area/otofureaikoryukan-yumenoyu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00～21:00（GW・夏休みは10:00～21:00）",
+        "sourceUrl": "http://yamatoji.nara-kankou.or.jp/08onsen/01onsen/04south_area/otofureaikoryukan-yumenoyu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日・水曜日（水曜日が祝日の場合は翌日休館。春休み・夏休み・GW期間は除く）",
+        "sourceUrl": "http://yamatoji.nara-kankou.or.jp/08onsen/01onsen/04south_area/otofureaikoryukan-yumenoyu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "奈良県五條市大塔町宇井94",
+        "sourceUrl": "http://yamatoji.nara-kankou.or.jp/08onsen/01onsen/04south_area/otofureaikoryukan-yumenoyu",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4983"
+    ],
+    "name": "ホテル モンテ エルマーナ仙台",
+    "officialUrl": "https://www.monte-hermana.jp/sendai/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "9F浴場「青根」に施設内サウナがある（曜日による男女入替営業）",
+        "sourceUrl": "https://www.monte-hermana.jp/sendai/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "宮城県仙台市青葉区花京院1丁目2番15号",
+        "sourceUrl": "https://www.monte-hermana.jp/sendai/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "022-721-7501",
+        "sourceUrl": "https://www.monte-hermana.jp/sendai/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-8213"
+    ],
+    "name": "合歓木温泉 沖水店",
+    "officialUrl": "https://nemunoki-onsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "広々としたサウナと水風呂がある",
+        "sourceUrl": "https://nemunoki-onsen.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "沖水店は朝5:15～夜10:00（最終受付 夜9:00）。年中無休",
+        "sourceUrl": "https://nemunoki-onsen.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金は大人500円・学生（中学生以上）450円・小学生以下300円",
+        "sourceUrl": "https://nemunoki-onsen.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "宮崎県都城市金田町2720",
+        "sourceUrl": "https://nemunoki-onsen.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0986-36-6030",
+        "sourceUrl": "https://nemunoki-onsen.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-nara-2824"
+    ],
+    "name": "大宇陀温泉 あきののゆ",
+    "officialUrl": "https://akinonoyu.nara.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "ドライサウナと塩サウナがあり、サウナの後は水風呂を利用できる",
+        "sourceUrl": "https://akinonoyu.nara.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "平日は大人750円・小人370円、土日祝は大人800円・小人400円。平日学割は学生500円",
+        "sourceUrl": "https://akinonoyu.nara.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉は10:00～21:00（受付20:30まで）",
+        "sourceUrl": "https://akinonoyu.nara.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第3木曜日（祝祭日の場合は営業）",
+        "sourceUrl": "https://akinonoyu.nara.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "奈良県宇陀市大宇陀拾生250-2",
+        "sourceUrl": "https://akinonoyu.nara.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0745-83-4126",
+        "sourceUrl": "https://akinonoyu.nara.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78472"
+    ],
+    "name": "サスティナヴィレッジ八ヶ岳",
+    "officialUrl": "https://susvi.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "全7棟にプライベートサウナ（バレルサウナ）付きのコテージがあり、水風呂も備える",
+        "sourceUrl": "https://susvi.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "山梨県北杜市大泉町谷戸5711-2",
+        "sourceUrl": "https://susvi.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0551-38-1559",
+        "sourceUrl": "https://susvi.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-ehime-107807"
+    ],
+    "name": "宇和サウナ(宇和パークホテル)",
+    "officialUrl": "https://uwapark.com/sauna/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナと4種類の風呂（15℃前後の冷温、25℃前後の常温、36℃前後の不感温、42℃前後の高温）があり、セルフロウリュができる。貸切利用にも対応",
+        "sourceUrl": "https://uwapark.com/sauna/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "7:00～9:30、12:00～23:00（最終受付は午前の部9:00、午後の部22:30）",
+        "sourceUrl": "https://uwapark.com/sauna/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "サウナ利用料金は一般2,200円、地元（南予）1,650円、西予市の宿泊客・教習生は1,100円",
+        "sourceUrl": "https://uwapark.com/sauna/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "利用条件",
+        "value": "宿泊者以外も日帰り利用が可能（混雑状況により宿泊者優先となる場合がある）。基本は男性専用浴場",
+        "sourceUrl": "https://uwapark.com/sauna/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9243"
+    ],
+    "name": "千代野温泉",
+    "officialUrl": "https://ishikawa1010.com/bath/34/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナがある（サウナ200円、専用バスタオル有）",
+        "sourceUrl": "https://ishikawa1010.com/bath/34/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00～23:00",
+        "sourceUrl": "https://ishikawa1010.com/bath/34/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "火・金曜日",
+        "sourceUrl": "https://ishikawa1010.com/bath/34/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "石川県白山市米永町275番地1",
+        "sourceUrl": "https://ishikawa1010.com/bath/34/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "076-275-2619",
+        "sourceUrl": "https://ishikawa1010.com/bath/34/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-kagoshima-4116"
+    ],
+    "name": "天然温泉･太陽ヘルスセンター",
+    "officialUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-38.php",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "2種類のサウナと水風呂があり、気泡風呂や超音波風呂、薬湯、プールなども備える",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-38.php",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "4:00～翌2:00",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-38.php",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "第2水曜・第2木曜午前中（12:00開店）",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-38.php",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "鹿児島県鹿児島市武3丁目6-5",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-38.php",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "099-255-1126",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-38.php",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4101"
+    ],
+    "name": "日奈久温泉センター ばんぺい湯&本湯",
+    "officialUrl": "http://www.hinagu-spa.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "2階大浴場にサウナと露天風呂があり、1階は公衆浴場、3階は家族風呂。サウナ・水風呂は再開している",
+        "sourceUrl": "http://www.hinagu-spa.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "ばんぺい湯は10:00～22:00（現在は臨時で10:00～20:00）",
+        "sourceUrl": "http://www.hinagu-spa.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "ばんぺい湯は大人520円・小人310円（70歳以上及び障がい者は310円）。本湯は大人200円・小人50円",
+        "sourceUrl": "http://www.hinagu-spa.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第3火曜日・元日（祝日の場合は翌日）",
+        "sourceUrl": "http://www.hinagu-spa.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業状況",
+        "value": "レジオネラ属菌対策の自粛を経て、2025年11月16日からばんぺい湯の営業を再開した。東湯は設備の不具合が解消できておらず引き続き閉館",
+        "sourceUrl": "http://www.hinagu-spa.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "熊本県八代市日奈久中町316",
+        "sourceUrl": "http://www.hinagu-spa.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0965-38-0617",
+        "sourceUrl": "http://www.hinagu-spa.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5019"
+    ],
+    "name": "健康ランド みかさの湯 (ルートイン グランティア太宰府)",
+    "officialUrl": "https://www.hotel-grantia.co.jp/dazaifu/spa/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場・露天風呂・サウナと岩盤浴がある",
+        "sourceUrl": "https://www.hotel-grantia.co.jp/dazaifu/spa/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り利用の大浴場・露天風呂・サウナは10:00～22:00（受付は21:30まで）",
+        "sourceUrl": "https://www.hotel-grantia.co.jp/dazaifu/spa/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "入館料は大人平日800円・小人平日400円（土・日・祝日は平日料金に+100円）。岩盤浴セットは1,300円",
+        "sourceUrl": "https://www.hotel-grantia.co.jp/dazaifu/spa/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "福岡県太宰府市連歌屋3-8-1",
+        "sourceUrl": "https://www.hotel-grantia.co.jp/dazaifu/spa/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-807"
+    ],
+    "name": "バーデン温泉",
+    "officialUrl": "http://hotel-baden.com/hotspring/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "遠赤外線サウナがある",
+        "sourceUrl": "http://hotel-baden.com/hotspring/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉は10:00～23:00（受付終了22:00）",
+        "sourceUrl": "http://hotel-baden.com/hotspring/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金は2時間で大人800円・小学生400円・幼児200円、1日（フルタイム）は大人1,200円・小学生600円・幼児300円",
+        "sourceUrl": "http://hotel-baden.com/hotspring/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "024-947-1233",
+        "sourceUrl": "http://hotel-baden.com/hotspring/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-okayama-12082"
+    ],
+    "name": "ホテル グラン・ココエ倉敷",
+    "officialUrl": "https://www.grand-cocoe.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にジャグジーと半露天風呂があり、男性浴場にはロウリュウサウナを完備している。一般の方も事前予約で利用できる",
+        "sourceUrl": "https://www.grand-cocoe.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "岡山県倉敷市阿知3丁目9番1号",
+        "sourceUrl": "https://www.grand-cocoe.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "086-436-7300",
+        "sourceUrl": "https://www.grand-cocoe.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4397"
+    ],
+    "name": "スパ&リゾート九十九里 太陽の里",
+    "officialUrl": "https://www.taiyounosato.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "本サウナ・塩サウナと岩盤浴がある",
+        "sourceUrl": "https://www.taiyounosato.co.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "本サウナ・塩サウナは10:00〜25:00、大浴場（内風呂）は10:00〜翌朝8:00（2026年10月1日の利用時間変更のお知らせによる）",
+        "sourceUrl": "https://www.taiyounosato.co.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "千葉県長生郡長生村一松3445",
+        "sourceUrl": "https://www.taiyounosato.co.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-8945"
+    ],
+    "name": "スーパー銭湯 青の洞窟",
+    "officialUrl": "https://www.daisen-sports.com/sento",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナと水風呂があり、青の洞窟湯や海蛍の湯（超・高濃度炭酸泉）などの浴槽を備える",
+        "sourceUrl": "https://www.daisen-sports.com/sento",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "平日大人780円・土日祝大人880円、2歳〜小学生380円。スポーツクラブ会員は利用可能時間内は無料",
+        "sourceUrl": "https://www.daisen-sports.com/sento",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～23:00（最終入館22:30）",
+        "sourceUrl": "https://www.daisen-sports.com/sento",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://www.daisen-sports.com/sento",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "千葉県印西市鹿黒南5-2",
+        "sourceUrl": "https://www.daisen-sports.com/sento",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0476-85-8902",
+        "sourceUrl": "https://www.daisen-sports.com/sento",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-saitama-1562"
+    ],
+    "name": "七福の湯 戸田店",
+    "officialUrl": "http://www.shichifukunoyu.jp/toda/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "高温サウナ（オートロウリュウを毎時30分に開催）と塩サウナ、冷水風呂がある",
+        "sourceUrl": "http://www.shichifukunoyu.jp/toda/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日9:00〜25:00（最終入館24:30）、土日祝7:00〜25:00（最終入館24:30）。年中無休",
+        "sourceUrl": "http://www.shichifukunoyu.jp/toda/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "入館料金は大人（中学生以上）平日1,000円・土日祝1,100円、小人（小学生以下）平日500円・土日祝550円",
+        "sourceUrl": "http://www.shichifukunoyu.jp/toda/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "埼玉県戸田市喜沢南1-4-56",
+        "sourceUrl": "http://www.shichifukunoyu.jp/toda/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "048-445-2617",
+        "sourceUrl": "http://www.shichifukunoyu.jp/toda/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3880"
+    ],
+    "name": "亀の井ホテル 別府",
+    "officialUrl": "https://kamenoi-hotels.com/beppu",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にサウナと露天風呂がある（公式英語ページの記載）",
+        "sourceUrl": "https://kamenoi-hotels.com/beppu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場は5:00～10:00 / 16:00～24:00（公式英語ページの記載）",
+        "sourceUrl": "https://kamenoi-hotels.com/beppu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "大分県別府市中央町5-17",
+        "sourceUrl": "https://kamenoi-hotels.com/beppu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0977-22-3301",
+        "sourceUrl": "https://kamenoi-hotels.com/beppu",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-shimane-3616"
+    ],
+    "name": "ホテル玉泉",
+    "officialUrl": "https://www.hotel-gyokusen.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "巌の湯（ドライサウナ室内温度80℃）と檜の湯（ドライサウナ室内温度90℃）があり、露天風呂やジャグジーも完備している",
+        "sourceUrl": "https://www.hotel-gyokusen.co.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は日中 大人1,600円・子供800円、夜間 大人2,000円・子供1,000円（税込）",
+        "sourceUrl": "https://www.hotel-gyokusen.co.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "島根県松江市玉湯町玉造53-2",
+        "sourceUrl": "https://www.hotel-gyokusen.co.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0852-62-0021",
+        "sourceUrl": "https://www.hotel-gyokusen.co.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2350"
+    ],
+    "name": "松竹温泉 天風の湯",
+    "officialUrl": "http://www.tenpunoyu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "タワーサウナと水風呂がある",
+        "sourceUrl": "http://www.tenpunoyu.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00～24:00（最終受付23:15）",
+        "sourceUrl": "http://www.tenpunoyu.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "通常料金（8時以降）は一般 平日950円・土日祝1,050円、子供（小学生）平日370円・土日祝420円",
+        "sourceUrl": "http://www.tenpunoyu.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "年中無休（設備点検のため休館日を設ける場合がある）",
+        "sourceUrl": "http://www.tenpunoyu.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業状況",
+        "value": "設備点検・防災訓練のため2026年12月7日（月）～12月11日（金）は終日休館し、12月12日（土）より通常営業を予定している",
+        "sourceUrl": "http://www.tenpunoyu.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1802"
+    ],
+    "name": "スパ&カプセルイン リアルサウナ錦糸町",
+    "officialUrl": "https://realsauna.tokyo/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男湯に完全ドライサウナと巨大水風呂があり、屋上サウナ（2時間コース）も用意されている",
+        "sourceUrl": "https://realsauna.tokyo/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "1時間コース1,300円、2時間コース1,600円、6時間コース2,300円。岩盤浴利用は+500円",
+        "sourceUrl": "https://realsauna.tokyo/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "03-5637-7738",
+        "sourceUrl": "https://realsauna.tokyo/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-kanagawa-2139"
+    ],
+    "name": "レックスイン川崎",
+    "officialUrl": "https://www.rexinn.co.jp/kawasaki/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にスパ・サウナと露天風呂を完備している",
+        "sourceUrl": "https://www.rexinn.co.jp/kawasaki/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "24時間営業（10:00～11:00は清掃時間）",
+        "sourceUrl": "https://www.rexinn.co.jp/kawasaki/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "基本料金は平日3時間1,400円、土日祝日及び特定日は3時間1,800円。延長は1時間毎500円",
+        "sourceUrl": "https://www.rexinn.co.jp/kawasaki/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "利用条件",
+        "value": "男性専用で、日帰り利用が可能。宿泊者は無料で利用できる",
+        "sourceUrl": "https://www.rexinn.co.jp/kawasaki/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "神奈川県川崎市川崎区小川町6-8",
+        "sourceUrl": "https://www.rexinn.co.jp/kawasaki/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-gunma-78969"
+    ],
+    "name": "万座亭",
+    "officialUrl": "http://www.manzatei.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "書をテーマにした2つのサウナ（IKIストーブ、セルフロウリュウ可）と水風呂がある",
+        "sourceUrl": "http://www.manzatei.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰りサウナは11:00〜17:00（日帰り温泉は11:30〜17:00）",
+        "sourceUrl": "http://www.manzatei.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り温泉入浴料1,400円、日帰りサウナ利用料1,400円、温泉・サウナセット利用料2,500円",
+        "sourceUrl": "http://www.manzatei.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "群馬県吾妻郡嬬恋村干俣万座温泉2401番地",
+        "sourceUrl": "http://www.manzatei.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-nagasaki-3961"
+    ],
+    "name": "ホテルローレライ",
+    "officialUrl": "https://lorelei.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "スチームサウナ、ドライサウナ、ミストサウナがあり、露天風呂からはハウステンボスを眺められる",
+        "sourceUrl": "https://lorelei.co.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴は8:00～22:00（21:00受付終了）。宿泊者は6:00～24:00",
+        "sourceUrl": "https://lorelei.co.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴料は大人（中学生以上）800円・小人（小学生）400円。宿泊者は無料",
+        "sourceUrl": "https://lorelei.co.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "長崎県佐世保市南風崎町449",
+        "sourceUrl": "https://lorelei.co.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0956-59-3939",
+        "sourceUrl": "https://lorelei.co.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tottori-78779"
+    ],
+    "name": "大江戸温泉物語Premium斉木別館",
+    "officialUrl": "https://www.ooedoonsen.jp/saikibekkan",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナがあり、大浴場・露天風呂とあわせて利用できる",
+        "sourceUrl": "https://www.ooedoonsen.jp/saikibekkan",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "サウナは15:00～24:00 / 7:00～10:00。大浴場・露天風呂は15:00～24:00 / 2:00～10:00",
+        "sourceUrl": "https://www.ooedoonsen.jp/saikibekkan",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "鳥取県東伯郡三朝町山田70",
+        "sourceUrl": "https://www.ooedoonsen.jp/saikibekkan",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2676"
+    ],
+    "name": "湖南市立十二坊温泉 ゆらら",
+    "officialUrl": "http://www.12-yurara.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "2つの異なる温泉（修験の湯・百伝の湯）のどちらにもドライサウナを用意している",
+        "sourceUrl": "http://www.12-yurara.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉は10:00～22:00（最終受付21:20）",
+        "sourceUrl": "http://www.12-yurara.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "入浴券は大人800円（回数券11枚つづり8,000円）。温泉＋岩盤浴は1,500円",
+        "sourceUrl": "http://www.12-yurara.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "滋賀県湖南市岩根678-28 十二坊の森内",
+        "sourceUrl": "http://www.12-yurara.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0748-72-8211",
+        "sourceUrl": "http://www.12-yurara.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3817"
+    ],
+    "name": "メルキュール和歌山串本リゾート&スパ",
+    "officialUrl": "https://mercure-wakayamakushimoto-resortandspa.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "温泉大浴場に露天風呂、浴場、サウナを完備している",
+        "sourceUrl": "https://mercure-wakayamakushimoto-resortandspa.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場は5:30～10:00（最終入場9:45）／15:00～24:00（最終入場23:45）。日帰り温泉は15:00～22:00（最終入場20:00）",
+        "sourceUrl": "https://mercure-wakayamakushimoto-resortandspa.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り温泉は大人2,000円／小学生500円／未就学児無料、シルバー（65歳以上）1,500円",
+        "sourceUrl": "https://mercure-wakayamakushimoto-resortandspa.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "和歌山県東牟婁郡串本町サンゴ台1184-10",
+        "sourceUrl": "https://mercure-wakayamakushimoto-resortandspa.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0735-62-7771",
+        "sourceUrl": "https://mercure-wakayamakushimoto-resortandspa.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4313"
+    ],
+    "name": "グランドメルキュール沖縄残波岬リゾート(旧ロイヤルホテル沖縄残波岬)",
+    "officialUrl": "https://grand-mercure-okinawacapezanpa-resort.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "露天風呂、内風呂、サウナを備えている",
+        "sourceUrl": "https://grand-mercure-okinawacapezanpa-resort.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "沖縄県中頭郡読谷村宇座1575",
+        "sourceUrl": "https://grand-mercure-okinawacapezanpa-resort.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11846"
+    ],
+    "name": "朝日湯",
+    "officialUrl": "https://www.miesento.com/asahiyu",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナと水風呂がある（このあたりでは唯一のサウナと水風呂としている）",
+        "sourceUrl": "https://www.miesento.com/asahiyu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00〜23:00",
+        "sourceUrl": "https://www.miesento.com/asahiyu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "水・土曜日",
+        "sourceUrl": "https://www.miesento.com/asahiyu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "三重県津市乙部23-20-1",
+        "sourceUrl": "https://www.miesento.com/asahiyu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "059-229-4126",
+        "sourceUrl": "https://www.miesento.com/asahiyu",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "hyogo-user-1mmz5l4"
+    ],
+    "name": "湯あそびひろば ふくずみ温泉",
+    "officialUrl": "http://www.eonet.ne.jp/~fukuzumi/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "遠赤外線サウナ・炭サウナ・スチームサウナを完備し、天然漢方・薬草風呂の露天風呂や水風呂がある",
+        "sourceUrl": "http://www.eonet.ne.jp/~fukuzumi/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "月・木・金は朝6時～朝10時／昼1時～深夜1時、水は昼1時～深夜1時、土・日・祝は朝6時～深夜1時",
+        "sourceUrl": "http://www.eonet.ne.jp/~fukuzumi/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "http://www.eonet.ne.jp/~fukuzumi/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人（中学生以上）550円・中人（小学生）200円・小人（幼稚園以下）100円。サウナ使用料は230円（貸しバスタオル付き）",
+        "sourceUrl": "http://www.eonet.ne.jp/~fukuzumi/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "兵庫県尼崎市水堂町1丁目4の8",
+        "sourceUrl": "http://www.eonet.ne.jp/~fukuzumi/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "06-6438-2611",
+        "sourceUrl": "http://www.eonet.ne.jp/~fukuzumi/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-tokushima-3690"
+    ],
+    "name": "吉野川温泉",
+    "officialUrl": "https://www.awanavi.jp/archives/spot/2122",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナバスがあり、マッサージバスやエステバスも人気としている",
+        "sourceUrl": "https://www.awanavi.jp/archives/spot/2122",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）360円、中人（小学生）150円、小人（幼児）70円",
+        "sourceUrl": "https://www.awanavi.jp/archives/spot/2122",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～24:00",
+        "sourceUrl": "https://www.awanavi.jp/archives/spot/2122",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月20日（土曜日・日曜日・祝日の場合は翌日が定休日）",
+        "sourceUrl": "https://www.awanavi.jp/archives/spot/2122",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "徳島県板野郡上板町椎本字西宮西388",
+        "sourceUrl": "https://www.awanavi.jp/archives/spot/2122",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-107476"
+    ],
+    "name": "リブマックスリゾート越後湯沢",
+    "officialUrl": "https://www.livemax-resort.com/niigata/echigoyuzawa/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "リニューアルで新設したサウナ（セルフロウリュ可）に水風呂・整いスペースを備えている",
+        "sourceUrl": "https://www.livemax-resort.com/niigata/echigoyuzawa/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業状況",
+        "value": "改装工事を終え、2025年12月19日にリニューアルオープンした。日帰り温泉も同日リニューアルオープン",
+        "sourceUrl": "https://www.livemax-resort.com/niigata/echigoyuzawa/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "新潟県南魚沼郡湯沢町湯沢330",
+        "sourceUrl": "https://www.livemax-resort.com/niigata/echigoyuzawa/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5483"
+    ],
+    "name": "スパジアムジャポン",
+    "officialUrl": "https://www.spajapo.com/",
+    "features": [
+      "ロウリュウサウナ",
+      "塩サウナ",
+      "水風呂"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "熱熱ロウリュウサウナ（男性浴場10分・女性浴場15分ごとの自動シャワーで高温スチームを噴出）とミネラル塩サウナがあります。",
+        "sourceUrl": "https://www.spajapo.com/spa",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "営業時間は8時～深夜1時（最終受付0時20分）です。",
+        "sourceUrl": "https://www.spajapo.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3807"
+    ],
+    "name": "メルキュール高知土佐リゾート&スパ(旧ロイヤルホテル 土佐)",
+    "officialUrl": "https://mercure-kochitosa-resortandspa.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "露天風呂、浴場、サウナなどを備えている",
+        "sourceUrl": "https://mercure-kochitosa-resortandspa.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "高知県安芸郡芸西村西分甲2995番地",
+        "sourceUrl": "https://mercure-kochitosa-resortandspa.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0887-33-4510",
+        "sourceUrl": "https://mercure-kochitosa-resortandspa.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-81004"
+    ],
+    "name": "奄美温泉 大和 ハナハナビーチリゾート",
+    "officialUrl": "https://www.amamihanahana.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "日帰り温泉と屋外サウナ＆プールがある",
+        "sourceUrl": "https://www.amamihanahana.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業状況",
+        "value": "冬季期間（11月16日～4月9日）は屋外サウナ＆プールは土日祝のみ営業",
+        "sourceUrl": "https://www.amamihanahana.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://www.amamihanahana.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-wakayama-2860"
+    ],
+    "name": "ホテル川久",
+    "officialUrl": "https://www.hotel-kawakyu.jp/",
+    "features": [
+      "ドライサウナ",
+      "セルフロウリュ",
+      "冷水風呂"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "摂氏100度の高温ドライサウナにセルフロウリュを設置し、冷水風呂などの機能浴も備えます。",
+        "sourceUrl": "https://www.hotel-kawakyu.jp/hotspring/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "和歌山県西牟婁郡白浜町3745",
+        "sourceUrl": "https://www.hotel-kawakyu.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0739-42-3322",
+        "sourceUrl": "https://www.hotel-kawakyu.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1131"
+    ],
+    "name": "リバーリトリート雅樂倶",
+    "officialUrl": "https://www.garaku.co.jp/",
+    "features": [
+      "ドライサウナ",
+      "スチームサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "宿泊者専用スパにドライサウナを設え、女性浴にはスチームサウナも併設しています。",
+        "sourceUrl": "https://www.garaku.co.jp/spa/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "利用条件",
+        "value": "スパは宿泊者専用です。",
+        "sourceUrl": "https://www.garaku.co.jp/spa/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "富山県富山市春日56-2",
+        "sourceUrl": "https://www.garaku.co.jp/spa/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "076-467-5550",
+        "sourceUrl": "https://www.garaku.co.jp/spa/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2225"
+    ],
+    "name": "大江戸温泉物語 かいけ彩朝楽",
+    "officialUrl": "https://www.ooedoonsen.jp/kaike/",
+    "features": [
+      "サウナ",
+      "ミストサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナが併設された大浴場があり、サウナとミストサウナを利用できます。",
+        "sourceUrl": "https://www.ooedoonsen.jp/kaike/onsen/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9042"
+    ],
+    "name": "マリンタラソ出雲",
+    "officialUrl": "https://www.talaso-izumo.jp/",
+    "features": [
+      "サウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナを備えています（プール臨時休業日にはサウナのみ利用可能な日があります）。",
+        "sourceUrl": "https://www.talaso-izumo.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "島根県出雲市多伎町多岐859-1",
+        "sourceUrl": "https://www.talaso-izumo.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0853-86-7111",
+        "sourceUrl": "https://www.talaso-izumo.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-ibaraki-295"
+    ],
+    "name": "ゆっくら健康館",
+    "officialUrl": "https://www.yukkurakan.jp/",
+    "features": [
+      "サウナ",
+      "温水プール"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "ナトリウム塩化物泉の各種温泉をはじめ、サウナや温水プール、トレーニングジムを完備しています。",
+        "sourceUrl": "https://www.yukkurakan.jp/info",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "開館時間は午前10時～午後9時（土曜日は午後9時30分）で、入館は閉館の45分前までです。",
+        "sourceUrl": "https://www.yukkurakan.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "休館日は毎週木曜日（祝日の場合は翌日）と1月7日～1月13日です。",
+        "sourceUrl": "https://www.yukkurakan.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "茨城県東茨城郡大洗町港中央26-1",
+        "sourceUrl": "https://www.yukkurakan.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "029-267-1126",
+        "sourceUrl": "https://www.yukkurakan.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2013"
+    ],
+    "name": "奥飛騨ガーデンホテル焼岳",
+    "officialUrl": "https://www.seiryuen.jp/",
+    "features": [
+      "サウナ",
+      "展望ハーブサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナのある大浴場と展望ハーブサウナがあります。サウナは20時で終了します。",
+        "sourceUrl": "https://www.seiryuen.jp/onsen/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-455"
+    ],
+    "name": "伊勢堂岱温泉 縄文の湯",
+    "officialUrl": "https://www.jomonnoyu.com/",
+    "features": [
+      "サウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場内ではサウナも利用できます。",
+        "sourceUrl": "https://www.jomonnoyu.com/spa/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2130"
+    ],
+    "name": "ヨコヤマユーランド緑",
+    "officialUrl": "http://www.yu-land.co.jp/",
+    "features": [
+      "岩盤浴サウナ",
+      "黄土塩サウナ",
+      "高温・冷温サウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "天然ハーブ岩盤浴サウナ、黄土塩サウナ、高温・冷温サウナの4種類のサウナがあります。",
+        "sourceUrl": "https://www.yu-land.co.jp/s1-hassaku/index.html",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-867"
+    ],
+    "name": "ミオンなかさと",
+    "officialUrl": "https://nakasato-mion.com/",
+    "features": [
+      "フィンランドサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "フィンランドサウナがあり、サウナの利用時間は日帰り営業時間に準じます。",
+        "sourceUrl": "https://nakasato-mion.com/spa/index.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り温泉は3月～11月が10時～22時（最終入館21時30分）、12月～2月が10時～21時（最終入館20時30分）です。",
+        "sourceUrl": "https://nakasato-mion.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "定休日は毎週木曜日です。",
+        "sourceUrl": "https://nakasato-mion.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "新潟県十日町市宮中己4197",
+        "sourceUrl": "https://nakasato-mion.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "025-763-4811",
+        "sourceUrl": "https://nakasato-mion.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-toyama-10169"
+    ],
+    "name": "レヴォ",
+    "officialUrl": "http://levo.toyama.jp/",
+    "features": [
+      "薪焚きサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "本場フィンランド式の薪焚きサウナが体験できるサウナ棟があり、外気浴ができるテラスを併設しています。",
+        "sourceUrl": "http://levo.toyama.jp/hotel/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "利用条件",
+        "value": "サウナの利用は宿泊者に限ります。",
+        "sourceUrl": "http://levo.toyama.jp/hotel/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-646"
+    ],
+    "name": "スーパー銭湯 極楽湯 多賀城店",
+    "officialUrl": "https://tagajo.gokurakuyu.jp/",
+    "features": [
+      "遠赤外線タワーサウナ",
+      "塩サウナ",
+      "水風呂"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "遠赤外線タワーサウナと塩サウナ（女性のみ）、水風呂があります。",
+        "sourceUrl": "https://tagajo.gokurakuyu.jp/bath",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "営業時間は朝8時～深夜1時で、最終入館は営業終了30分前です。年中無休です。",
+        "sourceUrl": "https://tagajo.gokurakuyu.jp/guide",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は平日が大人700円・小人350円、土日祝が大人750円・小人400円です。",
+        "sourceUrl": "https://tagajo.gokurakuyu.jp/guide",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "宮城県多賀城市町前一丁目2-5",
+        "sourceUrl": "https://tagajo.gokurakuyu.jp/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "022-363-4126",
+        "sourceUrl": "https://tagajo.gokurakuyu.jp/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4336"
+    ],
+    "name": "グランヴィリオリゾート石垣島",
+    "officialUrl": "https://www.grandvrio-hotelresort.com/ishigaki/",
+    "features": [
+      "サウナ",
+      "岩盤浴"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場「華のゆ」に露天風呂や内風呂、岩盤浴、サウナを完備しています。",
+        "sourceUrl": "https://www.grandvrio-hotelresort.com/ishigaki/spa",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9412"
+    ],
+    "name": "レフ大宮 by ベッセルホテルズ",
+    "officialUrl": "https://www.vessel-hotel.jp/ref/omiya/",
+    "features": [
+      "ドライサウナ",
+      "ミストサウナ",
+      "水風呂"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男湯・女湯ともにサウナを設置した大浴場を完備しています。男湯はドライサウナと水風呂、女湯はミストサウナです。",
+        "sourceUrl": "https://www.vessel-hotel.jp/ref/omiya/service",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11475"
+    ],
+    "name": "ラビスタ草津ヒルズ",
+    "officialUrl": "https://dormy-hotels.com/resort/hotels/la_kusatsu/",
+    "features": [
+      "ドライサウナ",
+      "水風呂"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "眺望風呂にドライサウナと水風呂（男女各1）があります。",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/la_kusatsu/hotspring",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-yamaguchi-6356"
+    ],
+    "name": "川棚グランドホテルお多福",
+    "officialUrl": "https://www.kgh-otafuku.co.jp/",
+    "features": [
+      "サウナ",
+      "水風呂"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場に露天風呂・内湯・サウナ・水風呂を完備しています。",
+        "sourceUrl": "https://www.kgh-otafuku.co.jp/spa",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9093"
+    ],
+    "name": "ホテルグローバルビュー八戸",
+    "officialUrl": "https://www.rio-hotels.co.jp/hachinohe/",
+    "features": [
+      "サウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "人工温泉大浴場にサウナを用意しています。",
+        "sourceUrl": "https://www.rio-hotels.co.jp/hachinohe/bath.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "利用条件",
+        "value": "大浴場とサウナは宿泊客のみ利用できます。",
+        "sourceUrl": "https://www.rio-hotels.co.jp/hachinohe/bath.html",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-fukui-2279"
+    ],
+    "name": "六呂師高原トロン温浴施設うらら館",
+    "officialUrl": "https://www.ono-kankou.jp/spot/urarakan",
+    "features": [
+      "トロンサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "約50℃の低温トロンサウナを楽しめる温浴施設で、トロン浴とトロンサウナの両方を備えています。",
+        "sourceUrl": "https://www.ono-kankou.jp/spot/urarakan",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "営業時間は9時～17時です。",
+        "sourceUrl": "https://www.ono-kankou.jp/spot/urarakan",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-86048"
+    ],
+    "name": "体験型サウナ U",
+    "officialUrl": "https://www.u-sauna-private.com/",
+    "features": [
+      "貸切サウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "最大6名の完全貸切のサウナで、1回150分の貸切利用です。",
+        "sourceUrl": "https://www.u-sauna-private.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "利用時間帯は10時～12時30分、13時～15時30分、16時～18時30分、19時～21時30分で、平日は午前と午後の枠が休みの場合があります。",
+        "sourceUrl": "https://www.u-sauna-private.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "料金は1回（150分）あたり2名で1人10,000円、6名で1人6,000円です。1名利用は2名料金です。",
+        "sourceUrl": "https://www.u-sauna-private.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "福岡県糟屋郡宇美町障子岳6-8-4",
+        "sourceUrl": "https://www.u-sauna-private.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-aomori-79083"
+    ],
+    "name": "プライベートサウナVihta",
+    "officialUrl": "https://sauna-vihta.com/",
+    "features": [
+      "フィンランド式サウナ",
+      "セルフロウリュ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "本格的フィンランド式サウナルームで、プライベートで利用できるセルフロウリュを設置しています。",
+        "sourceUrl": "https://sauna-vihta.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "利用条件",
+        "value": "完全個室・予約制のプライベートサウナです。",
+        "sourceUrl": "https://sauna-vihta.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-miyazaki-879"
+    ],
+    "name": "和楽笑の湯",
+    "officialUrl": "https://warawara.net/",
+    "features": [
+      "遠赤外線サウナ",
+      "水風呂"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "遠赤外線サウナのサウナルームと水風呂があります。",
+        "sourceUrl": "https://warawara.net/warawara/wara-spa/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "営業時間は午前6時30分～午後10時（受付終了は午後9時30分）で、定休日は第1火曜日です。",
+        "sourceUrl": "https://warawara.net/map-about/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "1回入浴料は大人500円です。",
+        "sourceUrl": "https://warawara.net/warawara/wara-fee/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "宮崎県都城市広原町34-8-2",
+        "sourceUrl": "https://warawara.net/map-about/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0986-46-1126",
+        "sourceUrl": "https://warawara.net/map-about/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2580"
+    ],
+    "name": "湯元舘",
+    "officialUrl": "https://www.yumotokan.co.jp/",
+    "features": [
+      "ミストサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "露天風呂や寝湯、ミストサウナを巡る湯めぐりを楽しめます。",
+        "sourceUrl": "https://www.yumotokan.co.jp/spa/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "hyogo-user-jp9ytn"
+    ],
+    "name": "極楽湯",
+    "officialUrl": "https://hyogo1010.com/sento_list/kawanishi-gokurakuyu",
+    "features": [
+      "スチームサウナ",
+      "水風呂"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ（スチーム・無料）と水風呂があります。",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kawanishi-gokurakuyu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "営業時間は14時30分～22時30分です。",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kawanishi-gokurakuyu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "休業日は日曜日です。",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kawanishi-gokurakuyu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "兵庫県川西市中央町14-6",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kawanishi-gokurakuyu",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "072-776-2600",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kawanishi-gokurakuyu",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3094"
+    ],
+    "name": "楽天地温泉",
+    "officialUrl": "https://osaka268.com/sento/%E6%A5%BD%E5%A4%A9%E5%9C%B0%E6%B8%A9%E6%B3%89",
+    "features": [
+      "サウナ",
+      "水風呂"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナと、天然水の水風呂があります。",
+        "sourceUrl": "https://osaka268.com/sento/%E6%A5%BD%E5%A4%A9%E5%9C%B0%E6%B8%A9%E6%B3%89",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "営業時間は14時～翌1時30分です。",
+        "sourceUrl": "https://osaka268.com/sento/%E6%A5%BD%E5%A4%A9%E5%9C%B0%E6%B8%A9%E6%B3%89",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "定休日",
+        "value": "定休日は第3火曜日と元日です。",
+        "sourceUrl": "https://osaka268.com/sento/%E6%A5%BD%E5%A4%A9%E5%9C%B0%E6%B8%A9%E6%B3%89",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "大阪府大阪市北区池田町7-12",
+        "sourceUrl": "https://osaka268.com/sento/%E6%A5%BD%E5%A4%A9%E5%9C%B0%E6%B8%A9%E6%B3%89",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "06-6351-7265",
+        "sourceUrl": "https://osaka268.com/sento/%E6%A5%BD%E5%A4%A9%E5%9C%B0%E6%B8%A9%E6%B3%89",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3071"
+    ],
+    "name": "健康ゆ空間 磐田ななつぼし",
+    "officialUrl": "http://iwata-nanatsuboshi.com/",
+    "features": [
+      "サウナ",
+      "炭酸泉"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナがあり、利用は中学生以上です。",
+        "sourceUrl": "http://iwata-nanatsuboshi.com/guide.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "営業時間は毎朝6時～深夜2時です。",
+        "sourceUrl": "http://iwata-nanatsuboshi.com/guide.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は平日が大人700円、土日祝が大人750円です。朝風呂は平日大人600円・土日祝650円です。",
+        "sourceUrl": "http://iwata-nanatsuboshi.com/guide.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "静岡県磐田市下万能410番1号",
+        "sourceUrl": "http://iwata-nanatsuboshi.com/",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0538-33-2617",
+        "sourceUrl": "http://iwata-nanatsuboshi.com/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tottori-10915"
+    ],
+    "name": "八東ふる里の森",
+    "officialUrl": "https://www.hattofurusato.com/sauna",
+    "features": [
+      "テントサウナ",
+      "外気浴"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "テントサウナ「フォレストサウナ」と、渓流沿いのサワサウナ（レンタルのみ・要予約）があります。",
+        "sourceUrl": "https://www.hattofurusato.com/sauna",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "フォレストサウナは1名1,000円（土日10時～15時）、2時間プランは貸切1棟4,500円（最大4名）です。",
+        "sourceUrl": "https://www.hattofurusato.com/sauna",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "鳥取県八頭郡八頭町妻鹿野1572",
+        "sourceUrl": "https://www.hattofurusato.com/sauna",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "0858-84-3799（開園期間のみ）",
+        "sourceUrl": "https://www.hattofurusato.com/sauna",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82237"
+    ],
+    "name": "プライベートサウナ アメノチハレ",
+    "officialUrl": "https://firstgroup-inc.com/store/amenochihare",
+    "features": [
+      "個室サウナ",
+      "水風呂"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "完全個室のプライベートサウナで、全室外気浴付き、水深70cmの軟水チラー循環水風呂（16℃）があります。サウナ室温は85℃です。",
+        "sourceUrl": "https://firstgroup-inc.com/store/amenochihare",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "営業時間は6時30分～翌0時10分（最終受付23時30分）で、定休日は不定休です。",
+        "sourceUrl": "https://firstgroup-inc.com/store/amenochihare",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "料金はアメノヘヤ2,800円から、ハレノヘヤ9,600円からです。",
+        "sourceUrl": "https://firstgroup-inc.com/store/amenochihare",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "福岡県久留米市東町39-8 8階",
+        "sourceUrl": "https://firstgroup-inc.com/store/amenochihare",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-104045"
+    ],
+    "name": "吉野宮滝 ちょうちんの宿",
+    "officialUrl": "https://yoshino-kankou.jp/stay/002553.html",
+    "features": [
+      "サウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "古民家を改装したサウナ付き一棟貸しの宿で、最大15名まで泊まれます。",
+        "sourceUrl": "https://yoshino-kankou.jp/stay/002553.html",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "奈良県吉野郡吉野町宮滝285",
+        "sourceUrl": "https://yoshino-kankou.jp/stay/002553.html",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tokushima-7343"
+    ],
+    "name": "元町湯",
+    "officialUrl": "https://www.east-tokushima.jp/feature/detail.php?id=257",
+    "features": [
+      "サウナ",
+      "水風呂"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "シルキーバス、電気風呂、水風呂、そしてサウナがそろっています。",
+        "sourceUrl": "https://www.east-tokushima.jp/feature/detail.php?id=257",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "営業時間は13時～22時30分、定休日は5日・15日・25日です。",
+        "sourceUrl": "https://www.east-tokushima.jp/feature/detail.php?id=257",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人450円・小学生150円・未就学児70円です。",
+        "sourceUrl": "https://www.east-tokushima.jp/feature/detail.php?id=257",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "徳島県徳島市佐古八番町6-16",
+        "sourceUrl": "https://www.east-tokushima.jp/feature/detail.php?id=257",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "088-653-1043",
+        "sourceUrl": "https://www.east-tokushima.jp/feature/detail.php?id=257",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7034"
+    ],
+    "name": "吉の温泉",
+    "officialUrl": "https://www.east-tokushima.jp/feature/detail.php?id=257",
+    "features": [
+      "サウナ",
+      "水風呂"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大きな湯船のほか、コンパクトなサウナや水風呂も完備しています。",
+        "sourceUrl": "https://www.east-tokushima.jp/feature/detail.php?id=257",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "営業時間",
+        "value": "営業時間は15時30分～21時30分、定休日は日曜日です。",
+        "sourceUrl": "https://www.east-tokushima.jp/feature/detail.php?id=257",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人450円・小学生150円・未就学児70円です。",
+        "sourceUrl": "https://www.east-tokushima.jp/feature/detail.php?id=257",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "住所",
+        "value": "徳島県徳島市北前川町4-8-5",
+        "sourceUrl": "https://www.east-tokushima.jp/feature/detail.php?id=257",
+        "checkedAt": "2026-11-29"
+      },
+      {
+        "label": "電話",
+        "value": "088-653-2439",
+        "sourceUrl": "https://www.east-tokushima.jp/feature/detail.php?id=257",
         "checkedAt": "2026-11-29"
       }
     ]
