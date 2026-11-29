@@ -24793,7 +24793,7 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "st-kumamoto-4018",
-    "name": "城南天然温泉旅館",
+    "name": "城南天然温泉かたるの森",
     "prefecture": "熊本県",
     "address": "〒861-4223 熊本県熊本市南区城南町藤山1715",
     "addressSource": "SaunaTime参照ページ",
@@ -62221,7 +62221,7 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "si-2729",
-    "name": "天然温泉 天翔の湯",
+    "name": "天翔の湯 大門",
     "prefecture": "京都府",
     "city": "京都市",
     "trait": "onsen",
@@ -87744,5 +87744,65 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://www.apple-land.co.jp/onsen.php",
     "officialUrl": "https://www.apple-land.co.jp/onsen.php"
+  },
+  {
+    "id": "manual-aomori-kuraishi-onsen",
+    "name": "倉石温泉",
+    "prefecture": "青森県",
+    "address": "青森県三戸郡五戸町大字倉石又重字上川原153",
+    "addressSource": "公式ページ",
+    "addressCheckedAt": "2026-11-29",
+    "city": "五戸町",
+    "trait": "五戸町の温泉。2024年7月にリニューアルオープンし、サウナを完備する",
+    "tags": [],
+    "features": [],
+    "source": "公式",
+    "sourceUrl": "http://www.town.gonohe.aomori.jp/kankou/annai/018.html",
+    "officialUrl": "http://www.town.gonohe.aomori.jp/kankou/annai/018.html"
+  },
+  {
+    "id": "manual-aomori-hotel-tetra-hachinohe",
+    "name": "ホテルテトラ八戸",
+    "prefecture": "青森県",
+    "address": "青森県八戸市尻内町八百刈23-1",
+    "addressSource": "公式ページ",
+    "addressCheckedAt": "2026-11-29",
+    "city": "八戸市",
+    "trait": "八戸市のホテル。サウナ付きの大浴場がある",
+    "tags": [],
+    "features": [],
+    "source": "公式",
+    "sourceUrl": "https://www.hotel-tetra-hachinohe.com/",
+    "officialUrl": "https://www.hotel-tetra-hachinohe.com/"
+  },
+  {
+    "id": "manual-aomori-daibou-onsen",
+    "name": "大坊温泉",
+    "prefecture": "青森県",
+    "address": "青森県平川市大坊竹内28-1",
+    "addressSource": "公式ページ",
+    "addressCheckedAt": "2026-11-29",
+    "city": "平川市",
+    "trait": "平川市の源泉掛け流しの温泉宿（大坊保養センター）。サウナがある",
+    "tags": [],
+    "features": [],
+    "source": "公式",
+    "sourceUrl": "https://www.daibo-onsen.com/",
+    "officialUrl": "https://www.daibo-onsen.com/"
+  },
+  {
+    "id": "manual-aomori-tokunoyu-onsen",
+    "name": "徳の湯温泉",
+    "prefecture": "青森県",
+    "address": "青森県青森市桜川8丁目5-4",
+    "addressSource": "公式ページ",
+    "addressCheckedAt": "2026-11-29",
+    "city": "青森市",
+    "trait": "青森市の温泉銭湯。サウナ・水風呂・打たせ湯がある",
+    "tags": [],
+    "features": [],
+    "source": "公式",
+    "sourceUrl": "https://www.atca.info/spot/spot-1921/",
+    "officialUrl": "https://www.atca.info/spot/spot-1921/"
   }
 ];
