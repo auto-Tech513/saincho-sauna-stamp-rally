@@ -2818,7 +2818,7 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "st-akita-1274",
-    "name": "和心の宿 姫の湯",
+    "name": "亀の井ホテル 秋田湯瀬",
     "prefecture": "秋田県",
     "trait": "onsen",
     "tags": [
