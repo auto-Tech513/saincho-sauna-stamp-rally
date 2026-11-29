@@ -21042,7 +21042,7 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "st-tokushima-3693",
-    "name": "ルネッサンスリゾート ナルト",
+    "name": "アオアヲ ナルト リゾート",
     "prefecture": "徳島県",
     "trait": "urban",
     "source": "SaunaTime",
@@ -23971,7 +23971,7 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "st-nagasaki-3980",
-    "name": "ハウステンボス やすらぎの館",
+    "name": "ハウステンボス温泉",
     "prefecture": "長崎県",
     "address": "〒859-3243 長崎県佐世保市ハウステンボス町",
     "addressSource": "SaunaTime参照ページ",
@@ -61896,7 +61896,7 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "si-3517",
-    "name": "大江戸温泉物語 伊勢志摩",
+    "name": "Premium 伊勢志摩",
     "prefecture": "三重県",
     "city": "志摩市",
     "trait": "onsen",
@@ -87924,5 +87924,50 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "http://www.pension-benkei.com/pansisetu.html",
     "officialUrl": "http://www.pension-benkei.com/pansisetu.html"
+  },
+  {
+    "id": "manual-aomori-inaho-ikoinosato",
+    "name": "稲穂いこいの里",
+    "prefecture": "青森県",
+    "address": "青森県つがる市稲垣町豊川宮川145-1",
+    "addressSource": "公式ページ",
+    "addressCheckedAt": "2026-11-29",
+    "city": "つがる市",
+    "trait": "つがる市の交流・研修・宿泊施設。ナトリウム塩化物泉の内風呂とサウナがある",
+    "tags": [],
+    "features": [],
+    "source": "公式",
+    "sourceUrl": "https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/inahoikoinosato/6784.html",
+    "officialUrl": "https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/inahoikoinosato/6784.html"
+  },
+  {
+    "id": "manual-aomori-towada-osakaya",
+    "name": "旅館大阪屋",
+    "prefecture": "青森県",
+    "address": "青森県十和田市東二番町2-10",
+    "addressSource": "公式ページ",
+    "addressCheckedAt": "2026-11-29",
+    "city": "十和田市",
+    "trait": "十和田市中心部の歴史ある和風旅館。スチームサウナ付きの大浴場がある",
+    "tags": [],
+    "features": [],
+    "source": "公式",
+    "sourceUrl": "http://www.towada-oosakaya.com/",
+    "officialUrl": "http://www.towada-oosakaya.com/"
+  },
+  {
+    "id": "manual-aomori-utenayu",
+    "name": "民宿台由",
+    "prefecture": "青森県",
+    "address": "青森県青森市篠田一丁目7-18",
+    "addressSource": "公式ページ",
+    "addressCheckedAt": "2026-11-29",
+    "city": "青森市",
+    "trait": "青森駅西口から徒歩7分の民宿。イオン大浴場と、男性大浴場のみのサウナ（設定温度95℃）がある",
+    "tags": [],
+    "features": [],
+    "source": "公式",
+    "sourceUrl": "https://www.utenayu.co.jp/",
+    "officialUrl": "https://www.utenayu.co.jp/"
   }
 ];
