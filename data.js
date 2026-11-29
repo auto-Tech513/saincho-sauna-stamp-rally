@@ -9720,7 +9720,7 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "st-fukui-2262",
-    "name": "勝山温泉センター 水芭蕉",
+    "name": "日帰り天然温泉 恐竜のお宿&SPA",
     "prefecture": "福井県",
     "trait": "wood",
     "tags": [
@@ -33675,7 +33675,7 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "si-fukui-1388",
-    "name": "勝山天然温泉 水芭蕉",
+    "name": "日帰り天然温泉 恐竜のお宿&SPA",
     "prefecture": "福井県",
     "city": "勝山市",
     "trait": "onsen",
