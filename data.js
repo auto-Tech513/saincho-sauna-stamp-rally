@@ -23749,7 +23749,7 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "st-saga-3462",
-    "name": "唐津ロイヤルホテル",
+    "name": "メルキュール佐賀唐津リゾート",
     "prefecture": "佐賀県",
     "trait": "award",
     "tags": [
@@ -23760,7 +23760,9 @@ export const SEED_FACILITIES = [
     ],
     "source": "SaunaTime",
     "sourceUrl": "https://saunatime.jp/saunas/3462/",
-    "sourceCheckedAt": "2026-11-08"
+    "sourceCheckedAt": "2026-11-08",
+    "address": "佐賀県唐津市東唐津4丁目9番20号",
+    "officialUrl": "https://mercure-sagakaratsu-resort.jp/"
   },
   {
     "id": "st-saga-3932",
@@ -63498,7 +63500,8 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/9917"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/9917",
+    "officialUrl": "https://jrwest-hotels.jp/granvia-okayama/pool/"
   },
   {
     "id": "si-8061",
@@ -64947,12 +64950,14 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "si-9530",
-    "name": "国民宿舎 波戸岬",
+    "name": "波戸岬の宿",
     "prefecture": "佐賀県",
     "city": "唐津市",
     "trait": "private",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/9530"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/9530",
+    "address": "佐賀県唐津市鎮西町波戸1082",
+    "officialUrl": "http://www.chinzei-hadomisaki.com/"
   },
   {
     "id": "si-80573",
