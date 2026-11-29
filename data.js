@@ -18959,7 +18959,7 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "st-shimane-756",
-    "name": "割烹温泉ゆらり",
+    "name": "いずも縁結び温泉ゆらり",
     "prefecture": "島根県",
     "trait": "onsen",
     "tags": [
