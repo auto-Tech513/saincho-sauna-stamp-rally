@@ -107396,6 +107396,170 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-11-30"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-5381"
+    ],
+    "name": "龍泉洞温泉ホテル",
+    "officialUrl": "https://ryusendo-hotel.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナは夜と朝で2種類（高温ドライサウナとミストサウナ）を男女で入れ替えて楽しめる。備長炭を使った貸切風呂「炭風呂」もある",
+        "sourceUrl": "https://ryusendo-hotel.com/hot_spring",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "サウナは男湯が15:00～23:00に高温ドライサウナ・5:30～10:00にミストサウナ、女湯はその逆。日帰り入浴は6:00～10:00（最終受付9:30）と15:00～21:00（最終受付20:00）",
+        "sourceUrl": "https://ryusendo-hotel.com/hot_spring",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は大人600円・小人300円（3歳～小学生）",
+        "sourceUrl": "https://ryusendo-hotel.com/hot_spring",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒027-0501 岩手県下閉伊郡岩泉町岩泉府金48（TEL 0194-22-4141）",
+        "sourceUrl": "https://ryusendo-hotel.com/hot_spring",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5089"
+    ],
+    "name": "鹿狼の湯",
+    "officialUrl": "https://karounoyu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナと、湧き水を使用した水風呂がある。大石をくり抜いた露天風呂からは太平洋を見渡せる",
+        "sourceUrl": "https://karounoyu.jp/ofuro/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金は大人770円・小学生440円・幼児220円",
+        "sourceUrl": "https://karounoyu.jp/ofuro/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00～19:00（最終受付18:30）",
+        "sourceUrl": "https://karounoyu.jp/ofuro/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒979-2706 福島県相馬郡新地町杉目飯樋50（TEL 0244-63-2617）",
+        "sourceUrl": "https://karounoyu.jp/ofuro/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82292"
+    ],
+    "name": "響きのサウナグランピング",
+    "officialUrl": "https://hibikinoyado.com/sauna_glamping/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "宿泊者専用の完全貸切グランピング施設（施設本体の浴場ではない）で、全長4mの大型バレルサウナ（最大8名）がある。大型ドームテントとコテージが付く",
+        "sourceUrl": "https://hibikinoyado.com/sauna_glamping/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "宿泊料金は平日60,000円（5名まで）・休日前140,000円（10名まで）・特別日170,000円（10名まで）。シーズン中は30％増、暖房費が別途かかる期間がある",
+        "sourceUrl": "https://hibikinoyado.com/sauna_glamping/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "チェックイン15:00～／チェックアウト～10:00（完全貸切の宿泊施設）",
+        "sourceUrl": "https://hibikinoyado.com/sauna_glamping/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒962-0303 福島県須賀川市梅田岩瀬85（TEL 0248-94-5456）",
+        "sourceUrl": "https://hibikinoyado.com/sauna_glamping/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-tochigi-1566"
+    ],
+    "name": "鬼怒川温泉 山楽",
+    "officialUrl": "https://sanraku.kenhotels.com/kinugawa/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "広々とした温泉大浴場にサウナと水風呂が設置されている",
+        "sourceUrl": "https://sanraku.kenhotels.com/kinugawa/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場の入浴時間は宿泊者が5:00～10:00と14:30～24:00",
+        "sourceUrl": "https://sanraku.kenhotels.com/kinugawa/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒321-2522 栃木県日光市鬼怒川温泉大原1060（TEL 0288-76-2211）",
+        "sourceUrl": "https://sanraku.kenhotels.com/kinugawa/spa/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-aomori-270"
+    ],
+    "name": "津軽おのえ温泉 日帰り宿 福家",
+    "officialUrl": "https://fukuya-spa.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "総ヒバ造りの高温サウナと源泉ミストサウナがあり、源泉寝ころび岩盤浴もある",
+        "sourceUrl": "https://fukuya-spa.com/facilities-hotspring/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入浴のみは一般530円・会員480円。日帰り湯治は2,000円、朝風呂は350円",
+        "sourceUrl": "https://fukuya-spa.com/facilities-hotspring/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "公衆浴場は5:00～22:00。不定休（メンテナンスのための休業日あり）",
+        "sourceUrl": "https://fukuya-spa.com/facilities-hotspring/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "青森県平川市新屋町道ノ下35-2（TEL 0172-55-0200）",
+        "sourceUrl": "https://fukuya-spa.com/facilities-hotspring/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
   }
 ];
 
