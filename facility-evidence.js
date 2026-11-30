@@ -110713,6 +110713,171 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-01"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-841"
+    ],
+    "name": "門前の湯",
+    "officialUrl": "https://kubikino.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "2つのサウナ（高温サウナと低温・塩サウナ）があり、冷水の浴槽もある",
+        "sourceUrl": "https://kubikino.co.jp/onsen/onsen02.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:30～24:00（最終入館23:30）。平日・祝休日の違いはない。サウナは8:00から利用できる",
+        "sourceUrl": "https://kubikino.co.jp/onsen/onsen04.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金は令和5年1月1日改定の新料金で、大人入浴券480円・小学生入浴券150円・幼児入浴券70円。サウナは240円、大人入浴券＋サウナは720円",
+        "sourceUrl": "https://kubikino.co.jp/onsen/onsen04.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "025-531-2615",
+        "sourceUrl": "https://kubikino.co.jp/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "利用条件",
+        "value": "入れ墨・タトゥーのある方は入場できない",
+        "sourceUrl": "https://kubikino.co.jp/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1100"
+    ],
+    "name": "日立市ホリゾンかみね",
+    "officialUrl": "https://kaminepark.or.jp/facility-05.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "地下1階に男湯・女湯、サウナ、和室休憩室、トレーニングルームがある",
+        "sourceUrl": "https://kaminepark.or.jp/facility-05.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "浴室・サウナ・和室休憩所・トレーニングルームの利用料金は、大人（高校生以上）420円・小人（小・中学生）160円",
+        "sourceUrl": "https://kaminepark.or.jp/facility-05.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00～22:00（浴室の利用は10:00から、冬期は10:30から。最終受付21:00、浴室利用は21:30まで）",
+        "sourceUrl": "https://kaminepark.or.jp/facility-05.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日（祝日の場合は翌日）／12月29日～1月1日",
+        "sourceUrl": "https://kaminepark.or.jp/facility-05.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "茨城県日立市宮田町3381",
+        "sourceUrl": "https://kaminepark.or.jp/accessmap.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "0294-22-2045",
+        "sourceUrl": "https://kaminepark.or.jp/facility-05.html",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-tokushima-3683"
+    ],
+    "name": "美濃田の湯",
+    "officialUrl": "https://yoshinogawa-oasis.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "吉野川を眺められる露天風呂や和風・洋風の浴場、大小さまざまな種類のお風呂があり、展望サウナ等も完備している",
+        "sourceUrl": "https://yoshinogawa-oasis.com/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:00（最終受付20:30）",
+        "sourceUrl": "https://yoshinogawa-oasis.com/2026/11/01/%e7%be%8e%e6%bf%83%e7%94%b0%e3%81%ae%e6%b9%af-%e4%bc%91%e6%a5%ad%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%ef%bd%9c11%e6%9c%8824%e6%97%a5/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "徳島県三好郡東みよし町足代1650",
+        "sourceUrl": "https://yoshinogawa-oasis.com/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-nagasaki-3952"
+    ],
+    "name": "大江戸温泉物語Premium 西海橋",
+    "officialUrl": "https://www.ooedoonsen.jp/saikaibashi/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にサウナがあり、公式ページの入浴時間表にサウナの利用時間区分が示されている",
+        "sourceUrl": "https://www.ooedoonsen.jp/saikaibashi/onsen/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "水風呂",
+        "value": "水風呂は男性のみ",
+        "sourceUrl": "https://www.ooedoonsen.jp/saikaibashi/onsen/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場・露天風呂は15:00～24:00／5:00～10:00、サウナは15:00～24:00／7:00～10:00",
+        "sourceUrl": "https://www.ooedoonsen.jp/saikaibashi/onsen/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は大人 平日800円・土日祝1,600円・繁忙日1,800円（小学生580円・1,160円・1,310円、幼児380円・760円・860円、3歳未満無料）。日帰りの営業時間は7:00～10:00、15:00～24:00（最終受付22:00）",
+        "sourceUrl": "https://www.ooedoonsen.jp/saikaibashi/day_trip/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-miyazaki-830"
+    ],
+    "name": "高千穂温泉",
+    "officialUrl": "https://www.town-takachiho.jp/top/soshiki/kikakukanko/3/2_1/288.html",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "運営自治体の高千穂町は公式ページで、高千穂の湯（高千穂温泉）が令和3年3月28日をもって閉館したことを明記しており、営業は終了している",
+        "sourceUrl": "https://www.town-takachiho.jp/top/soshiki/kikakukanko/3/2_1/288.html",
+        "checkedAt": "2026-12-01"
+      }
+    ]
   }
 ];
 
