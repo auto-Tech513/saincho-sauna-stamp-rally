@@ -106514,6 +106514,340 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-11-30"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-miyagi-657"
+    ],
+    "name": "駅前人工温泉 とぽす 仙台駅西口",
+    "officialUrl": "https://topos-hotel.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "料金",
+        "value": "温浴（露天風呂・サウナ利用）は2時間コースがメンバー1,300円・ビジター1,400円、平日6時間コースがメンバー2,400円・ビジター2,600円、平日フリータイムがメンバー980円・ビジター1,200円",
+        "sourceUrl": "https://topos-hotel.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "温浴はAM11:00～翌日AM9:30まで利用可能（清掃時間9:30～11:00は利用不可）",
+        "sourceUrl": "https://topos-hotel.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "大浴場、露天風呂、サウナ、パウダールーム、ランドリー等がある",
+        "sourceUrl": "https://topos-hotel.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "利用条件",
+        "value": "男性専用施設。刺青・タトゥー・泥酔状態の方は入館できない",
+        "sourceUrl": "https://topos-hotel.jp/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-miyagi-1430"
+    ],
+    "name": "駒の湯",
+    "officialUrl": "https://komanoyu.crayonsite.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "料金",
+        "value": "入浴料は大人（中学生以上）500円・中人（小学生）180円・小人（未就学児～乳児）100円（宮城県知事告示料金）",
+        "sourceUrl": "https://komanoyu.crayonsite.com/p/2/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "午後3:00～午後10:00（最終受付9:30まで）",
+        "sourceUrl": "https://komanoyu.crayonsite.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "定休日",
+        "value": "日曜日・水曜日",
+        "sourceUrl": "https://komanoyu.crayonsite.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ有（ドライサウナ）。水風呂はなく、水シャワー有",
+        "sourceUrl": "https://komanoyu.crayonsite.com/p/2/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1006"
+    ],
+    "name": "鯰温泉",
+    "officialUrl": "http://www.namazu-onsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）500円／小学生180円／小人100円（公衆浴場組合統一料金）",
+        "sourceUrl": "https://www.namazu-onsen.com/onsen.htm",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜21:00",
+        "sourceUrl": "https://www.namazu-onsen.com/onsen.htm",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月、第2・第4月曜、翌火曜日（連休）",
+        "sourceUrl": "https://www.namazu-onsen.com/onsen.htm",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、マッサージチェア、コインランドリー、ドライヤー（有料）がある",
+        "sourceUrl": "https://www.namazu-onsen.com/onsen.htm",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2162"
+    ],
+    "name": "THE KUKUNA",
+    "officialUrl": "https://kukuna.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大空の湯“星”にはスチームサウナ、大空の湯“月”にはドライサウナがあり、深夜に男女の入替えがある",
+        "sourceUrl": "https://kukuna.jp/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "水風呂",
+        "value": "富士の天然水を使用した水風呂がある",
+        "sourceUrl": "https://kukuna.jp/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "サウナの利用時間は15:00～22:00／5:00～10:00",
+        "sourceUrl": "https://kukuna.jp/spa/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-iwate-80451"
+    ],
+    "name": "鉛温泉 藤三旅館",
+    "officialUrl": "https://namari-onsen-ryokan.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "料金",
+        "value": "日帰り料金は大人800円・こども600円（GW・お盆・年末年始などの特別な日程は大人1,100円・こども900円）",
+        "sourceUrl": "https://namari-onsen-ryokan.com/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り営業時間は10:00〜21:00（受付は20:00まで）",
+        "sourceUrl": "https://namari-onsen-ryokan.com/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "「なめとこ山のサウナ」ではセルフロウリュを提供している",
+        "sourceUrl": "https://namari-onsen-ryokan.com/sauna/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "水風呂",
+        "value": "深さ1.25mの立って入る水風呂がある",
+        "sourceUrl": "https://namari-onsen-ryokan.com/sauna/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-45919"
+    ],
+    "name": "那須 大蛇尾渓谷「龍の国」オートキャンプ場",
+    "officialUrl": "https://www.ryu-no-kuni.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "料金",
+        "value": "貸切サウナは70分1,800円/人（税込、シャワー1回券付）。1名での利用は70分3,600円",
+        "sourceUrl": "https://www.ryu-no-kuni.com/recipes/本格天然サウナ",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "利用時間枠は12:30～13:40、15:10～16:20、16:30～17:40（各70分）。営業日は4月28日～6月30日の毎週金・土・日曜日と7月1日～8月31日の毎日",
+        "sourceUrl": "https://www.ryu-no-kuni.com/recipes/本格天然サウナ",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "無垢材で作られたサウナでロウリュが楽しめ、火照った体は大蛇尾川で整える（キャンプ場のアクティビティとしてのサウナで、施設本体の浴場ではない）",
+        "sourceUrl": "https://www.ryu-no-kuni.com/recipes/本格天然サウナ",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "利用条件",
+        "value": "完全予約制の完全貸切（1～8名）。中学生未満は利用できない。ロウリュと薪の追加はスタッフが行う",
+        "sourceUrl": "https://www.ryu-no-kuni.com/recipes/本格天然サウナ",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tochigi-48361"
+    ],
+    "name": "那須ユートピア",
+    "officialUrl": "https://nasu-utopia.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "コンクリートサウナ「CUBERU」と薪ストーブのコンテナサウナ「Rekka」、プライベートサウナルームがあり、セルフロウリュと水風呂を備える（宿泊施設のプライベートサウナで、施設本体の共用浴場ではない）",
+        "sourceUrl": "https://nasu-utopia.jp/sauna",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り利用料金は平日7,800円/1枠120分・土日祝9,800円/1枠120分（5名様以降は追加料金2,200円/1名）",
+        "sourceUrl": "https://nasu-utopia.jp/sauna",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "利用条件",
+        "value": "2時間30分の貸切制（時間内で着替え・サウナ利用を行う）",
+        "sourceUrl": "https://nasu-utopia.jp/sauna",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5564"
+    ],
+    "name": "越前糸生温泉 泰澄の杜",
+    "officialUrl": "http://taichou-no-mori.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "料金",
+        "value": "入館料は大人520円・子供（小学生）310円（消費税・入湯税込み）。毎週金曜レディースデーは女性310円",
+        "sourceUrl": "https://taichou-no-mori.jp/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴の営業時間は8時から22時（最終受付21時）",
+        "sourceUrl": "https://taichou-no-mori.jp/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日（ただし、祝日の場合は営業）",
+        "sourceUrl": "https://taichou-no-mori.jp/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "男女大浴場に泡風呂・サウナがある",
+        "sourceUrl": "https://taichou-no-mori.jp/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "水風呂",
+        "value": "水風呂がある",
+        "sourceUrl": "https://taichou-no-mori.jp/spa/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-109852"
+    ],
+    "name": "足羽川リトアートasunowa",
+    "officialUrl": "https://asunowa.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "檜のサウナ室があり、アロマロウリュができる。サウナマットやハットも完備している",
+        "sourceUrl": "https://asunowa.jp/facility/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "水風呂",
+        "value": "しっかりと冷えた広々とした水風呂があり、室内と屋外に2つの整いスペースがある",
+        "sourceUrl": "https://asunowa.jp/facility/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "利用条件",
+        "value": "ワンフロア貸切りのプライベートサウナ（宿泊施設の貸切利用で、施設本体の共用浴場ではない）",
+        "sourceUrl": "https://asunowa.jp/facility/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-ibaraki-81438"
+    ],
+    "name": "鹿とサウナ",
+    "officialUrl": "https://shikasauna.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "料金",
+        "value": "貸切180分は平日19,500円（税込）・土日祝25,000円（税込）（1～4名様の料金。5名様以上は1人あたり+3,500円）",
+        "sourceUrl": "https://shikasauna.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "8:30～22:00（第1部8:30～11:30・第2部12:00～15:00・第3部15:30～18:30・第4部19:00～22:00）",
+        "sourceUrl": "https://shikasauna.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "110℃まで上がる本格薪サウナで、薪ストーブのサウナストーンに自分でロウリュをかけることができる",
+        "sourceUrl": "https://shikasauna.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "水風呂",
+        "value": "井戸水を使った広々とした水風呂がある",
+        "sourceUrl": "https://shikasauna.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "利用条件",
+        "value": "180分の貸切プライベートサウナ（水着着用）で、予約制",
+        "sourceUrl": "https://shikasauna.jp/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
   }
 ];
 
