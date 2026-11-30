@@ -107154,6 +107154,248 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-11-30"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-tochigi-1520"
+    ],
+    "name": "那須野ヶ原温泉ホテルアオキ",
+    "officialUrl": "https://www.e-aoki.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場に泡風呂・サウナ・水風呂があり、露天風呂には岩水風呂とバレルサウナがある。露天風呂・大浴場・サウナは各男女別にある",
+        "sourceUrl": "https://www.e-aoki.jp/hot_spring",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場・露天風呂は5:00～24:00、サウナは9:00～21:00",
+        "sourceUrl": "https://www.e-aoki.jp/hot_spring",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は平日 大人900円・小学生450円、土日祝 大人1,000円・小学生500円（未就学児無料）",
+        "sourceUrl": "https://www.e-aoki.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒324-0062 栃木県大田原市中田原1625-1（TEL 0287-23-8100）",
+        "sourceUrl": "https://www.e-aoki.jp/hot_spring",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-10620"
+    ],
+    "name": "鯖江市地域交流センター 市民ホールつつじ",
+    "officialUrl": "https://halltutuji.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "4階に低温サウナ付きの大浴場があり、サウナは2種類ある",
+        "sourceUrl": "https://halltutuji.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "浴室・トレーニングルームは午前10:00～午後10:00（最終受付 午後9:00）。休館日は毎週木曜日（祝日の場合はその翌日）",
+        "sourceUrl": "https://halltutuji.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "浴室・和室（休憩）/トレーニングジム共通利用1回 大人（中学以上）500円・小学生200円・3歳以上100円・シルバー（60歳以上）400円",
+        "sourceUrl": "https://halltutuji.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒916-0026 福井県鯖江市本町2丁目2番16号（TEL 0778-54-7000）",
+        "sourceUrl": "https://halltutuji.jp/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80229"
+    ],
+    "name": "郡山やすらぎ温泉",
+    "officialUrl": "https://yasuragi-onsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "本館に浴場とサウナがある",
+        "sourceUrl": "https://yasuragi-onsen.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:00（年中無休）",
+        "sourceUrl": "https://yasuragi-onsen.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒963-0126 福島県郡山市三穂田町山口字山崎山11-1（TEL 024-953-2611）",
+        "sourceUrl": "https://yasuragi-onsen.com/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-fukushima-7064"
+    ],
+    "name": "陽日の郷 あづま館",
+    "officialUrl": "http://www.azumakan.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "7階のサウナクラブフロア「岳のサウナ」に、樽型のバレルサウナ「ONE SAUNA」（空サウナ）と、ikiヒーターを導入した山サウナ、インフィニティ水風呂がある。日帰りで7階サウナを利用するプランもある",
+        "sourceUrl": "http://azumakan.com/sauna/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒964-0074 福島県二本松市岳温泉1-5（TEL 0243-24-2211）",
+        "sourceUrl": "http://azumakan.com/sauna/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1084"
+    ],
+    "name": "草津温泉テルメテルメ",
+    "officialUrl": "https://www.hotelvillage.co.jp/therme/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "中温70℃・高温100℃のドライサウナと、湿度が高い低温のミストサウナがあり、サウナの後は水浴でクールダウンできる",
+        "sourceUrl": "https://www.hotelvillage.co.jp/therme",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日11:00～20:00、土/日/特日10:00～20:00、夏季期間9:30～20:00（最終入場19:30）",
+        "sourceUrl": "https://www.hotelvillage.co.jp/therme",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "温泉コース（一般）は大人 平日930円・土/日/特日/夏季期間1,150円、小学生 平日440円・土/日/特日/夏季期間660円（消費税・入湯税込み）",
+        "sourceUrl": "https://www.hotelvillage.co.jp/therme",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒377-1711 群馬県吾妻郡草津町大字草津618番地（ホテルヴィレッジ内、TEL 0279-88-9220）",
+        "sourceUrl": "https://www.hotelvillage.co.jp/therme",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-gunma-80443"
+    ],
+    "name": "観音山サウナ蒸寺",
+    "officialUrl": "http://www.kannonyama-sauna-mushidera.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "スチームサウナ「蒸観音」（3段構造のサウナ室）など3種類の個性的なサウナ室があり、水風呂は9℃以下に保たれたものと14℃のものがある",
+        "sourceUrl": "https://kannonyama-sauna-mushidera.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "群馬県高崎市石原町2340-1",
+        "sourceUrl": "https://kannonyama-sauna-mushidera.com/access/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-aomori-364"
+    ],
+    "name": "極楽湯 青森店",
+    "officialUrl": "http://www.gokurakuyu.ne.jp/gokurakuyu/tempo/aomori/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男性サウナがある（設備の不具合により利用を中止していたが、復旧作業が完了し利用を再開した旨が公式お知らせに記載されている）",
+        "sourceUrl": "https://www.gokurakuyu.ne.jp/tempo/aomori/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前6:00～深夜1:00（最終受付 深夜0:20）",
+        "sourceUrl": "https://www.gokurakuyu.ne.jp/tempo/aomori/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "おとな（12歳以上）530円・中人（6歳以上）200円・こども（3歳以上）100円（平日・土日祝とも、税込）",
+        "sourceUrl": "https://www.gokurakuyu.ne.jp/tempo/aomori/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒030-0847 青森県青森市東大野2丁目4-21（TEL 017-739-4126）",
+        "sourceUrl": "https://www.gokurakuyu.ne.jp/tempo/aomori/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79183"
+    ],
+    "name": "野岩SAUNA",
+    "officialUrl": "https://furusatotetsudou.jp/yagansauna",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "完全貸切のプライベートサウナ（男女混浴利用、利用には事前予約が必要）。広々としたサウナ室のほかに和室と館内休憩スペースがある",
+        "sourceUrl": "https://furusatotetsudou.jp/yagansauna",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前・午後の2部制（1部10:00～13:00、2部14:00～17:00、各3時間貸切）",
+        "sourceUrl": "https://furusatotetsudou.jp/yagansauna",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "3時間30,000円（税込）。10名以上の場合は1名につき3,000円追加（最大15名まで）。未就学児は人数（料金）に含めない",
+        "sourceUrl": "https://furusatotetsudou.jp/yagansauna",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒321-2803 栃木県日光市中三依796（野岩鉄道 中三依温泉駅から徒歩8分）",
+        "sourceUrl": "https://furusatotetsudou.jp/yagansauna",
+        "checkedAt": "2026-11-30"
+      }
+    ]
   }
 ];
 
