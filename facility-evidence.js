@@ -110878,6 +110878,173 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-01"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-97708"
+    ],
+    "name": "気仙沼の宿 金木犀",
+    "officialUrl": "https://kesennuma-kinmokusei.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ付き客室があり、客室でサウナ・水風呂・外気浴を自分たちのペースで楽しめる",
+        "sourceUrl": "https://kesennuma-kinmokusei.jp/stay/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り貸切サウナの利用時間は8:30～18:00（完全予約制）",
+        "sourceUrl": "https://kesennuma-kinmokusei.jp/day-sauna/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り貸切サウナ（2.5時間）は1名あたり税込で、サウナのみ利用4,000円、サ飯ランチ付き5,000円、ディナー付き8,000円",
+        "sourceUrl": "https://kesennuma-kinmokusei.jp/day-sauna/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "〒988-0621 宮城県気仙沼市長崎187-4（大島小学校隣り）",
+        "sourceUrl": "https://kesennuma-kinmokusei.jp/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "090-7170-9786（電話受付9:00〜20:00）",
+        "sourceUrl": "https://kesennuma-kinmokusei.jp/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-wakayama-2871",
+      "si-81167"
+    ],
+    "name": "グランドメルキュール和歌山みなべリゾート＆スパ",
+    "officialUrl": "https://grand-mercure-wakayamaminabe-resortandspa.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "露天風呂・大浴場・サウナなどを備え、サウナは地下1階にある",
+        "sourceUrl": "https://grand-mercure-wakayamaminabe-resortandspa.jp/spa/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場は6:00～10:00（最終入場9:30）／15:00～24:00（最終入場23:30）。日帰り温泉は15:00～24:00（最終入場20:00）",
+        "sourceUrl": "https://grand-mercure-wakayamaminabe-resortandspa.jp/spa/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り温泉は大人2,000円／小学生500円／未就学児無料、シルバー（65歳以上）1,500円。宿泊者は無料",
+        "sourceUrl": "https://grand-mercure-wakayamaminabe-resortandspa.jp/spa/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "〒645-0012 和歌山県日高郡みなべ町山内 字大目津泊り348",
+        "sourceUrl": "https://grand-mercure-wakayamaminabe-resortandspa.jp/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "0739-72-5500",
+        "sourceUrl": "https://grand-mercure-wakayamaminabe-resortandspa.jp/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7651"
+    ],
+    "name": "金沢白鳥路 ホテル山楽",
+    "officialUrl": "https://sanraku.kenhotels.com/hakuchoro/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "天然温泉の大浴場にサウナと水風呂を完備している",
+        "sourceUrl": "https://sanraku.kenhotels.com/hakuchoro/spa/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場の営業時間はAM5:00～AM10:30、PM3:00～AM0:00",
+        "sourceUrl": "https://sanraku.kenhotels.com/hakuchoro/spa/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "利用条件",
+        "value": "日帰り入浴は行っておらず、温泉の利用は宿泊者に限る",
+        "sourceUrl": "https://sanraku.kenhotels.com/hakuchoro/spa/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "〒920-0937 石川県金沢市丸の内6-3",
+        "sourceUrl": "https://sanraku.kenhotels.com/hakuchoro/spa/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "076-222-1212（夜間受付）。宿泊予約・お問い合わせは076-216-7878",
+        "sourceUrl": "https://sanraku.kenhotels.com/hakuchoro/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80600"
+    ],
+    "name": "岩盤浴&サウナ Resort Spa Makana",
+    "officialUrl": "https://resortspa-makana.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "女性専用の岩盤浴＆サウナ施設で、利用料金には岩盤浴とサウナの料金が含まれる",
+        "sourceUrl": "https://resortspa-makana.com/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "月曜日〜土曜日は10:00〜22:00、日曜日は11:00〜18:00",
+        "sourceUrl": "https://resortspa-makana.com/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "利用料金は1,500円。施設を丸ごと貸し切る貸切プランは1時間7,000円＋1名につき2,000円",
+        "sourceUrl": "https://resortspa-makana.com/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "沖縄県沖縄市松本971-1",
+        "sourceUrl": "https://resortspa-makana.com/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "098-921-1088",
+        "sourceUrl": "https://resortspa-makana.com/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "利用条件",
+        "value": "タトゥーのある方も利用できる。水着や濡れても良い服の持参が必要",
+        "sourceUrl": "https://resortspa-makana.com/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
   }
 ];
 
