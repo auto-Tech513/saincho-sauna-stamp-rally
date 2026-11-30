@@ -111273,6 +111273,64 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-01"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-fukui-2264",
+      "si-fukui-1351"
+    ],
+    "name": "霞の郷温泉",
+    "officialUrl": "https://kasuminosato.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にはサウナ・冷蔵サウナ・水風呂をそなえており、小窓のついたサウナ室は程よい広さ。サウナの後は「冷蔵サウナ」や「水風呂」、庭園をのぞむ露天風呂での外気浴も楽しめる",
+        "sourceUrl": "https://kasuminosato.com/onsen",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金は大人（中学生以上）500円、小人（3歳〜小学生）200円、高齢者（65歳以上）400円、3歳未満は無料。回数券（11枚綴り）は5,000円",
+        "sourceUrl": "https://kasuminosato.com/guide",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "営業時間は10:00〜23:00（最終受付 22:30）",
+        "sourceUrl": "https://kasuminosato.com/guide",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "定休日",
+        "value": "休館日は第3木曜日（祝日の場合翌平日）",
+        "sourceUrl": "https://kasuminosato.com/guide",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "〒910-0224 福井県坂井市丸岡町八ヶ郷21-7-1（TEL 0776-68-5050）",
+        "sourceUrl": "https://kasuminosato.com/onsen",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-iwate-1327"
+    ],
+    "name": "黒滝温泉",
+    "officialUrl": "https://onsen.oshushi.com/nozomi.php",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "奥州・金ケ崎温泉組合の公式サイトに掲載された2024年3月2日付の「温泉営業終了のお知らせ」によれば、設備故障のため10月10日から臨時休館し修繕を実施してきたが、更なる経年劣化や安定的な源泉確保ができないことから、令和6年3月末で温泉営業を終了した",
+        "sourceUrl": "https://onsen.oshushi.com/nozomi.php",
+        "checkedAt": "2026-12-01"
+      }
+    ]
   }
 ];
 
