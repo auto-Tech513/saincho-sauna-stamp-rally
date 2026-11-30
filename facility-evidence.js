@@ -111239,6 +111239,40 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-01"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-555"
+    ],
+    "name": "黄桜温泉 湯楽里",
+    "officialUrl": "https://kizakuraonsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場や泡風呂、サウナを整えた浴場のほか、広々とした休憩スペースも用意されている",
+        "sourceUrl": "https://kizakuraonsen.com/facilities/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人600円、小人320円（小学生未満無料）",
+        "sourceUrl": "https://kizakuraonsen.com/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "定休日",
+        "value": "休館日は毎週月曜日（祝日の場合は翌営業日）",
+        "sourceUrl": "https://kizakuraonsen.com/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "〒015-0211 秋田県由利本荘市東由利老方畑田28（TEL 0184-69-2611）",
+        "sourceUrl": "https://kizakuraonsen.com/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
   }
 ];
 
