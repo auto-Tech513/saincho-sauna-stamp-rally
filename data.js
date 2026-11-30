@@ -88188,5 +88188,26 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://rokkasho.tabino-hotel.jp/",
     "officialUrl": "https://rokkasho.tabino-hotel.jp/"
+  },
+  {
+    "id": "manual-yamagata-gachisauna",
+    "name": "本気サウナ",
+    "prefecture": "山形県",
+    "address": "山形県山形市嶋北2丁目5-77",
+    "addressSource": "公式サイト",
+    "addressCheckedAt": "2026-11-30",
+    "city": "山形市",
+    "trait": "urban",
+    "tags": [
+      "開業予定",
+      "薪サウナ"
+    ],
+    "features": [
+      "水風呂あり",
+      "ロウリュあり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://gachisauna.netlify.app/",
+    "officialUrl": "https://gachisauna.netlify.app/"
   }
 ];
