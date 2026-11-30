@@ -106848,6 +106848,312 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-11-30"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-744"
+    ],
+    "name": "蔵の湯",
+    "officialUrl": "https://www.furusatosinkou.co.jp/spring/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場、露天風呂、サウナを完備している",
+        "sourceUrl": "http://keitai.thr.mlit.go.jp/road/i/michieki/fukushima/110_3.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前9時〜午後9時（最終入館時間：午後8時）。休業日は毎月第1水曜日",
+        "sourceUrl": "https://www.furusatosinkou.co.jp/spring/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入場料は午前9時〜午後5時 大人（中学生以上）500円・小人（小学生）300円、午後5時〜午後9時 大人300円・小人150円",
+        "sourceUrl": "https://www.furusatosinkou.co.jp/spring/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒966-0901 福島県喜多方市松山町鳥見山字三町歩5598-1（TEL 0241-21-1139）",
+        "sourceUrl": "https://www.furusatosinkou.co.jp/spring/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-miyagi-63772"
+    ],
+    "name": "鳴子温泉 旅館すがわら",
+    "officialUrl": "http://www.ryokan-sugawara.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "温泉熱を利用し常に暖かいサウナ室にサウナストーブでさらに熱を加えるサウナがあり、セルフロウリュと貸し切り利用ができる",
+        "sourceUrl": "https://www.ryokan-sugawara.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は大人500円／小人（0歳～小学生）250円（浴場1か所の料金）。うるおいの湯は大人700円／小人350円",
+        "sourceUrl": "https://www.ryokan-sugawara.com/daytrip.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴は10:30〜17:00（受付終了16:00）",
+        "sourceUrl": "https://www.ryokan-sugawara.com/daytrip.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "利用条件",
+        "value": "貸切サウナ（要予約）は1名利用3,920円、2名利用2,820円（1人当たり）で最大4名まで、小人（小学生まで）一律1,100円。利用時間は90分（入浴料金込み）",
+        "sourceUrl": "https://www.ryokan-sugawara.com/daytrip.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒989-6822 宮城県大崎市鳴子温泉新屋敷5（TEL 0229-83-2022）",
+        "sourceUrl": "https://www.ryokan-sugawara.com/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-8491"
+    ],
+    "name": "黒部・宇奈月温泉 やまのは",
+    "officialUrl": "https://yamanoha.orixhotelsandresorts.com/contents/onsen/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "「棚湯」の内風呂にはミストサウナ（蒸気サウナ）、「大黒部」の内湯にはドライサウナが併設されている",
+        "sourceUrl": "https://yamanoha.orixhotelsandresorts.com/contents/onsen/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴は平日・日曜 午後1:00～午後4:00（最終受付 午後3:00）、土曜 午後1:00～午後3:00（最終受付 午後2:00）",
+        "sourceUrl": "https://yamanoha.orixhotelsandresorts.com/contents/onsen/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴（貸出タオル付）は平日 大人1,200円・小学生600円、土曜・日曜・祝日 大人1,500円・小学生700円。幼児（3歳～）は無料",
+        "sourceUrl": "https://yamanoha.orixhotelsandresorts.com/contents/onsen/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒938-0282 富山県黒部市宇奈月温泉352番地7（TEL 0765-62-1311）",
+        "sourceUrl": "https://yamanoha.orixhotelsandresorts.com/contents/onsen/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-84167"
+    ],
+    "name": "那須別邸 回",
+    "officialUrl": "https://www.bettei-kai.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "客室「其の十」（一棟独立・130㎡・最大6名）の浴室にドライサウナがあり、内風呂・露天風呂とあわせて客室で利用できる。施設本体の浴場ではなく客室付帯のプライベートサウナ",
+        "sourceUrl": "https://www.bettei-kai.jp/room/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒325-0301 栃木県那須郡那須町湯本206",
+        "sourceUrl": "https://www.bettei-kai.jp/room/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-87471"
+    ],
+    "name": "風 -Kaze- Produce by fuu Resort",
+    "officialUrl": "https://fuu-resort.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "一棟貸しの貸別荘の施設利用案内にテントサウナがあり、利用は19時まで。施設本体の浴場ではなく宿泊施設付帯の設備",
+        "sourceUrl": "https://fuu-resort.com/kaze-reservation/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "利用条件",
+        "value": "チェックイン15時、チェックアウト11時。セルフチェックイン・セルフチェックアウト",
+        "sourceUrl": "https://fuu-resort.com/kaze-reservation/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒917-0042 福井県小浜市東勢50号村中40番地1",
+        "sourceUrl": "https://fuu-resort.com/kaze-map/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-88325"
+    ],
+    "name": "貸切ミニログハウスサウナ Well-being AMIGO",
+    "officialUrl": "https://aire-caliente.com/sauna",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "ミニログハウス1棟貸切のプライベートサウナで、サウナストーンにテラヘルツ鉱石を使用している。1人用の簡易な水風呂とシャワー・外気浴スペースがある",
+        "sourceUrl": "https://aire-caliente.com/sauna",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "貸切料金（平日）は80分/棟 1人3,500円（税込3,850円）・2人5,000円・3人6,500円・4人8,000円、120分/棟 1人4,500円（税込4,950円）から。土日祝祭日は平日料金に＋1,000円（税込1,100円）",
+        "sourceUrl": "https://aire-caliente.com/sauna",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜22:00（要予約）",
+        "sourceUrl": "https://aire-caliente.com/sauna",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "利用条件",
+        "value": "完全予約制（LINE又は電話で、利用の3時間前までに予約）。定員4名まで。水着またはサウナウェアを着用して利用する",
+        "sourceUrl": "https://aire-caliente.com/sauna",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒963-8861 福島県郡山市鶴見坦3丁目15-4（ストレッチ専門店AMIGO敷地内）",
+        "sourceUrl": "https://aire-caliente.com/sauna",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5738"
+    ],
+    "name": "道の駅 ならは Jヴィレッジ湯遊ならは",
+    "officialUrl": "https://www.michinoeki-naraha.jp/detail/2067/index.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "2Fの温泉施設に浴槽とサウナがあり、多様なアトラクション風呂とマッサージコーナーもある",
+        "sourceUrl": "https://www.michinoeki-naraha.jp/detail/2067/photo.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉施設は10:00～21:00（最終受付20:30）。日替わりで男女風呂が変わる",
+        "sourceUrl": "https://www.michinoeki-naraha.jp/detail/2067/photo.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金（令和8年4月からの金額）は大人900円（中学生以上、入湯税・消費税込）、小人500円（小学生、消費税込）。小学生未満は無料",
+        "sourceUrl": "https://www.michinoeki-naraha.jp/detail/2067/photo.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "福島県双葉郡楢葉町山田岡大堤入22-1（TEL 0240-26-1126）",
+        "sourceUrl": "https://www.michinoeki-naraha.jp/detail/2067/index.html",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-gunma-4368"
+    ],
+    "name": "花湯スカイテルメリゾート",
+    "officialUrl": "https://skyterme.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "国産無垢の檜を全面に使用した高温サウナと、地下から汲み上げた天然水を使用した水風呂がある",
+        "sourceUrl": "https://skyterme.com/introduce/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入浴コースは大人 平日750円・土日祝・特定日850円、小人（小学生以下）350円",
+        "sourceUrl": "https://skyterme.com/price/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "AM10:00〜PM11:00（最終入館 PM10:30）",
+        "sourceUrl": "https://skyterme.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業状況",
+        "value": "2026年11月6日より温泉設備の故障により大浴場への温泉供給ができず臨時休館中。営業再開時期は決定でき次第あらためてお知らせとしている（2026年11月12日付のお知らせ）",
+        "sourceUrl": "https://skyterme.com/news/2026/1112_3118/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒377-0004 群馬県渋川市半田3129-1（TEL 0279-20-1126）",
+        "sourceUrl": "https://skyterme.com/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-gumma-1612"
+    ],
+    "name": "草津ナウリゾートホテル",
+    "officialUrl": "https://www.kusatsu-now.jp/baths/index.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にサウナ（100度）がある",
+        "sourceUrl": "https://www.kusatsu-now.jp/baths/index.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "サウナの利用時間は14:00～22:00。大浴場の入浴時間は5:00～10:00／14:00～25:00",
+        "sourceUrl": "https://www.kusatsu-now.jp/baths/index.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は平日 大人1,600円・3歳～小学生800円、土曜・日曜・祝日・特定日 大人1,800円・3歳～小学生900円",
+        "sourceUrl": "https://www.kusatsu-now.jp/baths/index.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒377-1711 群馬県吾妻郡草津町白根750（Tel 0279-88-5111）",
+        "sourceUrl": "https://www.kusatsu-now.jp/baths/index.html",
+        "checkedAt": "2026-11-30"
+      }
+    ]
   }
 ];
 
