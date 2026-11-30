@@ -107628,6 +107628,86 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-11-30"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-aomori-425"
+    ],
+    "name": "熊ノ沢温泉",
+    "officialUrl": "https://kumanosawaonsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男性用サウナ・女性用サウナがあり、共にリニューアルされ、テレビも設置されている",
+        "sourceUrl": "https://kumanosawaonsen.com/about/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "水風呂",
+        "value": "水風呂は室内と露天に用意されている",
+        "sourceUrl": "https://kumanosawaonsen.com/about/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人530円・中人（6歳～11歳まで）200円・小人（5歳まで）100円。回数券は6枚つづり2,650円・12枚つづり5,300円",
+        "sourceUrl": "https://kumanosawaonsen.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:30～22:00",
+        "sourceUrl": "https://kumanosawaonsen.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "定休日",
+        "value": "年中無休（点検のため年に2～3日休み）",
+        "sourceUrl": "https://kumanosawaonsen.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "青森県八戸市尻内町熊ノ沢34-251",
+        "sourceUrl": "https://kumanosawaonsen.com/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-418"
+    ],
+    "name": "白馬龍神温泉",
+    "officialUrl": "https://hakubaryujinonsen.hotstyle.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナは室温50℃前後のスチームタイプ（蒸気式）で、通常の高温ドライサウナとは異なる",
+        "sourceUrl": "https://hakubaryujinonsen.hotstyle.jp/facility/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00～22:00",
+        "sourceUrl": "https://hakubaryujinonsen.hotstyle.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人（中学生以上）530円（早朝6:00～8:00は大人450円）・小学生170円・幼児無料（2026年7月1日時点の料金表）",
+        "sourceUrl": "https://hakubaryujinonsen.hotstyle.jp/price/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "青森県弘前市小栗山芹沢2-1（〒036-8127）",
+        "sourceUrl": "https://hakubaryujinonsen.hotstyle.jp/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
   }
 ];
 
