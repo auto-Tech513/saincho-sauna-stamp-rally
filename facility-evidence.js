@@ -110557,6 +110557,162 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-01"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-1171"
+    ],
+    "name": "美川温泉元湯ほんだ",
+    "officialUrl": "http://p2222.nsk.ne.jp/mikawaonsen/index.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナのある公衆浴場（銭湯）で、日帰り入浴（休憩付き）と宿泊ができる",
+        "sourceUrl": "http://p2222.nsk.ne.jp/mikawaonsen/index.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "水風呂",
+        "value": "水風呂があり、サウナは無料で利用できる",
+        "sourceUrl": "http://p2222.nsk.ne.jp/mikawaonsen/service1001.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人500円・中学生300円・小学生150円・乳幼児（0歳～）70円。サウナは無料",
+        "sourceUrl": "http://p2222.nsk.ne.jp/mikawaonsen/serviceindex1001.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～22:30",
+        "sourceUrl": "http://p2222.nsk.ne.jp/mikawaonsen/access2.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日（祝祭日は営業）",
+        "sourceUrl": "http://p2222.nsk.ne.jp/mikawaonsen/access2.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "石川県白山市長屋町イ111",
+        "sourceUrl": "http://p2222.nsk.ne.jp/mikawaonsen/access2.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "076-278-3434",
+        "sourceUrl": "http://p2222.nsk.ne.jp/mikawaonsen/access2.html",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-419"
+    ],
+    "name": "天然温泉・お食事処 花の湯",
+    "officialUrl": "http://www.hanano-yu.net/index.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "遠赤外線サウナがある",
+        "sourceUrl": "http://www.hanano-yu.net/hotspring.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "水風呂",
+        "value": "水風呂がある",
+        "sourceUrl": "http://www.hanano-yu.net/hotspring.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:30～22:30（朝湯は9:00まで）",
+        "sourceUrl": "http://www.hanano-yu.net/hotspring.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は6:30～9:00が大人（12歳以上）500円・小学生170円・幼児80円、9:00以降が大人530円・小学生200円・幼児100円",
+        "sourceUrl": "http://www.hanano-yu.net/hotspring.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "青森県平川市岩館長田97-1",
+        "sourceUrl": "http://www.hanano-yu.net/hotspring.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "0172-49-7311",
+        "sourceUrl": "http://www.hanano-yu.net/hotspring.html",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-yamanashi-2418"
+    ],
+    "name": "源泉湯 燈屋",
+    "officialUrl": "https://akariya.info/yudokoro",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "五段のドライサウナ「スタジアムサウナ」がある。源泉釜蒸し風呂は和風洞くつサウナとして案内されている",
+        "sourceUrl": "https://akariya.info/yudokoro",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "水風呂",
+        "value": "内風呂に水風呂がある",
+        "sourceUrl": "https://akariya.info/yudokoro",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "館内営業10:00〜23:00（最終受付22:15）",
+        "sourceUrl": "https://akariya.info/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜（祝日・指定日除く）",
+        "sourceUrl": "https://akariya.info/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "入館料はビジター（大人）1,390円（税込・フェイスタオル付）。会員は880円",
+        "sourceUrl": "https://akariya.info/service",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "利用条件",
+        "value": "会員制の日帰り温泉で、会員以外も所定の手続きのうえ『ビジター』として入館できる",
+        "sourceUrl": "https://akariya.info/service",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "山梨県甲府市上阿原町590-3",
+        "sourceUrl": "https://akariya.info/service",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "055-236-3515",
+        "sourceUrl": "https://akariya.info/service",
+        "checkedAt": "2026-12-01"
+      }
+    ]
   }
 ];
 
