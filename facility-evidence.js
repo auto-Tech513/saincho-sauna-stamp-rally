@@ -111045,6 +111045,46 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-01"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-991"
+    ],
+    "name": "大江戸温泉物語Premium 松乃井",
+    "officialUrl": "https://www.ooedoonsen.jp/matsunoi/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "若葉の湯（男性露天風呂）にバレルサウナ、蒼の湯（女性）にミストサウナ、蒼の湯（男性）にサウナ・低温サウナがあり、水風呂も完備している",
+        "sourceUrl": "https://www.ooedoonsen.jp/matsunoi/onsen/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場・露天風呂の入浴時間は15:00～24:00／5:00～10:00、サウナの利用時間は15:00～24:00／7:00～10:00",
+        "sourceUrl": "https://www.ooedoonsen.jp/matsunoi/onsen/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は大人 平日1,150円・土日祝1,400円・繁忙日1,600円（消費税・入湯税込み、タオルは別料金330円でレンタル可）。日帰り入浴の営業時間は7:00～10:00と15:00～24:00（最終受付22:00）",
+        "sourceUrl": "https://www.ooedoonsen.jp/matsunoi/day_trip/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "〒379-1617 群馬県利根郡みなかみ町湯原551",
+        "sourceUrl": "https://www.ooedoonsen.jp/matsunoi/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業状況",
+        "value": "2026年12月1日〜11日は全館メンテナンスのため休館（公式お知らせ。工事進捗により日程変更の可能性あり）",
+        "sourceUrl": "https://www.ooedoonsen.jp/wp-content/uploads/075-news-20261001-01.pdf",
+        "checkedAt": "2026-12-01"
+      }
+    ]
   }
 ];
 
