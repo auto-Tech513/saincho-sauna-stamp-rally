@@ -581,7 +581,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     ],
   },
   {
-    ids: ["manual-tokyo-steams"], name: "SteaMs.", officialUrl: "https://steams-tokyo.com/",
+    ids: ["manual-tokyo-steams"], name: "SteaMs.", status: "closed", officialUrl: "https://steams-tokyo.com/",
     address: "〒107-0052 東京都港区赤坂9-5-12 パークサイドシックス B1-D", city: "港区",
     features: [],
     facts: [
