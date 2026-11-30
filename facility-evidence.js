@@ -5827,7 +5827,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-oita-3857"], name: "別府温泉 杉乃井ホテル　大展望露天風呂 棚湯", officialUrl: "https://www.suginoi-hotel.com/facilities/tanayu.html",
+    ids: ["st-oita-3857", "si-oita-3875"], name: "別府温泉 杉乃井ホテル　大展望露天風呂 棚湯", officialUrl: "https://www.suginoi-hotel.com/facilities/tanayu.html",
     features: ["オートロウリュ", "ロウリュあり", "水風呂あり", "外気あり", "温泉付き", "宿泊可"],
     facts: [
       factNov14("設備", "5段からなる湯船を棚田状に広げた大展望露天風呂「棚湯」。水着で入れる屋外型温泉アクアガーデン併設", "https://www.suginoi-hotel.com/facilities/tanayu.html"),
@@ -7612,7 +7612,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-yamaguchi-3656"], name: "竜崎温泉潮風の湯", officialUrl: "http://ryuzakionsen.info/",
+    ids: ["st-yamaguchi-3656", "si-3668"], name: "竜崎温泉潮風の湯", officialUrl: "http://ryuzakionsen.info/",
     features: ["温泉付き", "サ飯あり"],
     facts: [
       factNov14("料金", "入浴券 大人（中学生以上）730円、小人410円、特例料金520円（町内在住65歳以上・障害者手帳所持者等）。回数券10回（大人）5,230円", "https://www.ryuzakionsen.info/onsen"),
@@ -109662,6 +109662,139 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "設備",
         "value": "男湯・女湯それぞれにサウナを完備",
         "sourceUrl": "http://www.nogionsen.com/nogi/onsen/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2504"
+    ],
+    "name": "愛の村パーク",
+    "officialUrl": "https://ainomurapa-ku.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "大浴場・サウナ",
+        "value": "薪ボイラーで沸かした43℃熱湯をはじめ、露天風呂、サウナが充実しています。",
+        "sourceUrl": "https://ainomurapa-ku.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "通年 15：00～21：00（20：30最終受付）",
+        "sourceUrl": "https://ainomurapa-ku.com/bath-sauna/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "大人(中学生以上)：800円",
+        "sourceUrl": "https://ainomurapa-ku.com/bath-sauna/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "小人(4歳以上)：400円",
+        "sourceUrl": "https://ainomurapa-ku.com/bath-sauna/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "休業日",
+        "value": "水曜日（ご利用の申し込みは愛の村パーク休園日にご注意ください）",
+        "sourceUrl": "https://ainomurapa-ku.com/bath-sauna/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5987"
+    ],
+    "name": "天然温泉 妙義の湯 ドーミーイン前橋",
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/maebashi",
+    "features": [
+      "温泉付き",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "大浴場",
+        "value": "最上階14F、前橋市内を一望できる男女別大浴場「妙義の湯」は、天然温泉で群馬県太田市からの運び湯",
+        "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/maebashi/spa",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "サウナ",
+        "value": "TV付高温ドライサウナと、チラー付きの水風呂",
+        "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/maebashi/spa",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "15：00～翌10：00（サウナのみ深夜1：00～早朝5：00は利用休止）",
+        "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/maebashi/spa",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "浴槽種類",
+        "value": "内風呂、露天風呂、水風呂、高温サウナ",
+        "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/maebashi/spa",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "泉質",
+        "value": "ナトリウム-炭酸水素塩・塩化物温泉(低張性・弱アルカリ性・高温泉)",
+        "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/maebashi/spa",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "〒371-0024 群馬県 前橋市表町2丁目24-7",
+        "sourceUrl": "https://www.hotespa.net/hotels/maebashi/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3966"
+    ],
+    "name": "川棚大崎温泉しおさいの湯",
+    "officialUrl": "https://shiosai.kankou-kawatana.jp/",
+    "features": [
+      "温泉付き",
+      "外気あり",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "サウナ",
+        "value": "歩行浴・サウナ・冷水浴で日々の健康づくりにも効果的",
+        "sourceUrl": "https://shiosai.kankou-kawatana.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "サウナ",
+        "value": "サウナと冷水浴の反復浴で交感神経を刺激し自律神経の働きを高めましょう",
+        "sourceUrl": "https://shiosai.kankou-kawatana.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "泉質",
+        "value": "ナトリウム-塩化物・炭酸水素塩泉",
+        "sourceUrl": "https://shiosai.kankou-kawatana.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "浴場",
+        "value": "海の見える露天風呂・家族風呂・歩行浴場",
+        "sourceUrl": "https://shiosai.kankou-kawatana.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "0956-82-6868",
+        "sourceUrl": "https://shiosai.kankou-kawatana.jp/",
         "checkedAt": "2026-11-30"
       }
     ]
