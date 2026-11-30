@@ -5852,7 +5852,6 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1727/",
     "sourceCheckedAt": "2026-11-04",
     "addressCheckedAt": "2026-11-04",
-    "officialUrl": "https://musashino-kaikan.com/",
     "officialUrlSource": "https://saunatime.jp/saunas/1727/"
   },
   {
@@ -8806,7 +8805,7 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/2184/",
     "sourceCheckedAt": "2026-11-04",
     "addressCheckedAt": "2026-11-04",
-    "officialUrl": "https://www.apahotel.com/page.jsp?id=1431&spa_id=11&hotel_id=63",
+    "officialUrl": "https://www.apahotel.com/spa/kanazawa-ekimae/",
     "officialUrlSource": "https://saunatime.jp/saunas/2184/"
   },
   {
@@ -25438,7 +25437,6 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/3860/",
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
-    "officialUrl": "http://www.takenoi.jp/index.html",
     "officialUrlSource": "https://saunatime.jp/saunas/3860/"
   },
   {

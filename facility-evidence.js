@@ -1386,6 +1386,11 @@ export const CURATED_FACILITY_EVIDENCE = [
     facts: [{ label: "営業状況", value: "閉館（閉館日不明）。日帰り入浴の閉館リストに閉館として掲載（住所が登録情報と一致）。公式サイトは消滅し404。検索エンジンの地点情報も「Permanently Closed」と表示", sourceUrl: "https://yuru-to.net/closed.php?oid=47706", checkedAt: "2026-11-10" }],
   },
   {
+    ids: ["st-saitama-1727"], name: "健康ランド武蔵野", status: "closed",
+    features: [],
+    facts: [{ label: "営業状況", value: "閉館（2021年7月6日）。朝日新聞（2021年7月15日）によれば、運営する武蔵野会館（川口市）が新型コロナによる経営悪化で事業を停止し自己破産申請の準備に入り、同施設は7月6日で閉館した。公式サイト musashino-kaikan.com は到達不能。検索エンジンの地点情報も「Permanently Closed」と表示", sourceUrl: "https://www.asahi.com/articles/ASP7G75QYP7GUTNB011.html", checkedAt: "2026-11-30" }],
+  },
+  {
     ids: ["st-iwate-1324"], name: "瀬峯坂温泉宝珠の湯", status: "closed",
     features: [],
     facts: [{ label: "営業状況", value: "閉館（閉館日不明）。ニフティ温泉の施設ページが「瀬峯坂温泉 宝珠の湯（閉館しました）」と表示（住所が登録情報と一致）。公式サイト houjunoyu.com はDNSが解決せず到達不能。検索エンジンの地点情報も「Permanently Closed」と表示", sourceUrl: "https://onsen.nifty.com/kitakami-onsen/onsen006511/", checkedAt: "2026-11-23" }],
