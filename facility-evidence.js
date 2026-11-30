@@ -3118,12 +3118,12 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-ishikawa-4707"], name: "一里野高原ホテルろあん", officialUrl: "https://ichirino.jp/",
+    ids: ["st-ishikawa-4707", "si-ishikawa-12884"], name: "一里野高原ホテルろあん", officialUrl: "https://ichirino.jp/",
     features: ["温泉付き", "貸切可", "宿泊可"],
     facts: [
       factNov14("設備", "すべて源泉かけ流しの天然温泉。内湯・露天風呂のほか貸切風呂が2種類（総檜の内湯と露天の岩風呂）あり、サウナや岩盤浴も用意されている", "https://ichirino.jp/"),
       factNov14("利用条件", "日帰りプランあり", "https://ichirino.jp/"),
-    ],
+     {"label":"設備","value":"施設内の「SDGs BASE AQUA+」に、白山の天然水と白山ろく地域の原木で手づくりした薪を使う貸切サウナがある（貸切料金8,400円/120分、外来利用9,800円/120分）","sourceUrl":"https://ichirino.jp/aqua/","checkedAt":"2026-11-30"}],
   },
   {
     ids: ["st-ishikawa-4770"], name: "吉田屋山王閣", officialUrl: "https://www.sannoukaku.com/",
@@ -6069,7 +6069,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-okinawa-4734"], name: "プロスタイル旅館那覇県庁前", officialUrl: "https://www.prostyleryokan.com/okinawa/kenchomae/",
+    ids: ["st-okinawa-4734", "si-61133"], name: "プロスタイル旅館那覇県庁前", officialUrl: "https://www.prostyleryokan.com/okinawa/kenchomae/",
     features: ["個室", "貸切可", "宿泊可"],
     facts: [
       factNov14("設備", "完全貸切のプライベートサウナルームを設置。着替え、サウナ浴、冷水浴、休憩のすべてがひとつの個室で完結し、アメニティやタオルを完備", "https://www.mapion.co.jp/news/release/000000046.000019104-all/"),
@@ -38398,7 +38398,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
 },
 {
   "ids": [
-    "st-okayama-3640"
+    "st-okayama-3640", "si-okayama-3270"
   ],
   "name": "大家族の湯",
   "officialUrl": "https://www.daikazokunoyu.jp/",
@@ -38430,7 +38430,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.daikazokunoyu.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"設備","value":"男湯に遠赤外線高温サウナとロウリュウサウナ、女湯に遠赤外線高温サウナと塩サウナがある","sourceUrl":"https://www.daikazokunoyu.jp/facility","checkedAt":"2026-11-30"}]
 },
 {
   "ids": [
@@ -40837,7 +40837,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-tokushima-3694"], name: "月ヶ谷温泉", officialUrl: "https://www.e-kamikatsu.jp/asp/nwsitem.asp?nw_id=1145",
+    ids: ["st-tokushima-3694", "si-3674"], name: "月ヶ谷温泉", officialUrl: "https://www.e-kamikatsu.jp/asp/nwsitem.asp?nw_id=1145",
     features: ["水風呂あり"],
     facts: [
       {"label": "営業時間", "value": "温泉 10時～20時受付", "sourceUrl": "https://www.e-kamikatsu.jp/asp/nwsitem.asp?nw_id=1145", "checkedAt": "2026-11-26"},
@@ -109317,6 +109317,351 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話番号",
         "value": "079-423-1126",
         "sourceUrl": "https://akanenoyu.com/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-miyazaki-4084"
+    ],
+    "name": "日向サンパーク温泉 お舟出の湯",
+    "officialUrl": "https://www.hyugacity.jp/display.php?cont=260309170400",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "運営自治体の日向市は、公式ページ「市長の動き（令和8年2月分）」で日向サンパーク温泉について再開を断念したことを明記しており、営業は終了している（同施設は令和2年9月に休館していた）",
+        "sourceUrl": "https://www.hyugacity.jp/display.php?cont=260309170400",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "宮崎県日向市大字幸脇303番地5",
+        "sourceUrl": "https://www.hyugacity.jp/sp/tempimg/20240304113618.pdf",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82405"
+    ],
+    "name": "旅館大政",
+    "officialUrl": "https://oomasa-karatsu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "佐賀県唐津市東城内4-46",
+        "sourceUrl": "https://oomasa-karatsu.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "0955-72-4446",
+        "sourceUrl": "https://oomasa-karatsu.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場 15:30〜22:30・6:00〜9:00",
+        "sourceUrl": "https://oomasa-karatsu.com/onnsenn/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "大浴場（男湯・女湯）にサウナ「Oomasauna!」を併設。予約必須のプライベートサウナもあり（昼の部10:00〜13:00、夜の部22:30〜24:00）",
+        "sourceUrl": "https://oomasa-karatsu.com/onnsenn/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "プライベートサウナ 昼の部90分6,000円・120分7,000円、夜の部90分10,000円",
+        "sourceUrl": "https://oomasa-karatsu.com/onnsenn/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-775"
+    ],
+    "name": "大江戸温泉物語 あいづ",
+    "officialUrl": "https://www.ooedoonsen.jp/aizu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福島県会津若松市神指町北四合字東神指77-1",
+        "sourceUrl": "https://www.ooedoonsen.jp/aizu/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "入浴時間表にサウナの利用時間区分（10:00〜24:00／7:00〜9:00）があり、設備にサウナ・水風呂を備える",
+        "sourceUrl": "https://www.ooedoonsen.jp/aizu/onsen/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人 平日780円・土日祝840円・繁忙日1,040円、小学生460円・490円・610円、幼児200円・210円・260円（6:00～9:00、10:00～23:00、最終受付22:00）",
+        "sourceUrl": "https://www.ooedoonsen.jp/aizu/day_trip/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-787"
+    ],
+    "name": "大江戸温泉物語 東山グランドホテル",
+    "officialUrl": "https://www.ooedoonsen.jp/higashiyama/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福島県会津若松市東山町大字湯本字上湯本5",
+        "sourceUrl": "https://www.ooedoonsen.jp/higashiyama/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "入浴時間表にサウナの利用時間区分（15:00～24:00／7:00～10:00）があり、設備にサウナ・水風呂を備える",
+        "sourceUrl": "https://www.ooedoonsen.jp/higashiyama/onsen/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人 平日1,000円・土日祝1,100円・繁忙日1,650円（7:00～10:00、15:00～24:00、最終受付22:00）",
+        "sourceUrl": "https://www.ooedoonsen.jp/higashiyama/day_trip/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11083"
+    ],
+    "name": "大江戸温泉物語 Premium 青雲閣",
+    "officialUrl": "https://www.ooedoonsen.jp/seiunkaku/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福井県あわら市二面68-1",
+        "sourceUrl": "https://www.ooedoonsen.jp/seiunkaku/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "入浴時間表にサウナの利用時間区分（15:00～24:00／7:00〜10:00）があり、設備にサウナ・水風呂を備える",
+        "sourceUrl": "https://www.ooedoonsen.jp/seiunkaku/onsen/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人 平日900円・土日祝1,200円・繁忙日1,400円、小学生・幼児600円・600円・700円（7:00～10:00、15:00～24:00、最終受付22:00）",
+        "sourceUrl": "https://www.ooedoonsen.jp/seiunkaku/day_trip/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6764"
+    ],
+    "name": "大江戸温泉物語Premium ホテル壮観",
+    "officialUrl": "https://www.ooedoonsen.jp/sohkan/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "宮城県宮城郡松島町磯崎字浜1-1",
+        "sourceUrl": "https://www.ooedoonsen.jp/sohkan/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "入浴時間表にサウナの利用時間区分（15:00～24:00／7:00～10:00）があり、設備・アメニティに男女のサウナを備える",
+        "sourceUrl": "https://www.ooedoonsen.jp/sohkan/onsen/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5562"
+    ],
+    "name": "平和湯",
+    "officialUrl": "https://kawasaki1010.com/map.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "神奈川県川崎市川崎区渡田新町2-5-5",
+        "sourceUrl": "https://kawasaki1010.com/map.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "044-333-8936",
+        "sourceUrl": "https://kawasaki1010.com/map.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜24:00",
+        "sourceUrl": "https://kawasaki1010.com/map.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "定休日",
+        "value": "4日・14日・24日・第3火曜日（日祝は振替あり）",
+        "sourceUrl": "https://kawasaki1010.com/map.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "ロッキーサウナ（15分おきに2回のオートロウリュ）があり、サウナは有料100円",
+        "sourceUrl": "https://kawasaki1010.com/map.html",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4247"
+    ],
+    "name": "道の駅 たるみず 湯っ足り館",
+    "officialUrl": "https://mitinoeki-tarumizu.com/onsen",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "鹿児島県垂水市牛根麓1038-1",
+        "sourceUrl": "https://mitinoeki-tarumizu.com/facility",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉 13:00～20:00（最終受付19:30）",
+        "sourceUrl": "https://mitinoeki-tarumizu.com/onsen",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日（祝日の場合営業）",
+        "sourceUrl": "https://mitinoeki-tarumizu.com/onsen",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "大人(中学生以上) 350円、子ども(小学生) 150円、家族風呂 1,200円（60分）",
+        "sourceUrl": "https://mitinoeki-tarumizu.com/onsen",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "温泉施設の2階にサウナと歩行浴を完備",
+        "sourceUrl": "https://mitinoeki-tarumizu.com/onsen",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7428"
+    ],
+    "name": "成田空港温泉 空の湯",
+    "officialUrl": "https://soranoyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "千葉県山武郡芝山町香山新田27-1",
+        "sourceUrl": "https://soranoyu.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "0479-78-2615",
+        "sourceUrl": "https://soranoyu.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "3階の入浴施設にサウナがあり、ロウリュウ＆アウフグースイベントも開催される",
+        "sourceUrl": "https://soranoyu.com/facility",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3401"
+    ],
+    "name": "鳥羽国際ホテル 潮路亭",
+    "officialUrl": "https://www.shiojitei.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県鳥羽市鳥羽1-23-1",
+        "sourceUrl": "https://www.shiojitei.jp/hotspring",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "0599-26-5477",
+        "sourceUrl": "https://www.shiojitei.jp/hotspring",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場「常若の湯」6:00~10:30（最終入場10:00）・13:00~24:00（最終入場23:30）。入浴は潮路亭・鳥羽国際ホテルの宿泊者と外来のPEARL SPA利用者が対象",
+        "sourceUrl": "https://www.shiojitei.jp/hotspring",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "大浴場「常若の湯」の基本情報にドライサウナの記載がある",
+        "sourceUrl": "https://www.shiojitei.jp/hotspring",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-tochigi-1544"
+    ],
+    "name": "乃木温泉ホテル",
+    "officialUrl": "http://www.nogionsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "栃木県那須塩原市下永田1-993-11",
+        "sourceUrl": "http://www.nogionsen.com/nogi/onsen/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴（乃木温泉ゆの郷）AM9:00～PM9:00（最終入場PM8:30）",
+        "sourceUrl": "http://www.nogionsen.com/nogi/onsen/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料 大人(中学生以上)450円、子供(小学生以上)200円、幼児(小学生未満)100円（税込）",
+        "sourceUrl": "http://www.nogionsen.com/nogi/onsen/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "設備",
+        "value": "男湯・女湯それぞれにサウナを完備",
+        "sourceUrl": "http://www.nogionsen.com/nogi/onsen/",
         "checkedAt": "2026-11-30"
       }
     ]
