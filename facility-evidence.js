@@ -42850,7 +42850,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["si-7168"], name: "TAOYA日光霧降", officialUrl: "https://www.ooedoonsen.jp/taoya-nikkokirifuri/onsen/",
+    ids: ["si-7168", "st-tochigi-1563"], name: "TAOYA日光霧降", officialUrl: "https://www.ooedoonsen.jp/taoya-nikkokirifuri/onsen/",
     features: ["温泉付き", "水風呂あり"],
     facts: [
       {"label": "営業時間", "value": "入浴時間：大浴場・露天風呂 15:00～24:00／5:00～10:00、サウナ 15:00～24:00／7:00～10:00", "sourceUrl": "https://www.ooedoonsen.jp/taoya-nikkokirifuri/onsen/", "checkedAt": "2026-11-27"},
@@ -105638,7 +105638,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-1267"
+      "si-1267", "st-gumma-1592"
     ],
     "name": "磯部温泉・恵みの湯",
     "officialUrl": "https://www.megumi-spa.com/",
@@ -110257,7 +110257,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-6691"
+      "si-6691", "st-wakayama-579"
     ],
     "name": "旅館 あづまや",
     "officialUrl": "http://www.adumaya.co.jp/",
@@ -110418,6 +110418,142 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話",
         "value": "0263-29-2686",
         "sourceUrl": "https://zuisho-matsumoto.com/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-72"
+    ],
+    "name": "森のゆ ホテル 花神楽",
+    "officialUrl": "https://www.morinoyu-hanakagura.com/onsen.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場の浴槽にサウナと冷水風呂がある",
+        "sourceUrl": "https://www.morinoyu-hanakagura.com/onsen.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "北海道上川郡東神楽町25号",
+        "sourceUrl": "https://www.morinoyu-hanakagura.com/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "0166-83-3800",
+        "sourceUrl": "https://www.morinoyu-hanakagura.com/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2036"
+    ],
+    "name": "新生湯",
+    "officialUrl": "https://shinseiyu.jp/guide.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "遠赤外線コンフォート岩塩サウナがある。サウナ室の温度は85℃～90℃、湿度は25％～30％に保たれ、TVも完備している",
+        "sourceUrl": "https://www.shinseiyu.jp/guide.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "火～金曜は15:30～翌0:30、土曜は15:00～翌0:30、日曜は11:00～24:00。最終受付は閉店20分前、サウナは40分前",
+        "sourceUrl": "https://www.shinseiyu.jp/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日。ただし月曜日が祝祭日の場合は営業する",
+        "sourceUrl": "https://www.shinseiyu.jp/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "大人（高校生以上）600円、中学生450円、中人（小学生以下）200円、幼児100円",
+        "sourceUrl": "https://www.shinseiyu.jp/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "東京都品川区旗の台4-5-18",
+        "sourceUrl": "https://www.shinseiyu.jp/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "03-3781-3476",
+        "sourceUrl": "https://www.shinseiyu.jp/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-8449"
+    ],
+    "name": "自然休養村センター 綾川荘",
+    "officialUrl": "https://ayakawasou.com/facility",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女別の大浴場（人工温泉）があり、男女それぞれサウナを完備している",
+        "sourceUrl": "https://ayakawasou.com/facility",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "0570-008-015",
+        "sourceUrl": "https://www.ayakawasou.com/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-yamagata-611"
+    ],
+    "name": "櫛引温泉 ゆ〜Town",
+    "officialUrl": "https://www.u-town.info/guide/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴場は2階建てで、2階にテレビ付遠赤外線サウナと温泉マッサージベッドがある",
+        "sourceUrl": "http://www.u-town.info/guide/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前9時～午後9時30分（最終入館は午後9時）",
+        "sourceUrl": "http://www.u-town.info/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第3火曜日",
+        "sourceUrl": "http://www.u-town.info/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "山形県鶴岡市三千刈字清和159",
+        "sourceUrl": "http://www.u-town.info/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "電話",
+        "value": "0235-57-4313",
+        "sourceUrl": "http://www.u-town.info/",
         "checkedAt": "2026-12-01"
       }
     ]
