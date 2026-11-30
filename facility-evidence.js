@@ -2282,7 +2282,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-gunma-338"], name: "天神の湯", officialUrl: "http://tenjinnoyu.com/index.php",
+    ids: ["st-gunma-338", "si-1219"], name: "天神の湯", officialUrl: "http://tenjinnoyu.com/index.php",
     features: ["温泉付き", "水風呂あり", "サ飯あり"],
     facts: [
       factNov14("料金", "風呂のみコース 大人950円（土日祝1,100円）・子供350円。朝風呂 大人850円（土日祝1,000円）", "http://tenjinnoyu.com/kannai.html"),
@@ -107557,6 +107557,74 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "住所",
         "value": "青森県平川市新屋町道ノ下35-2（TEL 0172-55-0200）",
         "sourceUrl": "https://fukuya-spa.com/facilities-hotspring/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-gunma-88293"
+    ],
+    "name": "駅の天然温泉 水沼の湯",
+    "officialUrl": "https://mizunuma-village.jp/onsen",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場には内風呂・外風呂・サウナがあり、ヒノキの香りが漂うサウナ室と天然の地下水100%の水風呂で温冷交代浴を楽しめる",
+        "sourceUrl": "https://mizunuma-village.jp/onsen/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金は平日1,350円・土日祝1,550円（入湯税150円込み）。小学生以下は半額、5歳以下は無料",
+        "sourceUrl": "https://mizunuma-village.jp/onsen/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜21:00（最終入館20:00）。営業日・営業時間は月ごとに異なり、公式サイトのトップページや「最新のお知らせ」で案内される",
+        "sourceUrl": "https://mizunuma-village.jp/onsen/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6369"
+    ],
+    "name": "湯楽園",
+    "officialUrl": "http://www.kaienkai.com/facility.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "その他の設備としてサウナ・仮眠室・クールダウン室があり、風呂の種類は大浴場・電気風呂・ジェット風呂・炭酸風呂・水風呂",
+        "sourceUrl": "http://www.kaienkai.com/facility.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "8:00〜22:00",
+        "sourceUrl": "http://www.kaienkai.com/facility.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "定休日",
+        "value": "年中無休",
+        "sourceUrl": "http://www.kaienkai.com/facility.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "大人（高校生以上）480円・大人（65歳以上）430円・小・中学生170円・幼児（6歳未満）50円",
+        "sourceUrl": "http://www.kaienkai.com/facility.html",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "青森市西大野5-24-1",
+        "sourceUrl": "http://www.kaienkai.com/facility.html",
         "checkedAt": "2026-11-30"
       }
     ]
