@@ -111085,6 +111085,160 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-01"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-573"
+    ],
+    "name": "薬師堂温泉",
+    "officialUrl": "https://yakushido-spa.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナは約92℃と若干熱めの設定。木造りの小さなサウナ",
+        "sourceUrl": "https://yakushido-spa.jp/onsen.php",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "水風呂",
+        "value": "水風呂も完備",
+        "sourceUrl": "https://yakushido-spa.jp/onsen.php",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 5:00～21:00（受付20:00まで）。サウナ風呂は10:00～21:00",
+        "sourceUrl": "https://yakushido-spa.jp/day.php",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "〒023-0003 岩手県奥州市水沢佐倉河薬師堂27",
+        "sourceUrl": "https://yakushido-spa.jp/onsen.php",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6315"
+    ],
+    "name": "蔵ホテル一関",
+    "officialUrl": "https://kurahotel.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にサウナを併設。あたたかな木材で作られたサウナルーム",
+        "sourceUrl": "https://kurahotel.com/spa.php",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "水風呂",
+        "value": "水風呂も用意",
+        "sourceUrl": "https://kurahotel.com/spa.php",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "利用条件",
+        "value": "大浴場は宿泊者専用",
+        "sourceUrl": "https://kurahotel.com/spa.php",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "利用時間はチェックイン15:00～翌9:30（安全のため2:00～5:00は閉鎖）",
+        "sourceUrl": "https://kurahotel.com/spa.php",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "〒021-0884 岩手県一関市大手町2-1",
+        "sourceUrl": "https://kurahotel.com/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9553"
+    ],
+    "name": "環境の杜ふれあい",
+    "officialUrl": "https://www.kankyo-mori.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "檜で出来たサウナとスチームサウナ（約40度）の2種類を用意",
+        "sourceUrl": "https://www.kankyo-mori.jp/about.php",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "浴室料金（1回2時間以内）：那覇市・南風原町の居住者または勤務者は一般680円・高校生420円・中学生以下320円、左記以外は一般820円・高校生500円・中学生以下380円",
+        "sourceUrl": "https://www.kankyo-mori.jp/fee.php",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00～21:00",
+        "sourceUrl": "https://www.kankyo-mori.jp/fee.php",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜（水曜日が祝日等の場合は木曜）、12月29日～1月3日",
+        "sourceUrl": "https://www.kankyo-mori.jp/fee.php",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "〒901-1105 沖縄県島尻郡南風原町字新川588",
+        "sourceUrl": "https://www.kankyo-mori.jp/about.php",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4726"
+    ],
+    "name": "鹿角市大湯温泉保養センター 湯都里",
+    "officialUrl": "https://www.aiseikai.or.jp/business/yutori/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場（大地の恵み・天の恵み）に乾式サウナ",
+        "sourceUrl": "https://www.city.kazuno.lg.jp/soshiki/chojushien/chojuseikatsu/gyomu/1/2/1/2309.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴時間は午前9時～午後8時（火曜日のみ午後1時～午後8時）",
+        "sourceUrl": "https://www.city.kazuno.lg.jp/soshiki/chojushien/chojuseikatsu/gyomu/1/2/1/2309.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "定休日",
+        "value": "12月29日～1月3日（ただし臨時休館日あり）",
+        "sourceUrl": "https://www.city.kazuno.lg.jp/soshiki/chojushien/chojuseikatsu/gyomu/1/2/1/2309.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金：大人（65歳未満）450円・大人（65歳以上）250円・小学生130円・小学生未満無料",
+        "sourceUrl": "https://www.city.kazuno.lg.jp/soshiki/chojushien/chojuseikatsu/gyomu/1/2/1/2309.html",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "住所",
+        "value": "〒018-5421 秋田県鹿角市十和田大湯字桂ノ沢1番地3",
+        "sourceUrl": "https://www.aiseikai.or.jp/business/yutori/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
   }
 ];
 
