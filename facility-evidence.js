@@ -104826,7 +104826,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-toyama-957"
+      "si-toyama-957", "si-79327"
     ],
     "name": "辻わくわくランド",
     "officialUrl": "https://tuji-waku.com/",
@@ -104868,7 +104868,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://tuji-waku.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"設備","value":"貸切サウナにはロウリュのできるバレルサウナ、陶製の水風呂、外気浴エリアがあり、貸切サウナ利用者専用の脱衣場を備える","sourceUrl":"https://sauna.tuji-waku.com/","checkedAt":"2026-11-30"}, {"label":"料金","value":"貸切サウナ 平日80分2,500円、休日（土日祝）110分3,200円（1名分。入浴料、アロマオイル、貸タオル・貸バスタオルの料金を含む）","sourceUrl":"https://sauna.tuji-waku.com/","checkedAt":"2026-11-30"}]
   },
   {
     "ids": [
@@ -105546,6 +105546,453 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話",
         "value": "090-4839-1228",
         "sourceUrl": "https://cosmictown.jp/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5288"
+    ],
+    "name": "道の駅 きつれがわ",
+    "officialUrl": "https://michinoeki-kitsuregawa.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女日替わりの浴室それぞれに内湯、露天風呂、サウナ、水風呂がある。サウナは温度90度以上で、水風呂と、ととのいエリアがある",
+        "sourceUrl": "https://michinoeki-kitsuregawa.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜21:30（最終入場21:00）",
+        "sourceUrl": "https://michinoeki-kitsuregawa.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "定休日",
+        "value": "第2・4月曜日（祝日の場合は翌日）",
+        "sourceUrl": "https://michinoeki-kitsuregawa.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）700円、小人（小学生）500円、未就学児無料（いずれも税込）",
+        "sourceUrl": "https://michinoeki-kitsuregawa.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "栃木県さくら市喜連川4145-10（〒329-1412）",
+        "sourceUrl": "https://michinoeki-kitsuregawa.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "028-686-8180",
+        "sourceUrl": "https://michinoeki-kitsuregawa.jp/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-571"
+    ],
+    "name": "鳥海 猿倉温泉 フォレスタ鳥海",
+    "officialUrl": "https://foresta-chokai.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場（露天風呂あり）にサウナルームがある。貸し切り家族風呂もある",
+        "sourceUrl": "https://foresta-chokai.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 10:00〜20:00（清掃時間以外）",
+        "sourceUrl": "https://foresta-chokai.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人600円、小・中学生350円",
+        "sourceUrl": "https://foresta-chokai.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "秋田県由利本荘市鳥海町猿倉字奥山前8-45（〒015-0512）",
+        "sourceUrl": "https://foresta-chokai.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "0184-58-2888",
+        "sourceUrl": "https://foresta-chokai.com/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1267"
+    ],
+    "name": "磯部温泉・恵みの湯",
+    "officialUrl": "https://www.megumi-spa.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "遠赤外線サウナとスチームサウナを備え、水風呂もある。露天風呂・大浴場がある",
+        "sourceUrl": "https://www.megumi-spa.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "開館時間 10:00～21:00",
+        "sourceUrl": "https://www.megumi-spa.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第1、3火曜日（祝日の場合は翌日）、年末年始（12月30日、31日、1月1日）",
+        "sourceUrl": "https://www.megumi-spa.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入館料 大人（中学生以上）3時間600円・6時間1,100円・1日1,600円、子ども・障がい者 3時間400円・6時間600円・1日1,000円",
+        "sourceUrl": "https://www.megumi-spa.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "群馬県安中市磯部3-3-41（〒379-0127）",
+        "sourceUrl": "https://www.megumi-spa.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "027-385-1126",
+        "sourceUrl": "https://www.megumi-spa.com/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-yamanashi-78732"
+    ],
+    "name": "郷音-G.O.A.T-",
+    "officialUrl": "https://rezard-hotels.com/goat",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "一棟貸しグランピングの宿泊者向けプライベート薪サウナ（セルフロウリュが可能なオリジナル薪ストーブ）があり、富士の天然水の水風呂とプライベート渓流、ジャグジーを備える（施設の大浴場ではなく宿泊棟付帯のサウナ）",
+        "sourceUrl": "https://rezard-hotels.com/goat",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "利用条件",
+        "value": "一棟貸しの宿泊施設で、チェックイン15:00から、チェックアウト11:00まで。予約からチェックイン、チェックアウトまで誰にも会わずに完了できる非接触型",
+        "sourceUrl": "https://rezard-hotels.com/goat",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "山梨県都留市朝日曽雌1343（〒402-0015）",
+        "sourceUrl": "https://rezard-hotels.com/goat",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-35293"
+    ],
+    "name": "道志村RentalVilla12498番地",
+    "officialUrl": "https://12498villa.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "貸別荘の宿泊者向けに、バレル型フィンランドサウナ（薪ストーブ）と湧水の水風呂、露天風呂がある（施設の大浴場ではなくヴィラ付帯のプライベートサウナ）",
+        "sourceUrl": "https://12498villa.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "利用条件",
+        "value": "サウナはチェックインから22時までと早朝6時から10時まで利用できる。最大4名",
+        "sourceUrl": "https://12498villa.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "山梨県南都留郡道志村長又12498-10（〒402-0228）",
+        "sourceUrl": "https://12498villa.com/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-ibaraki-1645"
+    ],
+    "name": "阿字ヶ浦温泉のぞみ",
+    "officialUrl": "https://www.ajigauraonsen.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "45度のナノミストサウナと、約16度の水風呂がある。貸切家族風呂（5つ）もある",
+        "sourceUrl": "https://www.ajigauraonsen.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前10時～午後9時",
+        "sourceUrl": "https://www.ajigauraonsen.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日（祝日、年始、GW、お盆期間と重なる場合は営業）",
+        "sourceUrl": "https://www.ajigauraonsen.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入館料 平日980円（子供600円）、土日祝1,250円（子供700円）、特定日（正月・GW・お盆）1,350円",
+        "sourceUrl": "https://www.ajigauraonsen.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "茨城県ひたちなか市阿字ヶ浦町3290（〒311-1201）",
+        "sourceUrl": "https://www.ajigauraonsen.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "029-265-5541",
+        "sourceUrl": "https://www.ajigauraonsen.jp/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-38560"
+    ],
+    "name": "羽鳥湖温泉 彩光の湯",
+    "officialUrl": "https://www.ang-sk.com/spa/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女ともに内風呂、露天風呂、サウナ風呂2種類（ドライサウナ・ミストサウナ）がある（エンゼルフォレスト白河高原の温泉施設）",
+        "sourceUrl": "https://www.ang-sk.com/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰りの受付時間 9:00～21:00（平日11:00～15:00は清掃のためクローズ）",
+        "sourceUrl": "https://www.ang-sk.com/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り 大人1,200円、子ども（3歳～小学生）600円、シニア（60歳以上）800円",
+        "sourceUrl": "https://www.ang-sk.com/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "福島県岩瀬郡天栄村大字羽鳥字高戸屋39番地（〒962-0623）",
+        "sourceUrl": "https://www.ang-sk.com/spa/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "0248-85-2525",
+        "sourceUrl": "https://www.ang-sk.com/spa/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-okinawa-4333"
+    ],
+    "name": "猿人の湯 (ユインチホテル南城)",
+    "officialUrl": "https://www.yuinchi.jp/heal/hot-spring/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男性ドライサウナ（室温約90度、ロウリュウを毎日11:30・19:30・21:30に実施）、女性ドライサウナ（室温約90度）と女性ミストサウナ（室温約50度）、水風呂（約18度）がある",
+        "sourceUrl": "https://www.yuinchi.jp/heal/hot-spring/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "毎日6:30～23:00（最終受付22:30）",
+        "sourceUrl": "https://www.yuinchi.jp/heal/hot-spring/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人2,050円＋入湯税150円、小学生1,200円",
+        "sourceUrl": "https://www.yuinchi.jp/heal/hot-spring/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "沖縄県南城市佐敷字新里1688（〒901-1412）",
+        "sourceUrl": "https://www.yuinchi.jp/heal/hot-spring/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "098-947-0112",
+        "sourceUrl": "https://www.yuinchi.jp/heal/hot-spring/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7568"
+    ],
+    "name": "里美温泉保養センター ぬく森の湯",
+    "officialUrl": "https://nukumori.satomiful.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "超音波気泡振動浴、サウナ、露天風呂などの温泉がある",
+        "sourceUrl": "https://nukumori.satomiful.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～20:00（最終受付は閉館の30分前まで）",
+        "sourceUrl": "https://nukumori.satomiful.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日（祝日の場合はその翌日）、12月29日～1月1日",
+        "sourceUrl": "https://nukumori.satomiful.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金 平日 大人750円（市内）・800円（市外）、小人400円。休日 大人1,050円（市内）・1,100円（市外）、小人500円",
+        "sourceUrl": "https://nukumori.satomiful.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "茨城県常陸太田市大中町2076-6（〒311-0505）",
+        "sourceUrl": "https://nukumori.satomiful.jp/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "0294-82-3366",
+        "sourceUrl": "https://nukumori.satomiful.jp/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1068"
+    ],
+    "name": "白沢高原温泉 望郷の湯",
+    "officialUrl": "http://www.boukyou.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女別大浴場（洋の湯・和の湯）に内風呂・露天風呂・水風呂・サウナがある",
+        "sourceUrl": "http://www.boukyou.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜21:00",
+        "sourceUrl": "http://www.boukyou.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "定休日",
+        "value": "4、6、9、12月の第2火曜日",
+        "sourceUrl": "http://www.boukyou.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "2026年5月1日から、大人 2時間800円・4時間1,200円・6時間1,400円・1日1,600円",
+        "sourceUrl": "http://www.boukyou.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "群馬県沼田市白沢町平出1297番地（〒378-0125）",
+        "sourceUrl": "http://www.boukyou.com/",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "0278-53-3939",
+        "sourceUrl": "http://www.boukyou.com/",
+        "checkedAt": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-aomori-1216",
+      "si-381"
+    ],
+    "name": "板柳町ふるさとセンター 青柳館 ふるさと温泉",
+    "officialUrl": "https://www.furusato-center.com/spa",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にサウナがある。家族風呂（2部屋）と足湯もある",
+        "sourceUrl": "https://www.furusato-center.com/spa",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場 7時00分～22時00分（通年）",
+        "sourceUrl": "https://www.furusato-center.com/spa",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料 大人（中学生以上）480円、小人（小学生まで）170円、幼児（6歳未満）80円（3歳未満は無料）、回数券（12枚綴り）4,200円",
+        "sourceUrl": "https://www.furusato-center.com/spa",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "住所",
+        "value": "青森県北津軽郡板柳町大字福野田字本泉34-6",
+        "sourceUrl": "https://www.furusato-center.com/spa",
+        "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "電話",
+        "value": "0172-72-1500",
+        "sourceUrl": "https://www.furusato-center.com/spa",
         "checkedAt": "2026-11-30"
       }
     ]
