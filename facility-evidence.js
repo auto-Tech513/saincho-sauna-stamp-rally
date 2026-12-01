@@ -3269,7 +3269,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-yamanashi-4486"], name: "玉川キャンプ村 ※テントサウナ利用時のみ", officialUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdfso6aP-n6P1Kn-Py4RQ7VPIcJBtgDqIzw9F8s9zQeAxer0g/viewform?usp=send_form",
+    ids: ["st-yamanashi-4486", "si-5003"], name: "玉川キャンプ村 ※テントサウナ利用時のみ", officialUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdfso6aP-n6P1Kn-Py4RQ7VPIcJBtgDqIzw9F8s9zQeAxer0g/viewform?usp=send_form",
     features: ["薪サウナ", "貸切可"],
     facts: [
       factNov14("料金", "テントサウナ利用料金 15,000円（税込）。テントサウナ・サウナストーブ・薪・ベンチ・温度計のセットで、設営・撤去付き", "https://docs.google.com/forms/d/e/1FAIpQLSdfso6aP-n6P1Kn-Py4RQ7VPIcJBtgDqIzw9F8s9zQeAxer0g/viewform?usp=send_form"),
@@ -115269,6 +115269,393 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "住所",
         "value": "福井県坂井市（組合の施設ページ・銭湯一覧の表記「松乃湯 (坂井市)」による。番地・営業時間・料金は同ページに記載なし）",
         "sourceUrl": "https://fukui-sento.com/matunoyu",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1074"
+    ],
+    "name": "沼田健康ランド",
+    "officialUrl": "https://rvpark.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場には大型テレビ付ドライサウナがあり、男子サウナは令和5年6月27日、女子サウナは令和5年8月24日にヒノキサウナへリニューアルされた。大浴場・バイブラバス・ジェットバス・冷水浴・温水プールも備える",
+        "sourceUrl": "https://rvpark.co.jp/facilities.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "24時間営業・年中無休。入浴（サウナあり）は24時間利用可",
+        "sourceUrl": "https://rvpark.co.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "群馬県沼田市薄根町2825-2",
+        "sourceUrl": "https://rvpark.co.jp/facilities.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0278-22-1234",
+        "sourceUrl": "https://rvpark.co.jp/facilities.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-fukui-2275"
+    ],
+    "name": "永平寺温泉 禅の里",
+    "officialUrl": "https://onsen-zennosato.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "永平寺温泉の源泉風呂、白湯風呂、露天風呂、サウナ、ハートフル浴槽（障害者の方等）、足湯（無料）、健康教室を備える",
+        "sourceUrl": "https://michinoeki-zennosato.com/spa.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10時〜21時（受付は20時00分まで）",
+        "sourceUrl": "https://onsen-zennosato.com/introduction",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "毎月第2水曜日",
+        "sourceUrl": "https://onsen-zennosato.com/introduction",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福井県吉田郡永平寺町清水2-16-1",
+        "sourceUrl": "https://onsen-zennosato.com/introduction",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0776-64-3510",
+        "sourceUrl": "https://onsen-zennosato.com/introduction",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-miyazaki-79856"
+    ],
+    "name": "風サウナ",
+    "officialUrl": "https://kazesauna.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "「サウナしきじ」の笹野美紀恵さんがプロデュースしたプライベートサウナ。サウナ室は不燃性の幕を用いたぼんぼりの様な形のオリジナルデザイン。水風呂は清流日本一の五ヶ瀬川の伏流水を汲み上げた天然地下水掛け流しで、屋外バスタブが設置されている",
+        "sourceUrl": "https://kazesauna.jp/guid",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "120分制。平日プランは1人5,000円・2人8,000円・3人9,000円・4人10,000円・5人12,500円・6人15,000円。土日祝日プラン（8時枠のみ90分）は1人5,000円・2人8,000円・3人9,900円・4人11,200円・5人14,000円・6人16,800円",
+        "sourceUrl": "https://kazesauna.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "8:00〜21:30",
+        "sourceUrl": "https://kazesauna.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "宮崎県延岡市大貫町3丁目754番地1",
+        "sourceUrl": "https://kazesauna.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-91427"
+    ],
+    "name": "皆美館",
+    "officialUrl": "https://www.minami-g.co.jp/minamikan/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "2024年7月1日にオープンした新客室「スパ・スイート」（207 風 爽々・208 水 滔々・209 陽 悠々の3室）は皆美館唯一の露天風呂付客室で、セルフロウリュも楽しめるプライベートサウナ付き（客室付帯のサウナであり、施設本体の大浴場ではない）",
+        "sourceUrl": "https://www.minami-g.co.jp/minamikan/spa_suite",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "島根県松江市末次本町14",
+        "sourceUrl": "https://www.minami-g.co.jp/minamikan/spa_suite",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0852-21-5131",
+        "sourceUrl": "https://www.minami-g.co.jp/minamikan/spa_suite",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-497"
+    ],
+    "name": "盛岡市余熱利用健康増進センター ゆぴあす",
+    "officialUrl": "http://www.yupiasu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴場にサウナがあり、公式の施設案内に「サウナ内での会話はできるだけお控えください。「座るスペースの占領」「長時間のご利用」はご遠慮いただき、譲り合ってご利用ください」と利用ルールが明記されている",
+        "sourceUrl": "http://www.yupiasu.com/service.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "プール 10:00～20:30、浴場 10:00～20:00",
+        "sourceUrl": "http://www.yupiasu.com/service.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "毎月第2火曜日（8月は休まず営業。第2火曜日が祝祭日の時は営業し、前日の月曜日が休館日）。そのほか施設メンテナンスのための臨時休館あり",
+        "sourceUrl": "http://www.yupiasu.com/service.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "岩手県盛岡市上田字小鳥沢148番地103",
+        "sourceUrl": "http://www.yupiasu.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "019-662-1414",
+        "sourceUrl": "http://www.yupiasu.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-826"
+    ],
+    "name": "魚沼市湯之谷薬師温泉ゆ〜パーク薬師",
+    "officialUrl": "http://www.yu-park.net/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女日替わりの両浴室ともドライサウナを備える。薬師（偶数日：男性／奇数日：女性）は大浴槽・バイブラバス・水風呂・寝湯・ドライサウナ、慈眼寺（奇数日：男性／偶数日：女性）は大浴槽・露天風呂・水風呂・寝湯・打たせ湯・ドライサウナ",
+        "sourceUrl": "http://www.yu-park.net/yup_facility.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "毎週水曜日（祝日の場合は翌日）",
+        "sourceUrl": "http://www.yu-park.net/yup_facility.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "泉質",
+        "value": "単純温泉（弱アルカリ性低張性温泉）",
+        "sourceUrl": "http://www.yu-park.net/yup_facility.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入館料は大人一回券800円、子供（3才～11才）一回券500円（2才以下は無料）。回数券5枚3,500円、夜間回数券5枚（17時以降限定）3,000円",
+        "sourceUrl": "http://www.yu-park.net/yup_charge.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "新潟県魚沼市七日市新田643-1",
+        "sourceUrl": "http://www.yu-park.net/yup_facility.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "025-792-5554",
+        "sourceUrl": "http://www.yu-park.net/yup_facility.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-394"
+    ],
+    "name": "宝温泉黒石",
+    "officialUrl": "https://takaraonsen-kuroishi.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女それぞれに2種類のサウナを用意。90～100℃の高温サウナと、45～50℃のスチームサウナを完備",
+        "sourceUrl": "https://takaraonsen-kuroishi.com/onsen.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 5:00～22:00",
+        "sourceUrl": "https://takaraonsen-kuroishi.com/charge.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴（1回入浴券・税込）は大人350円・小学生140円・幼児60円。回数券（10枚つづり）1冊3,000円",
+        "sourceUrl": "https://takaraonsen-kuroishi.com/charge.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "泉質",
+        "value": "アルカリ性単純温泉（源泉名：村上温泉、温泉名：宝温泉）",
+        "sourceUrl": "https://takaraonsen-kuroishi.com/onsen.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "青森県黒石市大字浅瀬石字村上311-1",
+        "sourceUrl": "https://takaraonsen-kuroishi.com/onsen.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0172-53-0474",
+        "sourceUrl": "https://takaraonsen-kuroishi.com/onsen.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-nagano-2298"
+    ],
+    "name": "軽井沢千ケ滝温泉",
+    "officialUrl": "https://www.princehotels.co.jp/sengataki/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "フィンランド コテージ・サウナ（低温・遠赤外線FSサウナ）と水風呂（檜）を備える。公式ページは「遠赤外線による低温サウナは、身体に吸収されやすいやわらかな熱線で、身体の芯から快適にあたため、心地よく発汗させる働きを持っています」と説明している",
+        "sourceUrl": "https://www.princehotels.co.jp/sengataki/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 12:00～21:30、土休日／特別日 10:30～22:00（受付は営業終了時間の45分前まで）",
+        "sourceUrl": "https://www.princehotels.co.jp/sengataki/hours/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金（1名さま・税込）はおとな平日1,300円・土休日1,350円・特別日1,550円、こども（3～12才まで）平日750円・土休日800円・特別日1,150円。入浴回数券（10枚綴り）10,000円",
+        "sourceUrl": "https://www.princehotels.co.jp/sengataki/hours/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "泉質",
+        "value": "天然温泉：ナトリウムー炭酸水素塩・塩化物温泉",
+        "sourceUrl": "https://www.princehotels.co.jp/sengataki/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "長野県北佐久郡軽井沢町千ヶ滝温泉（公式ページの表記のとおり番地の記載なし）",
+        "sourceUrl": "https://www.princehotels.co.jp/sengataki/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0267-46-1111",
+        "sourceUrl": "https://www.princehotels.co.jp/sengataki/facilities/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-ishikawa-4336"
+    ],
+    "name": "萬歳湯",
+    "officialUrl": "https://ishikawa1010.com/bath/23/",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "閉店。石川県公衆浴場業生活衛生同業組合の公式ページに「※令和2年8月31日をもちまして閉店する事になりました。長らくのご愛顧ありがとうございました。」と告知され、銭湯一覧でも「万歳湯 閉店」と表示されている",
+        "sourceUrl": "https://ishikawa1010.com/bath/23/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "石川県小松市茶屋町リ112番地",
+        "sourceUrl": "https://ishikawa1010.com/bath/23/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-miyazaki-4076"
+    ],
+    "name": "高岡温泉やすらぎの郷",
+    "officialUrl": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/388264.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "宮崎市が公募型プロポーザルで譲渡先を3106キッチン株式会社に決定し、令和8年2月1日に建物を譲渡。令和8年4月1日に改修工事に着工し、令和9年12月初旬にリニューアルオープン予定（宮崎市公式ページ）",
+        "sourceUrl": "https://www.city.miyazaki.miyazaki.jp/business/bid/information/388264.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79811"
+    ],
+    "name": "栗原若柳ガーデンプレイス",
+    "officialUrl": "https://kwgp.roots-hd.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "BBQ・グランピングエリアにサウナを完備（公式トップの紹介文）",
+        "sourceUrl": "https://kwgp.roots-hd.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "宮城県栗原市若柳川北塚ノ根22-2",
+        "sourceUrl": "https://kwgp.roots-hd.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0228-24-9821",
+        "sourceUrl": "https://kwgp.roots-hd.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～22:00（変更になる場合あり）",
+        "sourceUrl": "https://kwgp.roots-hd.jp/",
         "checkedAt": "2026-12-02"
       }
     ]
