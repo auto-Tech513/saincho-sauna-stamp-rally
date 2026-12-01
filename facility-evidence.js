@@ -111616,6 +111616,244 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-5004"
+    ],
+    "name": "ヘルシーランド福島",
+    "officialUrl": "https://www.f-shinkoukousha.or.jp/h-land/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福島県福島市岡部字上川原26",
+        "sourceUrl": "https://www.f-shinkoukousha.or.jp/h-land/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "024-536-5600",
+        "sourceUrl": "https://www.f-shinkoukousha.or.jp/h-land/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ室は室温95℃前後、上下2段で最大10人まで入れる",
+        "sourceUrl": "https://www.f-shinkoukousha.or.jp/h-land/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "水風呂",
+        "value": "水温20℃前後で最大6人まで入れる水風呂と、湯温40℃前後の湯風呂がある",
+        "sourceUrl": "https://www.f-shinkoukousha.or.jp/h-land/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "サウナの利用可能時間は13:00～20:00（施設の開館時間は9:00～20:00）",
+        "sourceUrl": "https://www.f-shinkoukousha.or.jp/h-land/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "サウナの1回利用券は500円（貸タオルはフロントで200円）",
+        "sourceUrl": "https://www.f-shinkoukousha.or.jp/h-land/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "休館日は毎月15日（15日が土・日曜日、国民の祝日にあたるときは開館し、その翌平日が休館日）",
+        "sourceUrl": "https://www.f-shinkoukousha.or.jp/h-land/information/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "サウナ室は高温のため小学生未満の利用は不可とされ、小中学生の利用は推奨されていない",
+        "sourceUrl": "https://www.f-shinkoukousha.or.jp/h-land/sauna/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7513"
+    ],
+    "name": "妙見温泉 妙見石原荘",
+    "officialUrl": "https://www.m-ishiharaso.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "鹿児島県霧島市隼人町嘉例川4376番地",
+        "sourceUrl": "https://www.m-ishiharaso.com/access/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0995-77-2111",
+        "sourceUrl": "https://www.m-ishiharaso.com/access/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "大浴場「天降殿」にはサウナと水風呂がある",
+        "sourceUrl": "https://www.m-ishiharaso.com/hotspring/yumeguri/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場「天降殿」の利用時間は6:00～23:30（立ち寄り湯は11:30～13:30受付）",
+        "sourceUrl": "https://www.m-ishiharaso.com/hotspring/yumeguri/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "2023年にリニューアルした本館の4室には、シャワールームにスチームサウナを備える（客室付帯）",
+        "sourceUrl": "https://www.m-ishiharaso.com/rooms/renewal/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79629"
+    ],
+    "name": "ユニテ蔵王ジョーニダ・リゾート",
+    "officialUrl": "https://jonida-resort.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "山形県山形市蔵王温泉丈二田752-2",
+        "sourceUrl": "https://jonida-resort.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "023-665-1101",
+        "sourceUrl": "https://jonida-resort.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "一棟貸しコテージの庭にはバレルサウナが設置されている（コテージの宿泊者向け）",
+        "sourceUrl": "https://createlemon.jp/LP/cottage",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2470"
+    ],
+    "name": "萩の湯",
+    "officialUrl": "https://aichi1010.jp/page/detail/l/11",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市北区萩野通2-6",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/11",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-981-4456",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/11",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30～24:30（日曜は8:00～24:00）",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/11",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/11",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/11",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）と、ミスト・塩などのその他サウナがあり、利用料は各150円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/11",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3295"
+    ],
+    "name": "福徳温泉",
+    "officialUrl": "https://e-sento.com/%E7%A6%8F%E5%BE%B3%E6%B8%A9%E6%B3%89/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "大阪府大阪市生野区巽南2-8-2",
+        "sourceUrl": "https://e-sento.com/%E7%A6%8F%E5%BE%B3%E6%B8%A9%E6%B3%89/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "超多湿型のスチームサウナとフィンランド式サウナ、水風呂がある",
+        "sourceUrl": "https://e-sento.com/%E7%A6%8F%E5%BE%B3%E6%B8%A9%E6%B3%89/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6624"
+    ],
+    "name": "湯めぐり海百景 鳥羽シーサイドホテル",
+    "officialUrl": "https://www.tobaseasidehotel.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場「風見の湯」に低温サウナ、「汀の湯」に高温サウナがある",
+        "sourceUrl": "https://www.tobaseasidehotel.co.jp/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場の利用時間は、風見の湯が14:00～24:00と5:30～10:00、汀の湯が12:00～24:00と5:30～10:00",
+        "sourceUrl": "https://www.tobaseasidehotel.co.jp/hotspring",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-iwate-1320"
+    ],
+    "name": "八幡平市自然休養村 なかやま荘",
+    "officialUrl": "https://www.hachimantai-ss.co.jp/nakayamasou/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴室は男湯・女湯・サウナで構成される",
+        "sourceUrl": "https://www.hachimantai-ss.co.jp/nakayamasou/onsen.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "岩手県八幡平市松尾寄木第２地割５１２",
+        "sourceUrl": "https://iwatetabi.jp/spots/59936/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
