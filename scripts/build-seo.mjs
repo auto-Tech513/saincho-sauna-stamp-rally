@@ -223,6 +223,19 @@ const SAUNA_EVENTS = [
     goshuin: true,
     checkedAt: "2026-11-08",
   },
+  {
+    id: "hoshino-sauna-collection-2026",
+    name: "星野リゾートサウナコレクション",
+    organizer: "星野リゾート",
+    officialUrl: "https://www.mapion.co.jp/news/release/000000028.000134192-all/",
+    area: "全国9施設",
+    prefecture: "",
+    startDate: "2026-04-01",
+    endDate: "2027-02-28",
+    howTo: "対象施設の宿泊者限定のスタンプラリー。各施設の専用POPのコードを読み取り、LINEのショップカード機能でスタンプを集めます。参加は無料（宿泊料は別）。スタンプ数に応じて限定ステッカーや銭湯タオルがもらえ、5個で宿泊券の抽選応募権があります。",
+    goshuin: false,
+    checkedAt: "2026-12-01",
+  },
 ];
 const SAMESHI_BY_PREF = new Map();
 for (const spot of SAMESHI_SPOTS) {
