@@ -115756,6 +115756,35 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-iwate-1326"
+    ],
+    "name": "金田一温泉センター「ゆうゆうゆーらく」",
+    "officialUrl": "https://www.ninohe-kanko.com/news/19311",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "閉館。平成31年3月31日の営業をもって終了（二戸市の公式広報「広報にのへ」№317・2019年3月1日発行の閉館のお知らせの逐語）",
+        "sourceUrl": "https://www.city.ninohe.lg.jp/div/jouhou/pdf/kouhou/h31/20190301.pdf",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "岩手県二戸市金田一字湯田41",
+        "sourceUrl": "https://www.ninohe-kanko.com/news/19311",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0195-27-3400",
+        "sourceUrl": "https://www.ninohe-kanko.com/news/19311",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
