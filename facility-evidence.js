@@ -111336,6 +111336,168 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-01"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-3123"
+    ],
+    "name": "湯あそびひろば 二宮温泉",
+    "officialUrl": "https://hyogo1010.com/sento_list/kobe-ninomiyaonsen",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "兵庫県神戸市中央区二宮町4-2-18",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-ninomiyaonsen",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜翌朝10:00（無休、オールナイト営業）",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-ninomiyaonsen",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・有料）、水風呂、炭酸泉、薬湯、露天風呂、電気風呂、ジェットバスがある",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-ninomiyaonsen",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-677"
+    ],
+    "name": "名湯リゾート ルーセントタカミヤ",
+    "officialUrl": "https://meito-lucent.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "山形県山形市蔵王温泉942",
+        "sourceUrl": "https://meito-lucent.com/hotspa/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "設備",
+        "value": "ドライサウナを完備している（利用時間16:00〜22:00）",
+        "sourceUrl": "https://meito-lucent.com/hotspa/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "温泉",
+        "value": "源泉100％掛け流し。泉質は酸性・含硫黄・アルミニウム・硫酸塩・塩化物温泉",
+        "sourceUrl": "https://meito-lucent.com/hotspa/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-76147"
+    ],
+    "name": "ホテルモントビュー米沢",
+    "officialUrl": "https://grandpark-px.jp/yonezawa/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "山形県米沢市門東町3-3-1",
+        "sourceUrl": "https://grandpark-px.jp/yonezawa/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "設備",
+        "value": "最上階（9階）に男女別の展望大浴場があり、男性大浴場にはサウナが設置されている",
+        "sourceUrl": "https://grandpark-px.jp/yonezawa/",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2877"
+    ],
+    "name": "島田蓬莱の湯",
+    "officialUrl": "https://www.hourainoyu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "静岡県島田市旭2丁目1-30",
+        "sourceUrl": "https://www.hourainoyu.jp/",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00〜24:00（最終受付23:10）、年中無休",
+        "sourceUrl": "https://www.hourainoyu.jp/eigyou.htm",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金は大人 平日800円・土日祝1,100円（会員価格あり）",
+        "sourceUrl": "https://www.hourainoyu.jp/eigyou.htm",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "設備",
+        "value": "サウナはボナサームとikiストーブのダブル熱源。水風呂は南アルプスの天然伏流水をかけ流しで使用している",
+        "sourceUrl": "https://www.hourainoyu.jp/sauna.html",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-hiroshima-3455"
+    ],
+    "name": "五日市天然温泉ゆらゆら",
+    "officialUrl": "https://dive-hiroshima.com/explore/3418",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "広島県広島市佐伯区利松2-17-10",
+        "sourceUrl": "https://dive-hiroshima.com/explore/3418",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "営業時間",
+        "value": "8:00〜深夜0:00（札止め23:30）",
+        "sourceUrl": "https://dive-hiroshima.com/explore/3418",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金は大人（中学生以上）800円、小人（小学生まで）300円",
+        "sourceUrl": "https://dive-hiroshima.com/explore/3418",
+        "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "設備",
+        "value": "塩サウナや露天風呂、打たせ湯などがある（pH値が高い天然温泉）",
+        "sourceUrl": "https://dive-hiroshima.com/explore/3418",
+        "checkedAt": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80285"
+    ],
+    "name": "ザパイン",
+    "officialUrl": "https://nasu-utopia.jp/sauna",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "関連施設の那須スポーツガーデン内にあるプライベートサウナ。自家製薪ストーブで室温を110℃まで高め、那須高原の井戸水を使った水風呂がある（運営する那須ユートピアの公式サイトのサウナページに「THE PINE」として記載）",
+        "sourceUrl": "https://nasu-utopia.jp/sauna",
+        "checkedAt": "2026-12-01"
+      }
+    ]
   }
 ];
 
