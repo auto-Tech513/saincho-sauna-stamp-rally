@@ -115785,6 +115785,47 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-aomori-942",
+      "si-349"
+    ],
+    "name": "沖館温泉",
+    "officialUrl": "https://www.atca.info/spot/spot-2199",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ、打たせ湯、水風呂、天然温泉（青森観光コンベンション協会の施設ページの「種類」欄）",
+        "sourceUrl": "https://www.atca.info/spot/spot-2199",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "青森県青森市富田1丁目16-1",
+        "sourceUrl": "https://www.atca.info/spot/spot-2199",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "017-766-1725",
+        "sourceUrl": "https://www.atca.info/spot/spot-2199",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "5:45～22:00（年中無休）",
+        "sourceUrl": "https://www.atca.info/spot/spot-2199",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人420円、小人150円、幼児60円",
+        "sourceUrl": "https://www.atca.info/spot/spot-2199",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
