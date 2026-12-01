@@ -581,6 +581,9 @@ function renderHomeSsr() {
     <nav class="ssr-links" aria-label="主要ページ">
       <a href="/guide/">サウナ入門</a><a href="/news/">サウニュ〜（サウナニュース）</a><a href="/gear/">Gear</a><a href="/sameshi/">サ飯</a><a href="/community/">サ活コミュニティ</a><a href="/stay/">サウナ合宿先</a><a href="/ranking/">ランキング</a><a href="/sauna-stamp-rally/">サウナスタンプラリーの始め方</a><a href="/sauna-goshuin/">サウナ御朱印とサ印の違い</a><a href="/about/">運営・データ方針</a><a href="/contact/">掲載・お問い合わせ</a>
     </nav>
+    <nav class="ssr-links" aria-label="集める・探すガイド">
+      <a href="${ARTICLE_ROUTES[64]?.route || "/guide/"}">サウナスタンプラリーとは</a><a href="${ARTICLE_ROUTES[65]?.route || "/guide/"}">サウナの御朱印帳とは</a><a href="${ARTICLE_ROUTES[30]?.route || "/guide/"}">サウナの御朱印・湯朱印とは</a><a href="${ARTICLE_ROUTES[66]?.route || "/guide/"}">サウナの探し方</a>
+    </nav>
   `);
 }
 
