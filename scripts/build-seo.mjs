@@ -1223,6 +1223,8 @@ function renderSearchIntentSsr(kind) {
   const otherLabel = isStampRally ? "サウナ御朱印とサ印の違い" : "サウナスタンプラリーの始め方";
   const guideRoute = ARTICLE_ROUTES[isStampRally ? 31 : 30]?.route || "/guide/";
   const guideLabel = isStampRally ? "サ活の記録、どうつける？（ガイド）" : "サウナの御朱印・湯朱印とは（ガイド）";
+  const guide2Route = ARTICLE_ROUTES[isStampRally ? 64 : 65]?.route || "/guide/";
+  const guide2Label = isStampRally ? "サウナスタンプラリーとは？（ガイド）" : "サウナの御朱印帳とは？（ガイド）";
   const modifiedAt = LASTMOD.content || undefined;
   const jsonLd = JSON.stringify({
     "@context": "https://schema.org",
@@ -1267,7 +1269,7 @@ function renderSearchIntentSsr(kind) {
     <ol><li>施設名、県、住所、特徴から候補を探す</li><li>訪問した施設だけを押印する</li><li>サ活ログを残し、次の一湯を選ぶ</li></ol>
     <h2>よくある質問</h2>
     <dl>${faqs.map(([question, answer]) => `<dt>${escapeHtml(question)}</dt><dd>${escapeHtml(answer)}</dd>`).join("")}</dl>
-    <p><a href="/">全国のサウナを探して始める</a> / <a href="/guide/">安全な入り方を確認する</a> / <a href="${otherRoute}">${otherLabel}</a> / <a href="${guideRoute}">${guideLabel}</a></p>
+    <p><a href="/">全国のサウナを探して始める</a> / <a href="/guide/">安全な入り方を確認する</a> / <a href="${otherRoute}">${otherLabel}</a> / <a href="${guideRoute}">${guideLabel}</a> / <a href="${guide2Route}">${guide2Label}</a></p>
   `, { jsonLd });
 }
 
