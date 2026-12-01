@@ -5340,7 +5340,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-kochi-3795"], name: "道の駅 木の香温泉", officialUrl: "https://konokaonsen.jp/facility/natural_hot_spring.php",
+    ids: ["st-kochi-3795", "si-kochi-3724"], name: "道の駅 木の香温泉", officialUrl: "https://konokaonsen.jp/facility/natural_hot_spring.php",
     features: ["水風呂あり", "温泉付き", "宿泊可", "サ飯あり"],
     facts: [
       factNov14("料金", "入浴料 大人800円（税込）、小人500円、シニア割引500円、障がい者500円", "https://konokaonsen.jp/facility/natural_hot_spring.php"),
@@ -114026,6 +114026,406 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "宿泊形態",
         "value": "近藤家は一棟貸しスタイルの旅館です。6畳の居間、4畳・8畳二間続きの寝室に縁側つき",
         "sourceUrl": "https://kondoke.yours-llc.net/omotenasi.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-470"
+    ],
+    "name": "新山根温泉 べっぴんの湯",
+    "officialUrl": "https://www.yamane-onsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "サウナ設備",
+        "value": "高温のサウナ室があり、サウナで温まった体を源泉の天然の冷水風呂でクールダウンできる",
+        "sourceUrl": "https://www.yamane-onsen.com/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00～21:00（最終受付20:00）",
+        "sourceUrl": "https://www.yamane-onsen.com/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "入浴料金",
+        "value": "日帰り入浴料金は600円",
+        "sourceUrl": "https://www.yamane-onsen.com/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "岩手県久慈市山根町下戸鎖4-5-1",
+        "sourceUrl": "https://www.yamane-onsen.com/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0194-57-2222",
+        "sourceUrl": "https://www.yamane-onsen.com/onsen",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1484"
+    ],
+    "name": "江戸川湯",
+    "officialUrl": "https://chiba1126sento.com/?page_id=415",
+    "features": [],
+    "facts": [
+      {
+        "label": "サウナ設備",
+        "value": "設備は露天風呂、バイブラ、スチームサウナ",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=415",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00～22:00",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=415",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休業日",
+        "value": "毎週月曜日（12日、22日の時は翌日）",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=415",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "千葉県流山市江戸川台東3-4",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=415",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "04-7152-4719",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=415",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2015"
+    ],
+    "name": "戸越銀座温泉",
+    "officialUrl": "https://shinagawa1010.jp/list/togoshiginza",
+    "features": [],
+    "facts": [
+      {
+        "label": "サウナ設備",
+        "value": "設備・サービスに温泉、露天風呂、サウナがある",
+        "sourceUrl": "https://shinagawa1010.jp/list/togoshiginza",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "月火水木土は15:00-25:00、日祝は8:00-12:00と15:00-25:00",
+        "sourceUrl": "https://shinagawa1010.jp/list/togoshiginza",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://shinagawa1010.jp/list/togoshiginza",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "入浴料金",
+        "value": "入浴料は大人600円、サウナは750円（入浴料込み）",
+        "sourceUrl": "https://shinagawa1010.jp/list/togoshiginza",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "東京都品川区戸越2-1-6",
+        "sourceUrl": "https://shinagawa1010.jp/list/togoshiginza",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "03-3782-7400",
+        "sourceUrl": "https://shinagawa1010.jp/list/togoshiginza",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6668"
+    ],
+    "name": "日帰り入浴施設マウレ山荘ポッケの湯",
+    "officialUrl": "https://www.maure-sanso.com/hotspring",
+    "features": [],
+    "facts": [
+      {
+        "label": "サウナ設備",
+        "value": "日帰り温泉「ポッケの湯」には、本館にはないフィンランドサウナがある",
+        "sourceUrl": "https://www.maure-sanso.com/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:00～18:00（最終受付17:30）",
+        "sourceUrl": "https://www.maure-sanso.com/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "入浴料金",
+        "value": "大人600円、小学生300円",
+        "sourceUrl": "https://www.maure-sanso.com/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "北海道紋別郡遠軽町丸瀬布上武利172番地",
+        "sourceUrl": "https://www.maure-sanso.com/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0158-47-2170",
+        "sourceUrl": "https://www.maure-sanso.com/hotspring",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-shimane-766"
+    ],
+    "name": "津和野温泉なごみの里",
+    "officialUrl": "https://www.nagomi-nosato.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "サウナ設備",
+        "value": "浴場は和風・洋風の2タイプがあり、和風には遠赤外線サウナ・水風呂・露天風呂、洋風にはミストサウナ・うたせ湯・露天風呂を備える。毎日、男風呂と女風呂で和風・洋風を入れ替える",
+        "sourceUrl": "https://www.nagomi-nosato.com/relax",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉は10:00～21:00",
+        "sourceUrl": "https://www.nagomi-nosato.com/infomation",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日",
+        "sourceUrl": "https://www.nagomi-nosato.com/infomation",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "入浴料金",
+        "value": "大人700円、中学生・小学生420円、幼児（未就学児）は無料",
+        "sourceUrl": "https://www.nagomi-nosato.com/relax",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "島根県鹿足郡津和野町鷲原イ256",
+        "sourceUrl": "https://www.nagomi-nosato.com/infomation",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0856-72-4122",
+        "sourceUrl": "https://www.nagomi-nosato.com/infomation",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3818"
+    ],
+    "name": "那珂川清滝",
+    "officialUrl": "https://www.nakagawaseiryu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "サウナ設備",
+        "value": "内湯には遠赤外線サウナ（男湯・女湯）と塩サウナ（女湯）、冷水風呂（男湯・女湯）がある",
+        "sourceUrl": "https://www.nakagawaseiryu.jp/spa-uchiyu.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "全館10:00～23:00（最終入館22:00）",
+        "sourceUrl": "https://www.nakagawaseiryu.jp/access.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://www.nakagawaseiryu.jp/access.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福岡県那珂川市南面里326",
+        "sourceUrl": "https://www.nakagawaseiryu.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "092-952-8848",
+        "sourceUrl": "https://www.nakagawaseiryu.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6599"
+    ],
+    "name": "ザ・ムーンビーチミュージアムリゾート",
+    "officialUrl": "https://www.moonbeach.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "サウナ設備",
+        "value": "大浴場（サウナ付）がある（宿泊者向けの無料サービスとして案内されている）",
+        "sourceUrl": "https://www.moonbeach.co.jp/guest_service/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "沖縄県国頭郡恩納村字前兼久1203",
+        "sourceUrl": "https://www.moonbeach.co.jp/access/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "098-965-1020",
+        "sourceUrl": "https://www.moonbeach.co.jp/access/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5374"
+    ],
+    "name": "沖縄マリオット・リザン・リゾート＆スパ",
+    "officialUrl": "https://www.rizzan.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "施設名の変更",
+        "value": "2026年12月1日より「リザンシーパークホテル谷茶ベイ」から「沖縄マリオット・リザン・リゾート＆スパ」としてリブランドオープンした",
+        "sourceUrl": "https://www.rizzan.co.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "サウナ設備",
+        "value": "大浴場「サウナ付スパ 浜の湯」（2階）があり、サウナ付きの大浴場と案内されている。外来の利用はできない",
+        "sourceUrl": "https://www.rizzan.co.jp/relaxation/spa.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "沖縄県国頭郡恩納村字谷茶1496",
+        "sourceUrl": "https://www.rizzan.co.jp/relaxation/spa.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "098-964-6611",
+        "sourceUrl": "https://www.rizzan.co.jp/relaxation/spa.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-ishikawa-1150"
+    ],
+    "name": "源泉掛け流し しあわせの湯",
+    "officialUrl": "https://shiawasenoyu.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "サウナ設備",
+        "value": "黄土サウナ（高温）と冷凍サウナ、水風呂がある",
+        "sourceUrl": "http://shiawasenoyu.co.jp/ofuro.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "貸切風呂",
+        "value": "浴室にサウナを完備した源泉貸切風呂「無花果」がある（90分3,880円）",
+        "sourceUrl": "http://shiawasenoyu.co.jp/ofuro.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場は平日・土曜日10:00～深夜0:00、日・祝日9:00～深夜0:00（最終受付23:20）",
+        "sourceUrl": "https://shiawasenoyu.co.jp/eigyou.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第3木曜日（変更の場合もある）",
+        "sourceUrl": "https://shiawasenoyu.co.jp/eigyou.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "入浴料金",
+        "value": "大人780円、子供（小学生）300円、幼児（3歳〜）100円",
+        "sourceUrl": "https://shiawasenoyu.co.jp/eigyou.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "石川県野々市市横宮町6-3",
+        "sourceUrl": "http://shiawasenoyu.co.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "076-248-1126",
+        "sourceUrl": "http://shiawasenoyu.co.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-kyoto-2998"
+    ],
+    "name": "鶴の湯",
+    "officialUrl": "https://www.turunoyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "2階に遠赤外線サウナ・水風呂・露天風呂がある（遠赤外線サウナは12名ほど入れる広さ）",
+        "sourceUrl": "https://www.turunoyu.com/2.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金は大人（中学生以上）490円・小学生150円・幼児60円（2022年10月改訂）。サウナは無料",
+        "sourceUrl": "https://www.turunoyu.com/3.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜22:00（2022年10月1日より）。定休日は水曜日・木曜日",
+        "sourceUrl": "https://www.turunoyu.com/3.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "075-611-2724",
+        "sourceUrl": "https://www.turunoyu.com/",
         "checkedAt": "2026-12-02"
       }
     ]
