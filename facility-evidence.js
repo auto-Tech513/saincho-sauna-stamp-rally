@@ -115699,6 +115699,63 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-fukui-4206"
+    ],
+    "name": "荒川湯",
+    "officialUrl": "https://fukui-sento.com/arakawayu",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ、ジェットバス、水風呂、薬湯がある（福井県公衆浴場業生活衛生同業組合の施設ページの店主紹介文による）",
+        "sourceUrl": "https://fukui-sento.com/arakawayu",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福井県福井市光陽4丁目2番26号",
+        "sourceUrl": "https://fukui-sento.com/arakawayu",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0776-22-2761",
+        "sourceUrl": "https://fukui-sento.com/arakawayu",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-fukui-2280"
+    ],
+    "name": "越前御老公の湯",
+    "officialUrl": "https://goroukou4126.jimdofree.com/",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "閉館。公式サイトの「閉館のご案内」に「この度、機械室、設備の老朽化により、下記期日をもちまして、閉館する事となりました。閉館日 令和元年6月30日」と告知されている",
+        "sourceUrl": "https://goroukou4126.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福井県越前市新町8-1-1",
+        "sourceUrl": "https://goroukou4126.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0778-24-4126",
+        "sourceUrl": "https://goroukou4126.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
