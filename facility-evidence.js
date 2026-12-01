@@ -114884,6 +114884,394 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-595"
+    ],
+    "name": "延年閣",
+    "officialUrl": "https://ennenkaku.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナが設置されている（公式サイトの温泉ページに「栗原市でも数少ないサウナ設置施設です！」との本文記載がある）",
+        "sourceUrl": "https://ennenkaku.jp/%e6%b8%a9%e6%b3%89/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "宮城県栗原市金成三沢32",
+        "sourceUrl": "https://ennenkaku.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0228-42-1121",
+        "sourceUrl": "https://ennenkaku.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00～21:00（最終受付20:30）。休館日は毎月第2火曜日・第4火曜日",
+        "sourceUrl": "https://ennenkaku.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）700円、小人（小学生）400円、未就学児は無料",
+        "sourceUrl": "https://ennenkaku.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "泉質",
+        "value": "弱アルカリ性低張性低温泉。浴槽の温度は約42℃。大浴場は男風呂「藤太の湯」と女風呂「おこやの湯」",
+        "sourceUrl": "https://ennenkaku.jp/%e6%b8%a9%e6%b3%89/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-miyazaki-870"
+    ],
+    "name": "道の駅 ゆ～ぱるのじり",
+    "officialUrl": "https://yuparu-nojiri.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "遠赤外線のドライサウナとミストサウナの2つのサウナ設備があり、水風呂もある",
+        "sourceUrl": "https://yuparu-nojiri.com/wp/bathhouse/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人 1回利用500円・1日利用620円、小人（3才から小学生まで）1回利用300円・1日利用410円（いずれも税込）。回数券（11枚綴り）は大人1回利用5,000円／1日利用6,200円、小人1回利用3,000円／1日利用4,100円",
+        "sourceUrl": "https://yuparu-nojiri.com/wp/bathhouse/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒886-0213 宮崎県小林市野尻町三ケ野山4347-1",
+        "sourceUrl": "https://yuparu-nojiri.com/wp/bathhouse/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0984-44-2210",
+        "sourceUrl": "https://yuparu-nojiri.com/wp/bathhouse/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "毎月第1水曜日（当日祝日の場合は翌日）",
+        "sourceUrl": "https://yuparu-nojiri.com/wp/facility/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-848"
+    ],
+    "name": "越後妻有交流館キナーレ 明石の湯",
+    "officialUrl": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/kankokoryuka/geijutsusaikikakugakari/gyomu/9104.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナはドライ、スチームの2種類を男女日替わりで案内している",
+        "sourceUrl": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/kankokoryuka/geijutsusaikikakugakari/gyomu/9104.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "施設概要",
+        "value": "原広司建築による越後妻有交流館内にある日帰り温泉。開放的な浴場があり、同建物内には越後妻有里山現代美術館MonETが併設されている",
+        "sourceUrl": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/kankokoryuka/geijutsusaikikakugakari/gyomu/9104.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "アクセス",
+        "value": "十日町駅から徒歩10分ほど",
+        "sourceUrl": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/kankokoryuka/geijutsusaikikakugakari/gyomu/9104.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-okayama-3626"
+    ],
+    "name": "湯～とぴあ 黄金泉",
+    "officialUrl": "https://www.okayama-kanko.jp/spot/detail_11843.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "自然石を組み合わせた開放的な露天風呂や水風呂、サウナに薬湯など7種類のお風呂が楽しめる",
+        "sourceUrl": "https://www.okayama-kanko.jp/spot/detail_11843.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒707-0503 岡山県英田郡西粟倉村影石2072-6",
+        "sourceUrl": "https://www.okayama-kanko.jp/spot/detail_11843.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0868-79-2334",
+        "sourceUrl": "https://www.okayama-kanko.jp/spot/detail_11843.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:00～21:00（最終受付20:30）※12月31日～1月3日のみ10:00～21:00",
+        "sourceUrl": "https://www.okayama-kanko.jp/spot/detail_11843.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休業日",
+        "value": "火曜日",
+        "sourceUrl": "https://www.okayama-kanko.jp/spot/detail_11843.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "中学生以上800円、小学生600円、小学生未満無料",
+        "sourceUrl": "https://www.okayama-kanko.jp/spot/detail_11843.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-aomori-1210"
+    ],
+    "name": "天間林温泉",
+    "officialUrl": "https://aomori-tourism.com/spot/detail_2848.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場のほか、サウナ、水風呂、打たせ湯、電気風呂、ジェットバス、家族風呂がある",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2848.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "青森県上北郡七戸町字森ヶ沢211-3",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2848.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0176-68-4500",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2848.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00～22:00",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2848.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休業日",
+        "value": "無休",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2848.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料 中学生以上：400円、小学生：150円、乳・幼児：無料／家族風呂1時間：1,400円",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2848.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "泉質",
+        "value": "アルカリ性単純温泉（泉温44度）",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2848.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tochigi-4385"
+    ],
+    "name": "宝湯",
+    "officialUrl": "http://tochigi.k-o-i.jp/koten/takarayu",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "乾式（ドライ）サウナと水風呂がある",
+        "sourceUrl": "http://tochigi.k-o-i.jp/koten/takarayu",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒320-0072 宇都宮市若草1-9-5",
+        "sourceUrl": "http://tochigi.k-o-i.jp/koten/takarayu",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "028-624-8049",
+        "sourceUrl": "http://tochigi.k-o-i.jp/koten/takarayu",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:00〜23:30",
+        "sourceUrl": "http://tochigi.k-o-i.jp/koten/takarayu",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月10日・20日",
+        "sourceUrl": "http://tochigi.k-o-i.jp/koten/takarayu",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-10388"
+    ],
+    "name": "昭和の湯",
+    "officialUrl": "https://showanoyu.showa-shakyo.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "昭和村公式ホームページの施設案内に「大浴場、露天風呂、サウナ、足湯、大広間（80畳）、多目的ホール、休憩室、個室…」と明記",
+        "sourceUrl": "https://www.vill.showa.gunma.jp/kurashi/kankou/kankou/shisetsu/2019-0220-1400-12.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "群馬県利根郡昭和村大字糸井624番地",
+        "sourceUrl": "https://showanoyu.showa-shakyo.jp/guide.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0278-20-1126",
+        "sourceUrl": "https://showanoyu.showa-shakyo.jp/guide.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前10時00分～午後9時00分",
+        "sourceUrl": "https://showanoyu.showa-shakyo.jp/information.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "毎週月曜日（月曜日が祝祭日の場合は翌火曜日）",
+        "sourceUrl": "https://showanoyu.showa-shakyo.jp/information.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "一般600円（午後6時以降は500円）、障がい者・子供（4歳以上～小学生）500円（いずれも6時間料金）",
+        "sourceUrl": "https://showanoyu.showa-shakyo.jp/information.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "館内シャワーブース改修工事のため令和8年11月2日～11月30日は臨時休館し、12月1日10時より通常営業を再開する予定と昭和村公式ページに明記（照合日2026-12-02時点で休館期間は終了）",
+        "sourceUrl": "https://www.vill.showa.gunma.jp/kurashi/kankou/kankou/shisetsu/2019-0220-1400-12.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-akita-1275"
+    ],
+    "name": "男鹿温泉 結いの宿 別邸つばき",
+    "officialUrl": "https://ogaonsen.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナルームは男性大浴場のみに設置されている（公式サイト温泉ページ本文に「サウナルームは男性大浴場のみとなります」と明記）",
+        "sourceUrl": "https://ogaonsen.jp/hotsprings/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒010-0687 秋田県男鹿市北浦湯本中里81",
+        "sourceUrl": "https://ogaonsen.jp/access/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0185-33-2151（ご予約電話受付時間 9:00～21:00）",
+        "sourceUrl": "https://ogaonsen.jp/access/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2306"
+    ],
+    "name": "湘南台温泉 らく",
+    "officialUrl": "https://shonandaionsen-raku.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "公式サイトのフロアガイド（屋上）本文に「露天風呂・ドライサウナ」とあり、「ドライサウナや水風呂も充実しています」と明記",
+        "sourceUrl": "https://shonandaionsen-raku.jp/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒252-0804 神奈川県藤沢市湘南台2-7-5",
+        "sourceUrl": "https://shonandaionsen-raku.jp/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0466-43-1126",
+        "sourceUrl": "https://shonandaionsen-raku.jp/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "毎月 第3月曜日",
+        "sourceUrl": "https://shonandaionsen-raku.jp/facilities/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11158"
+    ],
+    "name": "松乃湯",
+    "officialUrl": "https://fukui-sento.com/matunoyu",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "福井県公衆浴場業生活衛生同業組合の施設ページ「店主の一押し『私の風呂自慢』」本文に「気泡薬風呂・ジェット風呂・気泡岩風呂・サウナ風呂・水風呂などいろいろなお風呂でお待ちしています。すべてマイナスイオン水を使用しています」と明記",
+        "sourceUrl": "https://fukui-sento.com/matunoyu",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福井県坂井市（組合の施設ページ・銭湯一覧の表記「松乃湯 (坂井市)」による。番地・営業時間・料金は同ページに記載なし）",
+        "sourceUrl": "https://fukui-sento.com/matunoyu",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
