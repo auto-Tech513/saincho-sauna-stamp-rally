@@ -112544,6 +112544,360 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-3373"
+    ],
+    "name": "狭山郷温泉 虹の湯大阪狭山店",
+    "officialUrl": "https://spa-sauna.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "大阪府大阪狭山市東野西2丁目837",
+        "sourceUrl": "https://spa-sauna.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "072-365-4126",
+        "sourceUrl": "https://spa-sauna.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00 ~ 24:00（最終受付 大浴場 23:15）。年中無休（メンテナンス日を除く）",
+        "sourceUrl": "https://spa-sauna.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人ご入浴料金（中学生以上）平日920円・土日祝970円。小人ご入浴料金（4歳〜小学生）平日470円・土日祝500円。幼児ご入浴料金（3歳以下）平日・土日祝100円",
+        "sourceUrl": "https://spa-sauna.jp/charge",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ラドン陶盤サウナと岩盤浴ミストサウナがある。ラドン陶盤サウナは「ラジウム鉱石を混ぜた信楽焼のサウナ用陶盤により、温熱効果が向上し免疫力を高め、美容効果や健康効果が期待できます」と案内されている",
+        "sourceUrl": "https://spa-sauna.jp/introduction",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "大規模リニューアル及びリブランド工事に伴い長期休館中。公式トップに「2026年9月1日(火)〜2027年1月中予定」と記載されている",
+        "sourceUrl": "https://spa-sauna.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-578"
+    ],
+    "name": "夏虫のお湯っこ",
+    "officialUrl": "https://www.sunfull.jp/oyukko/top",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "岩手県大船渡市三陸町越喜来字小出59-1",
+        "sourceUrl": "https://www.sunfull.jp/oyukko/top",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴 10：00～21：00（最終受付20：00）",
+        "sourceUrl": "https://www.sunfull.jp/oyukko/top",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料（タオル等別）大人（中学生以上）600円、小学生300円、幼児（3歳以上）100円",
+        "sourceUrl": "https://www.sunfull.jp/top/bathing/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "入浴施設は大浴場・サウナ・バイブラバス完備で、ジェットバスもある。入浴案内ではサウナを「当店自慢のひろ～いサウナで心ゆくまで汗を流してください」と案内している",
+        "sourceUrl": "https://www.sunfull.jp/oyukko/top",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9779"
+    ],
+    "name": "三春の里 田園生活館",
+    "officialUrl": "https://miharu-mk.com/management/miharunosato",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "新館2Fの大浴場「里の湯」には、泡風呂、寝湯、サウナ、露天風呂がある",
+        "sourceUrl": "https://miharu-mk.com/management/miharunosato/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場「里の湯」のご利用時間は午前9時～午後8時まで（午後7時30分まで受付）",
+        "sourceUrl": "https://miharu-mk.com/management/miharunosato/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大浴場「里の湯」のご利用料金は大人1日700円、小学生1日450円、乳幼児1日100円",
+        "sourceUrl": "https://miharu-mk.com/management/miharunosato/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福島県田村郡三春町大字西方字石畑487-1",
+        "sourceUrl": "https://miharu-mk.com/management/miharunosato",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0247-62-8010",
+        "sourceUrl": "https://miharu-mk.com/management/miharunosato",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-28990"
+    ],
+    "name": "五右衛門オートキャンプ場",
+    "officialUrl": "http://www.goemon-camp.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福島県耶麻郡猪苗代町蚕養字大橋平乙3435番地",
+        "sourceUrl": "http://www.goemon-camp.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "090-6511-9986",
+        "sourceUrl": "http://www.goemon-camp.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "営業時間は9:00～18:00で、キャンプ場の運営期間は4月中旬～11月下旬（不定休）",
+        "sourceUrl": "http://www.goemon-camp.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "貸切サウナの料金は4,500円（2名・1時間30分、税抜き表示）で、1名追加ごとに2,000円。水風呂は無料",
+        "sourceUrl": "http://www.goemon-camp.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "キャンプ場に貸切のサウナ小屋（本場フィンランド式の電気ロウリュサウナ）があり、露天・五右衛門風呂が隣接している",
+        "sourceUrl": "http://www.goemon-camp.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5422"
+    ],
+    "name": "福助温泉",
+    "officialUrl": "https://www.kagoshima-onsen1010.net/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "鹿児島市伊敷1-16-25",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/ishiki/post-23.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "099-229-4620",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/ishiki/post-23.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "5:30～22:30で、年中無休",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/ishiki/post-23.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ・水風呂・電気風呂・ジェットバス・気泡浴・家族湯などがある",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/ishiki/post-23.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3919"
+    ],
+    "name": "天然温泉 天の川",
+    "officialUrl": "https://amanogawanoyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "大分市田中町3丁目1番8号",
+        "sourceUrl": "https://amanogawanoyu.com/outline/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "097-545-1126",
+        "sourceUrl": "https://amanogawanoyu.com/outline/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場は朝9時～深夜2時（受付は深夜1時まで）、家族湯は朝9時～深夜2時（受付は深夜0時45分まで）",
+        "sourceUrl": "https://amanogawanoyu.com/outline/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大浴場は大人500円、子ども（小学生以下）200円で、3歳以下は無料。家族湯は2,000円（60分）",
+        "sourceUrl": "https://amanogawanoyu.com/outline/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "大浴場にはサウナがあり、バブルバス・ジェットバス・水風呂・男女露天風呂、家族湯（5室）も備える",
+        "sourceUrl": "https://amanogawanoyu.com/outline/index.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7556"
+    ],
+    "name": "新富町温泉健康センターサン・ルピナス",
+    "officialUrl": "https://sun-lupinus.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "宮崎県児湯郡新富町三納代1859-1",
+        "sourceUrl": "https://sun-lupinus.com/information-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0983-33-1000",
+        "sourceUrl": "https://sun-lupinus.com/information-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～22:00（最終受付21:30）",
+        "sourceUrl": "https://sun-lupinus.com/information-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入場料は大人（高校生以上）500円、小中学生300円、幼児（小学生未満）無料",
+        "sourceUrl": "https://sun-lupinus.com/price/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "遠赤外線サウナがあり21:30まで利用できる。浴室に水風呂があり、大浴場・露天風呂も備える",
+        "sourceUrl": "https://sun-lupinus.com/information-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1888"
+    ],
+    "name": "南青山 清水湯",
+    "officialUrl": "https://shimizuyu.jp",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "東京都港区南青山3-12-3",
+        "sourceUrl": "https://shimizuyu.jp",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "03-3401-4404",
+        "sourceUrl": "https://shimizuyu.jp",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日12:00～24:00（最終入場23:30）、土・日・祝日12:00～23:00（最終入場22:30）、毎週金曜日定休",
+        "sourceUrl": "https://shimizuyu.jp",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナコース（入浴料込）の料金区分があり、サウナがある",
+        "sourceUrl": "https://shimizuyu.jp/price",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "サウナコース（入浴料込）1,180円、サウナのみ（入浴券持参の方）640円",
+        "sourceUrl": "https://shimizuyu.jp/price",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-shimane-2932"
+    ],
+    "name": "出雲駅前温泉 らんぷの湯",
+    "officialUrl": "https://ranpu-no-yu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "島根県出雲市駅南町1丁目3-3",
+        "sourceUrl": "https://ranpu-no-yu.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0853-20-2626",
+        "sourceUrl": "https://ranpu-no-yu.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00-22:00（最終受付21:30）、定休日は第一水曜日のみ（祝日の時は翌週の水曜日）",
+        "sourceUrl": "https://ranpu-no-yu.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "男女湯ともに檜とランプの浴室、露天風呂、サウナ（遠赤外線ドライサウナ）がある",
+        "sourceUrl": "https://ranpu-no-yu.com/facility",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人 一般料金1,200円（平日・土日祝日とも）、小人（4才以上）平日450円・土日祝日500円",
+        "sourceUrl": "https://ranpu-no-yu.com/price",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
