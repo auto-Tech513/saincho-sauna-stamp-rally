@@ -562,5 +562,23 @@
     "og": "/assets/news/manyo-numazu-december-events-2026-og.png",
     "thumb": "/assets/news/manyo-numazu-december-events-2026-thumb.webp",
     "generatedAt": "2026-11-30"
+  },
+  "kinnokame-8am-open-december-2026": {
+    "hero": "/assets/news/kinnokame-8am-open-december-2026-hero.webp",
+    "og": "/assets/news/kinnokame-8am-open-december-2026-og.png",
+    "thumb": "/assets/news/kinnokame-8am-open-december-2026-thumb.webp",
+    "generatedAt": "2026-12-01"
+  },
+  "naniwa-utopia-fukubukuro-2026": {
+    "hero": "/assets/news/naniwa-utopia-fukubukuro-2026-hero.webp",
+    "og": "/assets/news/naniwa-utopia-fukubukuro-2026-og.png",
+    "thumb": "/assets/news/naniwa-utopia-fukubukuro-2026-thumb.webp",
+    "generatedAt": "2026-12-01"
+  },
+  "spa-eas-guest-aufguss-december-2026": {
+    "hero": "/assets/news/spa-eas-guest-aufguss-december-2026-hero.webp",
+    "og": "/assets/news/spa-eas-guest-aufguss-december-2026-og.png",
+    "thumb": "/assets/news/spa-eas-guest-aufguss-december-2026-thumb.webp",
+    "generatedAt": "2026-12-01"
   }
 }
