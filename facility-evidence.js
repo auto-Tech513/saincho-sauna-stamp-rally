@@ -25068,7 +25068,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
 },
 {
   "ids": [
-    "st-miyazaki-4094"
+    "st-miyazaki-4094", "si-miyazaki-4185"
   ],
   "name": "山田温泉交流センター",
   "officialUrl": "https://yamada-spa.com/",
@@ -113201,6 +113201,377 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "住所",
         "value": "富山県黒部市宇奈月温泉7-26",
         "sourceUrl": "https://tkk.alpen-route.co.jp/wp/wp-content/themes/tkk002/pdf/tkt54-2.pdf",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1049"
+    ],
+    "name": "島倉乃湯",
+    "officialUrl": "https://shimakuranoyu.jimdofree.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業時間",
+        "value": "14:00～22:30",
+        "sourceUrl": "https://shimakuranoyu.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日（年末年始除く）",
+        "sourceUrl": "https://shimakuranoyu.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金 大人500円、中学生300円、中人180円（6～12歳）、小人100円（0～5歳）。サウナはプラス100円（サウナマット付）。サウナ込入浴チケット11枚6,000円",
+        "sourceUrl": "https://shimakuranoyu.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（3～4人）と水風呂がある",
+        "sourceUrl": "https://shimakuranoyu.jimdofree.com/%E6%96%BD%E8%A8%AD%E7%B4%B9%E4%BB%8B/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "富山県富山市長柄町3-6-6",
+        "sourceUrl": "https://shimakuranoyu.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "染髪された方（当日）のサウナはお断り",
+        "sourceUrl": "https://shimakuranoyu.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3368"
+    ],
+    "name": "岡山市ウェルポートなださき",
+    "officialUrl": "https://www.okayama-fureai.or.jp/welport/",
+    "features": [],
+    "facts": [
+      {
+        "label": "サウナ",
+        "value": "大浴場「いやしの湯」「なごみの湯」には、各々趣の異なる気泡風呂、サウナ、水風呂などがある",
+        "sourceUrl": "https://www.okayama-fureai.or.jp/welport/0000000597.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "岡山市によるサウナ・浴室タイル改修工事のため、大浴場は令和8年11月1日から令和9年1月31日まで休業（工事対象は大浴場内のサウナおよび床面タイル）",
+        "sourceUrl": "https://www.okayama-fureai.or.jp/welport/0000007375.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間（大浴場）",
+        "value": "4月～9月は平日13:00～22:00・日曜日祝日13:00～18:00、10月～3月は平日13:00～21:00・日曜日祝日13:00～18:00（最終入館は各営業時間の30分前まで）",
+        "sourceUrl": "https://www.okayama-fureai.or.jp/welport/0000000597.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大浴場利用券410円（65歳以上・高校生以下・障がい者は200円）",
+        "sourceUrl": "https://www.okayama-fureai.or.jp/welport/0000000597.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒709-1215 岡山市南区片岡159-1（電話 086-363-5001）",
+        "sourceUrl": "https://www.okayama-fureai.or.jp/welport/0000000597.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日（施設全体）",
+        "value": "毎月第3土曜日と年末年始（12月29日から1月3日）",
+        "sourceUrl": "https://www.okayama-fureai.or.jp/welport/0000000597.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80187"
+    ],
+    "name": "谷山温泉えびす湯",
+    "officialUrl": "https://laplus-net.com/facility/store/ebisuyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "サウナ",
+        "value": "遠赤外線型ドライサウナ（約85度）と水風呂（約22度）を備える",
+        "sourceUrl": "https://laplus-net.com/facility/store/ebisuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "温泉",
+        "value": "谷山の地下1,350mから湧き出る天然温泉で、桜島の地熱によりうまれ、ほのかに硫黄が香る。お風呂から水風呂、シャワーまで天然温泉を利用",
+        "sourceUrl": "https://laplus-net.com/facility/store/ebisuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日9:00～21:00、土日祝8:00～21:00",
+        "sourceUrl": "https://laplus-net.com/facility/store/ebisuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第一・第三火曜日（第一・第三火曜日が祝日の場合、その翌日水曜日が休み）",
+        "sourceUrl": "https://laplus-net.com/facility/store/ebisuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒891-0141 鹿児島市谷山中央一丁目7番3号（複合施設La Plus内、JR谷山駅から徒歩1分）",
+        "sourceUrl": "https://laplus-net.com/facility/store/ebisuyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-kochi-83541"
+    ],
+    "name": "大月アウトドアフィールドKASHINISHI",
+    "officialUrl": "https://kashinishienchi.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "サウナ（アクティビティ）",
+        "value": "施設本体の浴場ではなく、屋外アクティビティ「アウトドアサウナ」として提供。薪ストーブとセルフロウリュで体を温め、足摺宇和海の絶景を眺めながら外気浴を楽しむ（事前予約を推奨、当日予約は断る場合がある）",
+        "sourceUrl": "https://kashinishienchi.jp/activity",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒788-0302 高知県幡多郡大月町樫ノ浦246番地",
+        "sourceUrl": "https://kashinishienchi.jp/activity",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00-18:00",
+        "sourceUrl": "https://kashinishienchi.jp/activity",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日（繁忙期の年末年始、GW、7月20日〜8月31日は火曜日も営業）",
+        "sourceUrl": "https://kashinishienchi.jp/activity",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-fukushima-1451"
+    ],
+    "name": "天神岬温泉しおかぜ荘",
+    "officialUrl": "https://naraha-tenjin.net/enjoy/hot-spring",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福島県双葉郡楢葉町大字北田字上ノ原27-29",
+        "sourceUrl": "https://naraha-tenjin.net/enjoy/hot-spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0240-25-3113（天神岬スポーツ公園）",
+        "sourceUrl": "https://naraha-tenjin.net/enjoy/hot-spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料 大人（中学生以上）900円（税込）、小人（小学生）500円（税込）",
+        "sourceUrl": "https://naraha-tenjin.net/enjoy/hot-spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前10時～午後9時（最終受付午後8時30分）。木曜日は風呂掃除のため午前10時～午後3時30分は休業し、木曜日の営業は午後3時30分～午後9時",
+        "sourceUrl": "https://naraha-tenjin.net/enjoy/hot-spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "95℃～100℃設定のサウナがある（焼き石に水をかけることは禁止）。運営者・楢葉町振興公社の公式noteの施設案内による",
+        "sourceUrl": "https://note.com/naraha_kousya/n/n6934700c8c4a",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "雄大な太平洋を眺めながら7つの温泉が楽しめる。大風呂・露天風呂・ジェット風呂・水風呂・薬湯等。黄金色の塩化物泉で源泉100％",
+        "sourceUrl": "https://naraha-tenjin.net/enjoy/hot-spring",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-kagawa-735"
+    ],
+    "name": "奥の湯温泉",
+    "officialUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/public/shuryou/ichiran/h28/shionoe.files/28084_L11_shionoe_plan.pdf",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "施設の老朽化のため、平成29年3月をもって閉館した（高松市の公式資料「塩江温泉郷 観光活性化基本構想」の明記による）",
+        "sourceUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/public/shuryou/ichiran/h28/shionoe.files/28084_L11_shionoe_plan.pdf",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "施設概要",
+        "value": "塩江温泉郷の市観光関連施設の一つで、徳島県境から約3kmの温泉郷南部、源泉湧出地に位置する温浴施設だった（高松市の同資料による）。近隣のキャンプ場「奥の湯公園」とは別の施設",
+        "sourceUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/public/shuryou/ichiran/h28/shionoe.files/28084_L11_shionoe_plan.pdf",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-106"
+    ],
+    "name": "岬の湯 しゃこたん",
+    "officialUrl": "https://shakotango.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒046-0325 北海道積丹郡積丹町大字野塚町212-1",
+        "sourceUrl": "https://shakotango.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "4月～11月は入浴11:00〜19:00（最終受付18:30）、食事11:00〜18:30。定休日は水曜日",
+        "sourceUrl": "https://shakotango.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "公式トップに「※今シーズンは11月～冬季休館させて頂きます」と明記されており、冬季は休館する（営業は4月～11月）",
+        "sourceUrl": "https://shakotango.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人1,200円、子ども（小学生〜中学生）600円、小学生未満は無料",
+        "sourceUrl": "https://shakotango.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "浴室には高温湯、中温湯、泡風呂、サウナを完備。浴種として中温湯（天然温泉）・高温湯（天然温泉）・露天風呂（天然温泉）・泡風呂・サウナが挙げられている",
+        "sourceUrl": "https://shakotango.jp/facilityguide",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "「ボタニカルサウナ」は、隣接する積丹スピリット（クラフトジン蒸留所）の農場で育てた植物を用いた湿式サウナで、ロウリュ可能なハルビア製のストーブを備える。水風呂は地下水の汲み上げかけ流し（夏15℃、冬12℃）で、日本海を眺めながらの外気浴ができる",
+        "sourceUrl": "https://shakotango.jp/facilityguide",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82304"
+    ],
+    "name": "国民宿舎 鷹巣荘",
+    "officialUrl": "https://takasusou.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福井県福井市蓑町3丁目11-1",
+        "sourceUrl": "https://takasusou.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0776-86-1111",
+        "sourceUrl": "https://takasusou.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴時間は10:00～20:00。定休日は毎週水曜日",
+        "sourceUrl": "https://takasusou.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴料は大人650円、小学生160円、幼児（3歳以上）70円、障がい者550円",
+        "sourceUrl": "https://takasusou.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "本館の浴室は不感温浴（露天風呂/38℃）、温浴（内湯/40℃）、高温浴（内湯/42℃）で、泉質はアルカリ性単純泉。本館浴室の浴種にサウナは挙げられていない",
+        "sourceUrl": "https://takasusou.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナがあるのは本館大浴場ではなく、1棟貸切のプライベートヴィラ「VILLA TAKASU」（全2棟）で、全棟に専用ジャグジー・サウナ・ロフトを備えた空間となっている。ALBUS・NOXいずれの客室設備にもサウナが挙げられ、NOXについては「貸切のジャグジーやサウナでプライベートなひとときをお過ごしいただけます」と本文で述べられている",
+        "sourceUrl": "https://takasusou.jp/hanare_villa_room/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80836"
+    ],
+    "name": "四季彩の宿 花椿",
+    "officialUrl": "https://wakasa-obama.jp/spot/hanatsubaki",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "貸切風呂・サウナあり（小浜市公式観光サイトの施設ページ設備・サービス欄による。詳細は施設へ要問い合わせと付記）",
+        "sourceUrl": "https://wakasa-obama.jp/spot/hanatsubaki",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-81418"
+    ],
+    "name": "弓張平公園 テントサウナ",
+    "officialUrl": "https://www.yumiharidaira.com/2026/09/09/毎週土曜日テントサウナ営業中/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "月山・弓張平オートキャンプ場内でテントサウナ1棟貸し切り（プライベートサウナ）を提供",
+        "sourceUrl": "https://www.yumiharidaira.com/2026/09/09/毎週土曜日テントサウナ営業中/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6月～10月の毎週土曜日10:00～18:50（9・10月は17:20まで）。貸切80分（1セット）、定員1組4名まで",
+        "sourceUrl": "https://www.yumiharidaira.com/2026/09/09/毎週土曜日テントサウナ営業中/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "1人2,800円、2名以上の利用で5,000円均一（税込）。サウナのみの利用は別途キャンプ場入場料（大人500円・子供250円）",
+        "sourceUrl": "https://www.yumiharidaira.com/2026/09/09/毎週土曜日テントサウナ営業中/",
         "checkedAt": "2026-12-02"
       }
     ]
