@@ -114429,6 +114429,461 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-963"
+    ],
+    "name": "大江戸温泉物語Premium 鬼怒川観光ホテル",
+    "officialUrl": "https://www.ooedoonsen.jp/kinugawa-kanko",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "設備・アメニティに「サウナ（鶏頂の湯）」「サウナ（霧降の湯）」が列挙され、設備リストにも「サウナ」「水風呂」がある",
+        "sourceUrl": "https://www.ooedoonsen.jp/kinugawa-kanko/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴時間：大浴場・露天風呂 15:00～24:00 / 5:00～10:00、サウナ 15:00～24:00 / 7:00～10:00",
+        "sourceUrl": "https://www.ooedoonsen.jp/kinugawa-kanko/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "泉質",
+        "value": "アルカリ性単純温泉（低張性・アルカリ性・高温泉）。加水、加温、循環ろ過式",
+        "sourceUrl": "https://www.ooedoonsen.jp/kinugawa-kanko/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒321-2526 栃木県日光市鬼怒川温泉滝359-2",
+        "sourceUrl": "https://www.ooedoonsen.jp/kinugawa-kanko",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-737"
+    ],
+    "name": "花の湯館 新潟市小須戸温泉健康センター",
+    "officialUrl": "https://www.hananoyukan.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "新潟市公式ページの施設の概要に「大浴場、露天風呂、サウナ、脱衣室、無料休憩所（大広間）、有料貸切小部屋、カフェレストラン、授乳室」と列挙されている",
+        "sourceUrl": "https://www.city.niigata.lg.jp/akiha/shisetsu/yoka/kosudohananoyukan.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "開館時間 午前10時から午後9時まで。休館日：第2水曜（祝日の場合は翌日）、12月31日",
+        "sourceUrl": "https://www.city.niigata.lg.jp/akiha/shisetsu/yoka/kosudohananoyukan.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）600円、子ども（小学生）300円。貸タオルセット250円",
+        "sourceUrl": "https://www.city.niigata.lg.jp/akiha/shisetsu/yoka/kosudohananoyukan.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒956-0114 新潟市秋葉区天ケ沢498番地1",
+        "sourceUrl": "https://www.city.niigata.lg.jp/akiha/shisetsu/yoka/kosudohananoyukan.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0250-38-5800",
+        "sourceUrl": "https://www.city.niigata.lg.jp/akiha/shisetsu/yoka/kosudohananoyukan.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tokyo-4343"
+    ],
+    "name": "文化浴泉",
+    "officialUrl": "https://bunkayokusen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "料金",
+        "value": "公式サイトの料金表（入浴料）に「サウナ 500円」の料金区分がある。入浴料は大人600円・中人200円・小人100円、手ぶらセットは入浴料込み750円",
+        "sourceUrl": "https://bunkayokusen.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 14:00〜翌1:00（最終受付 0:30）、土日 10:00〜24:00（最終受付 23:30）。定休日 水曜日",
+        "sourceUrl": "https://bunkayokusen.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒153-0043 東京都目黒区東山3-6-8（東急田園都市線 池尻大橋駅 徒歩5分）",
+        "sourceUrl": "https://bunkayokusen.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9263"
+    ],
+    "name": "湯迫温泉旅館",
+    "officialUrl": "https://yuzakoonsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "日帰り入浴の仕様表に「サウナ 利用開始 16：00 ~ （水風呂は男湯のみ）」と明記されている",
+        "sourceUrl": "https://yuzakoonsen.com/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴の営業時間 10：00 ~ 21：00、定休日 水曜日（外来入浴のみ）",
+        "sourceUrl": "https://yuzakoonsen.com/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴料：大人16時まで500円（税込）、16時以降600円（税込）、子供300円（税込）。貸切風呂 1時間 1,500円（税込）※宿泊者は無料",
+        "sourceUrl": "https://yuzakoonsen.com/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "泉質",
+        "value": "ナトリウム－塩化物、炭酸水素塩泉（低調性弱アルカリ性低温泉）。源泉温度27.3度",
+        "sourceUrl": "https://yuzakoonsen.com/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒699-2305 島根県大田市仁摩町天河内853",
+        "sourceUrl": "https://yuzakoonsen.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0854-88-2558",
+        "sourceUrl": "https://yuzakoonsen.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-shimane-3617"
+    ],
+    "name": "玉造温泉 RYOKAN OQOQ",
+    "officialUrl": "https://oqoq.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "女湯の案内文に「お庭を眺めながら温泉が堪能できる露天風呂をはじめ、檜と気泡のでるジェット風呂、ドライサウナとミストサウナがございます」と明記されている（シード名「玉井別館」は旧称で、現行の公式名称は玉造温泉 RYOKAN OQOQ）",
+        "sourceUrl": "https://oqoq.jp/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉の利用時間はご到着後15:00～翌日の9:00まで（深夜24:00～6:00は利用不可、サウナの利用時間は24:00まで）",
+        "sourceUrl": "https://oqoq.jp/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒699-0201 島根県松江市玉湯町玉造1247",
+        "sourceUrl": "https://oqoq.jp/facilities",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0120-26-0524",
+        "sourceUrl": "https://oqoq.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2418"
+    ],
+    "name": "横須賀温泉 湯楽の里",
+    "officialUrl": "https://www.yurakirari.com/yura/yokosuka/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "内湯の浴槽紹介に「高温サウナ（遠赤外線が発汗を促します。体の奥から老廃物を追い出してスッキリします）」「塩サウナ（常設のマッサージ塩でお肌がつるつるに。老廃物を取り除いたり、気になるところをシェイプアップ）」があり、水風呂は「サウナの後に」と案内されている（横須賀店固有の内湯ページ）",
+        "sourceUrl": "https://www.yurakirari.com/yura/yokosuka/uchiyu.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9時〜24時（最終受付 23時）。年に数回メンテナンス等のため休む場合がある",
+        "sourceUrl": "https://www.yurakirari.com/yura/yokosuka/price.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入館料（税込、レンタルバスタオル・フェイスタオル付）：大人（中学生以上）平日1,230円／土・休日1,500円／ナイトサービス（平日21時以降）1,030円",
+        "sourceUrl": "https://www.yurakirari.com/yura/yokosuka/price.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒239-0801 神奈川県横須賀市馬堀海岸4-1-23",
+        "sourceUrl": "https://www.yurakirari.com/yura/yokosuka/access.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "046-845-1726",
+        "sourceUrl": "https://www.yurakirari.com/yura/yokosuka/access.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-kagawa-3716"
+    ],
+    "name": "湯元こんぴら温泉華の湯 紅梅亭",
+    "officialUrl": "https://www.koubaitei.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場「花すみか」について「「さうな風呂」はドライサウナ（高温サウナ）です。水風呂との併用でさらに機能亢進力や回復力が高まり、全般的な不調に利くサウナと言われています。「水風呂」は身体に優しい象頭山の地下水を使用しています」と本文で説明され、温泉概要でも婦人風呂「ゆらり」・殿方風呂「ふわり」のいずれにも「さうな風呂」が列挙されている",
+        "sourceUrl": "https://www.koubaitei.jp/hotspa_hanasumika/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "花すみかのご利用時間は15:00～23:00／6:00～10:00",
+        "sourceUrl": "https://www.koubaitei.jp/hotspa_hanasumika/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "泉質",
+        "value": "大浴場の源泉は湯元こんぴら温泉華の湯（泉質：ナトリウム-塩化物温泉）",
+        "sourceUrl": "https://www.koubaitei.jp/hotspa_hanasumika/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒766-0001 香川県仲多度郡琴平町556-1",
+        "sourceUrl": "https://www.koubaitei.jp/hotspa_hanasumika/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0877-75-1111",
+        "sourceUrl": "https://www.koubaitei.jp/hotspa_hanasumika/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80352"
+    ],
+    "name": "癒し処桔梗",
+    "officialUrl": "https://my-site-101658-101382.square.site/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "貸切サウナは90分間の貸切制（最大ご利用人数4名まで）。公式Squareサイトのサービスメニュー本文に「90分間の貸切制となります。延長は、お引き受け出来ない場合がございます。最大ご利用人数 4名まで！」とある",
+        "sourceUrl": "https://my-site-101658-101382.square.site/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "貸切サウナ（1時間30分）¥7,000／VIPサウナ（1時間30分、90分間の貸切、最大4名まで）¥10,000",
+        "sourceUrl": "https://my-site-101658-101382.square.site/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒390-0828 長野県松本市庄内１丁目４-21（株式会社 優彩 癒し処 桔梗）",
+        "sourceUrl": "https://my-site-101658-101382.square.site/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "050-8883-2193",
+        "sourceUrl": "https://my-site-101658-101382.square.site/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1519"
+    ],
+    "name": "野天湯元 湯快爽快『湯けむり横丁』みさと",
+    "officialUrl": "https://www.yukaisoukai.com/sat/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "木の香りが漂う本格的遠赤外線サウナがあり、広々としたシアター式となっている。サウナ内で発生している蒸気には高いマイナスイオン効果があると案内されている",
+        "sourceUrl": "https://www.yukaisoukai.com/sat/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～24:00閉店（最終入館23:30）、年中無休（休館日あり）",
+        "sourceUrl": "https://www.yukaisoukai.com/sat/business/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒341-0050 埼玉県三郷市ピアラシティ2丁目3番地10",
+        "sourceUrl": "https://www.yukaisoukai.com/sat/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "048-954-2641",
+        "sourceUrl": "https://www.yukaisoukai.com/sat/spa/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6136"
+    ],
+    "name": "白馬マウンテンビーチ",
+    "officialUrl": "https://hakuba.com/ja/experiences/relaxation/hakuba-mountain-beach",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "施設内にはジャグジー、サウナ、ビーチを意識したラウンジチェアとビーズクッションがある（八方尾根リゾートの公式ページ「白馬マウンテンビーチ」の本文）",
+        "sourceUrl": "https://hakuba.com/ja/experiences/relaxation/hakuba-mountain-beach",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "施設の入場は無料だが、サウナやジャグジーは事前予約制で追加料金がかかる",
+        "sourceUrl": "https://hakuba.com/ja/experiences/relaxation/hakuba-mountain-beach",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6月10日〜10月31日の季節営業（八方尾根リゾート公式ページの運営期間表示。時刻は施設自身の公式サイトの表示と食い違うため含めない）",
+        "sourceUrl": "https://hakuba.com/ja/experiences/relaxation/hakuba-mountain-beach",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0261-72-3280（サウナ・ジャグジーの予約・確認先として公式ページに記載）",
+        "sourceUrl": "https://hakuba.com/ja/experiences/relaxation/hakuba-mountain-beach",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-nagano-4578"
+    ],
+    "name": "穂の香乃湯",
+    "officialUrl": "https://www.shinkou-saku.or.jp/news/2091",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "あさしな温泉穂の香乃湯は、令和7年3月14日（金）をもちまして営業を終了した（運営主体である佐久市振興公社の公式告知「穂の香乃湯は閉館しました」の本文による）。平成5年の開業より30年あまり営業していた",
+        "sourceUrl": "https://www.shinkou-saku.or.jp/news/2091",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "施設概要",
+        "value": "長野県佐久市のあさしな温泉の温浴施設だった。閉館に伴い、共通入浴券・共通入浴ポイントカードは有効期限が2年間延長され、同じ佐久市振興公社運営の布施温泉・もちづき荘で引き続き利用できると告知されている",
+        "sourceUrl": "https://www.shinkou-saku.or.jp/news/2091",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-374"
+    ],
+    "name": "天然温泉 和ノ湯",
+    "officialUrl": "https://www.atca.info/spot/spot-361",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "種類：サウナ・家族風呂（貸切）・打たせ湯",
+        "sourceUrl": "https://www.atca.info/spot/spot-361",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "泉質",
+        "value": "単純温泉・低張性アルカリ性温泉",
+        "sourceUrl": "https://www.atca.info/spot/spot-361",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "青森県青森市浪岡大字杉沢字井ノ下133-1",
+        "sourceUrl": "https://www.atca.info/spot/spot-361",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0172-62-7322",
+        "sourceUrl": "https://www.atca.info/spot/spot-361",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7352"
+    ],
+    "name": "湯都ピア浜脇",
+    "officialUrl": "https://beppu-tourism.com/onsen/yuto-pier-hamawaki",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "気泡浴・圧注浴・うたせ湯・サウナなど色々な温泉が楽しめます（バーデ・ゾーン）",
+        "sourceUrl": "https://beppu-tourism.com/onsen/yuto-pier-hamawaki",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～22:00（最終受付21:00）。休館は毎週火曜日（祝日の場合は翌日）",
+        "sourceUrl": "https://beppu-tourism.com/onsen/yuto-pier-hamawaki",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）700円",
+        "sourceUrl": "https://beppu-tourism.com/onsen/yuto-pier-hamawaki",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "大分県別府市浜脇1丁目8番20号",
+        "sourceUrl": "https://www.city.beppu.oita.jp/sisetu/shieionsen/detail2.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
