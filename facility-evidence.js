@@ -115659,6 +115659,46 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-nagasaki-80978"
+    ],
+    "name": "長崎サウナかめやま",
+    "officialUrl": "https://www.nagasaki-sauna-kameyam.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "古民家を活用した隠れ家的なプライベートサウナ。貸切利用と、定員8名までの相席「素サウナ」があり、セルフロウリュウとアロマロウリュウができる",
+        "sourceUrl": "https://www.nagasaki-sauna-kameyam.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "土日・祝のみ営業。13:00～17:30と17:30～22:00の時間帯に、1時間30分枠（各3枠）で営業している",
+        "sourceUrl": "https://www.nagasaki-sauna-kameyam.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "貸切は昼枠（13:00～17:30）3,700円／人・夜枠（17:30～22:00）4,800円／人（おひとり様のみの利用は昼4,900円・夜7,900円）。相席の素サウナは昼枠2,000円／人・夜枠2,500円／人。いずれも1時間30分",
+        "sourceUrl": "https://www.nagasaki-sauna-kameyam.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒850-0041 長崎県長崎市浜平2丁目7-29",
+        "sourceUrl": "https://www.nagasaki-sauna-kameyam.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "095-895-8337",
+        "sourceUrl": "https://www.nagasaki-sauna-kameyam.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
