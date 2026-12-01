@@ -111498,6 +111498,124 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-01"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-6285"
+    ],
+    "name": "ホテルレオマの森",
+    "officialUrl": "https://www.ooedoonsen.jp/reomanomori/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "香川県丸亀市綾歌町栗熊西40-1",
+        "sourceUrl": "https://www.ooedoonsen.jp/reomanomori/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場・露天風呂 11:30～24:00／5:00～10:00、サウナ 11:30～24:00／7:00～10:00",
+        "sourceUrl": "https://www.ooedoonsen.jp/reomanomori/onsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "露天風呂（大露天風呂・小露天風呂・自然薬草湯）、内湯（大浴場・高濃度炭酸泉）、サウナ、水風呂がある",
+        "sourceUrl": "https://www.ooedoonsen.jp/reomanomori/onsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4930"
+    ],
+    "name": "東急ハーヴェストクラブ那須",
+    "officialUrl": "https://www.harvestclub.com/Un/Hotel/Nu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "栃木県那須郡那須町大字高久丙1792",
+        "sourceUrl": "https://www.harvestclub.com/Un/Hotel/Nu/spa.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉大浴場 6:00～10:00、15:00～24:00",
+        "sourceUrl": "https://www.harvestclub.com/Un/Hotel/Nu/spa.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "温泉大浴場、温泉露天風呂、寝湯、内湯、水風呂、打たせ湯、サウナがある（スパ棟1F）",
+        "sourceUrl": "https://www.harvestclub.com/Un/Hotel/Nu/spa.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "掲載情報は東急ハーヴェストクラブ会員および宿泊ご利用券を持つ人向け（会員制リゾートホテル）",
+        "sourceUrl": "https://www.harvestclub.com/Un/Hotel/Nu/spa.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3871"
+    ],
+    "name": "鹿町温泉やすらぎ館",
+    "officialUrl": "https://shikamachi-onsen.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "長崎県佐世保市鹿町町土肥ノ浦169番地2",
+        "sourceUrl": "https://shikamachi-onsen.jp/info/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:00",
+        "sourceUrl": "https://shikamachi-onsen.jp/info/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日（祝日の場合は営業）",
+        "sourceUrl": "https://shikamachi-onsen.jp/info/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "中学生以上660円、4歳～小学生330円、3歳以下無料",
+        "sourceUrl": "https://shikamachi-onsen.jp/info/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "大浴室、普通浴室、ドライサウナ、ミストサウナ、冷水浴がある。ドライサウナは室温80～90度前後、ミストサウナは室温38～50度前後",
+        "sourceUrl": "https://shikamachi-onsen.jp/info/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-okinawa-4314"
+    ],
+    "name": "バーデハウス久米島",
+    "officialUrl": "https://www.town.kumejima.okinawa.jp/docs/2020090800029",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "久米島町の公式お知らせで、施設の劣化・損傷のため2020年10月31日をもって一時閉館と発表された。町は再生事業者を再公募しており、再開時期は未定（2024年4月時点）",
+        "sourceUrl": "https://www.town.kumejima.okinawa.jp/docs/2020090800029",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
