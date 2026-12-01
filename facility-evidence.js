@@ -112898,6 +112898,312 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-3381"
+    ],
+    "name": "尾道ふれあいの里",
+    "officialUrl": "https://onomichi-radon-onsen.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒722-0353 広島県尾道市御調町高尾1369",
+        "sourceUrl": "https://onomichi-radon-onsen.co.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0848-77-0177",
+        "sourceUrl": "https://onomichi-radon-onsen.co.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 10:00～22:00（最終受付21:30）",
+        "sourceUrl": "https://onomichi-radon-onsen.co.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 平日：大人（中学生以上）850円・子供（小学生以下）500円・3歳未満無料／土日祝：大人900円・子供500円・3歳未満無料（タオル・館内着別）",
+        "sourceUrl": "https://onomichi-radon-onsen.co.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ふれあいの湯・ほほえみの湯の両浴場に遠赤外線サウナがある。「遠赤外線サウナは、肌にやさしく「のど」や「気管支」「肺」などの呼吸器を痛めませんし、熱が体の深くまで届きます。体に蓄積された老廃物が汗と一緒に排出されます」「サウナを利用した後で冷水に入浴すると肌が引き締まり、血行が良くなります」",
+        "sourceUrl": "https://onomichi-radon-onsen.co.jp/spa/fureai/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3736"
+    ],
+    "name": "湯乃禅の里（脇田温泉 楠水閣）",
+    "officialUrl": "https://www.nansuikaku.com/day-trip-yunozen/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒822-0133 福岡県宮若市脇田507",
+        "sourceUrl": "https://www.nansuikaku.com/day-trip-yunozen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0949-54-0123",
+        "sourceUrl": "https://www.nansuikaku.com/day-trip-yunozen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00～22:30（受付終了22:00）",
+        "sourceUrl": "https://www.nansuikaku.com/day-trip-yunozen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料 大人 平日900円／土日祝日1,000円、お子様（3歳～小学生）平日500円／土日祝日600円、お子様（0歳～3歳未満）平日200円／土日祝日300円",
+        "sourceUrl": "https://www.nansuikaku.com/day-trip-yunozen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "男湯・女湯とも「釜風呂」が遠赤外線のサウナ。「遠赤外線のサウナ。広々とした空間でゆっくりと汗を流し、心身ともにリフレッシュ。サウナの後は冷泉で身体を引き締めて、湯めぐりの合間に心地よい刺激をお楽しみください」",
+        "sourceUrl": "https://www.nansuikaku.com/day-trip-yunozen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7661"
+    ],
+    "name": "小町の湯 やまぼうし",
+    "officialUrl": "https://komachinoyu.net/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "山形県米沢市赤芝町1472-1",
+        "sourceUrl": "https://www.city.yonezawa.yamagata.jp/material/files/group/19/chanomibayottekudai.pdf",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0238-32-2277",
+        "sourceUrl": "https://www.city.yonezawa.yamagata.jp/material/files/group/19/chanomibayottekudai.pdf",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "男湯、女湯ともに内風呂、サウナがございます。露天風呂は週ごとに男女入れ替え制です",
+        "sourceUrl": "https://komachinoyu.net/%e6%b8%a9%e6%b3%89/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉の利用時間はAM7:00～PM9:00（宿泊利用）",
+        "sourceUrl": "https://komachinoyu.net/%e6%b8%a9%e6%b3%89/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tokushima-90073"
+    ],
+    "name": "峡谷の湯宿 大歩危峡まんなか",
+    "officialUrl": "https://mannaka.co.jp/hotel/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "セミスイート客室（60㎡、定員2～6名）には専用サウナを完備し、客室設備にサウナ室がある。施設本体の大浴場ではなく客室付帯のプライベートサウナ",
+        "sourceUrl": "https://mannaka.co.jp/hotel/rooms/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0883-84-1216",
+        "sourceUrl": "https://mannaka.co.jp/hotel/rooms/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-212"
+    ],
+    "name": "定山渓温泉 湯の花",
+    "officialUrl": "https://www.yunohana.org/jyouzankei/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "ドライサウナとオートロウリュサウナ（和風側のみ）がある。ドライサウナは遠赤外線方式により通常のサウナよりも低温で発汗する。オートロウリュサウナは1時間に3回、焼けたサウナストーンに自動的に水が落ち、蒸気を発生させる",
+        "sourceUrl": "https://www.yunohana.org/jyouzankei/ofuro/shisetsu.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "北海道札幌市南区定山渓温泉東4丁目330番4",
+        "sourceUrl": "https://www.yunohana.org/jyouzankei/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "011-598-4444",
+        "sourceUrl": "https://www.yunohana.org/jyouzankei/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:00（定休日：年中無休）",
+        "sourceUrl": "https://www.yunohana.org/jyouzankei/ryokin/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人利用券（中学生以上）1,180円、子ども利用券（4歳～小学生）450円、幼児（0歳～3歳）無料",
+        "sourceUrl": "https://www.yunohana.org/jyouzankei/ryokin/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82040"
+    ],
+    "name": "庄内あつみ温泉 高見屋別邸 久遠",
+    "officialUrl": "https://atsumionsen-kuon.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "低温ドライサウナがある（低温でゆったりと楽しめるドライサウナ）。ご利用時間は15:00～25:00",
+        "sourceUrl": "https://atsumionsen-kuon.com/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒999-7204 山形県鶴岡市湯温海字湯之尻83-3",
+        "sourceUrl": "https://atsumionsen-kuon.com/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "023-610-9602",
+        "sourceUrl": "https://atsumionsen-kuon.com/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り温泉の通常料金は1,000円（大人・子供同額）。ご利用時間は15:00～20:00（最終入場19:00）",
+        "sourceUrl": "https://atsumionsen-kuon.com/hotspring/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4018"
+    ],
+    "name": "菊陽温泉・さんさんの湯(菊陽町総合交流ターミナルさんふれあ)",
+    "officialUrl": "http://sanfurea.co.jp/sansan",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒869-1102 熊本県菊池郡菊陽町原水5359",
+        "sourceUrl": "http://sanfurea.co.jp/sansan",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "096-232-8690",
+        "sourceUrl": "http://sanfurea.co.jp/sansan",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "さんさんの湯 9:30-23:00(受付22:30まで)。休館日は毎週火曜日（祝日の場合は営業）",
+        "sourceUrl": "http://sanfurea.co.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入泉料 当日券：大人（中学生以上）450円、小人（4歳～小学生）250円、70歳以上は町内350円・町外450円",
+        "sourceUrl": "http://sanfurea.co.jp/sansan",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "和風と洋風の大浴場と露天風呂があり、和風側に遠赤外線サウナ（室温80℃～90℃）、洋風側にリョーリィーサウナ（室温75度前後）を備える。歩行浴や釜風呂（蒸気風呂）もある",
+        "sourceUrl": "http://sanfurea.co.jp/sansan",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-kagoshima-78960"
+    ],
+    "name": "翠嵐 貸切温泉サウナ郷",
+    "officialUrl": "https://sui-ran.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒895-1203 鹿児島県薩摩川内市樋脇町市比野2847",
+        "sourceUrl": "https://sui-ran.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0996-38-0018",
+        "sourceUrl": "https://sui-ran.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00～22:00（土曜日は23:00まで）",
+        "sourceUrl": "https://sui-ran.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "完全個室の貸切温泉（全11室）の施設で、うち6室にサウナを完備する貸切型。テントサウナ×4室（茜・藍・響・翆）、遠赤外線サウナ×1室（嵐）、ひのきサウナ×1室（銀）。5つの香を楽しめるロウリュウもある",
+        "sourceUrl": "https://sui-ran.com/hotspring-sauna",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-toyama-2167"
+    ],
+    "name": "宇奈月国際ホテル",
+    "officialUrl": "https://tkk.alpen-route.co.jp/wp/wp-content/themes/tkk002/pdf/tkt54-2.pdf",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "宇奈月国際ホテルは2020年4月20日から営業を休止し、運営会社・立山貫光ターミナル株式会社は立山黒部貫光株式会社との経営委託契約を2021年3月31日をもって解消し、経営から撤退した（立山貫光ターミナル第54期事業報告書）。建物は別運営の後継施設として営業している",
+        "sourceUrl": "https://tkk.alpen-route.co.jp/wp/wp-content/themes/tkk002/pdf/tkt54-2.pdf",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "富山県黒部市宇奈月温泉7-26",
+        "sourceUrl": "https://tkk.alpen-route.co.jp/wp/wp-content/themes/tkk002/pdf/tkt54-2.pdf",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
