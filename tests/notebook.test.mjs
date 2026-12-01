@@ -157,7 +157,10 @@ test("a review list says loading until an empty result is confirmed", () => {
 
 test("official evidence is field-dated, alias-safe and never promotes legacy equipment", () => {
   assert.ok(evidence.CURATED_FACILITY_EVIDENCE.length >= 20);
-  assert.ok(evidence.FACILITY_EVIDENCE.length > evidence.CURATED_FACILITY_EVIDENCE.length);
+  // 統合後の FACILITY_EVIDENCE には、CURATED に無い公式ページ由来の施設が含まれること。
+  // （重複プロファイル統合後は件数の単純比較では表せないため、ID の所属で確認する）
+  const curatedIds = new Set(evidence.CURATED_FACILITY_EVIDENCE.flatMap((profile) => profile.ids));
+  assert.ok(evidence.FACILITY_EVIDENCE.some((profile) => profile.ids.some((id) => !curatedIds.has(id))));
   for (const profile of evidence.FACILITY_EVIDENCE) {
     for (const row of profile.facts) {
       assert.match(row.checkedAt, /^\d{4}-\d{2}-\d{2}$/);

@@ -111502,7 +111502,54 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
-export const FACILITY_EVIDENCE = [...CURATED_FACILITY_EVIDENCE, ...OFFICIAL_PAGE_EVIDENCE.filter(profile => !profile.ids.some(id => curatedIds.has(id)))];
+// 同一施設のプロファイルが複数ある場合は1件に統合する（2026-12-02 是正）。
+// 重複したままでは Map の後勝ちで先のプロファイルの fact が表示されず、
+// 照合済み件数も実在の施設数より多く数えられていた。
+// 統合ルール：ids は和集合、fact は「label と value が完全一致する重複」だけを除き全て残す。
+// name と officialUrl は fact の checkedAt が最新のプロファイルのものを採用し、
+// status: "closed" はいずれかにあれば引き継ぐ。
+function mergeDuplicateProfiles(profiles) {
+  const parent = profiles.map((_, index) => index);
+  const find = (x) => { while (parent[x] !== x) { parent[x] = parent[parent[x]]; x = parent[x]; } return x; };
+  const firstProfileById = new Map();
+  profiles.forEach((profile, index) => {
+    for (const id of profile.ids) {
+      if (firstProfileById.has(id)) {
+        const a = find(index); const b = find(firstProfileById.get(id));
+        if (a !== b) parent[a] = b;
+      } else firstProfileById.set(id, index);
+    }
+  });
+  const components = new Map();
+  profiles.forEach((profile, index) => {
+    const root = find(index);
+    if (!components.has(root)) components.set(root, []);
+    components.get(root).push(profile);
+  });
+  const merged = [];
+  for (const group of components.values()) {
+    if (group.length === 1) { merged.push(group[0]); continue; }
+    const ids = [];
+    for (const profile of group) for (const id of profile.ids) if (!ids.includes(id)) ids.push(id);
+    const facts = [];
+    const seenFactKeys = new Set();
+    for (const profile of group) for (const fact of profile.facts) {
+      const key = `${fact.label}|${fact.value}`;
+      if (!seenFactKeys.has(key)) { seenFactKeys.add(key); facts.push(fact); }
+    }
+    const latestProfile = [...group].sort((a, b) => {
+      const aLatest = Math.max(...a.facts.map((fact) => Date.parse(fact.checkedAt || "") || 0));
+      const bLatest = Math.max(...b.facts.map((fact) => Date.parse(fact.checkedAt || "") || 0));
+      return bLatest - aLatest;
+    })[0];
+    const mergedProfile = { ...latestProfile, ids, facts };
+    if (group.some((profile) => profile.status === "closed")) mergedProfile.status = "closed";
+    else delete mergedProfile.status;
+    merged.push(mergedProfile);
+  }
+  return merged;
+}
+export const FACILITY_EVIDENCE = mergeDuplicateProfiles([...CURATED_FACILITY_EVIDENCE, ...OFFICIAL_PAGE_EVIDENCE.filter(profile => !profile.ids.some(id => curatedIds.has(id)))]);
 const byId = new Map(FACILITY_EVIDENCE.flatMap(profile => profile.ids.map(id => [id, profile])));
 export function getFacilityEvidence(facility) {
   return byId.get(facility.id) || (facility.legacyIds || []).map(id => byId.get(id)).find(Boolean) || null;
