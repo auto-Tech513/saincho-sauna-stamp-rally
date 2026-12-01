@@ -111854,6 +111854,46 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-kochi-3459"
+    ],
+    "name": "メルキュール高知土佐リゾート＆スパ",
+    "officialUrl": "https://mercure-kochitosa-resortandspa.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場（1階）にサウナを備える",
+        "sourceUrl": "https://mercure-kochitosa-resortandspa.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場は6:00～10:00（最終入場9:30）と15:00～23:00（最終入場22:30）。1日おきに男女入替制",
+        "sourceUrl": "https://mercure-kochitosa-resortandspa.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大浴場は宿泊客は無料（入湯税は宿泊料金に含まれる）",
+        "sourceUrl": "https://mercure-kochitosa-resortandspa.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "高知県安芸郡芸西村西分甲2995番地",
+        "sourceUrl": "https://mercure-kochitosa-resortandspa.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0887-33-4510",
+        "sourceUrl": "https://mercure-kochitosa-resortandspa.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
