@@ -122333,6 +122333,470 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-79249"
+    ],
+    "name": "あたらしや くろサウナ",
+    "officialUrl": "https://kurosauna.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "2023年6月に新設されたサウナ。セルフロウリュが可能で、ハルビア製のタワー型ストーブを備え、サウナ室内は3段・80〜100度。水風呂は15℃で深さ90cm、露天風呂も完備",
+        "sourceUrl": "https://kurosauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "1名 2,500円（税込）。15,000円（税込）で貸し切りも可能。宿泊者はサウナ無料",
+        "sourceUrl": "https://kurosauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "完全予約制で、第1部は9:00から始まる部制",
+        "sourceUrl": "https://kurosauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒920-1122 石川県金沢市湯涌荒屋町89-2",
+        "sourceUrl": "https://kurosauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "076-235-1011（宿あたらしや）",
+        "sourceUrl": "https://kurosauna.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-8290"
+    ],
+    "name": "湯谷温泉 弥山荘",
+    "officialUrl": "https://misensou-sasayuri.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "薬湯や信楽焼のつぼ湯、ドライサウナ、ミストサウナなど、さまざまなお風呂を楽しめる",
+        "sourceUrl": "https://misensou-sasayuri.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～20:00（最終受付19:00）。定休日は月曜日・火曜日（祝日の場合は翌日）",
+        "sourceUrl": "https://misensou-sasayuri.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人700円・小学生400円・未就学児無料",
+        "sourceUrl": "https://misensou-sasayuri.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒696-1222 島根県邑智郡川本町湯谷781-2",
+        "sourceUrl": "https://misensou-sasayuri.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0855-72-2645",
+        "sourceUrl": "https://misensou-sasayuri.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82435"
+    ],
+    "name": "ハンブルトンホール",
+    "officialUrl": "https://hambleton.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "1日1組限定の貸切宿。宿泊者向けのプライベートサウナ（バレルサウナ）があり、オールインクルーシブ（追加料金なし）で楽しめるコンテンツの一つとして案内されている",
+        "sourceUrl": "https://hambleton.jp/feature",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒982-0251 宮城県仙台市太白区茂庭字中ノ瀬東4-1",
+        "sourceUrl": "https://hambleton.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "022-395-4282",
+        "sourceUrl": "https://hambleton.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-nara-2879"
+    ],
+    "name": "かもきみの湯",
+    "officialUrl": "https://kamokiminoyu.net/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "檜を使った露天風呂、岩風呂、サウナ、炭酸泉などの入浴施設。貸切風呂は遠赤サウナ付きとテントサウナ付き（テレビ付き）の2種類",
+        "sourceUrl": "https://kamokiminoyu.net/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料はおとな平日700円・土日祝800円、こども（4歳以上）350円。貸切風呂は1枠90分2,500円（別途入浴料金が必要）",
+        "sourceUrl": "https://kamokiminoyu.net/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～23:00（最終入浴受付22:00）、年中無休",
+        "sourceUrl": "https://kamokiminoyu.net/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒639-2264 奈良県御所市大字五百家333",
+        "sourceUrl": "https://kamokiminoyu.net/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0745-66-2641",
+        "sourceUrl": "https://kamokiminoyu.net/facility/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-kagoshima-4304"
+    ],
+    "name": "ホテルニュー種子島",
+    "officialUrl": "https://newtanegashima.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場の中にサウナを設置（男女別あり）",
+        "sourceUrl": "https://newtanegashima.com/facility/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大浴場は宿泊客500円、一般客1,500円で利用できる",
+        "sourceUrl": "https://newtanegashima.com/facility/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒891-3113 鹿児島県西之表市東町10番地",
+        "sourceUrl": "https://newtanegashima.com/facility/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0997-23-4567",
+        "sourceUrl": "https://newtanegashima.com/facility/index.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-kagoshima-4305"
+    ],
+    "name": "ビジネスイン種子島",
+    "officialUrl": "http://business-in-tanegashima.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "4Fに男性専用の大型サウナ・大浴場がある",
+        "sourceUrl": "http://business-in-tanegashima.com/service.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大型サウナ・大浴場は16:00～23:00の営業",
+        "sourceUrl": "http://business-in-tanegashima.com/ryokin.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "宿泊者は無料。入浴のみの利用は800円（タオル・バスタオル・シェーバー付き）",
+        "sourceUrl": "http://business-in-tanegashima.com/ryokin.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒891-3116 鹿児島県西之表市西之表14415-37（鴨女町）",
+        "sourceUrl": "http://business-in-tanegashima.com/toiawase.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0997-23-3400",
+        "sourceUrl": "http://business-in-tanegashima.com/toiawase.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-nara-2832"
+    ],
+    "name": "ゆららの湯 奈良店",
+    "officialUrl": "https://yuraranoyu.jp/nara",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "『汗蒸 麦飯石パワーサウナ』など4種類のサウナと、岩盤浴がある",
+        "sourceUrl": "https://yuraranoyu.jp/nara/sauna",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒630-8145 奈良県奈良市八条5丁目351-1",
+        "sourceUrl": "https://yuraranoyu.jp/nara",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0742-30-1126",
+        "sourceUrl": "https://yuraranoyu.jp/nara",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-nara-2831"
+    ],
+    "name": "ゆららの湯 押熊店",
+    "officialUrl": "https://yuraranoyu.jp/oshikuma",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "遠赤外線サウナ『日だまり』、ミストサウナ『霧がくれ』、セルフ式ロウリュの楽塩サウナの3つのサウナと、水風呂がある",
+        "sourceUrl": "https://yuraranoyu.jp/oshikuma/sauna",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒631-0011 奈良県奈良市押熊町2147-1",
+        "sourceUrl": "https://yuraranoyu.jp/oshikuma",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0742-40-1126",
+        "sourceUrl": "https://yuraranoyu.jp/oshikuma",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7269"
+    ],
+    "name": "センチュリオンホテル&スパ倉敷",
+    "officialUrl": "https://www.centurion-hotel.com/kurashiki/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女別大浴場とサウナ（地下1F）を完備。水風呂はなく、冷水シャワーのみ",
+        "sourceUrl": "https://www.centurion-hotel.com/kurashiki/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場・サウナは宿泊利用で24時間利用可（清掃時間を除く）",
+        "sourceUrl": "https://www.centurion-hotel.com/kurashiki/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒710-0055 岡山県倉敷市阿知2-4-6",
+        "sourceUrl": "https://www.centurion-hotel.com/kurashiki/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "086-436-6631",
+        "sourceUrl": "https://www.centurion-hotel.com/kurashiki/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6107"
+    ],
+    "name": "スポパーク松森",
+    "officialUrl": "https://www.spopark.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "露天風呂と、テレビ付きの広めなドライサウナがある",
+        "sourceUrl": "https://information.konamisportsclub.jp/trust/spopark/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "月〜木 9:00〜22:00／土 9:00〜20:00／日・祝 9:00〜20:00",
+        "sourceUrl": "https://information.konamisportsclub.jp/trust/spopark/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒981-3111 宮城県仙台市泉区松森字城前122-1",
+        "sourceUrl": "https://information.konamisportsclub.jp/trust/spopark/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "022-375-5550",
+        "sourceUrl": "https://information.konamisportsclub.jp/trust/spopark/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9068"
+    ],
+    "name": "フィットネスクラブ コ・ス・パ 西大寺",
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/saidaiji/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒631-0821 奈良県奈良市西大寺東町2-1-63 サンワ・シティ西大寺ビル7F",
+        "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/saidaiji/concept/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0742-32-0700",
+        "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/saidaiji/concept/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 10:00～23:00／土曜日 10:00～20:00／日祝日 10:00～19:00",
+        "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/saidaiji/concept/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日・夏季・年末年始・施設点検日",
+        "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/saidaiji/concept/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "プール・お風呂・サウナ・ジャグジーを完備",
+        "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/saidaiji/concept/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4880"
+    ],
+    "name": "いこい旅館",
+    "officialUrl": "https://www.ikoi-ryokan.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "温泉『箱湯』のすぐ横に、ドライサウナと水風呂がある",
+        "sourceUrl": "https://www.ikoi-ryokan.com/spa/hakoyu.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "熊本県阿蘇郡南小国町黒川温泉川端通り",
+        "sourceUrl": "https://www.ikoi-ryokan.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0967-44-0552",
+        "sourceUrl": "https://www.ikoi-ryokan.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5680"
+    ],
+    "name": "さんふらわあ ふらの",
+    "officialUrl": "https://www.sunflower.co.jp/route/facilities/twilight/public",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "展望浴場に、無料で利用できるサウナを併設している（大洗～苫小牧航路の夕方便）",
+        "sourceUrl": "https://www.sunflower.co.jp/route/facilities/twilight/public",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "展望浴場・サウナは、大洗発で1日目 乗船時～23:00・2日目 6:30～下船時、苫小牧発で1日目 乗船時～22:00・2日目 6:30～下船時",
+        "sourceUrl": "https://www.sunflower.co.jp/route/facilities/twilight/public",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-16458"
+    ],
+    "name": "滝つぼテントサウナ@新庄宿 須貝邸",
+    "officialUrl": "https://sugaitei.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "滝のそばで楽しむテントサウナの宿泊プラン『サ滝』。テントサウナで温まった後は滝へ飛び込む体験ができる。2022年から続くプランで、2024年9月に復活が公式告知された",
+        "sourceUrl": "https://sugaitei.jp/news/3744/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒717-0201 岡山県真庭郡新庄村1144-1",
+        "sourceUrl": "https://sugaitei.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "050-5434-6430",
+        "sourceUrl": "https://sugaitei.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
