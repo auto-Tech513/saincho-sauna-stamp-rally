@@ -95468,5 +95468,1527 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://1010.kyoto/spot/asahiyu1/"
+  },
+  {
+    "id": "manual-hokkaido-maruyamaonsen",
+    "name": "円山温泉",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南6条西23丁目5-2",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市中央区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "札幌市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/102-2/"
+  },
+  {
+    "id": "manual-hokkaido-kirakuyu",
+    "name": "喜楽湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南4条西10丁目1010",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市中央区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/103-2/"
+  },
+  {
+    "id": "manual-hokkaido-taihouyu",
+    "name": "大豊湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市白石区北郷3条3丁目1-9",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市白石区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/130-2/",
+    "officialUrl": "https://www.taihouyu.com/"
+  },
+  {
+    "id": "manual-hokkaido-shouchikuyu",
+    "name": "松竹湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市豊平区美園7条3丁目3-13",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市豊平区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9d%be%e7%ab%b9%e6%b9%af/"
+  },
+  {
+    "id": "manual-hokkaido-sennariyu",
+    "name": "千成湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市豊平区平岸2条2丁目2-6",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市豊平区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/136-2/"
+  },
+  {
+    "id": "manual-hokkaido-fujinoyu",
+    "name": "藤の湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市手稲区手稲本町2条2丁目2-15",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市手稲区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/149-2/"
+  },
+  {
+    "id": "manual-hokkaido-taishouyu",
+    "name": "大照湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市豊平区西岡4条1丁目13-43",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市豊平区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/138-2/"
+  },
+  {
+    "id": "manual-hokkaido-makomanaiyu",
+    "name": "真駒内湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市南区真駒内上町3丁目2-7",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市南区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/141-2/"
+  },
+  {
+    "id": "manual-hokkaido-ouginoyu",
+    "name": "扇の湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市西区琴似3条4丁目1-1",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市西区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/142-2/"
+  },
+  {
+    "id": "manual-hokkaido-fuminoyu",
+    "name": "文の湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市西区山の手5条2丁目2-24",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市西区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/144-2/"
+  },
+  {
+    "id": "manual-hokkaido-miharuyu",
+    "name": "美春湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市白石区南郷通7丁目北5-16",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市白石区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/129-2/",
+    "officialUrl": "http://www.nakazawa-bldg.com/miharuyu/"
+  },
+  {
+    "id": "manual-hokkaido-asahiyu",
+    "name": "朝日湯",
+    "prefecture": "北海道",
+    "address": "北海道小樽市緑2丁目2-10",
+    "addressSource": "公式/参照ページ",
+    "city": "小樽市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "小樽市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9c%9d%e6%97%a5%e6%b9%af/"
+  },
+  {
+    "id": "manual-hokkaido-taishouyuonsen",
+    "name": "大正湯温泉",
+    "prefecture": "北海道",
+    "address": "北海道小樽市花園4丁目14-15",
+    "addressSource": "公式/参照ページ",
+    "city": "小樽市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "小樽市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/209-2/"
+  },
+  {
+    "id": "manual-hokkaido-shinbutsuyuonsen",
+    "name": "神仏湯温泉",
+    "prefecture": "北海道",
+    "address": "北海道小樽市住ノ江1丁目5-1",
+    "addressSource": "公式/参照ページ",
+    "city": "小樽市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "小樽市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/208-2/"
+  },
+  {
+    "id": "manual-hokkaido-higashinoyu",
+    "name": "東の湯",
+    "prefecture": "北海道",
+    "address": "北海道江別市野幌東町13-14",
+    "addressSource": "公式/参照ページ",
+    "city": "江別市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "江別市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/182-2/"
+  },
+  {
+    "id": "manual-hokkaido-kiyomiyu",
+    "name": "清美湯",
+    "prefecture": "北海道",
+    "address": "北海道江別市あけぼの町14-13",
+    "addressSource": "公式/参照ページ",
+    "city": "江別市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "江別市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/179-2/"
+  },
+  {
+    "id": "manual-hokkaido-fukunoyu",
+    "name": "福の湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市北区新琴似7条6丁目6-1",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市北区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/172-2/",
+    "officialUrl": "http://www.fukunoyu.net/"
+  },
+  {
+    "id": "manual-hokkaido-okunoyu",
+    "name": "奥の湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市北区北31条西3丁目4-15",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市北区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/170-2/",
+    "officialUrl": "http://okunoyu-sentou.com/"
+  },
+  {
+    "id": "manual-hokkaido-hokutoyu",
+    "name": "北都湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市北区北27条西7丁目2-1",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市北区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/166-2/"
+  },
+  {
+    "id": "manual-hokkaido-akebonoyu",
+    "name": "あけぼの湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市手稲区曙6条1丁目1-28",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市手稲区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/150-2/"
+  },
+  {
+    "id": "manual-hokkaido-touhouyu",
+    "name": "東豊湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市豊平区豊平8条8丁目1-7",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市豊平区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/119-2/"
+  },
+  {
+    "id": "manual-hokkaido-kawazoeyu",
+    "name": "川沿湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市南区川沿4条3丁目2-1",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市南区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/116-2/"
+  },
+  {
+    "id": "manual-hokkaido-tsurunoyu",
+    "name": "鶴の湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南19条西7丁目3-1",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市中央区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/114-2/"
+  },
+  {
+    "id": "manual-hokkaido-suehiroyu",
+    "name": "末広湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区南11条西12丁目1-12",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市中央区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/111-2/"
+  },
+  {
+    "id": "manual-hokkaido-taihouyunumanohata",
+    "name": "大豊湯 沼ノ端",
+    "prefecture": "北海道",
+    "address": "北海道苫小牧市字沼ノ端中央4丁目4-19",
+    "addressSource": "公式/参照ページ",
+    "city": "苫小牧市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "苫小牧市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/502-2/",
+    "officialUrl": "http://www.taihouyu-n.com"
+  },
+  {
+    "id": "manual-hokkaido-kitamiharaonsen",
+    "name": "北美原温泉",
+    "prefecture": "北海道",
+    "address": "北海道函館市北美原1丁目18-16",
+    "addressSource": "公式/参照ページ",
+    "city": "函館市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "函館市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/326-2/"
+  },
+  {
+    "id": "manual-hokkaido-ouseiyokujou",
+    "name": "桜成浴場",
+    "prefecture": "北海道",
+    "address": "北海道函館市上新川町5-6",
+    "addressSource": "公式/参照ページ",
+    "city": "函館市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "函館市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/317-2/"
+  },
+  {
+    "id": "manual-hokkaido-minatoyu",
+    "name": "港湯",
+    "prefecture": "北海道",
+    "address": "北海道函館市港町1丁目20-20",
+    "addressSource": "公式/参照ページ",
+    "city": "函館市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "函館市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/316-2/"
+  },
+  {
+    "id": "manual-hokkaido-hanazonoonsen",
+    "name": "花園温泉",
+    "prefecture": "北海道",
+    "address": "北海道函館市花園町40-34",
+    "addressSource": "公式/参照ページ",
+    "city": "函館市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "函館市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/309-2/"
+  },
+  {
+    "id": "manual-hokkaido-nishikiyu",
+    "name": "にしき温泉",
+    "prefecture": "北海道",
+    "address": "北海道函館市深堀町13-2",
+    "addressSource": "公式/参照ページ",
+    "city": "函館市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "函館市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/308-2/"
+  },
+  {
+    "id": "manual-hokkaido-kirinoyu",
+    "name": "桐の湯",
+    "prefecture": "北海道",
+    "address": "北海道函館市松陰町10-12",
+    "addressSource": "公式/参照ページ",
+    "city": "函館市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "函館市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/307-2/"
+  },
+  {
+    "id": "manual-hokkaido-masagoyu",
+    "name": "政吾湯",
+    "prefecture": "北海道",
+    "address": "北海道浦河郡浦河町堺町東1丁目11-1",
+    "addressSource": "公式/参照ページ",
+    "city": "浦河郡浦河町",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "浦河郡浦河町"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/508-2/",
+    "officialUrl": "http://www9.plala.or.jp/masagoyu/"
+  },
+  {
+    "id": "manual-hokkaido-kouenyu",
+    "name": "公園湯",
+    "prefecture": "北海道",
+    "address": "北海道苫小牧市泉町1丁目2-10",
+    "addressSource": "公式/参照ページ",
+    "city": "苫小牧市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "苫小牧市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/503-2/",
+    "officialUrl": "http://www.kouenyu.com"
+  },
+  {
+    "id": "manual-hokkaido-kikusuiyu",
+    "name": "菊水湯",
+    "prefecture": "北海道",
+    "address": "北海道旭川市6条西6丁目1-7",
+    "addressSource": "公式/参照ページ",
+    "city": "旭川市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "旭川市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/804-2/"
+  },
+  {
+    "id": "manual-hokkaido-tayanoyu",
+    "name": "田家の湯",
+    "prefecture": "北海道",
+    "address": "北海道函館市田家町5番11号",
+    "addressSource": "公式/参照ページ",
+    "city": "函館市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "函館市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/337-2/"
+  },
+  {
+    "id": "manual-hokkaido-satsukiyu",
+    "name": "さつき湯",
+    "prefecture": "北海道",
+    "address": "北海道札幌市中央区北5条西24丁目3-11",
+    "addressSource": "公式/参照ページ",
+    "city": "札幌市中央区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "札幌市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/105-2/"
+  },
+  {
+    "id": "manual-hokkaido-sakaeyu",
+    "name": "栄湯",
+    "prefecture": "北海道",
+    "address": "北海道釧路市新栄町1-20",
+    "addressSource": "公式/参照ページ",
+    "city": "釧路市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "釧路市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/911-2/",
+    "officialUrl": "http://sakaeyu946.com/"
+  },
+  {
+    "id": "manual-hokkaido-harunoyu",
+    "name": "晴の湯",
+    "prefecture": "北海道",
+    "address": "北海道釧路市武佐2丁目28-6",
+    "addressSource": "公式/参照ページ",
+    "city": "釧路市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "釧路市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/903-2/"
+  },
+  {
+    "id": "manual-hokkaido-minatoyu-nemuro",
+    "name": "みなと湯",
+    "prefecture": "北海道",
+    "address": "北海道根室市海岸町2-6",
+    "addressSource": "公式/参照ページ",
+    "city": "根室市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "根室市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/1002-2/"
+  },
+  {
+    "id": "manual-hokkaido-koueiyu",
+    "name": "高栄湯",
+    "prefecture": "北海道",
+    "address": "北海道北見市高栄西町7丁目5-4",
+    "addressSource": "公式/参照ページ",
+    "city": "北見市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "北見市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/1303-2/"
+  },
+  {
+    "id": "manual-hokkaido-jiyuugaokaonsen",
+    "name": "天然の湯 自由ヶ丘温泉",
+    "prefecture": "北海道",
+    "address": "北海道帯広市自由ヶ丘4丁目4-19",
+    "addressSource": "公式/参照ページ",
+    "city": "帯広市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "帯広市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/1110-2/"
+  },
+  {
+    "id": "manual-hokkaido-shirakabaonsen",
+    "name": "白樺温泉",
+    "prefecture": "北海道",
+    "address": "北海道帯広市白樺16条西12丁目6",
+    "addressSource": "公式/参照ページ",
+    "city": "帯広市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "帯広市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/1108-2/"
+  },
+  {
+    "id": "manual-hokkaido-kounanonsen",
+    "name": "光南温泉",
+    "prefecture": "北海道",
+    "address": "北海道帯広市東2条南19丁目15",
+    "addressSource": "公式/参照ページ",
+    "city": "帯広市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "帯広市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/1106-2/",
+    "officialUrl": "http://www.h-kounan.com/"
+  },
+  {
+    "id": "manual-hokkaido-nijinoyu",
+    "name": "虹の湯",
+    "prefecture": "北海道",
+    "address": "北海道旭川市永山6条15丁目6-5",
+    "addressSource": "公式/参照ページ",
+    "city": "旭川市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "旭川市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/824-2/"
+  },
+  {
+    "id": "manual-hokkaido-yuuransen",
+    "name": "湯らん銭",
+    "prefecture": "北海道",
+    "address": "北海道旭川市忠和3条7丁目2-1",
+    "addressSource": "公式/参照ページ",
+    "city": "旭川市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "旭川市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/826-2/",
+    "officialUrl": "https://yu-ransen.com/"
+  },
+  {
+    "id": "manual-hokkaido-ikoiyu",
+    "name": "いこい湯",
+    "prefecture": "北海道",
+    "address": "北海道旭川市5条通24丁目",
+    "addressSource": "公式/参照ページ",
+    "city": "旭川市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "旭川市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/808-2/"
+  },
+  {
+    "id": "manual-hokkaido-daikokuyu",
+    "name": "大黒湯",
+    "prefecture": "北海道",
+    "address": "北海道旭川市3条17丁目右2号",
+    "addressSource": "公式/参照ページ",
+    "city": "旭川市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "旭川市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/806-2/"
+  },
+  {
+    "id": "manual-hokkaido-taikiyuharutoriten",
+    "name": "大喜湯 春採店",
+    "prefecture": "北海道",
+    "address": "北海道釧路市春採7丁目1番45号",
+    "addressSource": "公式/参照ページ",
+    "city": "釧路市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "釧路市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/921-2/",
+    "officialUrl": "http://www.taikiyu.com/"
+  },
+  {
+    "id": "manual-hokkaido-kikunoyu",
+    "name": "菊の湯",
+    "prefecture": "北海道",
+    "address": "北海道旭川市神楽5条14丁目2-17レジデンス菊1階",
+    "addressSource": "公式/参照ページ",
+    "city": "旭川市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "旭川市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/802-2/"
+  },
+  {
+    "id": "manual-hokkaido-kirakunoyu",
+    "name": "喜楽来の湯",
+    "prefecture": "北海道",
+    "address": "北海道標津郡標津町南8条西1-4-1",
+    "addressSource": "公式/参照ページ",
+    "city": "標津郡標津町",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "標津郡標津町"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kita-no-sento.com/sento/1009-2/"
+  },
+  {
+    "id": "manual-aichi-gorakuyu",
+    "name": "娯楽湯",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市千種区春岡2-24-20",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市千種区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "名古屋市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/1"
+  },
+  {
+    "id": "manual-aichi-daiko-onsen",
+    "name": "大幸温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市東区大幸3-15-6",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市東区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/8"
+  },
+  {
+    "id": "manual-aichi-hotokuyu",
+    "name": "報徳湯",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市北区平安2-20-43",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市北区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "名古屋市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/13"
+  },
+  {
+    "id": "manual-aichi-hira-onsen",
+    "name": "比良温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市西区清里町337",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市西区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/16",
+    "officialUrl": "https://hira8002.stars.ne.jp/"
+  },
+  {
+    "id": "manual-aichi-odai-onsen",
+    "name": "小田井温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市西区上小田井2-122",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市西区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/17"
+  },
+  {
+    "id": "manual-aichi-daikokuyu",
+    "name": "大黒湯",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中村区二ツ橋町2-58",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市中村区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "名古屋市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/22"
+  },
+  {
+    "id": "manual-aichi-terebi-onsen",
+    "name": "テレビ温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中村区牛田通1-35",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市中村区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/26"
+  },
+  {
+    "id": "manual-aichi-kusunokiyu",
+    "name": "楠湯",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中村区中村本町1-35",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市中村区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "名古屋市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/27"
+  },
+  {
+    "id": "manual-aichi-hibitsu-onsen",
+    "name": "日比津温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中村区高道町6-4-16",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市中村区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/30"
+  },
+  {
+    "id": "manual-aichi-suminoyu",
+    "name": "炭の湯",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中村区亀島2-11-8",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市中村区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "名古屋市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/32",
+    "officialUrl": "http://suminoyuhotel.com/"
+  },
+  {
+    "id": "manual-aichi-eirakuyu",
+    "name": "永楽湯",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区大須1-19-2",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市中区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "名古屋市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/34"
+  },
+  {
+    "id": "manual-aichi-yoro-onsen",
+    "name": "養老温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市中区新栄1-32-5",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市中区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/35",
+    "officialUrl": "http://yourou.crayonsite.net/"
+  },
+  {
+    "id": "manual-aichi-ontake-onsen",
+    "name": "御嶽温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市昭和区御器所3-10-7",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市昭和区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/36"
+  },
+  {
+    "id": "manual-aichi-hirojiyu",
+    "name": "広路湯",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市昭和区折戸町3-6",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市昭和区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "名古屋市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/37"
+  },
+  {
+    "id": "manual-aichi-kawasumiyu",
+    "name": "川澄湯",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市瑞穂区川澄町2-20",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市瑞穂区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "名古屋市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/40"
+  },
+  {
+    "id": "manual-aichi-sakaeyu",
+    "name": "栄湯",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市瑞穂区船原町2-6",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市瑞穂区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "名古屋市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/42"
+  },
+  {
+    "id": "manual-aichi-tamanoyu",
+    "name": "玉の湯",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市瑞穂区弥富通5-56-2",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市瑞穂区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "名古屋市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/44"
+  },
+  {
+    "id": "manual-aichi-eitoku-onsen",
+    "name": "永徳温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市港区野跡1-106",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市港区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/50"
+  },
+  {
+    "id": "manual-aichi-shibata-onsen",
+    "name": "柴田温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市南区元柴田西町1-18-1",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市南区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/56"
+  },
+  {
+    "id": "manual-aichi-sankichi-onsen",
+    "name": "三吉温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市南区三吉町2-54",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市南区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/59"
+  },
+  {
+    "id": "manual-aichi-nagoya-onsen",
+    "name": "名古屋温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市南区城下町1-15",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市南区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/60"
+  },
+  {
+    "id": "manual-aichi-yamada-onsen",
+    "name": "山田温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市南区粕畠町2-25",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市南区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/61"
+  },
+  {
+    "id": "manual-aichi-narumi-onsen",
+    "name": "鳴海温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県名古屋市緑区鳴海町字向田179",
+    "addressSource": "公式/参照ページ",
+    "city": "名古屋市緑区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "名古屋市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/63",
+    "officialUrl": "https://www.midori-up.com/narumionsen"
+  },
+  {
+    "id": "manual-aichi-kamezakinoyu",
+    "name": "亀崎の湯",
+    "prefecture": "愛知県",
+    "address": "愛知県半田市亀崎北浦町2-31",
+    "addressSource": "公式/参照ページ",
+    "city": "半田市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "半田市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/69"
+  },
+  {
+    "id": "manual-aichi-shimizu-onsen",
+    "name": "清水温泉",
+    "prefecture": "愛知県",
+    "address": "愛知県瀬戸市陶原町3-49",
+    "addressSource": "公式/参照ページ",
+    "city": "瀬戸市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "瀬戸市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/71"
+  },
+  {
+    "id": "manual-aichi-iwamotoyu",
+    "name": "岩本湯",
+    "prefecture": "愛知県",
+    "address": "愛知県春日井市花長町2-5-9",
+    "addressSource": "公式/参照ページ",
+    "city": "春日井市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "春日井市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/74"
+  },
+  {
+    "id": "manual-aichi-sugitoyokujo",
+    "name": "杉戸浴場",
+    "prefecture": "愛知県",
+    "address": "愛知県一宮市大宮3-3-20",
+    "addressSource": "公式/参照ページ",
+    "city": "一宮市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "一宮市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/80",
+    "officialUrl": "http://sugitoyokujyou.com/"
+  },
+  {
+    "id": "manual-yamanashi-isawa-onsen",
+    "name": "石和温泉",
+    "prefecture": "山梨県",
+    "address": "山梨県笛吹市石和町市部1091-2",
+    "addressSource": "公式/参照ページ",
+    "city": "笛吹市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "笛吹市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://yamanashi.k-o-i.jp/"
+  },
+  {
+    "id": "manual-yamanashi-fuji-onsen",
+    "name": "ふじ温泉",
+    "prefecture": "山梨県",
+    "address": "山梨県甲府市住吉4-13-1",
+    "addressSource": "公式/参照ページ",
+    "city": "甲府市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "甲府市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://yamanashi.k-o-i.jp/"
+  },
+  {
+    "id": "manual-ishikawa-hyotanyu",
+    "name": "瓢箪湯",
+    "prefecture": "石川県",
+    "address": "石川県金沢市瓢箪町1番7号",
+    "addressSource": "公式/参照ページ",
+    "city": "金沢市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "金沢市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://ishikawa1010.com/bath/11/"
+  },
+  {
+    "id": "manual-ishikawa-kobashiyu",
+    "name": "こばし湯",
+    "prefecture": "石川県",
+    "address": "石川県金沢市東山3丁目16番3号",
+    "addressSource": "公式/参照ページ",
+    "city": "金沢市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "金沢市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://ishikawa1010.com/bath/13/"
+  },
+  {
+    "id": "manual-ishikawa-mikawa-onsen-anzannoyu",
+    "name": "美川温泉 安産の湯",
+    "prefecture": "石川県",
+    "address": "石川県白山市平加町ワ6番地2",
+    "addressSource": "公式/参照ページ",
+    "city": "白山市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "白山市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://ishikawa1010.com/bath/32/"
+  },
+  {
+    "id": "manual-niigata-komatsuyu-kameda",
+    "name": "小松湯亀田",
+    "prefecture": "新潟県",
+    "address": "新潟県新潟市江南区亀田新明町2-6-24",
+    "addressSource": "公式/参照ページ",
+    "city": "新潟市江南区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "新潟市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://niigata268.com/public_bath/%E5%B0%8F%E6%9D%BE%E6%B9%AF/"
+  },
+  {
+    "id": "manual-niigata-iidenoyu",
+    "name": "いいでの湯",
+    "prefecture": "新潟県",
+    "address": "新潟県新発田市大栄町1-5-1",
+    "addressSource": "公式/参照ページ",
+    "city": "新発田市",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "新発田市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://niigata268.com/public_bath/%E3%81%84%E3%81%84%E3%81%A7%E3%81%AE%E6%B9%AF/"
+  },
+  {
+    "id": "manual-tottori-ou-land",
+    "name": "OUランド",
+    "prefecture": "鳥取県",
+    "address": "鳥取県米子市皆生温泉1丁目18-1",
+    "addressSource": "公式/参照ページ",
+    "city": "米子市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "米子市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://tottori1010.web.fc2.com/ou.html",
+    "officialUrl": "https://www.ou-kaike.co.jp/"
+  },
+  {
+    "id": "manual-fukuoka-kikuyu",
+    "name": "きく湯",
+    "prefecture": "福岡県",
+    "address": "福岡県北九州市門司区清見1-6-17",
+    "addressSource": "公式/参照ページ",
+    "city": "北九州市門司区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "北九州市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://fukuoka1010.com/kitakyu/kikuyu/"
+  },
+  {
+    "id": "manual-fukuoka-fujinoyu",
+    "name": "ふじの湯",
+    "prefecture": "福岡県",
+    "address": "福岡県北九州市門司区下馬寄7-22",
+    "addressSource": "公式/参照ページ",
+    "city": "北九州市門司区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "北九州市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://fukuoka1010.com/kitakyu/fujinoyu/"
+  },
+  {
+    "id": "manual-fukuoka-daikokuyu",
+    "name": "大黒湯",
+    "prefecture": "福岡県",
+    "address": "福岡県北九州市小倉北区中島1-15-1",
+    "addressSource": "公式/参照ページ",
+    "city": "北九州市小倉北区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "北九州市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://fukuoka1010.com/kitakyu/daikokuyu-kokurakita/"
+  },
+  {
+    "id": "manual-fukuoka-sachi-onsen",
+    "name": "幸温泉",
+    "prefecture": "福岡県",
+    "address": "福岡県北九州市小倉南区北方3-12-1",
+    "addressSource": "公式/参照ページ",
+    "city": "北九州市小倉南区",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "北九州市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://fukuoka1010.com/kitakyu/sachionsen/"
+  },
+  {
+    "id": "manual-fukuoka-nagaoyu",
+    "name": "長尾湯",
+    "prefecture": "福岡県",
+    "address": "福岡県福岡市城南区長尾1-14-11",
+    "addressSource": "公式/参照ページ",
+    "city": "福岡市城南区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "福岡市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://fukuoka1010.com/fukuoka/nagaoyu/"
+  },
+  {
+    "id": "manual-kumamoto-daifukuyu",
+    "name": "大福湯",
+    "prefecture": "熊本県",
+    "address": "熊本県熊本市中央区坪井2-5-28",
+    "addressSource": "公式/参照ページ",
+    "city": "熊本市中央区",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "熊本市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://kuma1010.com/custom/399"
+  },
+  {
+    "id": "manual-kagoshima-miyako-onsen",
+    "name": "みやこ温泉",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市上竜尾町5-28",
+    "addressSource": "公式/参照ページ",
+    "city": "鹿児島市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "鹿児島市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-1.php"
+  },
+  {
+    "id": "manual-kagoshima-sakamoto-onsen",
+    "name": "坂元温泉",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市坂元町18-19",
+    "addressSource": "公式/参照ページ",
+    "city": "鹿児島市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "鹿児島市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-3.php"
+  },
+  {
+    "id": "manual-kagoshima-shiroyama-chojusen",
+    "name": "城山長寿泉",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市城山町20番1号",
+    "addressSource": "公式/参照ページ",
+    "city": "鹿児島市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "鹿児島市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-75.php"
+  },
+  {
+    "id": "manual-kagoshima-kasuga-onsen",
+    "name": "春日温泉",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市下荒田1丁目28-1",
+    "addressSource": "公式/参照ページ",
+    "city": "鹿児島市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "鹿児島市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/kamoike-kounan/post-4.php"
+  },
+  {
+    "id": "manual-kagoshima-takeoka-onsen",
+    "name": "武岡温泉",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市田上6-9-26",
+    "addressSource": "公式/参照ページ",
+    "city": "鹿児島市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "鹿児島市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-36.php"
+  },
+  {
+    "id": "manual-kagoshima-nagayoshi-onsen",
+    "name": "永吉温泉",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市永吉1-33-6",
+    "addressSource": "公式/参照ページ",
+    "city": "鹿児島市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "鹿児島市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-34.php"
+  },
+  {
+    "id": "manual-kagoshima-keikokuen",
+    "name": "渓谷苑",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市東佐多町710-2",
+    "addressSource": "公式/参照ページ",
+    "city": "鹿児島市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "鹿児島市",
+      "温泉"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/yoshino-yoshida/post-18.php"
   }
 ];

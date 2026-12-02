@@ -147249,6 +147249,4025 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-maruyamaonsen"
+    ],
+    "name": "円山温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市中央区南6条西23丁目5-2",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/102-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-563-9195",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/102-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜20:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/102-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜•木曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/102-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（乾）",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/102-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-kirakuyu"
+    ],
+    "name": "喜楽湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市中央区南4条西10丁目1010",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/103-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-511-5617",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/103-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00〜20:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/103-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜、金曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/103-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "乾サウナ、ミストサウナ、水風呂、超音波風呂、薬風呂、ラドン風呂、電気風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/103-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-taihouyu"
+    ],
+    "name": "大豊湯",
+    "officialUrl": "https://www.taihouyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市白石区北郷3条3丁目1-9",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/130-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-874-5548",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/130-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:30（受付22時迄）",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/130-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/130-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナなど",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/130-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-shouchikuyu"
+    ],
+    "name": "松竹湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市豊平区美園7条3丁目3-13",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9d%be%e7%ab%b9%e6%b9%af/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-841-4177",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9d%be%e7%ab%b9%e6%b9%af/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜22:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9d%be%e7%ab%b9%e6%b9%af/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日、土曜日",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9d%be%e7%ab%b9%e6%b9%af/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（湿）、超音波、気泡風呂（バイブラ）、電気風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9d%be%e7%ab%b9%e6%b9%af/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-sennariyu"
+    ],
+    "name": "千成湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市豊平区平岸2条2丁目2-6",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/136-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-831-8243",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/136-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜21:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/136-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜、第1・第3月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/136-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "電気サウナ（乾式、遠赤盤使用）、超音波薬湯、気泡風呂（バイブラ）電気風呂、流れ風呂（主浴、壁より滝のように流れています）水風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/136-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-fujinoyu"
+    ],
+    "name": "藤の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市手稲区手稲本町2条2丁目2-15",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/149-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-681-3217",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/149-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:35〜21:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/149-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/149-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（湿）、超音波、気泡風呂（バイブラ）、水風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/149-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-taishouyu"
+    ],
+    "name": "大照湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市豊平区西岡4条1丁目13-43",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/138-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-852-1835",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/138-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜21:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/138-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/138-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（乾）・気泡風呂（バイブラ）・水風呂・電気風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/138-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-makomanaiyu"
+    ],
+    "name": "真駒内湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市南区真駒内上町3丁目2-7",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/141-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-581-1878",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/141-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜22:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/141-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜、金曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/141-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽はラジウム浴泉、スチームサウナ、水風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/141-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-ouginoyu"
+    ],
+    "name": "扇の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市西区琴似3条4丁目1-1",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/142-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-611-6746",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/142-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:30〜22:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/142-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/142-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（乾）、水風呂、超音波、気泡風呂（バイブラ）、薬湯、電気風呂、水シャワー",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/142-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-fuminoyu"
+    ],
+    "name": "文の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市西区山の手5条2丁目2-24",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/144-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-621-6846",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/144-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/144-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜・金曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/144-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（湿）・水風呂・超音波・気泡風呂（バイブラ）・薬湯・打たせ湯・ボディシャワー・ラドンシリカブラック",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/144-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-miharuyu"
+    ],
+    "name": "美春湯",
+    "officialUrl": "http://www.nakazawa-bldg.com/miharuyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市白石区南郷通7丁目北5-16",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/129-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-864-1754（家族風呂 011-861-2254）",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/129-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:45〜21:45",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/129-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/129-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽／40〜41℃、ジェットバス、白湯 副浴槽／42〜43℃、バイブラバス、日替入浴剤 サウナ／男性ドライ約90℃、女性スチーム約50℃ 貴重品ロッカー、ドライヤー、マッサージチェア無料",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/129-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-asahiyu"
+    ],
+    "name": "朝日湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道小樽市緑2丁目2-10",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9c%9d%e6%97%a5%e6%b9%af/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0134-22-2604",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9c%9d%e6%97%a5%e6%b9%af/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜22:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9c%9d%e6%97%a5%e6%b9%af/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9c%9d%e6%97%a5%e6%b9%af/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "スチームサウナ・ラドン風呂・マグマ風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9c%9d%e6%97%a5%e6%b9%af/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-taishouyuonsen"
+    ],
+    "name": "大正湯温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道小樽市花園4丁目14-15",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/209-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0134-23-1893",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/209-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/209-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/209-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "水風呂、スチームサウナ、打たせ湯、宿泊施設",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/209-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-shinbutsuyuonsen"
+    ],
+    "name": "神仏湯温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道小樽市住ノ江1丁目5-1",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/208-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0134-22-3893",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/208-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:30〜25:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/208-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/208-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "乾式サウナ・水風呂・超音波",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/208-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-higashinoyu"
+    ],
+    "name": "東の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道江別市野幌東町13-14",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/182-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-383-7396",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/182-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜21:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/182-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/182-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-kiyomiyu"
+    ],
+    "name": "清美湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道江別市あけぼの町14-13",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/179-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-382-2978",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/179-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 17:00〜22:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/179-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日・土曜日",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/179-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "スチームサウナ、水風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/179-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-fukunoyu"
+    ],
+    "name": "福の湯",
+    "officialUrl": "http://www.fukunoyu.net/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市北区新琴似7条6丁目6-1",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/172-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-761-5097",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/172-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜22:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/172-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/172-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "蒸気サウナ、水風呂、超音波、気泡風呂、ラドン",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/172-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-okunoyu"
+    ],
+    "name": "奥の湯",
+    "officialUrl": "http://okunoyu-sentou.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市北区北31条西3丁目4-15",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/170-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-726-1813",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/170-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:45〜22:45",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/170-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/170-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "遠赤外線ガスサウナ（乾）、ブラックシリカ風呂、ボディシャワー、水風呂、超音波風呂（週替り薬湯）、女性のみオカマドライヤー有り",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/170-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-hokutoyu"
+    ],
+    "name": "北都湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市北区北27条西7丁目2-1",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/166-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-716-1463",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/166-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜21:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/166-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/166-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（乾）、超音波、電気風呂、水風呂、ラドン",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/166-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-akebonoyu"
+    ],
+    "name": "あけぼの湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市手稲区曙6条1丁目1-28",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/150-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-682-3070",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/150-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜21:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/150-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜・月1回不定休有",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/150-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "水風呂、電気風呂、超音波、気泡風呂（バイブラ）、サウナ（乾）休止中",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/150-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "サウナ（乾）は休止中",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/150-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-touhouyu"
+    ],
+    "name": "東豊湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市豊平区豊平8条8丁目1-7",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/119-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-811-0241",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/119-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜22:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/119-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/119-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "遠赤外線サウナ・超音波・気泡風呂（バイブラ）・水風呂・薬湯・ボディシャワー・シリカブラックの湯",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/119-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-kawazoeyu"
+    ],
+    "name": "川沿湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市南区川沿4条3丁目2-1",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/116-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-571-1704",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/116-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜21:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/116-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜・木曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/116-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（乾）・遠赤外線・気泡風呂（バイブラ）・流れ風呂・ブラックシリカ・水風呂・薬草風呂・ボディシャワー",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/116-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-tsurunoyu"
+    ],
+    "name": "鶴の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市中央区南19条西7丁目3-1",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/114-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-511-6615",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/114-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜21:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/114-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、第2・第4金曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/114-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（乾）・超音波",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/114-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-suehiroyu"
+    ],
+    "name": "末広湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市中央区南11条西12丁目1-12",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/111-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-561-7194",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/111-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜21:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/111-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜、第1・3木曜日",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/111-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "乾式サウナ、バイブラ風呂、超音波風呂、薬湯、水風呂、ラジウム風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/111-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-taihouyunumanohata"
+    ],
+    "name": "大豊湯 沼ノ端",
+    "officialUrl": "http://www.taihouyu-n.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道苫小牧市字沼ノ端中央4丁目4-19",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/502-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0144-55-2281",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/502-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜23:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/502-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜（祝日の場合は翌日の火曜日）",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/502-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、超音波・電気風呂、水風呂、水シャワー、乾式サウナ",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/502-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-kitamiharaonsen"
+    ],
+    "name": "北美原温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道函館市北美原1丁目18-16",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/326-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0138-47-2666",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/326-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "朝5時〜8時 昼12時〜夜12時",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/326-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜(祝日の場合は営業)",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/326-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、水風呂、露天風呂有り。 泉質はナトリウム・カルシウム塩化物泉",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/326-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-ouseiyokujou"
+    ],
+    "name": "桜成浴場",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道函館市上新川町5-6",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/317-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0138-42-2550",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/317-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:20〜22:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/317-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/317-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ジェットバス、薬草湯、サウナ、水シャワー、ボディシャワー",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/317-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-minatoyu"
+    ],
+    "name": "港湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道函館市港町1丁目20-20",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/316-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0138-41-9055",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/316-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜21:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/316-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/316-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ室、ジャグジー、ジェット風呂、薬湯",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/316-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-hanazonoonsen"
+    ],
+    "name": "花園温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道函館市花園町40-34",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/309-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0138-51-1310",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/309-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00〜23:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/309-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/309-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、水風呂、露天風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/309-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-nishikiyu"
+    ],
+    "name": "にしき温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道函館市深堀町13-2",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/308-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0138-51-2100",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/308-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 AM5:00〜9:00（朝風呂）、PM12:00〜22:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/308-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/308-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "源泉かけ流し大浴槽、漢方薬湯、中温風呂、ジェット風呂、水風呂、乾式サウナ、ミストサウナ、飲泉",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/308-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-kirinoyu"
+    ],
+    "name": "桐の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道函館市松陰町10-12",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/307-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0138-51-4815",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/307-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:30〜21:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/307-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/307-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、超音波（背中、腰、足裏）、バイブラ、ボディシャワー",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/307-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-masagoyu"
+    ],
+    "name": "政吾湯",
+    "officialUrl": "http://www9.plala.or.jp/masagoyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道浦河郡浦河町堺町東1丁目11-1",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/508-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0146-22-2645",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/508-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜21:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/508-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/508-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "薬湯・バイブラジェットバス・岩風呂・スチームサウナ・水風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/508-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-kouenyu"
+    ],
+    "name": "公園湯",
+    "officialUrl": "http://www.kouenyu.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道苫小牧市泉町1丁目2-10",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/503-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0144-33-9454",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/503-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜21:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/503-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜・火曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/503-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "☆主浴槽はブラックシリカと薬湯のダブル効果で温まるよ〜 ☆ジェットバスは毎月テーマに合わせて毎週違う薬湯でスッキリ美肌に。 ☆ラムネの湯はナノサイズのガスが解けたお風呂（ウルトラファインバブル） 水・土・日曜日は炭酸風呂、木・金曜日は水素風呂 いいね〜 ☆スチームサウナにブラックシリカ。汗を流せばリフレッシュ!",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/503-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-kikusuiyu"
+    ],
+    "name": "菊水湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道旭川市6条西6丁目1-7",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/804-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0166-22-3062",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/804-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜22:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/804-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/804-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、露天風呂あり",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/804-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-tayanoyu"
+    ],
+    "name": "田家の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道函館市田家町5番11号",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/337-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0138-42-1126",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/337-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/337-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/337-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ室、水風呂、薬湯風呂（週替）",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/337-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-satsukiyu"
+    ],
+    "name": "さつき湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道札幌市中央区北5条西24丁目3-11",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/105-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "011-631-5788",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/105-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜22:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/105-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週 火曜 金曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/105-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ、水風呂、バイブラー風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/105-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-sakaeyu"
+    ],
+    "name": "栄湯",
+    "officialUrl": "http://sakaeyu946.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道釧路市新栄町1-20",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/911-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0154-22-8960",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/911-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00〜23:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/911-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/911-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ室、露天風呂、水風呂、日替わり薬湯",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/911-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-harunoyu"
+    ],
+    "name": "晴の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道釧路市武佐2丁目28-6",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/903-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0154-65-5095",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/903-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "月〜土12:00〜23:00 日·祝日10:00〜23:00（最終受付時間22:30まで)",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/903-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/903-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、ジェットバス、薬湯、水風呂、サウナ",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/903-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-minatoyu-nemuro"
+    ],
+    "name": "みなと湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道根室市海岸町2-6",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1002-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0153-23-4450",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1002-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00（日曜日 10:00〜）",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1002-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1002-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1002-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-koueiyu"
+    ],
+    "name": "高栄湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道北見市高栄西町7丁目5-4",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1303-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0157-24-9886",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1303-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "月〜土 14:00〜22:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1303-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第1・第3月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1303-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ室、水風呂",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1303-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-jiyuugaokaonsen"
+    ],
+    "name": "天然の湯 自由ヶ丘温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道帯広市自由ヶ丘4丁目4-19",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1110-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0155-35-1126",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1110-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:30〜深夜0:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1110-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "（1月1日）元旦のみ",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1110-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ、ボナサームサウナ（女性のみ）、冷鉱泉（水風呂）、北海道産モール泉、電気風呂、うたせ湯",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1110-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-shirakabaonsen"
+    ],
+    "name": "白樺温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道帯広市白樺16条西12丁目6",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1108-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0155-36-2821",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1108-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜23:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1108-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1108-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、岩風呂、バイブラ風呂、水風呂、遠赤外線サウナ",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1108-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-kounanonsen"
+    ],
+    "name": "光南温泉",
+    "officialUrl": "http://www.h-kounan.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道帯広市東2条南19丁目15",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1106-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0155-23-7353",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1106-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00〜11:00、14:00〜23:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1106-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "年末年始",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1106-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、水風呂、ジェットバス、バイブラバス、打たせ湯",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1106-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-nijinoyu"
+    ],
+    "name": "虹の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道旭川市永山6条15丁目6-5",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/824-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0166-48-2691",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/824-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/824-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/824-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ジャグジー、バイブラ、水風呂 サウナ（フィンランド式オートロウリュサウナ）",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/824-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-yuuransen"
+    ],
+    "name": "湯らん銭",
+    "officialUrl": "https://yu-ransen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道旭川市忠和3条7丁目2-1",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/826-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0166-69-2619",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/826-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00〜23:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/826-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/826-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-ikoiyu"
+    ],
+    "name": "いこい湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道旭川市5条通24丁目",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/808-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0166-32-9548",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/808-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜21:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/808-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/808-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "湿式サウナ",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/808-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-daikokuyu"
+    ],
+    "name": "大黒湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道旭川市3条17丁目右2号",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/806-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0166-23-1836",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/806-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:30",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/806-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/806-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "超音波、バイブラ、低周波電気、露天風呂、乾式サウナ",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/806-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-taikiyuharutoriten"
+    ],
+    "name": "大喜湯 春採店",
+    "officialUrl": "http://www.taikiyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道釧路市春採7丁目1番45号",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/921-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0154-46-5558",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/921-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 12:00～23:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/921-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無し（機械メンテナンス作業等で臨時休業有り）",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/921-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "大浴場 小浴場 ジェット風呂 露天 サウナ 水風呂 食堂 宿泊施設もあります。（条件あります）",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/921-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-kikunoyu"
+    ],
+    "name": "菊の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道旭川市神楽5条14丁目2-17レジデンス菊1階",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/802-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "090-8537-1137",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/802-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "月曜日から土曜日 14:00〜24:00",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/802-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/802-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ジャグジー・バイブラ・水風呂 サウナ、整い椅子3台あります。",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/802-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hokkaido-kirakunoyu"
+    ],
+    "name": "喜楽来の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "北海道標津郡標津町南8条西1-4-1",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1009-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0153-82-3411",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1009-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～21:00（土日は13:00～21:00）",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1009-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "1月1日・2日",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1009-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（乾式）",
+        "sourceUrl": "https://www.kita-no-sento.com/sento/1009-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-gorakuyu"
+    ],
+    "name": "娯楽湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市千種区春岡2-24-20",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/1",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-762-7051",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/1",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00～24:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/1",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/1",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/1",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "その他サウナ（ミスト・塩など）：無料サービス",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/1",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-daiko-onsen"
+    ],
+    "name": "大幸温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市東区大幸3-15-6",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/8",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-721-7601",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/8",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30～23:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/8",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日・木曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/8",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/8",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/8",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-hotokuyu"
+    ],
+    "name": "報徳湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市北区平安2-20-43",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/13",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-981-3177",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/13",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～24:00（最終受付23:30）",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/13",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/13",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/13",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/13",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-hira-onsen"
+    ],
+    "name": "比良温泉",
+    "officialUrl": "https://hira8002.stars.ne.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市西区清里町337",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/16",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-501-8002",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/16",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～23:30・土日祝15:00～23:30",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/16",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/16",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/16",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：230円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/16",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-odai-onsen"
+    ],
+    "name": "小田井温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市西区上小田井2-122",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/17",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-501-5340",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/17",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00～22:30",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/17",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日・第2水曜日・第4水曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/17",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/17",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：200円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/17",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-daikokuyu"
+    ],
+    "name": "大黒湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市中村区二ツ橋町2-58",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/22",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-483-3460",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/22",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～23:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/22",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/22",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/22",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/22",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-terebi-onsen"
+    ],
+    "name": "テレビ温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市中村区牛田通1-35",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/26",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-471-5335",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/26",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～24:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/26",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/26",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/26",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/26",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-kusunokiyu"
+    ],
+    "name": "楠湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市中村区中村本町1-35",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/27",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-482-2727",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/27",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～22:30",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/27",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/27",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/27",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/27",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-hibitsu-onsen"
+    ],
+    "name": "日比津温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市中村区高道町6-4-16",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/30",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-481-8350",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/30",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～23:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/30",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日・金曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/30",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/30",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/30",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-suminoyu"
+    ],
+    "name": "炭の湯",
+    "officialUrl": "http://suminoyuhotel.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市中村区亀島2-11-8",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/32",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-462-8311",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/32",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00～23:00・【土日祝のみ朝営業】6:30～9:30",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/32",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/32",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/32",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "檜風呂・ジェット湯・電気風呂・遠赤外線サウナ・炭露天風呂",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/32",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "バスタオル必須。お持ちでない方は貸バスタオル（300円）をご利用ください。",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/32",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-eirakuyu"
+    ],
+    "name": "永楽湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市中区大須1-19-2",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/34",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-231-4990",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/34",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00～22:30（サウナは22時終了）",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/34",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/34",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/34",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/34",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-yoro-onsen"
+    ],
+    "name": "養老温泉",
+    "officialUrl": "http://yourou.crayonsite.net/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市中区新栄1-32-5",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/35",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-251-4030",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/35",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:30～22:30（サウナは21時30分終了）",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/35",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/35",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/35",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/35",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-ontake-onsen"
+    ],
+    "name": "御嶽温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市昭和区御器所3-10-7",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/36",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-881-9357",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/36",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～2:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/36",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/36",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/36",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "その他サウナ（ミスト・塩など）：100円、ラドンサウナ",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/36",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-hirojiyu"
+    ],
+    "name": "広路湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市昭和区折戸町3-6",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/37",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-751-2655",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/37",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～24:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/37",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "土曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/37",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/37",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：100円・サウナ用タオルレンタル",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/37",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-kawasumiyu"
+    ],
+    "name": "川澄湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市瑞穂区川澄町2-20",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/40",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-841-0492",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/40",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00～22:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/40",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜・第4火曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/40",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/40",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/40",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-sakaeyu"
+    ],
+    "name": "栄湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市瑞穂区船原町2-6",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/42",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-872-0743",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/42",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00～22:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/42",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/42",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/42",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：無料サービス（月曜休）",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/42",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-tamanoyu"
+    ],
+    "name": "玉の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市瑞穂区弥富通5-56-2",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/44",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-831-0469",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/44",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～22:30",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/44",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/44",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/44",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：無料サービス",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/44",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-eitoku-onsen"
+    ],
+    "name": "永徳温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市港区野跡1-106",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/50",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-382-8814",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/50",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～21:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/50",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/50",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/50",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：無料サービス",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/50",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-shibata-onsen"
+    ],
+    "name": "柴田温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市南区元柴田西町1-18-1",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/56",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-612-9128",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/56",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜23:30",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/56",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "日曜日・第2月曜日・第4月曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/56",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/56",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：無料サービス",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/56",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-sankichi-onsen"
+    ],
+    "name": "三吉温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市南区三吉町2-54",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/59",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-611-1067",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/59",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～21:45",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/59",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/59",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/59",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：無料サービス",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/59",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-nagoya-onsen"
+    ],
+    "name": "名古屋温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市南区城下町1-15",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/60",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-824-4645",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/60",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～22:30",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/60",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日・木曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/60",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/60",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：無料サービス（男性）、その他サウナ（ミスト・塩など）：無料サービス（女性）",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/60",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-yamada-onsen"
+    ],
+    "name": "山田温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市南区粕畠町2-25",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/61",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-823-1126",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/61",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～24:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/61",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月・火",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/61",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/61",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：無料サービス",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/61",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-narumi-onsen"
+    ],
+    "name": "鳴海温泉",
+    "officialUrl": "https://www.midori-up.com/narumionsen",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県名古屋市緑区鳴海町字向田179",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/63",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "052-621-0831",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/63",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00～23:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/63",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/63",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/63",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：無料サービス",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/63",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-kamezakinoyu"
+    ],
+    "name": "亀崎の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県半田市亀崎北浦町2-31",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/69",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0569-29-3527",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/69",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～24:00",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/69",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/69",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/69",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：無料サービス、その他サウナ（ミスト・塩など）：無料サービス",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/69",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-shimizu-onsen"
+    ],
+    "name": "清水温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県瀬戸市陶原町3-49",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/71",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0561-84-4126",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/71",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00～21:30",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/71",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日と第4土曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/71",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/71",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：150円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/71",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-iwamotoyu"
+    ],
+    "name": "岩本湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県春日井市花長町2-5-9",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/74",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0568-31-7328",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/74",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～22:30",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/74",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日・7月8月のみ日曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/74",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/74",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/74",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-aichi-sugitoyokujo"
+    ],
+    "name": "杉戸浴場",
+    "officialUrl": "http://sugitoyokujyou.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県一宮市大宮3-3-20",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/80",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0586-73-6085",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/80",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～22:00（最終受付21:30）",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/80",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/80",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（小学生未満）100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/80",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（電気・ガス遠赤外線）：100円",
+        "sourceUrl": "https://aichi1010.jp/page/detail/l/80",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-yamanashi-isawa-onsen"
+    ],
+    "name": "石和温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "山梨県笛吹市石和町市部1091-2",
+        "sourceUrl": "http://yamanashi.k-o-i.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人430円（12歳以上）、中人170円（6歳以上12歳未満）、小人70円（6歳未満）※山梨県の銭湯共通入浴料金",
+        "sourceUrl": "http://yamanashi.k-o-i.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "湿式（スチーム）サウナ・気泡風呂・電気風呂・水風呂・天然温泉",
+        "sourceUrl": "http://yamanashi.k-o-i.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-yamanashi-fuji-onsen"
+    ],
+    "name": "ふじ温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "山梨県甲府市住吉4-13-1",
+        "sourceUrl": "http://yamanashi.k-o-i.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人430円（12歳以上）、中人170円（6歳以上12歳未満）、小人70円（6歳未満）※山梨県の銭湯共通入浴料金",
+        "sourceUrl": "http://yamanashi.k-o-i.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "湿式（スチーム）サウナ・超音波風呂・電気風呂・水風呂・天然温泉",
+        "sourceUrl": "http://yamanashi.k-o-i.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-ishikawa-hyotanyu"
+    ],
+    "name": "瓢箪湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "石川県金沢市瓢箪町1番7号",
+        "sourceUrl": "https://ishikawa1010.com/bath/11/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "076-261-0543",
+        "sourceUrl": "https://ishikawa1010.com/bath/11/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00～21:00",
+        "sourceUrl": "https://ishikawa1010.com/bath/11/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週土・日曜日",
+        "sourceUrl": "https://ishikawa1010.com/bath/11/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（乾）・気泡風呂・ジェットバス・薬湯",
+        "sourceUrl": "https://ishikawa1010.com/bath/11/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-ishikawa-kobashiyu"
+    ],
+    "name": "こばし湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "石川県金沢市東山3丁目16番3号",
+        "sourceUrl": "https://ishikawa1010.com/bath/13/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "076-252-3342",
+        "sourceUrl": "https://ishikawa1010.com/bath/13/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00～21:30",
+        "sourceUrl": "https://ishikawa1010.com/bath/13/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月5・15・16・25日（日曜の場合は営業、前日か翌日が休業）",
+        "sourceUrl": "https://ishikawa1010.com/bath/13/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（湿）・気泡風呂・薬湯",
+        "sourceUrl": "https://ishikawa1010.com/bath/13/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-ishikawa-mikawa-onsen-anzannoyu"
+    ],
+    "name": "美川温泉 安産の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "石川県白山市平加町ワ6番地2",
+        "sourceUrl": "https://ishikawa1010.com/bath/32/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "076-259-6218",
+        "sourceUrl": "https://ishikawa1010.com/bath/32/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:30～21:30",
+        "sourceUrl": "https://ishikawa1010.com/bath/32/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://ishikawa1010.com/bath/32/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（乾）・天然温泉",
+        "sourceUrl": "https://ishikawa1010.com/bath/32/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-niigata-komatsuyu-kameda"
+    ],
+    "name": "小松湯亀田",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "新潟県新潟市江南区亀田新明町2-6-24",
+        "sourceUrl": "https://niigata268.com/public_bath/%E5%B0%8F%E6%9D%BE%E6%B9%AF/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "025-250-0666",
+        "sourceUrl": "https://niigata268.com/public_bath/%E5%B0%8F%E6%9D%BE%E6%B9%AF/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:00予定",
+        "sourceUrl": "https://niigata268.com/public_bath/%E5%B0%8F%E6%9D%BE%E6%B9%AF/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://niigata268.com/public_bath/%E5%B0%8F%E6%9D%BE%E6%B9%AF/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "超音波気泡風呂・体にやさしい低温湿式サウナ（50℃）",
+        "sourceUrl": "https://niigata268.com/public_bath/%E5%B0%8F%E6%9D%BE%E6%B9%AF/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-niigata-iidenoyu"
+    ],
+    "name": "いいでの湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "新潟県新発田市大栄町1-5-1",
+        "sourceUrl": "https://niigata268.com/public_bath/%E3%81%84%E3%81%84%E3%81%A7%E3%81%AE%E6%B9%AF/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0254-22-2455",
+        "sourceUrl": "https://niigata268.com/public_bath/%E3%81%84%E3%81%84%E3%81%A7%E3%81%AE%E6%B9%AF/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "午後3:00～午後11:00",
+        "sourceUrl": "https://niigata268.com/public_bath/%E3%81%84%E3%81%84%E3%81%A7%E3%81%AE%E6%B9%AF/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://niigata268.com/public_bath/%E3%81%84%E3%81%84%E3%81%A7%E3%81%AE%E6%B9%AF/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "湿式サウナ・超音波風呂",
+        "sourceUrl": "https://niigata268.com/public_bath/%E3%81%84%E3%81%84%E3%81%A7%E3%81%AE%E6%B9%AF/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tottori-ou-land"
+    ],
+    "name": "OUランド",
+    "officialUrl": "https://www.ou-kaike.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "鳥取県米子市皆生温泉1丁目18-1",
+        "sourceUrl": "https://tottori1010.web.fc2.com/ou.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0859-31-2666",
+        "sourceUrl": "https://tottori1010.web.fc2.com/ou.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～23:00(受付終了22:30）",
+        "sourceUrl": "https://tottori1010.web.fc2.com/ou.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "なし",
+        "sourceUrl": "https://tottori1010.web.fc2.com/ou.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）550円、中人（小学生）200円、小人（未就学児）100円",
+        "sourceUrl": "https://tottori1010.web.fc2.com/ou.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "天然温泉・露天風呂・サウナ・家族風呂・あかすり",
+        "sourceUrl": "https://tottori1010.web.fc2.com/ou.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-fukuoka-kikuyu"
+    ],
+    "name": "きく湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福岡県北九州市門司区清見1-6-17",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/kikuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "093-321-6511",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/kikuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00〜23:00",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/kikuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/kikuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人450円、中人180円、小人70円",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/kikuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "大風呂・電気風呂・超音波風呂・薬湯・水風呂・ミストサウナ",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/kikuyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-fukuoka-fujinoyu"
+    ],
+    "name": "ふじの湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福岡県北九州市門司区下馬寄7-22",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/fujinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "093-381-1890",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/fujinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00〜22:00",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/fujinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/fujinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人450円、中人180円、小人70円",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/fujinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "蒸風呂（湿式サウナ）・水風呂・超音波風呂（気泡風呂）・低周波電気風呂",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/fujinoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-fukuoka-daikokuyu"
+    ],
+    "name": "大黒湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福岡県北九州市小倉北区中島1-15-1",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/daikokuyu-kokurakita/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "093-521-4248",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/daikokuyu-kokurakita/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00～22:00",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/daikokuyu-kokurakita/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日・土曜日",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/daikokuyu-kokurakita/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人450円、中人180円、小人70円",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/daikokuyu-kokurakita/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ミストサウナ・電気風呂・超音波風呂・泡風呂・水風呂",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/daikokuyu-kokurakita/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-fukuoka-sachi-onsen"
+    ],
+    "name": "幸温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福岡県北九州市小倉南区北方3-12-1",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/sachionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "093-921-3298",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/sachionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:30～21:00",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/sachionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月、金曜日（※休業日が変わる場合があります）",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/sachionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人450円、中人180円、小人70円",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/sachionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "泡風呂・湿式（蒸気）サウナ・電気風呂・水風呂・超音波気泡風呂・麦飯岩風呂・軟水風呂",
+        "sourceUrl": "https://fukuoka1010.com/kitakyu/sachionsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-fukuoka-nagaoyu"
+    ],
+    "name": "長尾湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福岡県福岡市城南区長尾1-14-11",
+        "sourceUrl": "https://fukuoka1010.com/fukuoka/nagaoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "092-862-5689",
+        "sourceUrl": "https://fukuoka1010.com/fukuoka/nagaoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00〜22:00",
+        "sourceUrl": "https://fukuoka1010.com/fukuoka/nagaoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://fukuoka1010.com/fukuoka/nagaoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人450円、中人180円、小人70円",
+        "sourceUrl": "https://fukuoka1010.com/fukuoka/nagaoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ・気泡風呂・電気風呂・水風呂・超音波風呂・シャワー",
+        "sourceUrl": "https://fukuoka1010.com/fukuoka/nagaoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kumamoto-daifukuyu"
+    ],
+    "name": "大福湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "熊本県熊本市中央区坪井2-5-28",
+        "sourceUrl": "https://kuma1010.com/custom/399",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "096-343-7868",
+        "sourceUrl": "https://kuma1010.com/custom/399",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13時～23時",
+        "sourceUrl": "https://kuma1010.com/custom/399",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日",
+        "sourceUrl": "https://kuma1010.com/custom/399",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・低温・冷凍の3種）、水風呂（冷泉）",
+        "sourceUrl": "https://kuma1010.com/custom/399",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "サウナ利用の際は入浴料金＋100円（2024年〜）",
+        "sourceUrl": "https://kuma1010.com/custom/399",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kagoshima-miyako-onsen"
+    ],
+    "name": "みやこ温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "鹿児島県鹿児島市上竜尾町5-28",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-1.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "099-247-6302",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-1.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00～22:00",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-1.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第1・3月曜日（祝日の場合は翌日）",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-1.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ・水風呂・電気風呂・ジェットバス・気泡浴・鍵付きロッカー",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-1.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kagoshima-sakamoto-onsen"
+    ],
+    "name": "坂元温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "鹿児島県鹿児島市坂元町18-19",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-3.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "099-247-6464",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-3.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "5:30～21:00",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-3.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週日曜日および第1・3月曜日",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-3.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ・水風呂・ジェットバス・気泡浴",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-3.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kagoshima-shiroyama-chojusen"
+    ],
+    "name": "城山長寿泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "鹿児島県鹿児島市城山町20番1号",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-75.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "099-225-1812",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-75.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～22:00",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-75.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-75.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ・うたせ湯・岩風呂・水風呂",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-75.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kagoshima-kasuga-onsen"
+    ],
+    "name": "春日温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "鹿児島県鹿児島市下荒田1丁目28-1",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/kamoike-kounan/post-4.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "099-254-0255",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/kamoike-kounan/post-4.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "7:00～23:00",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/kamoike-kounan/post-4.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/kamoike-kounan/post-4.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ・水風呂・電気風呂・気泡浴・マッサージ機",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/kamoike-kounan/post-4.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kagoshima-takeoka-onsen"
+    ],
+    "name": "武岡温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "鹿児島県鹿児島市田上6-9-26",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-36.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "099-251-6010",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-36.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00～22:00",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-36.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第1,第2,第4木曜日",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-36.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ・水風呂・電気風呂・ジェットバス・気泡浴・鍵付きロッカー・コインランドリー",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-36.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kagoshima-nagayoshi-onsen"
+    ],
+    "name": "永吉温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "鹿児島県鹿児島市永吉1-33-6",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-34.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "099-251-1126",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-34.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00～22:00",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-34.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第3月曜日（祝日の場合は翌日）",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-34.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ・水風呂・電気風呂・ジェットバス・気泡浴・鍵付きロッカー",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-34.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kagoshima-keikokuen"
+    ],
+    "name": "渓谷苑",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "鹿児島県鹿児島市東佐多町710-2",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/yoshino-yoshida/post-18.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "099-295-2044",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/yoshino-yoshida/post-18.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:30～21:00",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/yoshino-yoshida/post-18.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日（祝祭日の場合は翌日）",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/yoshino-yoshida/post-18.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "露天風呂・サウナ・水風呂・電気風呂・ジェットバス・岩風呂・鍵付きロッカー・家族湯・食事処・一日風呂/休憩処",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/yoshino-yoshida/post-18.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
