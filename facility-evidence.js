@@ -5050,7 +5050,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-yamaguchi-3674"], name: "グリーンステイながうら", officialUrl: "http://greenstay-nagaura.com/hoyoukan/",
+    ids: ["st-yamaguchi-3674", "si-3641"], name: "グリーンステイながうら", officialUrl: "http://greenstay-nagaura.com/hoyoukan/",
     features: ["水風呂あり", "タオルレンタルあり", "宿泊可"],
     facts: [
       factNov14("料金", "大人（中学生以上）520円、町内に住所を有する65歳以上410円、小人（4歳以上小学生以下）300円、3歳以下無料。回数券（11枚）中学生以上5,230円", "http://greenstay-nagaura.com/hoyoukan/"),
@@ -5059,7 +5059,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "海水を汲み上げて沸かす「潮風呂」と白湯、日替わりのリフレッシュ湯の3浴槽。浴室奥にサウナ施設あり", "http://greenstay-nagaura.com/hoyoukan/"),
       factNov14("水風呂", "サウナ利用案内に水風呂の記載あり", "http://greenstay-nagaura.com/hoyoukan/"),
       factNov14("利用条件", "サウナは1度に最大5名まで。バスタオルレンタル100円。障害者手帳等の交付を受けている方は入浴料100円引き", "http://greenstay-nagaura.com/hoyoukan/"),
-    ],
+     {"label":"住所","value":"〒742-2302 山口県大島郡周防大島町大字椋野1144-1","sourceUrl":"https://greenstay-nagaura.com/hoyoukan/","checkedAt":"2026-12-02"}, {"label":"電話","value":"0820-79-0021","sourceUrl":"https://greenstay-nagaura.com/hoyoukan/","checkedAt":"2026-12-02"}],
   },
   {
     ids: ["st-yamaguchi-3671"], name: "サンシャインサザンセト", officialUrl: "https://www.marissa-resort.jp/facility/#spa",
@@ -126061,6 +126061,286 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話",
         "value": "025-597-3939",
         "sourceUrl": "https://shibatouge.com/spa/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9353"
+    ],
+    "name": "四季美谷温泉",
+    "officialUrl": "https://www.town.tokushima-naka.lg.jp/soshiki/1009/kankoguide/stay/3645.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "2024年4月1日より休業中。那賀町の公式ページのタイトルにも「四季美谷温泉｜休業中」と明記されている",
+        "sourceUrl": "https://www.town.tokushima-naka.lg.jp/soshiki/1009/kankoguide/stay/3645.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナや薬湯も充実しています（那賀町公式ページの施設紹介文。休業前の案内）",
+        "sourceUrl": "https://www.town.tokushima-naka.lg.jp/soshiki/1009/kankoguide/stay/3645.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒771-6116 徳島県那賀郡那賀町横谷夏切3－3",
+        "sourceUrl": "https://www.town.tokushima-naka.lg.jp/soshiki/1009/kankoguide/stay/3645.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0884-65-2116",
+        "sourceUrl": "https://www.town.tokushima-naka.lg.jp/soshiki/1009/kankoguide/stay/3645.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-66478"
+    ],
+    "name": "Beach SPA TSUDA",
+    "officialUrl": "https://seto-clas.com/beach-spa-tsuda",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "3 Tres棟の宿泊者のみが利用できるサウナカーがあり、高温サウナを楽しめる（SETO CLAS公式ページ）",
+        "sourceUrl": "https://seto-clas.com/beach-spa-tsuda",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "サウナは3 Tres棟の宿泊者限定のオプション。3 Tres棟は最大6名まで宿泊できる",
+        "sourceUrl": "https://seto-clas.com/beach-spa-tsuda",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "香川県さぬき市津田町鶴羽（公式ページの所在地表示。番地の表示なし）",
+        "sourceUrl": "https://seto-clas.com/beach-spa-tsuda",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-250"
+    ],
+    "name": "ニセコ駅前温泉 綺羅乃湯",
+    "officialUrl": "https://kiranoyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "洋風・和風の両大浴場にフィンランド式のサウナがある。熱されたサウナストーンに水をかけて蒸気を出す方式。洋風と和風は日替わりで男女が交代する",
+        "sourceUrl": "https://kiranoyu.com/shisetsu.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:30（最終受付21:00）",
+        "sourceUrl": "https://kiranoyu.com/eigyo.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "入館料",
+        "value": "大人（高校生以上）800円、小人（小学生・中学生）300円。7月1日より改定された現行料金で、ニセコ町民はいずれも改定前の料金が据え置かれる",
+        "sourceUrl": "https://kiranoyu.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "第2・第4水曜日（祝日の場合は翌日）。8月～10月は定休日なし",
+        "sourceUrl": "https://kiranoyu.com/eigyo.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒048-1512 北海道虻田郡ニセコ町字中央通33番地",
+        "sourceUrl": "https://kiranoyu.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0136-44-1100",
+        "sourceUrl": "https://kiranoyu.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-547"
+    ],
+    "name": "湯とぴあ雁の里温泉",
+    "officialUrl": "https://akita-misato.com/stay/yutopia",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女別大浴場に大浴場・寝湯・サウナ室がある（運営会社あきた美郷づくり株式会社の公式サイト内、当施設の専用セクション）",
+        "sourceUrl": "https://akita-misato.com/stay/yutopia/about/facility/bath",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "入浴時間",
+        "value": "午前8時30分～午後9時",
+        "sourceUrl": "https://akita-misato.com/stay/yutopia/about/facility/bath",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "入浴料",
+        "value": "大人500円、子ども（小・中学生）250円",
+        "sourceUrl": "https://akita-misato.com/stay/yutopia/about/facility/bath",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "毎週月曜日（月曜日が祝祭日および振替休日で営業の場合は翌日の火曜日）",
+        "sourceUrl": "https://akita-misato.com/stay/yutopia/about/facility/bath",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒019-1234 秋田県仙北郡美郷町飯詰字東西法寺181-2",
+        "sourceUrl": "https://akita-misato.com/stay/yutopia",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0187-83-3210",
+        "sourceUrl": "https://akita-misato.com/stay/yutopia",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-26714"
+    ],
+    "name": "岩戸温泉 つるぎの宿 岩戸",
+    "officialUrl": "https://yuyukan.jp/tsurugi-iwado/bath/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場に本格的なサウナを完備している。日帰り入浴もできる（道の駅貞光ゆうゆう館の公式サイト内、当施設の専用セクション）",
+        "sourceUrl": "https://yuyukan.jp/tsurugi-iwado/bath/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 15:00～21:00（最終受付20:30）",
+        "sourceUrl": "https://yuyukan.jp/tsurugi-iwado/bath/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人400円、小人（小学生以下）200円、4歳以下無料",
+        "sourceUrl": "https://yuyukan.jp/tsurugi-iwado/bath/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://yuyukan.jp/tsurugi-iwado/bath/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒779-4302 徳島県美馬郡つるぎ町一宇字赤松6-9",
+        "sourceUrl": "https://yuyukan.jp/tsurugi-iwado/bath/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0883-67-2826",
+        "sourceUrl": "https://yuyukan.jp/tsurugi-iwado/bath/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-593"
+    ],
+    "name": "まむろ川温泉 梅里苑",
+    "officialUrl": "https://bairien.yamagata.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴室にはサウナと水風呂がある",
+        "sourceUrl": "https://bairien.yamagata.jp/day-trip.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "入浴時間",
+        "value": "7:00～21:00（最終受付20:30）",
+        "sourceUrl": "https://bairien.yamagata.jp/day-trip.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用料金",
+        "value": "大人（中学生以上）500円、小人（小学生以下）250円（税込・お一人様）",
+        "sourceUrl": "https://bairien.yamagata.jp/day-trip.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第4月曜日",
+        "sourceUrl": "https://bairien.yamagata.jp/day-trip.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒999-5311 山形県最上郡真室川町平岡894-2",
+        "sourceUrl": "https://bairien.yamagata.jp/day-trip.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0233-62-2375（日帰りのお客様）",
+        "sourceUrl": "https://bairien.yamagata.jp/day-trip.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-35953"
+    ],
+    "name": "小松島リゾート",
+    "officialUrl": "https://komatsushima-resort.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "貸切利用のプライベートスパ＆サウナがある。檜でデザインされた浴槽とプライベート空間のサウナを備える（リゾート内の施設で、施設本体の共同浴場ではない）",
+        "sourceUrl": "https://komatsushima-resort.com/spend/relax-in-the-room",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用料金",
+        "value": "プライベートスパ＆サウナ 1組1時間 3,850円（貸切利用）",
+        "sourceUrl": "https://komatsushima-resort.com/spend/relax-in-the-room",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒773-0015 徳島県小松島市中田町字東山95-3",
+        "sourceUrl": "https://komatsushima-resort.com/spend/relax-in-the-room",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0885-38-6556",
+        "sourceUrl": "https://komatsushima-resort.com/spend/relax-in-the-room",
         "checkedAt": "2026-12-02"
       }
     ]
