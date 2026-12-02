@@ -42802,14 +42802,14 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-nara-2842"], name: "保養センター下市温泉秋津荘 明水館", officialUrl: "https://www.town.shimoichi.lg.jp/category/4-9-0-0-0-0-0-0-0-0.html",
+    ids: ["st-nara-2842", "si-nara-3487"], name: "保養センター下市温泉秋津荘 明水館", officialUrl: "https://www.town.shimoichi.lg.jp/category/4-9-0-0-0-0-0-0-0-0.html",
     features: [],
     facts: [
       {"label": "住所", "value": "奈良県吉野郡下市町大字伃邑2189番地", "sourceUrl": "https://www.town.shimoichi.lg.jp/category/4-9-0-0-0-0-0-0-0-0.html", "checkedAt": "2026-11-27"},
       {"label": "営業時間", "value": "開館 午前11時から午後7時まで（入浴最終受付 午後6時30分）", "sourceUrl": "https://www.town.shimoichi.lg.jp/category/4-9-0-0-0-0-0-0-0-0.html", "checkedAt": "2026-11-27"},
       {"label": "料金", "value": "大人（中学生以上）500円／小人（小学生）300円／団体 大人400円・小人250円／小学生未満無料（税込）", "sourceUrl": "https://www.town.shimoichi.lg.jp/category/4-9-0-0-0-0-0-0-0-0.html", "checkedAt": "2026-11-27"},
       {"label": "設備", "value": "大浴場・冷泉風呂・ジャグジー風呂・露天風呂・サウナ、休憩室", "sourceUrl": "https://www.town.shimoichi.lg.jp/category/4-9-0-0-0-0-0-0-0-0.html", "checkedAt": "2026-11-27"},
-    ],
+     ],
   },
   {
     ids: ["st-okayama-3622"], name: "和気鵜飼谷温泉", officialUrl: "https://ugaidani.jp/onsen/",
@@ -120644,6 +120644,390 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "営業状況",
         "value": "入浴設備は閉館しており、現在は体育館部分のみ開館している（福井市の公式ページ。天然温泉を引いた入浴設備は利用できない）",
         "sourceUrl": "https://www.city.fukui.lg.jp/fukusi/kfukusi/ikigai/p015196.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-fukui-1323"
+    ],
+    "name": "あわら温泉 グランディア芳泉",
+    "officialUrl": "https://www.g-housen.co.jp/hot-spring/daiyokujou",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "天上のSPA「月の湯」（男性浴場）・「星の湯」（女性浴場）ともに、大風呂・ひのき風呂・寝湯・かけ湯・サウナ風呂・水風呂・露天風呂がある",
+        "sourceUrl": "https://www.g-housen.co.jp/hot-spring/daiyokujou",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "天上のSPAは15:00～24:00・5:00～9:30",
+        "sourceUrl": "https://www.g-housen.co.jp/hot-spring/daiyokujou",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福井県あわら市舟津43-26",
+        "sourceUrl": "https://www.g-housen.co.jp/hot-spring/daiyokujou",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0776-77-2555",
+        "sourceUrl": "https://www.g-housen.co.jp/hot-spring/daiyokujou",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-919"
+    ],
+    "name": "NASPAニューオータニ",
+    "officialUrl": "https://www.naspa.co.jp/poolspa/spa/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場の設備は露天風呂・ジャグジー・水風呂・全身シャワー・サウナ・リラックススペース・マッサージチェア",
+        "sourceUrl": "https://www.naspa.co.jp/poolspa/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場の日帰り入浴は9:00～18:00（最終受付17:00）",
+        "sourceUrl": "https://www.naspa.co.jp/poolspa/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大浴場の日帰り入浴は大人（中学生以上）1,500円・お子さま（3歳～小学生）1,000円",
+        "sourceUrl": "https://www.naspa.co.jp/poolspa/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "新潟県南魚沼郡湯沢町湯沢2117-9",
+        "sourceUrl": "https://www.naspa.co.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "025-780-6111",
+        "sourceUrl": "https://www.naspa.co.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11638"
+    ],
+    "name": "ホテルグローバルビュー新潟",
+    "officialUrl": "https://www.rio-hotels.co.jp/niigata/bath.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "人工温泉大浴場「えちご湯」にサウナがある（宿泊者のみ利用可）",
+        "sourceUrl": "https://www.rio-hotels.co.jp/niigata/bath.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "浴場は15:00～翌10:00、サウナは15:00～24:00",
+        "sourceUrl": "https://www.rio-hotels.co.jp/niigata/bath.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "新潟県新潟市中央区弁天1-2-4",
+        "sourceUrl": "https://www.rio-hotels.co.jp/niigata/bath.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-nagasaki-3963"
+    ],
+    "name": "湯治のお宿 雲仙富貴屋",
+    "officialUrl": "https://unzen-fukiya.com/nyuhakunoyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女それぞれの大浴場にサウナを完備し、内湯と庭園露天風呂がある",
+        "sourceUrl": "https://unzen-fukiya.com/nyuhakunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴は11:00～20:00（最終受付）",
+        "sourceUrl": "https://unzen-fukiya.com/nyuhakunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は大人1,000円・小学生以下500円・幼児無料（タオル・バスタオル・ワンドリンク付き）",
+        "sourceUrl": "https://unzen-fukiya.com/nyuhakunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "長崎県雲仙市小浜町雲仙320",
+        "sourceUrl": "https://unzen-fukiya.com/shisetsu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0957-73-3211",
+        "sourceUrl": "https://unzen-fukiya.com/nyuhakunoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-yamaguchi-3627"
+    ],
+    "name": "くだまつ健康パーク",
+    "officialUrl": "https://www.k-park.co.jp/park/sauna/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "ロッキーサウナ、薬草サウナ（男湯）、よもぎ蒸しサウナ（女湯）、水風呂、外気浴スペースがある。サウナ料金は入館料に含まれる",
+        "sourceUrl": "https://www.k-park.co.jp/park/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:30～22:00（受付21:00まで）",
+        "sourceUrl": "https://www.k-park.co.jp/park/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入館料は大人（中学生以上）平日1時間まで770円・3時間まで1,130円・フリータイム1,370円",
+        "sourceUrl": "https://www.k-park.co.jp/park/charge/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "山口県下松市大字平田448番地",
+        "sourceUrl": "https://www.k-park.co.jp/park/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0833-41-2600",
+        "sourceUrl": "https://www.k-park.co.jp/park/sauna/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79466"
+    ],
+    "name": "Chill Out Glamping ZAO",
+    "officialUrl": "https://cog-zao.com/institution",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "グランピング施設の付帯設備として、北欧由来の樽型サウナ小屋「バレルサウナ」がある",
+        "sourceUrl": "https://cog-zao.com/institution",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "宮城県刈田郡蔵王町遠刈田温泉猿谷13-1",
+        "sourceUrl": "https://cog-zao.com/institution",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0224-29-3230",
+        "sourceUrl": "https://cog-zao.com/institution",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6376"
+    ],
+    "name": "季楽里龍神",
+    "officialUrl": "https://kirari-ryujin.com/spa/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "内湯と露天風呂があり、日帰り入浴は男女ともサウナ完備",
+        "sourceUrl": "https://kirari-ryujin.com/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴は当面の間11時～15時",
+        "sourceUrl": "https://kirari-ryujin.com/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は大人1,000円・小学生500円",
+        "sourceUrl": "https://kirari-ryujin.com/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "和歌山県田辺市龍神村龍神189",
+        "sourceUrl": "https://kirari-ryujin.com/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0739-79-0331",
+        "sourceUrl": "https://kirari-ryujin.com/spa/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9865"
+    ],
+    "name": "せせらぎの湯（ホテル龍登園）",
+    "officialUrl": "https://www.ryutouen.co.jp/hotspring/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "「せせらぎの湯」は男女ともに内湯と露天風呂、ミストサウナがある",
+        "sourceUrl": "https://www.ryutouen.co.jp/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場は11:30～24:00・6:00～10:30（立寄り入浴は11:30～21:00）",
+        "sourceUrl": "https://www.ryutouen.co.jp/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "立寄り入浴は大人800円・3歳～小学生400円・3歳未満無料",
+        "sourceUrl": "https://www.ryutouen.co.jp/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "佐賀県佐賀市大和町大字梅野120",
+        "sourceUrl": "https://www.ryutouen.co.jp/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0952-62-3111",
+        "sourceUrl": "https://www.ryutouen.co.jp/hotspring/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-624"
+    ],
+    "name": "ひまわり温泉 花おりの湯",
+    "officialUrl": "https://www.kaorinoyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナと露天風呂、貸切風呂（内湯・露天風呂）がある",
+        "sourceUrl": "https://www.kaorinoyu.com/%E6%BA%90%E6%B3%89%E3%81%8B%E3%81%91%E6%B5%81%E3%81%97%E6%B8%A9%E6%B3%89",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日11:00～20:00、土・日・祝10:00～20:00",
+        "sourceUrl": "https://www.kaorinoyu.com/%E3%81%94%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日および木曜日・12月31日（祝日にあたる場合は通常営業）",
+        "sourceUrl": "https://www.kaorinoyu.com/%E3%81%94%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5919"
+    ],
+    "name": "秩父川端温泉 梵の湯",
+    "officialUrl": "https://www.bon-chichibu.jp/bon",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "高温サウナ・低温サウナがあり、公式の入浴方法の案内でも内湯・露天風呂に続いてサウナを利用する順序が示されている",
+        "sourceUrl": "https://www.bon-chichibu.jp/bon",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "埼玉県秩父市小柱309-1",
+        "sourceUrl": "https://www.bon-chichibu.jp/bon",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3747"
+    ],
+    "name": "TAOYA白浜千畳",
+    "officialUrl": "https://www.ooedoonsen.jp/taoya-shirahamasenjo/onsen",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場の設備にサウナ・水風呂がある",
+        "sourceUrl": "https://www.ooedoonsen.jp/taoya-shirahamasenjo/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場・露天風呂は15:00～24:00・2:00～10:00、サウナは15:00～24:00・7:00～10:00",
+        "sourceUrl": "https://www.ooedoonsen.jp/taoya-shirahamasenjo/onsen",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11452"
+    ],
+    "name": "HOTEL GRASIA 2 PRIVATE RESORT",
+    "officialUrl": "https://grassino-hotels.com/?shopno=27",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "客室設備としてドライサウナ・ミスト／スチームサウナ・天然温泉・露天風呂・岩盤浴の案内がある（チェーン公式ポータルの店舗ページの設備紹介）",
+        "sourceUrl": "https://grassino-hotels.com/?shopno=27",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "埼玉県川口市北原台1-25-7",
+        "sourceUrl": "https://grassino-hotels.com/?shopno=27",
         "checkedAt": "2026-12-02"
       }
     ]
