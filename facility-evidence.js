@@ -118487,7 +118487,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "st-ehime-3749"
+      "st-ehime-3749",
+      "si-ehime-3820"
     ],
     "name": "亀ヶ池温泉",
     "officialUrl": "https://kamegaike.com/",
@@ -118517,7 +118518,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.kamegaike.com/about/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , ]
   },
   {
     "ids": [
@@ -124779,6 +124780,319 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "住所",
         "value": "鳥取県境港市大正町215番地 みなとさかい交流館4階",
         "sourceUrl": "https://www.city.sakaiminato.lg.jp/index.php?view=7171",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-yamagata-12825"
+    ],
+    "name": "SOLENA(ソレナ)",
+    "officialUrl": "https://solena-sauna.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "全4室の完全個室プライベートサウナ。各室にサウナ室と休憩スペースがあり、アロマ水によるセルフロウリュが可能",
+        "sourceUrl": "https://solena-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "8:45～23:00。定休日は月曜日と木曜日の週替わり（SNSで告知）",
+        "sourceUrl": "https://solena-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "70分 1名3,500円・2名2,500円/名、100分 1名5,000円・2名3,500円/名（平日・土日祝一律）",
+        "sourceUrl": "https://solena-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "山形県山形市大字中桜田204-7",
+        "sourceUrl": "https://solena-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "023-609-9549",
+        "sourceUrl": "https://solena-sauna.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-fukushima-20740"
+    ],
+    "name": "御とめ湯り",
+    "officialUrl": "https://otomeyuri-spa.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女とも内風呂・露天風呂・サウナ・沢水風呂（水風呂）を備える。貸切浴室「蛍-hotaru-」もある",
+        "sourceUrl": "https://otomeyuri-spa.com/information/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "入館・入浴 10:00～21:00（最終受付20:30）。年中無休（メンテナンスによる休館日あり）",
+        "sourceUrl": "https://otomeyuri-spa.com/information/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入館料は会員大人（中学生以上）平日1,000円（税・入湯税込1,175円）・土日祝1,200円（同1,395円）。非会員は平日1,500円（同1,725円）・土日祝1,700円（同1,945円）。会員登録は無料",
+        "sourceUrl": "https://otomeyuri-spa.com/information/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福島県福島市土湯温泉町字見附32-1",
+        "sourceUrl": "https://otomeyuri-spa.com/information/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "024-563-7373",
+        "sourceUrl": "https://otomeyuri-spa.com/information/index.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-ehime-12684"
+    ],
+    "name": "レフ松山市駅 by ベッセルホテルズ",
+    "officialUrl": "https://www.vessel-hotel.jp/ref/matsuyama/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男湯・女湯ともにサウナを設置した大浴場がある。男湯はドライサウナ・水風呂、女湯はミストサウナ。貸切の家族風呂もある",
+        "sourceUrl": "https://www.vessel-hotel.jp/ref/matsuyama/service",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場 6:00～10:00（9:30最終入場）／15:00～25:00（24:30最終入場）",
+        "sourceUrl": "https://www.vessel-hotel.jp/ref/matsuyama/service",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 1,000円（6～12歳500円、5歳以下無料）。宿泊者は無料",
+        "sourceUrl": "https://www.vessel-hotel.jp/ref/matsuyama/service",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "愛媛県松山市湊町5丁目2番地2号",
+        "sourceUrl": "https://www.vessel-hotel.jp/ref/matsuyama/service",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "089-915-8111",
+        "sourceUrl": "https://www.vessel-hotel.jp/ref/matsuyama/service",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-kochi-3795"
+    ],
+    "name": "OMO7高知 by 星野リゾート",
+    "officialUrl": "https://hoshinoresorts.com/ja/hotels/omo7kochi",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場「トサノユ」にドライサウナ（オートロウリュ）・水風呂・内湯・露天風呂がある。宿泊者のみ利用可",
+        "sourceUrl": "https://hoshinoresorts.com/ja/hotels/omo7kochi/sp/publicbath2",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場 15:00～25:00／5:00～10:00",
+        "sourceUrl": "https://hoshinoresorts.com/ja/hotels/omo7kochi/sp/publicbath2",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "高知県高知市九反田9-15",
+        "sourceUrl": "https://hoshinoresorts.com/ja/hotels/omo7kochi",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "088-885-5155",
+        "sourceUrl": "https://hoshinoresorts.com/ja/hotels/omo7kochi",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-ehime-3536"
+    ],
+    "name": "インランド・シー・リゾート フェスパ",
+    "officialUrl": "https://fespa-yumeshima.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "和風浴室「満天の湯」と洋風浴室「スパ・ホリズン」の2つの浴場があり、いずれにもサウナがある。日ごとに男女が入れ替わる",
+        "sourceUrl": "https://fespa-yumeshima.jp/bath.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 11:00～21:00（最終受付20:00）。宿泊者は15:00～24:00／6:00～9:00",
+        "sourceUrl": "https://fespa-yumeshima.jp/bath.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人（中学生以上）700円、小人（4歳以上）・障碍者400円、3歳以下無料",
+        "sourceUrl": "https://fespa-yumeshima.jp/bath.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "愛媛県越智郡上島町弓削日比287",
+        "sourceUrl": "https://fespa-yumeshima.jp/bath.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0897-77-2200",
+        "sourceUrl": "https://fespa-yumeshima.jp/bath.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-ehime-3637"
+    ],
+    "name": "シーパの湯",
+    "officialUrl": "https://seapa.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にサウナ・水風呂・露天風呂・気泡浴・ジェットバスがある。全14室のうち2室（101・102号室）は露天風呂・個室サウナ付きの客室",
+        "sourceUrl": "https://seapa.jp/page2",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 10:00～23:00（札止め22:30）",
+        "sourceUrl": "https://seapa.jp/page2",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大浴場 大人 平日750円・土日祝850円、小人（4歳～小学生）400円",
+        "sourceUrl": "https://seapa.jp/page2",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "愛媛県松山市北条1180番地",
+        "sourceUrl": "https://seapa.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "089-993-0101",
+        "sourceUrl": "https://seapa.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-kochi-5150"
+    ],
+    "name": "中津渓谷 ゆの森",
+    "officialUrl": "https://yunomori.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナは男女各1（施設の館内・施設ページの温泉情報一覧による）",
+        "sourceUrl": "https://hpdsp.jp/nakatukeikokuyunomori/facility",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り温泉 11:00～20:30（最終入浴19:30）。宿泊者はチェックイン～23:00／6:00～8:30",
+        "sourceUrl": "https://www.yunomori.jp/onsen.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人800円・小人（12歳以下）400円（桜・紅葉シーズン・年末年始・ゴールデンウィーク等は大人900円・小人500円）",
+        "sourceUrl": "https://www.yunomori.jp/onsen.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "高知県吾川郡仁淀川町名野川258-1",
+        "sourceUrl": "https://www.yunomori.jp/onsen.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0889-36-0680",
+        "sourceUrl": "https://www.yunomori.jp/onsen.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-fukushima-782"
+    ],
+    "name": "ゆとりろ磐梯熱海",
+    "officialUrl": "https://yutorelo-bandaiatami.com/",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "令和8年（2026年）5月31日をもってホテルとしての営業を終了した（公式サイトの告知文）",
+        "sourceUrl": "https://yutorelo-bandaiatami.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-okayama-104606"
+    ],
+    "name": "SAUNA402",
+    "officialUrl": "https://plusone-okayama.com/information/857/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "完全個室のプライベートサウナ（お一人またはペアで利用）。運営会社 Plus One の公式サイトの開業告知による",
+        "sourceUrl": "https://plusone-okayama.com/information/857/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:30～21:30",
+        "sourceUrl": "https://plusone-okayama.com/information/857/",
         "checkedAt": "2026-12-02"
       }
     ]
