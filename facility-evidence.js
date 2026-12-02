@@ -144169,6 +144169,3086 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-kobe-kohukuonsen"
+    ],
+    "name": "幸福温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒658-0027 兵庫県神戸市東灘区青木5-15-10",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kohukuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-411-3927",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kohukuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜22:30",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kohukuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kohukuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "うたせ湯、サウナ（高温・有料）、ジェット、水風呂、薬湯、電気風呂、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kohukuonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-kobe-fujionsen"
+    ],
+    "name": "ふじ温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒657-0059 兵庫県神戸市灘区篠原南町1-6-17",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-fujionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-861-5641",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-fujionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12：00～23：00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-fujionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日（祝日の場合は営業）",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-fujionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（スチーム・無料）、ジェット、水風呂、炭酸泉、電気風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-fujionsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-kobe-ashiharaonsen"
+    ],
+    "name": "湯あそびひろば 芦原温泉",
+    "officialUrl": "http://kobe-ashihara.sakura.ne.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒652-0041 兵庫県神戸市兵庫区湊川町2-10-11",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-ashiharaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-521-3739",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-ashiharaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00～翌朝10:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-ashiharaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "年中無休",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-ashiharaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・有料）、ジェット、季節の湯、岩盤浴、水風呂、薬湯、電気風呂、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-ashiharaonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-kobe-mizukiyu"
+    ],
+    "name": "水木湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒652-0802 兵庫県神戸市兵庫区水木通2-2-21",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-mizukiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-576-4448",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-mizukiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-mizukiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "日曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-mizukiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "あつ湯、サウナ（高温・無料）、ジェット、水風呂、電気風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-mizukiyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-kobe-yuyulandkinokuni"
+    ],
+    "name": "ゆうゆうらんど紀の国",
+    "officialUrl": "https://yuuyuu.jimdofree.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒653-0051 兵庫県神戸市長田区野田町8-5-12",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-yuyulandkinokuni/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-731-4833",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-yuyulandkinokuni/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:30",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-yuyulandkinokuni/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-yuyulandkinokuni/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "うたせ湯、サウナ（高温・有料）、ジェット、天然温泉、水風呂、電気風呂、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-yuyulandkinokuni/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-kobe-nagurayu"
+    ],
+    "name": "湯あそびひろば ゆぇ～ぶ・なぐら",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒653-0883 兵庫県神戸市長田区名倉町2-1-27",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-nagurayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-691-8543",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-nagurayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00（最終受付22:30）",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-nagurayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-nagurayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（スチーム・無料）、サウナ（高温・有料）、ジェット、水風呂、電気風呂、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-nagurayu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-kobe-kikusuionsen"
+    ],
+    "name": "菊水温泉",
+    "officialUrl": "https://e-sento.com/%E8%8F%8A%E6%B0%B4%E6%B8%A9%E6%B3%89/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒653-0041 兵庫県神戸市長田区久保町6-1-15",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kikusuionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-611-4754",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kikusuionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14：00～23：30（最終受付23：00）",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kikusuionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kikusuionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・有料）、ジェット、水風呂、薬湯、電気風呂、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kikusuionsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-kobe-honjoyu"
+    ],
+    "name": "本庄湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒653-0053 兵庫県神戸市長田区本庄町6-4-5",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-honjoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-735-4888",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-honjoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-honjoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-honjoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・無料）、ジェット、水風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-honjoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-kobe-senkoyu"
+    ],
+    "name": "扇港湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒653-0043 兵庫県神戸市長田区駒ケ林町2-20-12",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-senkoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-611-0512",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-senkoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:00〜24:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-senkoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-senkoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・有料）、サウナ（高温・無料）、ジェット、水風呂、電気風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-senkoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-kobe-asagiriyu"
+    ],
+    "name": "あさぎり湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒653-0855 兵庫県神戸市長田区長尾町2-13-9",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-asagiriyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-643-3264",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-asagiriyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-asagiriyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜定休日となります。（月曜日が祝祭日のときは営業）",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-asagiriyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "うたせ湯、サウナ（スチーム・無料）、サウナ（高温・有料）、ジェット、水風呂、薬湯",
+        "sourceUrl": "https://hyogo1010.com/sento_list/kobe-asagiriyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-amagasaki-yakumoonsen"
+    ],
+    "name": "八雲温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒660-0893 兵庫県尼崎市西難波町2-4-21",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-yakumoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6416-3546",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-yakumoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～25:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-yakumoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-yakumoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "うたせ湯、サウナ（スチーム・無料）、サウナ（高温・有料）、ジェット、ぬるま湯、季節の湯、水風呂、電気風呂、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-yakumoonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-amagasaki-tamanoyu"
+    ],
+    "name": "玉乃湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒660-0873 兵庫県尼崎市玄番南乃町4",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tamanoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6411-3226",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tamanoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13：30～22：30",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tamanoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "日曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tamanoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "あつ湯、サウナ（スチーム・無料）、ジェット、ぬるま湯",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tamanoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-amagasaki-tsukijiebisuyu"
+    ],
+    "name": "元湯・天然温泉 築地戎湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒660-0858 兵庫県尼崎市築地2-2-20",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tsukijiebisuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6481-5019",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tsukijiebisuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "月〜金 10:00〜23:00、土日祝 9:00〜23:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tsukijiebisuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tsukijiebisuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・有料）、ジェット、天然温泉、水風呂、電気風呂、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tsukijiebisuyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-amagasaki-nagasuonsen"
+    ],
+    "name": "長洲温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒660-0802 兵庫県尼崎市長洲中通3-5-1",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nagasuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6401-0219",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nagasuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:00〜23:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nagasuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休（年間4日程度）",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nagasuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）520円、中人（小学生）200円、小人（幼児）100円、入浴回数券 10枚 5,000円",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nagasuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "うたせ湯、サウナ（スチーム・無料）、サウナ（高温・有料）、ジェット、水風呂、薬湯、電気風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nagasuonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-amagasaki-hukujuonsen"
+    ],
+    "name": "福寿温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒661-0953 兵庫県尼崎市東園田町5-60-3",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hukujuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6491-3232",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hukujuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜21:30",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hukujuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hukujuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（スチーム・無料）、サウナ（高温・有料）、水風呂、電気風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hukujuonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-amagasaki-hakutsuruonsen"
+    ],
+    "name": "白鶴温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒660-0828 兵庫県尼崎市東大物町2-6-10",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hakutsuruonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6401-6764",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hakutsuruonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜22:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hakutsuruonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hakutsuruonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・有料）、ジェット、水風呂、電気風呂、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hakutsuruonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-amagasaki-komyoonsen"
+    ],
+    "name": "光明温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒661-0972 兵庫県尼崎市小中島3-11-28",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-komyoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6491-7964",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-komyoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15：30～22：30",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-komyoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-komyoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（スチーム・無料）、ジェット、水風呂、電気風呂、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-komyoonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-amagasaki-sakaemachionsen"
+    ],
+    "name": "栄町温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒660-0815 兵庫県尼崎市杭瀬北新町3-9-10",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-sakaemachionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6481-9450",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-sakaemachionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～23:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-sakaemachionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "土曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-sakaemachionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（スチーム・無料）、ジェット、水風呂、電気風呂、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-sakaemachionsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-amagasaki-heiwayu"
+    ],
+    "name": "平和湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒661-0975 兵庫県尼崎市下坂部2-30-50",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-heiwayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6499-1417",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-heiwayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-heiwayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-heiwayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（スチーム・無料）、ジェット、水風呂、薬湯、電気風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-heiwayu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-amagasaki-minoriyu"
+    ],
+    "name": "みのり湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒660-0075 兵庫県尼崎市大庄中通3-16",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-minoriyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6416-0458",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-minoriyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～24:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-minoriyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-minoriyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・有料）、ジェット、ぬるま湯、季節の湯、水風呂、薬湯、電気風呂、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-minoriyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-amagasaki-nanamatsuonsen"
+    ],
+    "name": "湯あそびひろば 七松温泉",
+    "officialUrl": "http://www.nanamatsu-onsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒660-0052 兵庫県尼崎市七松町1丁目20-6",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nanamatsuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6416-3639",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nanamatsuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00～24:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nanamatsuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日 第1.3木曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nanamatsuonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（スチーム・無料）、サウナ（高温・有料）、ジェット、ぬるま湯、水風呂、薬湯、電気風呂、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nanamatsuonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-nishinomiya-shinyu"
+    ],
+    "name": "新湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒663-8184 兵庫県西宮市鳴尾町2-10-9",
+        "sourceUrl": "https://hyogo1010.com/sento_list/nishinomiya-shinyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0798-41-0404",
+        "sourceUrl": "https://hyogo1010.com/sento_list/nishinomiya-shinyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜23:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/nishinomiya-shinyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/nishinomiya-shinyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（スチーム・無料）、ジェット、水風呂、電気風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/nishinomiya-shinyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-akashi-azumayu"
+    ],
+    "name": "東湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒673-0875 兵庫県明石市大蔵天神町15-18",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-azumayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-911-8478",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-azumayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00～23:30",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-azumayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第1・第3月曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-azumayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "うたせ湯、サウナ（スチーム・無料）、ジェット、水風呂、薬湯、露天風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-azumayu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-akashi-daifukuyu"
+    ],
+    "name": "大福湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒673-0025 兵庫県明石市田町2-2-3",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-daifukuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-923-3066",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-daifukuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30～22:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-daifukuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-daifukuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・無料）、ジェット、水風呂、薬湯",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-daifukuyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-akashi-sankoyu"
+    ],
+    "name": "三光湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒673-0898 兵庫県明石市樽屋町22-6",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-sankoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "078-911-3787",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-sankoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00～20:30（20:00受付終了）",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-sankoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日・土曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-sankoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（スチーム・無料）",
+        "sourceUrl": "https://hyogo1010.com/sento_list/akashi-sankoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-awaji-maruyoshiyu"
+    ],
+    "name": "丸吉湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒656-2401 兵庫県淡路市岩屋1587",
+        "sourceUrl": "https://hyogo1010.com/sento_list/awaji-maruyoshiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0799-70-1740",
+        "sourceUrl": "https://hyogo1010.com/sento_list/awaji-maruyoshiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30～22:30",
+        "sourceUrl": "https://hyogo1010.com/sento_list/awaji-maruyoshiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "1月1日・月に2回不定休",
+        "sourceUrl": "https://hyogo1010.com/sento_list/awaji-maruyoshiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・無料）、水風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/awaji-maruyoshiyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-sumoto-tokoyu"
+    ],
+    "name": "東光湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒656-0025 兵庫県洲本市本町7-1-43",
+        "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-tokoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0799-22-4120",
+        "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-tokoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:00～23:30",
+        "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-tokoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休（来場の前に電話でご確認下さい）",
+        "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-tokoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（スチーム・無料）、水風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-tokoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-sumoto-masudayu"
+    ],
+    "name": "増田湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒656-2541 兵庫県洲本市由良1-9-12",
+        "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-masudayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0799-27-0360",
+        "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-masudayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～20:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-masudayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火、土曜日（2025年10月～2026年5月）",
+        "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-masudayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・無料）、ジェット、水風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-masudayu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-himeji-meiwaonsen"
+    ],
+    "name": "明和温泉 姫湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒670-0864 兵庫県姫路市野里中町6-43",
+        "sourceUrl": "https://hyogo1010.com/sento_list/himeji-meiwaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "080-6080-1755",
+        "sourceUrl": "https://hyogo1010.com/sento_list/himeji-meiwaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "月火木15:00-23:00 金土日15:00-24:00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/himeji-meiwaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/himeji-meiwaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（スチーム・無料）、サウナ（高温・無料）、ジェット、水風呂、薬湯、電気風呂",
+        "sourceUrl": "https://hyogo1010.com/sento_list/himeji-meiwaonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-hyogo-himeji-ikoinoyu"
+    ],
+    "name": "憩いの湯",
+    "officialUrl": "https://ikoinoyuhimeji.wixsite.com/ikoi",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒670-0931 兵庫県姫路市坂田町48",
+        "sourceUrl": "https://hyogo1010.com/sento_list/himeji-ikoinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "079-288-0280",
+        "sourceUrl": "https://hyogo1010.com/sento_list/himeji-ikoinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14：00～翌朝10：00",
+        "sourceUrl": "https://hyogo1010.com/sento_list/himeji-ikoinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "年中無休",
+        "sourceUrl": "https://hyogo1010.com/sento_list/himeji-ikoinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（高温・有料）、ジェット、水風呂、薬湯",
+        "sourceUrl": "https://hyogo1010.com/sento_list/himeji-ikoinoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-kumano-tokiwayu"
+    ],
+    "name": "ときわ湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県熊野市木本町394",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "05978-5-3400",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00-23:00",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、電気風呂、気泡風呂、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-kumano-mihamayu"
+    ],
+    "name": "みはま湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県熊野市木本町258",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "05978-5-3558",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00-23:00",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、電気風呂、気泡風呂、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-idutsu-onsen"
+    ],
+    "name": "井筒温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県伊勢市曽祢1-10-11",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0596-28-7863",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30-23:30",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "日曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、電気風呂、薬草、気泡風呂、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-kotobukiyu"
+    ],
+    "name": "コトブキ湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県伊勢市曽祢2丁目10-12",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0596-28-8334",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00-24:00 日は14~",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、電気風呂、薬草、露天風呂、気泡風呂、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-ise-tokiwayu"
+    ],
+    "name": "伊勢 常磐湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県伊勢市常磐2丁目9-21",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0596-25-6662",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00-23:30",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、電気風呂、打たせ湯、薬草、ハイドロバス、気泡風呂、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-shichiri-watashiyu"
+    ],
+    "name": "七里のわたしゆ",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県桑名市船馬町26",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/kuwana_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0594-22-7641",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/kuwana_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00-22:30 日は10:00-",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/kuwana_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/kuwana_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、電気風呂、エステ、気泡風呂、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/kuwana_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-ebisuyu"
+    ],
+    "name": "ゑびす湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県松阪市猟師町141",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0598-51-3522",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00-22:30",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、電気風呂、打たせ湯、薬草、気泡風呂、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-kasuga-onsen"
+    ],
+    "name": "春日温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県松阪市春日町3-74",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0598-21-0568",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30-23:00",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、気泡風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-hamanoyu"
+    ],
+    "name": "浜乃湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県松阪市猟師町896-6",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0598-51-1126",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00-22:00",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月1回 不定期",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、薬草、気泡風呂、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-shinmachi-onsen"
+    ],
+    "name": "新町温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県名張市新町222",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/nabariueno_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0595-63-2581",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/nabariueno_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00-22:00",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/nabariueno_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/nabariueno_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、電気風呂、薬草、気泡風呂、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/nabariueno_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-misuzu-onsen"
+    ],
+    "name": "三鈴温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県鈴鹿市神戸6丁目5-28",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/suzuka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0593-82-1630",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/suzuka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00-21:00",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/suzuka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日・火曜日・金曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/suzuka_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ハイドロバス、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/suzuka_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-shima-tokiwayu"
+    ],
+    "name": "志摩 常磐湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県志摩郡志摩町和具3041",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tobaminamishima_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0599-85-0148",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tobaminamishima_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "17:00-21:00",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tobaminamishima_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日・日曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tobaminamishima_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、気泡風呂",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tobaminamishima_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-shikishimayu"
+    ],
+    "name": "敷島湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県津市乙部23-20",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "059-227-1602",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00-23:30",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、電気風呂、打たせ湯、薬草、ハイドロバス、気泡風呂、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-showa-onsen"
+    ],
+    "name": "昭和温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県久居市東鷹跡町72-2",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "059-256-2582",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30-22:30",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、薬草、気泡風呂、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-sumiyoshiyu"
+    ],
+    "name": "住吉湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県四日市市西新地15-17",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0593-52-3007",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30-1:30",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、電気風呂、打たせ湯、薬草、エステ、ハイドロバス、気泡風呂、水風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-yokkaichi-mihamayu"
+    ],
+    "name": "三浜湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "三重県四日市市海山道町1-49",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0593-45-2661",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00-22:00",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "日曜日",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェット、電気風呂、気泡風呂、駐車場",
+        "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-ginsuiyu"
+    ],
+    "name": "銀水湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市左京区浄土寺下南田町122-1",
+        "sourceUrl": "https://1010.kyoto/spot/ginsuiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:30~23:30",
+        "sourceUrl": "https://1010.kyoto/spot/ginsuiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://1010.kyoto/spot/ginsuiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ランナーズステーション対応、主浴槽、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、番台",
+        "sourceUrl": "https://1010.kyoto/spot/ginsuiyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-ishidayu"
+    ],
+    "name": "石田湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市南区東九条南石田町35",
+        "sourceUrl": "https://1010.kyoto/spot/ishidayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-691-1871",
+        "sourceUrl": "https://1010.kyoto/spot/ishidayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～23:00",
+        "sourceUrl": "https://1010.kyoto/spot/ishidayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "日曜日",
+        "sourceUrl": "https://1010.kyoto/spot/ishidayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、ランナーズステーション対応、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、フロント",
+        "sourceUrl": "https://1010.kyoto/spot/ishidayu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-izumiyu"
+    ],
+    "name": "泉湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市東山区本町10-192",
+        "sourceUrl": "https://1010.kyoto/spot/izumiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-561-3147",
+        "sourceUrl": "https://1010.kyoto/spot/izumiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30~23:00",
+        "sourceUrl": "https://1010.kyoto/spot/izumiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日 金曜日",
+        "sourceUrl": "https://1010.kyoto/spot/izumiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、フロント",
+        "sourceUrl": "https://1010.kyoto/spot/izumiyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-uenoyu"
+    ],
+    "name": "上野湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市北区紫野東泉堂町35",
+        "sourceUrl": "https://1010.kyoto/spot/uenoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-491-4037",
+        "sourceUrl": "https://1010.kyoto/spot/uenoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30~24:00",
+        "sourceUrl": "https://1010.kyoto/spot/uenoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日",
+        "sourceUrl": "https://1010.kyoto/spot/uenoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ランナーズステーション対応、主浴槽、浅風呂、ジェット風呂、電気風呂、水風呂、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、深夜営業(24時以降も営業)、番台",
+        "sourceUrl": "https://1010.kyoto/spot/uenoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-omiyaonsen"
+    ],
+    "name": "大宮温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市上京区大宮通寺之内上ル4丁目筋違橋町538",
+        "sourceUrl": "https://1010.kyoto/spot/omiyaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-441-7049",
+        "sourceUrl": "https://1010.kyoto/spot/omiyaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00～23:00",
+        "sourceUrl": "https://1010.kyoto/spot/omiyaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日",
+        "sourceUrl": "https://1010.kyoto/spot/omiyaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、浅風呂、ジェット風呂、電気風呂、水風呂、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/omiyaonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-katsuyamayu"
+    ],
+    "name": "勝山湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府向日市寺戸町中ノ段16",
+        "sourceUrl": "https://1010.kyoto/spot/katsuyamayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-921-0939",
+        "sourceUrl": "https://1010.kyoto/spot/katsuyamayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～23:00",
+        "sourceUrl": "https://1010.kyoto/spot/katsuyamayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日",
+        "sourceUrl": "https://1010.kyoto/spot/katsuyamayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、浅風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/katsuyamayu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-katurayu"
+    ],
+    "name": "桂湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市西京区桂木ノ下町21-2",
+        "sourceUrl": "https://1010.kyoto/spot/katurayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-381-4344",
+        "sourceUrl": "https://1010.kyoto/spot/katurayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：0０～２２：0０",
+        "sourceUrl": "https://1010.kyoto/spot/katurayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日・火曜日",
+        "sourceUrl": "https://1010.kyoto/spot/katurayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、ランナーズステーション対応、浅風呂、深風呂、ジェット風呂、水風呂、薬湯、サウナ、ミストサウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/katurayu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-kangetuyu"
+    ],
+    "name": "観月湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市伏見区向島庚申町45",
+        "sourceUrl": "https://1010.kyoto/spot/kangetuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-611-5412",
+        "sourceUrl": "https://1010.kyoto/spot/kangetuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14：15～24:00（日曜日は9:00～）",
+        "sourceUrl": "https://1010.kyoto/spot/kangetuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://1010.kyoto/spot/kangetuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、午前営業、番台",
+        "sourceUrl": "https://1010.kyoto/spot/kangetuyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-kirarayu"
+    ],
+    "name": "雲母湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市左京区一乗寺西浦畑町53",
+        "sourceUrl": "https://1010.kyoto/spot/kirarayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-708-3196",
+        "sourceUrl": "https://1010.kyoto/spot/kirarayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30～22:00",
+        "sourceUrl": "https://1010.kyoto/spot/kirarayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休",
+        "sourceUrl": "https://1010.kyoto/spot/kirarayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/kirarayu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-kinryuyu"
+    ],
+    "name": "金龍湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市北区紫野下石龍町1-3",
+        "sourceUrl": "https://1010.kyoto/spot/kinryuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-491-0465",
+        "sourceUrl": "https://1010.kyoto/spot/kinryuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00~22:00",
+        "sourceUrl": "https://1010.kyoto/spot/kinryuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日",
+        "sourceUrl": "https://1010.kyoto/spot/kinryuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ランナーズステーション対応、主浴槽、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売",
+        "sourceUrl": "https://1010.kyoto/spot/kinryuyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-goshikiyu"
+    ],
+    "name": "五色湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市中京区壬生東大竹町2",
+        "sourceUrl": "https://1010.kyoto/spot/goshikiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-811-5544",
+        "sourceUrl": "https://1010.kyoto/spot/goshikiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～24:00",
+        "sourceUrl": "https://1010.kyoto/spot/goshikiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "https://1010.kyoto/spot/goshikiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、ランナーズステーション対応、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/goshikiyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-fushimi-kotobukiyu"
+    ],
+    "name": "伏見 寿湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市伏見区弾正町117",
+        "sourceUrl": "https://1010.kyoto/spot/kotobukiyu1/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-611-1514",
+        "sourceUrl": "https://1010.kyoto/spot/kotobukiyu1/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00~22:30（日・祝 15:30~22:30)",
+        "sourceUrl": "https://1010.kyoto/spot/kotobukiyu1/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "土曜日・毎月最終金曜日",
+        "sourceUrl": "https://1010.kyoto/spot/kotobukiyu1/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、ランナーズステーション対応、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、ミストサウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/kotobukiyu1/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-yamanouchi-kotobukiyu"
+    ],
+    "name": "山ノ内 寿湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市右京区山ノ内御堂殿町3",
+        "sourceUrl": "https://1010.kyoto/spot/kotobukiyu2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-821-2538",
+        "sourceUrl": "https://1010.kyoto/spot/kotobukiyu2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～23:00",
+        "sourceUrl": "https://1010.kyoto/spot/kotobukiyu2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "https://1010.kyoto/spot/kotobukiyu2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ジェット風呂、電気風呂、水風呂、薬湯、露天風呂、サウナ、番台",
+        "sourceUrl": "https://1010.kyoto/spot/kotobukiyu2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-sinonomeyu"
+    ],
+    "name": "東雲湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市左京区田中里ノ前町20",
+        "sourceUrl": "https://1010.kyoto/spot/sinonomeyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-721-8006",
+        "sourceUrl": "https://1010.kyoto/spot/sinonomeyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～24:00",
+        "sourceUrl": "https://1010.kyoto/spot/sinonomeyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日",
+        "sourceUrl": "https://1010.kyoto/spot/sinonomeyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ランナーズステーション対応、主浴槽、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/sinonomeyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-shinmeiyu"
+    ],
+    "name": "神明湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府宇治市神明宮東97-2",
+        "sourceUrl": "https://1010.kyoto/spot/shinmeiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～22:00",
+        "sourceUrl": "https://1010.kyoto/spot/shinmeiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日",
+        "sourceUrl": "https://1010.kyoto/spot/shinmeiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、露天風呂、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売",
+        "sourceUrl": "https://1010.kyoto/spot/shinmeiyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-suzunariyu"
+    ],
+    "name": "鈴成湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市左京区一乗寺西杉ノ宮町３",
+        "sourceUrl": "https://1010.kyoto/spot/suzunariyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-781-0698",
+        "sourceUrl": "https://1010.kyoto/spot/suzunariyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～23:00",
+        "sourceUrl": "https://1010.kyoto/spot/suzunariyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日、第2火曜日",
+        "sourceUrl": "https://1010.kyoto/spot/suzunariyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、フロント",
+        "sourceUrl": "https://1010.kyoto/spot/suzunariyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-taiseionsen"
+    ],
+    "name": "大成温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府宇治市大久保町南ノ口40-4",
+        "sourceUrl": "https://1010.kyoto/spot/taiseionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0774-43-1462",
+        "sourceUrl": "https://1010.kyoto/spot/taiseionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～22:30",
+        "sourceUrl": "https://1010.kyoto/spot/taiseionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://1010.kyoto/spot/taiseionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、浅風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/taiseionsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-daitokujionsen"
+    ],
+    "name": "大徳寺温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市北区紫竹西高縄町58",
+        "sourceUrl": "https://1010.kyoto/spot/daitokujionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-491-6770",
+        "sourceUrl": "https://1010.kyoto/spot/daitokujionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00～25:00",
+        "sourceUrl": "https://1010.kyoto/spot/daitokujionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://1010.kyoto/spot/daitokujionsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ランナーズステーション対応、主浴槽、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、深夜営業(24時以降も営業)、番台",
+        "sourceUrl": "https://1010.kyoto/spot/daitokujionsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-nagaikeyu"
+    ],
+    "name": "長池湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市中京区西ノ京池ノ内町24",
+        "sourceUrl": "https://1010.kyoto/spot/nagaikeyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-841-2950",
+        "sourceUrl": "https://1010.kyoto/spot/nagaikeyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～22:00",
+        "sourceUrl": "https://1010.kyoto/spot/nagaikeyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "https://1010.kyoto/spot/nagaikeyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、ランナーズステーション対応、浅風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/nagaikeyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-magobashiyu"
+    ],
+    "name": "孫橋湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市左京区新麩屋町通孫橋南入ル法林寺門前町36",
+        "sourceUrl": "https://1010.kyoto/spot/magobashiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-771-2108",
+        "sourceUrl": "https://1010.kyoto/spot/magobashiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～23:00",
+        "sourceUrl": "https://1010.kyoto/spot/magobashiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日、第2水曜・木曜日",
+        "sourceUrl": "https://1010.kyoto/spot/magobashiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ランナーズステーション対応、主浴槽、水風呂、薬湯、サウナ、番台",
+        "sourceUrl": "https://1010.kyoto/spot/magobashiyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-mibuyu"
+    ],
+    "name": "壬生湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市中京区壬生辻町3",
+        "sourceUrl": "https://1010.kyoto/spot/mibuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-811-4492",
+        "sourceUrl": "https://1010.kyoto/spot/mibuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～23:00",
+        "sourceUrl": "https://1010.kyoto/spot/mibuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "https://1010.kyoto/spot/mibuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ランナーズステーション対応、主浴槽、浅風呂、深風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/mibuyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-yashiroyu"
+    ],
+    "name": "社湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市右京区太秦森ヶ前町19-9",
+        "sourceUrl": "https://1010.kyoto/spot/yashiroyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-861-1734",
+        "sourceUrl": "https://1010.kyoto/spot/yashiroyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～24:00（日、祝日は6:00～～24:00）",
+        "sourceUrl": "https://1010.kyoto/spot/yashiroyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水・木曜日",
+        "sourceUrl": "https://1010.kyoto/spot/yashiroyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、ランナーズステーション対応、浅風呂、深風呂、ジェット風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、深夜営業(24時以降も営業)、午前営業、フロント",
+        "sourceUrl": "https://1010.kyoto/spot/yashiroyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-yamanoutiyu"
+    ],
+    "name": "山ノ内湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市右京区山ノ内山ノ下町14-2",
+        "sourceUrl": "https://1010.kyoto/spot/yamanoutiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-311-5910",
+        "sourceUrl": "https://1010.kyoto/spot/yamanoutiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～23:00",
+        "sourceUrl": "https://1010.kyoto/spot/yamanoutiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日",
+        "sourceUrl": "https://1010.kyoto/spot/yamanoutiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ジェット風呂、電気風呂、薬湯、露天風呂、サウナ、フロント",
+        "sourceUrl": "https://1010.kyoto/spot/yamanoutiyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-yayoiyu"
+    ],
+    "name": "弥生湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市中京区壬生西土居ノ内町25",
+        "sourceUrl": "https://1010.kyoto/spot/yayoiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-311-1126",
+        "sourceUrl": "https://1010.kyoto/spot/yayoiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:00～24:00",
+        "sourceUrl": "https://1010.kyoto/spot/yayoiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日",
+        "sourceUrl": "https://1010.kyoto/spot/yayoiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ランナーズステーション対応、主浴槽、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、フロント",
+        "sourceUrl": "https://1010.kyoto/spot/yayoiyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-ryuguonsen"
+    ],
+    "name": "龍宮温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市上京区浄福寺通丸太町下ル西入ル主税町1054・1055",
+        "sourceUrl": "https://1010.kyoto/spot/ryuguonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-841-8886",
+        "sourceUrl": "https://1010.kyoto/spot/ryuguonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～23:00",
+        "sourceUrl": "https://1010.kyoto/spot/ryuguonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日 但し４月～１０月 毎週木曜日 金曜日は 連休と致します。",
+        "sourceUrl": "https://1010.kyoto/spot/ryuguonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、ランナーズステーション対応、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、ミストサウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、フロント",
+        "sourceUrl": "https://1010.kyoto/spot/ryuguonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-wakamatsuyu"
+    ],
+    "name": "若松湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市中京区西ノ京左馬寮町11-7",
+        "sourceUrl": "https://1010.kyoto/spot/wakamatsuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-811-4554",
+        "sourceUrl": "https://1010.kyoto/spot/wakamatsuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～23:00",
+        "sourceUrl": "https://1010.kyoto/spot/wakamatsuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日 第2、4木曜日",
+        "sourceUrl": "https://1010.kyoto/spot/wakamatsuyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ランナーズステーション対応、主浴槽、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、フロント",
+        "sourceUrl": "https://1010.kyoto/spot/wakamatsuyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-uzumasaonsen"
+    ],
+    "name": "太秦温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市右京区太秦多薮町45",
+        "sourceUrl": "https://1010.kyoto/spot/uzumasaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-861-0991",
+        "sourceUrl": "https://1010.kyoto/spot/uzumasaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00~24:00(日曜は7:00~11:00の朝風呂も実施)",
+        "sourceUrl": "https://1010.kyoto/spot/uzumasaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第1、第3水曜日",
+        "sourceUrl": "https://1010.kyoto/spot/uzumasaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ランナーズステーション対応、ジェット風呂、水風呂、薬湯、ミストサウナ、番台",
+        "sourceUrl": "https://1010.kyoto/spot/uzumasaonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-shinchiyu"
+    ],
+    "name": "新地湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市伏見区南新地4-31",
+        "sourceUrl": "https://1010.kyoto/spot/shinchiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-611-1652",
+        "sourceUrl": "https://1010.kyoto/spot/shinchiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00～22:00",
+        "sourceUrl": "https://1010.kyoto/spot/shinchiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "日曜日、月曜日",
+        "sourceUrl": "https://1010.kyoto/spot/shinchiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ランナーズステーション対応、主浴槽、浅風呂、深風呂、ジェット風呂、水風呂、ミストサウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/shinchiyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-uji-sakurayu"
+    ],
+    "name": "宇治 桜湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府宇治市小倉町南浦21-87",
+        "sourceUrl": "https://1010.kyoto/spot/sakurayu3/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0774-22-2548",
+        "sourceUrl": "https://1010.kyoto/spot/sakurayu3/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～22:00",
+        "sourceUrl": "https://1010.kyoto/spot/sakurayu3/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日、第2第4金曜日",
+        "sourceUrl": "https://1010.kyoto/spot/sakurayu3/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/sakurayu3/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-yamabana-daikokuyu"
+    ],
+    "name": "山端 大黒湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市左京区山端柳ケ坪町16-3",
+        "sourceUrl": "https://1010.kyoto/spot/daikokuyu-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-722-0268",
+        "sourceUrl": "https://1010.kyoto/spot/daikokuyu-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～23:00",
+        "sourceUrl": "https://1010.kyoto/spot/daikokuyu-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日&木曜日",
+        "sourceUrl": "https://1010.kyoto/spot/daikokuyu-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、ミストサウナ、貸タオル、石鹸販売、シャンプー販売、フロント",
+        "sourceUrl": "https://1010.kyoto/spot/daikokuyu-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-hananoyu"
+    ],
+    "name": "花の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市中京区西ノ京内畑町20",
+        "sourceUrl": "https://1010.kyoto/spot/hananoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-811-0887",
+        "sourceUrl": "https://1010.kyoto/spot/hananoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～23:00",
+        "sourceUrl": "https://1010.kyoto/spot/hananoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日、第２第4水曜",
+        "sourceUrl": "https://1010.kyoto/spot/hananoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、ランナーズステーション対応、浅風呂、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/hananoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-higashiyama-asahiyu"
+    ],
+    "name": "東山 旭湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市東山区大和大路通五条上ル門脇町182",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-561-6436",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:10～24:00",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "主浴槽、深風呂、ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、タオル販売、石鹸販売、シャンプー販売、番台",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kyoto-saiin-asahiyu"
+    ],
+    "name": "西院 旭湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都府京都市右京区西院東今田町9-1",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu1/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-311-4833",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu1/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:15～24:30",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu1/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu1/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ジェット風呂、電気風呂、水風呂、薬湯、サウナ、貸タオル、深夜営業(24時以降も営業)、番台",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu1/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 

@@ -17286,9 +17286,9 @@ export const SEED_FACILITIES = [
     "id": "hyogo-user-7i92nv",
     "name": "萬歳湯",
     "prefecture": "兵庫県",
-    "address": "兵庫県神戸市兵庫区大開通8-2-19",
-    "addressSource": "指定リスト",
-    "city": "神戸市兵庫区",
+    "address": "兵庫県神戸市長田区腕塚町4-1-2",
+    "addressSource": "兵庫県浴場組合の公式ページ",
+    "city": "神戸市長田区",
     "trait": "water",
     "tags": [
       "ドライサウナ",
@@ -94278,5 +94278,1195 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/朝日温泉-2/"
+  },
+  {
+    "id": "manual-hyogo-kobe-kohukuonsen",
+    "name": "幸福温泉",
+    "prefecture": "兵庫県",
+    "address": "〒658-0027 兵庫県神戸市東灘区青木5-15-10",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "神戸市東灘区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kohukuonsen/"
+  },
+  {
+    "id": "manual-hyogo-kobe-fujionsen",
+    "name": "ふじ温泉",
+    "prefecture": "兵庫県",
+    "address": "〒657-0059 兵庫県神戸市灘区篠原南町1-6-17",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "神戸市灘区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-fujionsen/"
+  },
+  {
+    "id": "manual-hyogo-kobe-ashiharaonsen",
+    "name": "湯あそびひろば 芦原温泉",
+    "prefecture": "兵庫県",
+    "address": "〒652-0041 兵庫県神戸市兵庫区湊川町2-10-11",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "神戸市兵庫区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-ashiharaonsen/",
+    "officialUrl": "http://kobe-ashihara.sakura.ne.jp/"
+  },
+  {
+    "id": "manual-hyogo-kobe-mizukiyu",
+    "name": "水木湯",
+    "prefecture": "兵庫県",
+    "address": "〒652-0802 兵庫県神戸市兵庫区水木通2-2-21",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "神戸市兵庫区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-mizukiyu/"
+  },
+  {
+    "id": "manual-hyogo-kobe-yuyulandkinokuni",
+    "name": "ゆうゆうらんど紀の国",
+    "prefecture": "兵庫県",
+    "address": "〒653-0051 兵庫県神戸市長田区野田町8-5-12",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "神戸市長田区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-yuyulandkinokuni/",
+    "officialUrl": "https://yuuyuu.jimdofree.com/"
+  },
+  {
+    "id": "manual-hyogo-kobe-nagurayu",
+    "name": "湯あそびひろば ゆぇ～ぶ・なぐら",
+    "prefecture": "兵庫県",
+    "address": "〒653-0883 兵庫県神戸市長田区名倉町2-1-27",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "神戸市長田区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-nagurayu/"
+  },
+  {
+    "id": "manual-hyogo-kobe-kikusuionsen",
+    "name": "菊水温泉",
+    "prefecture": "兵庫県",
+    "address": "〒653-0041 兵庫県神戸市長田区久保町6-1-15",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "神戸市長田区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kikusuionsen/",
+    "officialUrl": "https://e-sento.com/%E8%8F%8A%E6%B0%B4%E6%B8%A9%E6%B3%89/"
+  },
+  {
+    "id": "manual-hyogo-kobe-honjoyu",
+    "name": "本庄湯",
+    "prefecture": "兵庫県",
+    "address": "〒653-0053 兵庫県神戸市長田区本庄町6-4-5",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "神戸市長田区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-honjoyu/"
+  },
+  {
+    "id": "manual-hyogo-kobe-senkoyu",
+    "name": "扇港湯",
+    "prefecture": "兵庫県",
+    "address": "〒653-0043 兵庫県神戸市長田区駒ケ林町2-20-12",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "神戸市長田区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-senkoyu/"
+  },
+  {
+    "id": "manual-hyogo-kobe-asagiriyu",
+    "name": "あさぎり湯",
+    "prefecture": "兵庫県",
+    "address": "〒653-0855 兵庫県神戸市長田区長尾町2-13-9",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "神戸市長田区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-asagiriyu/"
+  },
+  {
+    "id": "manual-hyogo-amagasaki-yakumoonsen",
+    "name": "八雲温泉",
+    "prefecture": "兵庫県",
+    "address": "〒660-0893 兵庫県尼崎市西難波町2-4-21",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "尼崎市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-yakumoonsen/"
+  },
+  {
+    "id": "manual-hyogo-amagasaki-tamanoyu",
+    "name": "玉乃湯",
+    "prefecture": "兵庫県",
+    "address": "〒660-0873 兵庫県尼崎市玄番南乃町4",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "尼崎市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tamanoyu/"
+  },
+  {
+    "id": "manual-hyogo-amagasaki-tsukijiebisuyu",
+    "name": "元湯・天然温泉 築地戎湯",
+    "prefecture": "兵庫県",
+    "address": "〒660-0858 兵庫県尼崎市築地2-2-20",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "尼崎市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tsukijiebisuyu/"
+  },
+  {
+    "id": "manual-hyogo-amagasaki-nagasuonsen",
+    "name": "長洲温泉",
+    "prefecture": "兵庫県",
+    "address": "〒660-0802 兵庫県尼崎市長洲中通3-5-1",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "尼崎市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nagasuonsen/"
+  },
+  {
+    "id": "manual-hyogo-amagasaki-hukujuonsen",
+    "name": "福寿温泉",
+    "prefecture": "兵庫県",
+    "address": "〒661-0953 兵庫県尼崎市東園田町5-60-3",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "尼崎市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hukujuonsen/"
+  },
+  {
+    "id": "manual-hyogo-amagasaki-hakutsuruonsen",
+    "name": "白鶴温泉",
+    "prefecture": "兵庫県",
+    "address": "〒660-0828 兵庫県尼崎市東大物町2-6-10",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "尼崎市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hakutsuruonsen/"
+  },
+  {
+    "id": "manual-hyogo-amagasaki-komyoonsen",
+    "name": "光明温泉",
+    "prefecture": "兵庫県",
+    "address": "〒661-0972 兵庫県尼崎市小中島3-11-28",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "尼崎市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-komyoonsen/"
+  },
+  {
+    "id": "manual-hyogo-amagasaki-sakaemachionsen",
+    "name": "栄町温泉",
+    "prefecture": "兵庫県",
+    "address": "〒660-0815 兵庫県尼崎市杭瀬北新町3-9-10",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "尼崎市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-sakaemachionsen/"
+  },
+  {
+    "id": "manual-hyogo-amagasaki-heiwayu",
+    "name": "平和湯",
+    "prefecture": "兵庫県",
+    "address": "〒661-0975 兵庫県尼崎市下坂部2-30-50",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "尼崎市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-heiwayu/"
+  },
+  {
+    "id": "manual-hyogo-amagasaki-minoriyu",
+    "name": "みのり湯",
+    "prefecture": "兵庫県",
+    "address": "〒660-0075 兵庫県尼崎市大庄中通3-16",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "尼崎市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-minoriyu/"
+  },
+  {
+    "id": "manual-hyogo-amagasaki-nanamatsuonsen",
+    "name": "湯あそびひろば 七松温泉",
+    "prefecture": "兵庫県",
+    "address": "〒660-0052 兵庫県尼崎市七松町1丁目20-6",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "尼崎市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nanamatsuonsen/",
+    "officialUrl": "http://www.nanamatsu-onsen.com/"
+  },
+  {
+    "id": "manual-hyogo-nishinomiya-shinyu",
+    "name": "新湯",
+    "prefecture": "兵庫県",
+    "address": "〒663-8184 兵庫県西宮市鳴尾町2-10-9",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "西宮市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/nishinomiya-shinyu/"
+  },
+  {
+    "id": "manual-hyogo-akashi-azumayu",
+    "name": "東湯",
+    "prefecture": "兵庫県",
+    "address": "〒673-0875 兵庫県明石市大蔵天神町15-18",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "明石市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/akashi-azumayu/"
+  },
+  {
+    "id": "manual-hyogo-akashi-daifukuyu",
+    "name": "大福湯",
+    "prefecture": "兵庫県",
+    "address": "〒673-0025 兵庫県明石市田町2-2-3",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "明石市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/akashi-daifukuyu/"
+  },
+  {
+    "id": "manual-hyogo-akashi-sankoyu",
+    "name": "三光湯",
+    "prefecture": "兵庫県",
+    "address": "〒673-0898 兵庫県明石市樽屋町22-6",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "明石市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/akashi-sankoyu/"
+  },
+  {
+    "id": "manual-hyogo-awaji-maruyoshiyu",
+    "name": "丸吉湯",
+    "prefecture": "兵庫県",
+    "address": "〒656-2401 兵庫県淡路市岩屋1587",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "淡路市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/awaji-maruyoshiyu/"
+  },
+  {
+    "id": "manual-hyogo-sumoto-tokoyu",
+    "name": "東光湯",
+    "prefecture": "兵庫県",
+    "address": "〒656-0025 兵庫県洲本市本町7-1-43",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "洲本市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-tokoyu/"
+  },
+  {
+    "id": "manual-hyogo-sumoto-masudayu",
+    "name": "増田湯",
+    "prefecture": "兵庫県",
+    "address": "〒656-2541 兵庫県洲本市由良1-9-12",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "洲本市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-masudayu/"
+  },
+  {
+    "id": "manual-hyogo-himeji-meiwaonsen",
+    "name": "明和温泉 姫湯",
+    "prefecture": "兵庫県",
+    "address": "〒670-0864 兵庫県姫路市野里中町6-43",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "姫路市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/himeji-meiwaonsen/"
+  },
+  {
+    "id": "manual-hyogo-himeji-ikoinoyu",
+    "name": "憩いの湯",
+    "prefecture": "兵庫県",
+    "address": "〒670-0931 兵庫県姫路市坂田町48",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "姫路市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hyogo1010.com/sento_list/himeji-ikoinoyu/",
+    "officialUrl": "https://ikoinoyuhimeji.wixsite.com/ikoi"
+  },
+  {
+    "id": "manual-mie-kumano-tokiwayu",
+    "name": "ときわ湯",
+    "prefecture": "三重県",
+    "address": "三重県熊野市木本町394",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "熊野市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm"
+  },
+  {
+    "id": "manual-mie-kumano-mihamayu",
+    "name": "みはま湯",
+    "prefecture": "三重県",
+    "address": "三重県熊野市木本町258",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "熊野市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm"
+  },
+  {
+    "id": "manual-mie-idutsu-onsen",
+    "name": "井筒温泉",
+    "prefecture": "三重県",
+    "address": "三重県伊勢市曽祢1-10-11",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "伊勢市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm"
+  },
+  {
+    "id": "manual-mie-kotobukiyu",
+    "name": "コトブキ湯",
+    "prefecture": "三重県",
+    "address": "三重県伊勢市曽祢2丁目10-12",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "伊勢市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm"
+  },
+  {
+    "id": "manual-mie-ise-tokiwayu",
+    "name": "伊勢 常磐湯",
+    "prefecture": "三重県",
+    "address": "三重県伊勢市常磐2丁目9-21",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "伊勢市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm"
+  },
+  {
+    "id": "manual-mie-shichiri-watashiyu",
+    "name": "七里のわたしゆ",
+    "prefecture": "三重県",
+    "address": "三重県桑名市船馬町26",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "桑名市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/kuwana_list.htm"
+  },
+  {
+    "id": "manual-mie-ebisuyu",
+    "name": "ゑびす湯",
+    "prefecture": "三重県",
+    "address": "三重県松阪市猟師町141",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "松阪市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm"
+  },
+  {
+    "id": "manual-mie-kasuga-onsen",
+    "name": "春日温泉",
+    "prefecture": "三重県",
+    "address": "三重県松阪市春日町3-74",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "松阪市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm"
+  },
+  {
+    "id": "manual-mie-hamanoyu",
+    "name": "浜乃湯",
+    "prefecture": "三重県",
+    "address": "三重県松阪市猟師町896-6",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "松阪市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm"
+  },
+  {
+    "id": "manual-mie-shinmachi-onsen",
+    "name": "新町温泉",
+    "prefecture": "三重県",
+    "address": "三重県名張市新町222",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "名張市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/nabariueno_list.htm"
+  },
+  {
+    "id": "manual-mie-misuzu-onsen",
+    "name": "三鈴温泉",
+    "prefecture": "三重県",
+    "address": "三重県鈴鹿市神戸6丁目5-28",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "鈴鹿市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/suzuka_list.htm"
+  },
+  {
+    "id": "manual-mie-shima-tokiwayu",
+    "name": "志摩 常磐湯",
+    "prefecture": "三重県",
+    "address": "三重県志摩郡志摩町和具3041",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "志摩郡志摩町",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/tobaminamishima_list.htm"
+  },
+  {
+    "id": "manual-mie-shikishimayu",
+    "name": "敷島湯",
+    "prefecture": "三重県",
+    "address": "三重県津市乙部23-20",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "津市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm"
+  },
+  {
+    "id": "manual-mie-showa-onsen",
+    "name": "昭和温泉",
+    "prefecture": "三重県",
+    "address": "三重県久居市東鷹跡町72-2",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "久居市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm"
+  },
+  {
+    "id": "manual-mie-sumiyoshiyu",
+    "name": "住吉湯",
+    "prefecture": "三重県",
+    "address": "三重県四日市市西新地15-17",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "四日市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm"
+  },
+  {
+    "id": "manual-mie-yokkaichi-mihamayu",
+    "name": "三浜湯",
+    "prefecture": "三重県",
+    "address": "三重県四日市市海山道町1-49",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "四日市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm"
+  },
+  {
+    "id": "manual-kyoto-ginsuiyu",
+    "name": "銀水湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市左京区浄土寺下南田町122-1",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市左京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/ginsuiyu/"
+  },
+  {
+    "id": "manual-kyoto-ishidayu",
+    "name": "石田湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市南区東九条南石田町35",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市南区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/ishidayu/"
+  },
+  {
+    "id": "manual-kyoto-izumiyu",
+    "name": "泉湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市東山区本町10-192",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市東山区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/izumiyu/"
+  },
+  {
+    "id": "manual-kyoto-uenoyu",
+    "name": "上野湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市北区紫野東泉堂町35",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市北区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/uenoyu/"
+  },
+  {
+    "id": "manual-kyoto-omiyaonsen",
+    "name": "大宮温泉",
+    "prefecture": "京都府",
+    "address": "京都府京都市上京区大宮通寺之内上ル4丁目筋違橋町538",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市上京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/omiyaonsen/"
+  },
+  {
+    "id": "manual-kyoto-katsuyamayu",
+    "name": "勝山湯",
+    "prefecture": "京都府",
+    "address": "京都府向日市寺戸町中ノ段16",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "向日市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/katsuyamayu/"
+  },
+  {
+    "id": "manual-kyoto-katurayu",
+    "name": "桂湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市西京区桂木ノ下町21-2",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市西京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/katurayu/"
+  },
+  {
+    "id": "manual-kyoto-kangetuyu",
+    "name": "観月湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市伏見区向島庚申町45",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市伏見区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/kangetuyu/"
+  },
+  {
+    "id": "manual-kyoto-kirarayu",
+    "name": "雲母湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市左京区一乗寺西浦畑町53",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市左京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/kirarayu/"
+  },
+  {
+    "id": "manual-kyoto-kinryuyu",
+    "name": "金龍湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市北区紫野下石龍町1-3",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市北区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/kinryuyu/"
+  },
+  {
+    "id": "manual-kyoto-goshikiyu",
+    "name": "五色湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市中京区壬生東大竹町2",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市中京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/goshikiyu/"
+  },
+  {
+    "id": "manual-kyoto-fushimi-kotobukiyu",
+    "name": "伏見 寿湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市伏見区弾正町117",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市伏見区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/kotobukiyu1/"
+  },
+  {
+    "id": "manual-kyoto-yamanouchi-kotobukiyu",
+    "name": "山ノ内 寿湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市右京区山ノ内御堂殿町3",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市右京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/kotobukiyu2/"
+  },
+  {
+    "id": "manual-kyoto-sinonomeyu",
+    "name": "東雲湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市左京区田中里ノ前町20",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市左京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/sinonomeyu/"
+  },
+  {
+    "id": "manual-kyoto-shinmeiyu",
+    "name": "神明湯",
+    "prefecture": "京都府",
+    "address": "京都府宇治市神明宮東97-2",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "宇治市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/shinmeiyu/"
+  },
+  {
+    "id": "manual-kyoto-suzunariyu",
+    "name": "鈴成湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市左京区一乗寺西杉ノ宮町３",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市左京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/suzunariyu/"
+  },
+  {
+    "id": "manual-kyoto-taiseionsen",
+    "name": "大成温泉",
+    "prefecture": "京都府",
+    "address": "京都府宇治市大久保町南ノ口40-4",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "宇治市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/taiseionsen/"
+  },
+  {
+    "id": "manual-kyoto-daitokujionsen",
+    "name": "大徳寺温泉",
+    "prefecture": "京都府",
+    "address": "京都府京都市北区紫竹西高縄町58",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市北区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/daitokujionsen/"
+  },
+  {
+    "id": "manual-kyoto-nagaikeyu",
+    "name": "長池湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市中京区西ノ京池ノ内町24",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市中京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/nagaikeyu/"
+  },
+  {
+    "id": "manual-kyoto-magobashiyu",
+    "name": "孫橋湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市左京区新麩屋町通孫橋南入ル法林寺門前町36",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市左京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/magobashiyu/"
+  },
+  {
+    "id": "manual-kyoto-mibuyu",
+    "name": "壬生湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市中京区壬生辻町3",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市中京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/mibuyu/"
+  },
+  {
+    "id": "manual-kyoto-yashiroyu",
+    "name": "社湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市右京区太秦森ヶ前町19-9",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市右京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/yashiroyu/"
+  },
+  {
+    "id": "manual-kyoto-yamanoutiyu",
+    "name": "山ノ内湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市右京区山ノ内山ノ下町14-2",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市右京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/yamanoutiyu/"
+  },
+  {
+    "id": "manual-kyoto-yayoiyu",
+    "name": "弥生湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市中京区壬生西土居ノ内町25",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市中京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/yayoiyu/"
+  },
+  {
+    "id": "manual-kyoto-ryuguonsen",
+    "name": "龍宮温泉",
+    "prefecture": "京都府",
+    "address": "京都府京都市上京区浄福寺通丸太町下ル西入ル主税町1054・1055",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市上京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/ryuguonsen/"
+  },
+  {
+    "id": "manual-kyoto-wakamatsuyu",
+    "name": "若松湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市中京区西ノ京左馬寮町11-7",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市中京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/wakamatsuyu/"
+  },
+  {
+    "id": "manual-kyoto-uzumasaonsen",
+    "name": "太秦温泉",
+    "prefecture": "京都府",
+    "address": "京都府京都市右京区太秦多薮町45",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市右京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/uzumasaonsen/"
+  },
+  {
+    "id": "manual-kyoto-shinchiyu",
+    "name": "新地湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市伏見区南新地4-31",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市伏見区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/shinchiyu/"
+  },
+  {
+    "id": "manual-kyoto-uji-sakurayu",
+    "name": "宇治 桜湯",
+    "prefecture": "京都府",
+    "address": "京都府宇治市小倉町南浦21-87",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "宇治市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/sakurayu3/"
+  },
+  {
+    "id": "manual-kyoto-yamabana-daikokuyu",
+    "name": "山端 大黒湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市左京区山端柳ケ坪町16-3",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市左京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/daikokuyu-2/"
+  },
+  {
+    "id": "manual-kyoto-hananoyu",
+    "name": "花の湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市中京区西ノ京内畑町20",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市中京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/hananoyu/"
+  },
+  {
+    "id": "manual-kyoto-higashiyama-asahiyu",
+    "name": "東山 旭湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市東山区大和大路通五条上ル門脇町182",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市東山区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/asahiyu/"
+  },
+  {
+    "id": "manual-kyoto-saiin-asahiyu",
+    "name": "西院 旭湯",
+    "prefecture": "京都府",
+    "address": "京都府京都市右京区西院東今田町9-1",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "京都市右京区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://1010.kyoto/spot/asahiyu1/"
   }
 ];
