@@ -58801,7 +58801,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-3600"
+      "si-3600",
+      "st-wakayama-584"
     ],
     "name": "しみず温泉 健康館",
     "officialUrl": "https://shimizuonsen.jp/",
@@ -58831,7 +58832,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://shimizuonsen.jp/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , ]
   },
   {
     "ids": [
@@ -85035,7 +85036,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-2324"
+      "si-2324",
+      "st-shimane-750"
     ],
     "name": "夢ランドしらさぎ",
     "officialUrl": "http://www.yumeshirasagi.or.jp/",
@@ -85077,7 +85079,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.dojyokko.ne.jp/~y-shirasagi/nyuyokubarde.html",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , ]
   },
   {
     "ids": [
@@ -124543,6 +124545,240 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話番号",
         "value": "023-646-2410",
         "sourceUrl": "https://yamagatakanko.com/attractions/detail_2768.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "ikitai-tottori-nomado-hotel-daisen"
+    ],
+    "name": "NOMADO HOTEL DAISEN",
+    "officialUrl": "https://nomado-hotel-daisen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "全室完全個室のサウナホテル。客室と家族風呂にドライサウナ（室温60〜90度前後の檜造り、フィンランド式セルフロウリュ）と水風呂、露天風呂を備える",
+        "sourceUrl": "https://nomado-hotel-daisen.com/home-4",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り利用は9:00〜深夜0:00（家族風呂・客室）。宿泊はチェックイン16:00〜22:00、チェックアウト10:00",
+        "sourceUrl": "https://nomado-hotel-daisen.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒689-4101 鳥取県西伯郡伯耆町小林123-71",
+        "sourceUrl": "https://nomado-hotel-daisen.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0859-68-5081",
+        "sourceUrl": "https://nomado-hotel-daisen.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-nara-2827"
+    ],
+    "name": "曽爾高原温泉 お亀の湯",
+    "officialUrl": "https://www.soni-kogen.com/hotspring/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "かけ流しのお風呂、露天風呂、大浴場、サウナ、水風呂",
+        "sourceUrl": "https://www.soni-kogen.com/hotspring/faq/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "通常期（4月1日〜11月30日）11:00〜21:00（最終受付20:00）、冬期（12月1日〜3月31日）11:00〜20:30（最終受付19:30）。定休日は毎週水曜日（祝日は営業、翌日休業）と年末年始",
+        "sourceUrl": "https://www.soni-kogen.com/hotspring/faq/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人900円、子供500円（2023年10月1日以降）",
+        "sourceUrl": "https://www.soni-kogen.com/hotspring/faq/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒633-1202 奈良県宇陀郡曽爾村大字太良路830番地",
+        "sourceUrl": "https://www.soni-kogen.com/hotspring/faq/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0745-98-2615",
+        "sourceUrl": "https://www.soni-kogen.com/hotspring/faq/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-wakayama-2854"
+    ],
+    "name": "クアハウス白浜",
+    "officialUrl": "https://kurhouse-shirahama.or.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "バーデゾーンにサウナ（80℃）、箱むし（温泉の蒸気を使ったスチームサウナ、45〜50℃）、水風呂、大浴場、露天風呂などがある。水着着用の入浴システム",
+        "sourceUrl": "https://kurhouse-shirahama.or.jp/kurhaus/bade-zone-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜22:00（最終受付20:30）。休館日は不定休",
+        "sourceUrl": "https://kurhouse-shirahama.or.jp/kurhaus/bade-zone-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人1,500円、高校生1,500円、小・中学生800円、幼児（3才以上）500円",
+        "sourceUrl": "https://kurhouse-shirahama.or.jp/kurhaus/bade-zone-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒649-2211 和歌山県西牟婁郡白浜町3102",
+        "sourceUrl": "https://kurhouse-shirahama.or.jp/kurhaus/bade-zone-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0739-42-4175",
+        "sourceUrl": "https://kurhouse-shirahama.or.jp/kurhaus/bade-zone-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-81288"
+    ],
+    "name": "あおぞらサウナ-CAMP",
+    "officialUrl": "https://aozorasaunacamp.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "完全予約制の貸切テントサウナ（1回120分）。天然水風呂と川へのアクセスが料金に含まれる",
+        "sourceUrl": "https://aozorasaunacamp.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "平日は2名5,500円/人・3名4,500円/人・4〜8名4,000円/人、土日祝は各500円増し",
+        "sourceUrl": "https://aozorasaunacamp.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00〜19:00、不定休。4月〜10月は八ヶ峰家族旅行村キャンプ場内で営業し、11月〜3月は場所を移して営業する",
+        "sourceUrl": "https://aozorasaunacamp.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒917-0373 福井県大飯郡おおい町名田庄染ケ谷6-8 八ヶ峰家族旅行村キャンプ場内",
+        "sourceUrl": "https://aozorasaunacamp.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-shimane-2892"
+    ],
+    "name": "お宿 月夜のうさぎ",
+    "officialUrl": "https://dormy-hotels.com/resort/hotels/usagi/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場（内湯、露天風呂、サウナ）、貸切風呂5種",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/usagi/facilities",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場は15:00〜翌10:00（深夜2:00〜4:00は清掃）",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/usagi/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒699-0721 島根県出雲市大社町修理免字本郷1443-1",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/usagi/facilities",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0853-53-8877",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/usagi/facilities",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-wakayama-2878"
+    ],
+    "name": "きらくゆ和歌山店",
+    "officialUrl": "https://www.kirakuyu.com/wakayama/",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "令和7年8月31日（日）をもって閉店した（公益財団法人 和歌山市中小企業勤労者福祉サービスセンターのお知らせ）",
+        "sourceUrl": "https://www.wakayamasc.or.jp/info/detail?id=13067",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "和歌山県和歌山市梶取251-1",
+        "sourceUrl": "https://www.kirakuyu.com/wakayama/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "073-480-1126",
+        "sourceUrl": "https://www.kirakuyu.com/wakayama/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-tottori-720"
+    ],
+    "name": "さかいポートサウナ",
+    "officialUrl": "https://www.city.sakaiminato.lg.jp/index.php?view=7171",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "令和4年6月30日をもって営業を終了した（境港市公式ページ）",
+        "sourceUrl": "https://www.city.sakaiminato.lg.jp/index.php?view=7171",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "鳥取県境港市大正町215番地 みなとさかい交流館4階",
+        "sourceUrl": "https://www.city.sakaiminato.lg.jp/index.php?view=7171",
         "checkedAt": "2026-12-02"
       }
     ]
