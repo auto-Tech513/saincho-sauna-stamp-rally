@@ -7975,13 +7975,13 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-saitama-1686"], name: "にいざ温泉", officialUrl: "https://www.fantasy.co.jp/oyugiwa/niizaonsen/",
+    ids: ["st-saitama-1686", "si-117476"], name: "にいざ温泉", officialUrl: "https://www.fantasy.co.jp/oyugiwa/niizaonsen/",
     features: ["ロウリュあり", "熱波師あり", "温泉付き", "サ飯あり"],
     facts: [
       factNov14("料金", "入館料 大人 平日900円／土日祝1,000円、子ども400円（3歳～小学生）", "https://www.fantasy.co.jp/company/wp-content/uploads/2026/05/FINAL_20260526_OYUGIWA_niiza.pdf"),
       factNov14("営業時間", "9:00～25:00（最終受付24:30）。レストラン10:00～23:00（ラストオーダー22:30）", "https://www.fantasy.co.jp/company/wp-content/uploads/2026/05/FINAL_20260526_OYUGIWA_niiza.pdf"),
       factNov14("設備", "天然温泉、新設のロウリュサウナ（フィンランド産サウナストーン採用）、レストラン、キッズコーナー「お子さま広場」。3と7のつく日は「熱波の日」としてスタッフの熱波イベントを開催", "https://www.fantasy.co.jp/company/wp-content/uploads/2026/05/FINAL_20260526_OYUGIWA_niiza.pdf"),
-    ],
+     ],
   },
   {
     ids: ["st-saitama-1697"], name: "春日部温泉 湯楽の里", officialUrl: "https://www.yurakirari.com/yura/kasukabe/",
@@ -127423,6 +127423,352 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話",
         "value": "023-694-9511",
         "sourceUrl": "https://zao-jurin.com/facilities/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5580"
+    ],
+    "name": "くわな湯",
+    "officialUrl": "https://ishikawa1010.com/bath/16/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ（湿）のほか、水風呂・気泡風呂・ジェットバス・薬湯がある（石川県公衆浴場業生活衛生同業組合の施設ページの設備一覧）",
+        "sourceUrl": "https://ishikawa1010.com/bath/16/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:00～23:00",
+        "sourceUrl": "https://ishikawa1010.com/bath/16/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休業日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://ishikawa1010.com/bath/16/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "石川県金沢市東山3丁目1番5号",
+        "sourceUrl": "https://ishikawa1010.com/bath/16/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "076-252-2659",
+        "sourceUrl": "https://ishikawa1010.com/bath/16/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7615"
+    ],
+    "name": "石引温泉 亀の湯",
+    "officialUrl": "https://ishikawa1010.com/bath/21/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "蒸気サウナ（40℃）がある。外湯は37℃の源泉掛け流し、内湯は41℃に加温している",
+        "sourceUrl": "https://ishikawa1010.com/bath/21/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:30～24:00",
+        "sourceUrl": "https://ishikawa1010.com/bath/21/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休業日",
+        "value": "月に2回の金曜日（不定）",
+        "sourceUrl": "https://ishikawa1010.com/bath/21/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "石川県金沢市石引2丁目15番31号",
+        "sourceUrl": "https://ishikawa1010.com/bath/21/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "076-262-4126",
+        "sourceUrl": "https://ishikawa1010.com/bath/21/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1998"
+    ],
+    "name": "ももの里温泉",
+    "officialUrl": "https://www.momonosato-onsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナがある。公式サイトのお知らせで男性サウナの営業再開を告知している（「本日より男性サウナ営業再開となりました」）",
+        "sourceUrl": "https://www.momonosato-onsen.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜21:00",
+        "sourceUrl": "https://www.momonosato-onsen.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "山梨県笛吹市一宮町金沢387-1",
+        "sourceUrl": "https://www.momonosato-onsen.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0553-47-4126",
+        "sourceUrl": "https://www.momonosato-onsen.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1256"
+    ],
+    "name": "満天ノ辻のや",
+    "officialUrl": "https://www.mantenno.com/spa",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "白鳥の湯にサウナと水風呂がある（公式温泉ページに「サウナで汗を出し、水風呂でさっぱりと汗を流し、外気浴で整うのもいいでしょう」と明記）。露天風呂・岩盤浴などもある",
+        "sourceUrl": "https://www.mantenno.com/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "石川県小松市湯上町い18",
+        "sourceUrl": "https://www.mantenno.com/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0761-65-1311",
+        "sourceUrl": "https://www.mantenno.com/spa",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6049"
+    ],
+    "name": "ビレッジ安曇野",
+    "officialUrl": "https://vil-azumino.jp/facilities/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "湧き水を使った大浴場にサウナを設備（公式施設案内の本文に明記）",
+        "sourceUrl": "https://vil-azumino.jp/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "朝風呂 AM6:30〜8:00（入浴は8:30まで）、AM10:30〜PM9:00（入浴はPM10:00まで）",
+        "sourceUrl": "https://vil-azumino.jp/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "日帰り入浴もできる",
+        "sourceUrl": "https://vil-azumino.jp/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "長野県安曇野市豊科南穂高6780",
+        "sourceUrl": "https://vil-azumino.jp/access/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0263-72-8568",
+        "sourceUrl": "https://vil-azumino.jp/access/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7031"
+    ],
+    "name": "ふるさと村自然園せいなの森キャンプ場",
+    "officialUrl": "https://seinanomori.com/field/option/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "キャンプ場のオプションプランとして、バックパック型の持ち運び可能なテントサウナ（Mobiba）を川辺で楽しめる（予約は電話・メールのみ。ロウリュウはできない）",
+        "sourceUrl": "https://seinanomori.com/field/option/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "長野県下伊那郡阿智村清内路2991",
+        "sourceUrl": "https://seinanomori.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0265-46-2525",
+        "sourceUrl": "https://seinanomori.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-carappo-toranomon"
+    ],
+    "name": "CARAPPO 虎ノ門ヒルズ",
+    "officialUrl": "https://carappo-official.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "SAUNA&SPAに3つのサウナがあり、水風呂・高濃度炭酸風呂も備える",
+        "sourceUrl": "https://carappo-official.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "月～金 7:00～23:00、土日祝 9:00～21:00",
+        "sourceUrl": "https://carappo-official.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "第2・第4日曜日、年末年始、施設メンテナンス休館",
+        "sourceUrl": "https://carappo-official.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "東京都港区虎ノ門2-6-3 虎ノ門ヒルズステーションタワー5F",
+        "sourceUrl": "https://carappo-official.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-6811-3217",
+        "sourceUrl": "https://carappo-official.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-110121"
+    ],
+    "name": "Rakuten STAY あわら温泉",
+    "officialUrl": "https://stay.rakuten.co.jp/awara-onsen/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "Aタイプ客室（201）には天然温泉・サウナ・水風呂・テラスを備える（サウナは一部客室のみ）。全室に自家源泉の客室専用風呂がある",
+        "sourceUrl": "https://stay.rakuten.co.jp/awara-onsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福井県あわら市温泉一丁目309番地",
+        "sourceUrl": "https://stay.rakuten.co.jp/awara-onsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1046"
+    ],
+    "name": "おぶせ温泉あけびの湯",
+    "officialUrl": "https://obuse-akebinoyu.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナがある（公式の日帰り案内ページの紹介文に「最近流行りのサウナもありますよ！」と明記）",
+        "sourceUrl": "https://obuse-akebinoyu.co.jp/day-trip/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00〜21:00",
+        "sourceUrl": "https://obuse-akebinoyu.co.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "長野県上高井郡小布施町雁田1311",
+        "sourceUrl": "https://obuse-akebinoyu.co.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "026-247-4880",
+        "sourceUrl": "https://obuse-akebinoyu.co.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5236"
+    ],
+    "name": "ザ・スクエアホテル金沢",
+    "officialUrl": "https://www.the-squarehotel.com/skz/facilities/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "13階に男女別の露天風呂付大浴場があり、内湯・露天風呂・サウナを男女各1箇所備える",
+        "sourceUrl": "https://www.the-squarehotel.com/skz/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場 15:00－26:00、6:00－10:00",
+        "sourceUrl": "https://www.the-squarehotel.com/skz/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "宿泊者専用・無料。サウナの利用は中学生（13歳）以上",
+        "sourceUrl": "https://www.the-squarehotel.com/skz/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "石川県金沢市下堤町10",
+        "sourceUrl": "https://www.the-squarehotel.com/skz/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "076-221-2611",
+        "sourceUrl": "https://www.the-squarehotel.com/skz/",
         "checkedAt": "2026-12-02"
       }
     ]
