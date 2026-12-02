@@ -3605,7 +3605,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
  {"label":"電話","value":"058-241-0003","sourceUrl":"https://totonou-sauna.jp/","checkedAt":"2026-12-02"}],
   },
   {
-    ids: ["manual-gifu-kur-resort-yubunesawa"], name: "クアリゾート湯舟沢", officialUrl: "https://nakatsugawaonsen.com/",
+    ids: ["manual-gifu-kur-resort-yubunesawa", "si-2167"], name: "クアリゾート湯舟沢", officialUrl: "https://nakatsugawaonsen.com/",
     features: ["温泉付き", "サ飯あり", "タオルレンタルあり"],
     facts: [
       factNov14("料金", "お風呂利用料金 大人（中学生以上）平日700円・休日1,000円・ハイシーズン1,100円、小人（3才～小学生）400円・700円・800円", "https://nakatsugawaonsen.com/information/"),
@@ -3613,7 +3613,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("定休日", "月に1度、点検日として休館日あり（営業カレンダーで確認）", "https://nakatsugawaonsen.com/information/"),
       factNov14("設備", "天然温泉ゾーンにサウナ・露天風呂・大浴場。バーデゾーンには13種類の機能風呂（クリスタル採暖サウナ等）、屋内温水プールもあり", "https://nakatsugawaonsen.com/spa/"),
       factNov14("利用条件", "刺青・タトゥー（シール類を含む）をされた方の入館は不可。タオル類・館内着は有料レンタル", "https://nakatsugawaonsen.com/information/"),
-    ],
+     ],
   },
   {
     ids: ["manual-gifu-sasayurinoyu"], name: "くしはら温泉 ささゆりの湯", officialUrl: "https://sasayurinoyu.jp/",
@@ -7560,14 +7560,14 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-tottori-3590"], name: "おーゆ・ランド", officialUrl: "http://www.ou-kaike.co.jp/?page_id=19",
+    ids: ["st-tottori-3590", "si-tottori-2238"], name: "おーゆ・ランド", officialUrl: "http://www.ou-kaike.co.jp/?page_id=19",
     features: ["貸切可"],
     facts: [
       factNov14("営業時間", "おーゆ・ランド 10:00〜23:00（最終受付22:30）。月1回12時オープンあり", "https://www.ou-kaike.co.jp/rv-park"),
       factNov14("料金", "大浴場入浴料金：大人550円〜。貸切風呂入浴料金：2名 大人2,300円〜", "https://www.ou-kaike.co.jp/rv-park"),
       factNov14("利用条件", "大浴場には石鹸・シャンプー・タオル等の備え付けなし（持参または券売機で購入）", "https://www.ou-kaike.co.jp/rv-park"),
       { label: "設備", value: "露天風呂、ふぁみりー風呂、サウナなどが楽しめる日帰り入浴施設（皆生の源泉・湯元）", sourceUrl: "http://www.ou-kaike.co.jp", checkedAt: "2026-11-28" },
-    ],
+     ],
   },
   {
     ids: ["st-tottori-3594"], name: "パルプラスオン", officialUrl: "https://www.houki-town.jp/new2/5/3/2/",
@@ -118889,7 +118889,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-1968"
+      "si-1968",
+      "st-yamanashi-2455"
     ],
     "name": "ホテル昭和",
     "officialUrl": "https://hpdsp.jp/hotelshowa1521/",
@@ -118925,7 +118926,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://hpdsp.jp/hotelshowa1521/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , ]
   },
   {
     "ids": [
@@ -119237,6 +119238,414 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "住所",
         "value": "山梨県北杜市高根町清里3545-238（新栄清里キャンプ場内）",
         "sourceUrl": "https://dragonsauna.net/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-8767"
+    ],
+    "name": "那須塩原温泉タキガワテラス",
+    "officialUrl": "https://takigawa-terrace.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "自家源泉の大浴場にサウナ・水風呂を併設",
+        "sourceUrl": "https://takigawa-terrace.com/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場 15:00～24:00、6:00～9:00",
+        "sourceUrl": "https://takigawa-terrace.com/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り温泉（15:00〜19:00、最終入場18:00）大人800円・子供400円（税込、入湯税別）",
+        "sourceUrl": "https://takigawa-terrace.com/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒329-2921 栃木県那須塩原市塩原1115-2",
+        "sourceUrl": "https://takigawa-terrace.com/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0570-005-301",
+        "sourceUrl": "https://takigawa-terrace.com/hotspring",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82225"
+    ],
+    "name": "Regions Hostel",
+    "officialUrl": "https://regionshostel.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "宿泊者は無料で使えるルーフトップサウナ（本格ロウリュ対応）。日中は貸切プランあり",
+        "sourceUrl": "https://regionshostel.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒013-0063 秋田県横手市婦気大堤字田久保下204-1",
+        "sourceUrl": "https://regionshostel.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0182-35-5539",
+        "sourceUrl": "https://regionshostel.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-87006"
+    ],
+    "name": "おやっとサウナ",
+    "officialUrl": "https://oyattosauna.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "セルフロウリュが可能なHARVIA製フィンランド式サウナと、霧島の地下水を使った深さ約100cmの水風呂、ルーフトップの外気浴スペースを備えたプライベートサウナ",
+        "sourceUrl": "https://oyattosauna.com/service/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒899-4332 鹿児島県霧島市国分中央3丁目11-14",
+        "sourceUrl": "https://oyattosauna.com/service/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "080-5257-7297",
+        "sourceUrl": "https://oyattosauna.com/service/sauna/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2863"
+    ],
+    "name": "北神戸ぽかぽか温泉",
+    "officialUrl": "https://pokaon-k.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "タワーサウナ（男湯）、サウナバス・塩サウナ（女湯）、水風呂",
+        "sourceUrl": "https://pokaon-k.com/bath",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日10:00〜深夜1:00、土日祝8:00〜深夜1:00（最終受付 深夜0:30）。定休日は毎月第2火曜日",
+        "sourceUrl": "https://pokaon-k.com/map",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料 大人（中学生以上）850円、シニア（65歳以上）780円、小学生400円、未就学児（3歳以上）150円、乳幼児（3歳未満）無料",
+        "sourceUrl": "https://pokaon-k.com/map",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒651-1351 兵庫県神戸市北区八多町中1150（グリーンガーデンモール北神戸内）",
+        "sourceUrl": "https://pokaon-k.com/map",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "078-952-1000",
+        "sourceUrl": "https://pokaon-k.com/map",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-tochigi-1564"
+    ],
+    "name": "ほてる白河 湯の蔵",
+    "officialUrl": "https://www.shirakawa-yunokura.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "露天風呂・サウナ（サウナの利用時間は15:00〜22:00、水風呂はなし）",
+        "sourceUrl": "https://www.shirakawa-yunokura.com/spa.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り温泉 14:00〜20:00（最終入場19:00、最大90分）",
+        "sourceUrl": "https://www.shirakawa-yunokura.com/spa.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り温泉 大人1,000円、子供500円（0歳～小学生）",
+        "sourceUrl": "https://www.shirakawa-yunokura.com/spa.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "栃木県日光市鬼怒川温泉滝483",
+        "sourceUrl": "https://www.shirakawa-yunokura.com/spa.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-shimane-73111"
+    ],
+    "name": "ホテル一畑",
+    "officialUrl": "https://hotel.ichibata.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "最上階の展望大浴場に、オートロウリュを備えたロウリュサウナ",
+        "sourceUrl": "https://hotel.ichibata.co.jp/wp/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人1,500円、お子様（3歳〜小学生）500円、3歳未満無料",
+        "sourceUrl": "https://hotel.ichibata.co.jp/wp/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 水曜～日曜 7:00～10:00（最終受付9:00）・13:00～22:00（最終受付21:00）、月曜・火曜（清掃点検日）7:00～9:00（最終受付8:00）・16:00～22:00（最終受付21:00）",
+        "sourceUrl": "https://hotel.ichibata.co.jp/wp/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒690-0852 島根県松江市千鳥町30",
+        "sourceUrl": "https://hotel.ichibata.co.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0852-22-0188",
+        "sourceUrl": "https://hotel.ichibata.co.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5163"
+    ],
+    "name": "吉野温泉",
+    "officialUrl": "https://yoshinoonsen.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "岩風呂、円形風呂、サウナ、運動浴",
+        "sourceUrl": "https://yoshinoonsen.jp/company/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒892-0877 鹿児島県鹿児島市吉野1-41-6",
+        "sourceUrl": "https://yoshinoonsen.jp/access/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "099-244-2610",
+        "sourceUrl": "https://yoshinoonsen.jp/access/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00～23:00（休業日 第2水曜日）",
+        "sourceUrl": "https://yoshinoonsen.jp/access/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-10515"
+    ],
+    "name": "ホリデイスポーツクラブ 高知",
+    "officialUrl": "http://www.holiday-sc.jp/shops/087-kochi",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒780-0056 高知県高知市北本町4丁目4−43",
+        "sourceUrl": "http://www.holiday-sc.jp/shops/087-kochi",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日・土曜 10時〜23時、日・祝休日 10時〜19時",
+        "sourceUrl": "http://www.holiday-sc.jp/shops/087-kochi",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "毎週金曜 ※特別休館：4月上旬・お盆時期・年末年始",
+        "sourceUrl": "http://www.holiday-sc.jp/shops/087-kochi",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "温浴、サウナ、水風呂、個室シャワー、洗い場",
+        "sourceUrl": "http://www.holiday-sc.jp/shops/087-kochi",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "088-880-5666",
+        "sourceUrl": "http://www.holiday-sc.jp/shops/087-kochi",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5440"
+    ],
+    "name": "東北温泉",
+    "officialUrl": "https://www.town.tohoku.lg.jp/kankou/onsen.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ、電気風呂、露天風呂、家族風呂",
+        "sourceUrl": "https://www.town.tohoku.lg.jp/kankou/onsen.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒039-2661 青森県上北郡東北町字上笹橋21-18",
+        "sourceUrl": "https://www.town.tohoku.lg.jp/kankou/onsen.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0175-63-3715",
+        "sourceUrl": "https://www.town.tohoku.lg.jp/kankou/onsen.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人380円、中学生250円、小学生150円、幼児無料",
+        "sourceUrl": "https://www.town.tohoku.lg.jp/kankou/onsen.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "5:30～22:30",
+        "sourceUrl": "https://www.town.tohoku.lg.jp/kankou/onsen.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-yamanashi-2439"
+    ],
+    "name": "むかわの湯",
+    "officialUrl": "https://www.yamanashi-kankou.jp/kankou/stay/p5_5017.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "露天風呂、サウナ、うたせ湯",
+        "sourceUrl": "https://www.yamanashi-kankou.jp/kankou/stay/p5_5017.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒408-0302 山梨県北杜市武川町牧原1322",
+        "sourceUrl": "https://www.yamanashi-kankou.jp/kankou/stay/p5_5017.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:00（最終受付20:00）※季節変動",
+        "sourceUrl": "https://www.yamanashi-kankou.jp/kankou/stay/p5_5017.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金 大人830円、子供420円",
+        "sourceUrl": "https://www.yamanashi-kankou.jp/kankou/stay/p5_5017.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0551-20-3113",
+        "sourceUrl": "https://www.yamanashi-kankou.jp/kankou/stay/p5_5017.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-10767"
+    ],
+    "name": "CHRESセリーズ",
+    "officialUrl": "https://www.chres.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "人工温泉（炭酸カルシウム温泉）に低温サウナを併設",
+        "sourceUrl": "https://www.chres.jp/access/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "人工温泉 11:00～21:00（火曜日（祝日を除く）は16:00～21:00）。宿泊者は夜23:00まで、朝風呂6:00～9:00",
+        "sourceUrl": "https://www.chres.jp/access/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "088-866-7000",
+        "sourceUrl": "https://www.chres.jp/access/index.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tottori-80738"
+    ],
+    "name": "鳴り石の浜ネイチャーサウナ",
+    "officialUrl": "https://nature-sauna.jp/nariishi-sauna",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "公式お知らせ（2026年5月11日）で「Nature Saunaおよび鳴り石の浜サウナは運営会社の事情により営業を休止／当面閉鎖となり、ご利用いただくことができません」と告知されている",
+        "sourceUrl": "https://nature-sauna.jp/archives/430",
         "checkedAt": "2026-12-02"
       }
     ]
