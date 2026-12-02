@@ -10258,7 +10258,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-miyazaki-4097"], name: "美人の湯", officialUrl: "https://bijinnoyu.tokiwa-kai.or.jp/",
+    ids: ["st-miyazaki-4097", "si-miyazaki-4147"], name: "美人の湯", officialUrl: "https://bijinnoyu.tokiwa-kai.or.jp/",
     features: ["水風呂あり", "温泉付き", "貸切可"],
     facts: [
       factNov14("料金", "入浴料 大人（中学生以上）550円、小人（3歳～小学生）300円。1日入浴料 大人800円、小人400円", "https://bijinnoyu.tokiwa-kai.or.jp/info/s_bijin/"),
@@ -10266,7 +10266,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "大浴場、露天風呂、歩行浴、泡風呂、ジェットバス、サウナ、水風呂。シャンプー、ボディソープ、ドライヤー常設", "https://bijinnoyu.tokiwa-kai.or.jp/info/s_bijin/"),
       factNov14("水風呂", "設備に水風呂あり", "https://bijinnoyu.tokiwa-kai.or.jp/info/s_bijin/"),
       factNov14("利用条件", "入れ墨（刺青）をワンポイントでも入れている方の入浴は不可", "https://bijinnoyu.tokiwa-kai.or.jp/info/s_bijin/"),
-    ],
+     ],
   },
   {
     ids: ["st-kagoshima-906"], name: "エクセルサウナタイセイ", officialUrl: "https://www.taisei-grp.co.jp/excelsauna/",
@@ -116685,6 +116685,296 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "営業状況",
         "value": "三好市が施設譲渡先選定の公募型プロポーザルを実施中（2026年10月20日公表。譲渡日は令和9年6月予定）",
         "sourceUrl": "https://www.miyoshi.i-tokushima.jp/docs/6450771.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-yamagata-1388"
+    ],
+    "name": "ゆーＴｏｗｎ",
+    "officialUrl": "https://u-town.info/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒997-0342 山形県鶴岡市三千刈字清和159",
+        "sourceUrl": "https://u-town.info/price/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0235-57-4313",
+        "sourceUrl": "https://u-town.info/price/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前9時～午後9時30分（最終入館は午後9時）",
+        "sourceUrl": "https://u-town.info/price/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第3火曜日",
+        "sourceUrl": "https://u-town.info/price/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴1回券 大人（中学生以上）500円、小学生220円",
+        "sourceUrl": "https://u-town.info/price/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "2階浴場にテレビ付きサウナと温泉マッサージベッド、1階に気泡浴の大浴場",
+        "sourceUrl": "https://u-town.info/service/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-miyazaki-4186"
+    ],
+    "name": "かかしの里 ゆぽっぽ",
+    "officialUrl": "https://miyakonojo-bonchi.com/yupoppo/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒889-4602 宮崎県都城市山田町中霧島3340番地2",
+        "sourceUrl": "https://miyakonojo-bonchi.com/yupoppo/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0986-64-3711",
+        "sourceUrl": "https://miyakonojo-bonchi.com/yupoppo/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00〜22:00（最終受付21:00）、7:00〜22:00（最終受付21:00）",
+        "sourceUrl": "https://miyakonojo-bonchi.com/yupoppo/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第2・第4火曜日（祝日、シーズン中は変動）",
+        "sourceUrl": "https://miyakonojo-bonchi.com/yupoppo/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（高校生以上）420円・630円、小人（3歳以上、中学生以下）210円・310円、幼児無料",
+        "sourceUrl": "https://miyakonojo-bonchi.com/yupoppo/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "和洋あわせて26種類の浴槽（内風呂、露天風呂、水風呂、うつ伏せ浴、電気風呂、運動浴、歩行浴、打たせ湯、釜風呂、サウナ 他）",
+        "sourceUrl": "https://miyakonojo-bonchi.com/yupoppo/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1039"
+    ],
+    "name": "アルプスの湯",
+    "officialUrl": "https://kamiichimachi-zaidan.jp/bath/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒930-0361 富山県中新川郡上市町湯上野1176番地",
+        "sourceUrl": "https://kamiichimachi-zaidan.jp/bath/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "076-473-3272",
+        "sourceUrl": "https://kamiichimachi-zaidan.jp/bath/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前10:00から午後9:00（入館は営業終了30分前まで。12/30、1/2は午後5:00まで）",
+        "sourceUrl": "https://kamiichimachi-zaidan.jp/bath/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "月曜日・大晦日・元日（月曜が祝日の場合は翌日）",
+        "sourceUrl": "https://kamiichimachi-zaidan.jp/bath/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人650円、小人320円、70歳以上550円",
+        "sourceUrl": "https://kamiichimachi-zaidan.jp/bath/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "高濃度人工炭酸風呂、露天風呂、大浴場、寝湯、香湯、歩行浴、サウナ（サウナは午前中は低温（60度前後）、午後は高温（90度前後））",
+        "sourceUrl": "https://kamiichimachi-zaidan.jp/bath/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79918"
+    ],
+    "name": "NASU IONO CAMPSITE",
+    "officialUrl": "https://nasu-iono-campsite.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "栃木県那須郡那須町大字伊王野495-1",
+        "sourceUrl": "https://nasu-iono-campsite.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "薪ストーブを使ったキャビン型サウナ（ロウリュによる蒸気浴が可能）と、天然の井戸水を使った五右衛門風呂の水風呂",
+        "sourceUrl": "https://nasu-iono-campsite.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-89875"
+    ],
+    "name": "RITA雲南吉田",
+    "officialUrl": "https://www.rita-community.jp/unnan-yoshida/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒690-2801 島根県雲南市吉田町吉田2547-1",
+        "sourceUrl": "https://www.rita-community.jp/unnan-yoshida/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0854-62-3111",
+        "sourceUrl": "https://www.rita-community.jp/unnan-yoshida/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "客室「江戸彼岸」「こうほね」にサウナ、水風呂、涼み台（客室付帯のプライベートサウナ）",
+        "sourceUrl": "https://rita-community.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1057"
+    ],
+    "name": "初穂美肌の湯(初穂カントリークラブ/白沢高原ホテル)",
+    "officialUrl": "http://www.shirasawa-kougen.com/oneday.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "電話",
+        "value": "0278-53-2010",
+        "sourceUrl": "http://www.shirasawa-kougen.com/oneday.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "ボナサームサウナ（フィンランドのメトスサウナストーブを設置した本格サウナ。室温75〜85℃、湿度15〜20％で、ストーブに自動で水をかける仕組み）",
+        "sourceUrl": "http://www.shirasawa-kougen.com/oneday.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "泉質",
+        "value": "アルカリ性単純温泉（源泉名・初穂の湯、温度57度、pH9.8、湧出量450リットル／分）",
+        "sourceUrl": "http://www.shirasawa-kougen.com/oneday.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1208"
+    ],
+    "name": "アパスパ小松(アパホテル小松グランド)",
+    "officialUrl": "https://www.apahotel.com/spa/komatsugrand",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒923-0957 石川県小松市本折町33",
+        "sourceUrl": "https://www.apahotel.com/hotel/hokuriku/ishikawa/komatsugrand/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "朝の部6:00〜9:00、昼夜の部11:00〜24:00（9:00〜11:00は清掃・メンテナンスのため閉館。朝の部はサウナ・レストルームの営業なし、毎週月曜日は朝の部休業）",
+        "sourceUrl": "https://www.apahotel.com/spa/komatsugrand",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "リブランドオープンに伴い、大浴殿・露天風呂・サウナ・コインランドリーは2026年2月1日からリブランドオープンまでの期間休止",
+        "sourceUrl": "https://www.apahotel.com/hotel/hokuriku/ishikawa/komatsugrand/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "外来入浴 一日1,000円（税込）、宿泊利用は無料",
+        "sourceUrl": "https://www.apahotel.com/spa/komatsugrand",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "準天然光明石温泉（人工温泉）の露天風呂・大浴場とサウナ、ヒーリングルーム（岩盤浴）",
+        "sourceUrl": "https://www.apahotel.com/spa/komatsugrand",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-miyazaki-69349"
+    ],
+    "name": "kodomonokuni SAUNA PARK",
+    "officialUrl": "https://aoshimapicnicclub.com/experience/sauna-park",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒889-2161 宮崎県宮崎市加江田7275-1（こどものくに内）",
+        "sourceUrl": "https://aoshimapicnicclub.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00〜19:00の間で90分制／120分制（要予約）",
+        "sourceUrl": "https://aoshimapicnicclub.com/experience/sauna-park",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "90分スタンダードプラン（8名まで）1〜2名8,800円、3名以降は1名追加ごとに+2,200円／120分たっぷりととのいプラン（8名まで）1〜2名9,900円、3名以降は1名追加ごとに+3,300円",
+        "sourceUrl": "https://aoshimapicnicclub.com/experience/sauna-park",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "国定公園内の貸切プライベートサウナ（バレルサウナ、男女利用可・要水着、セルフロウリュ可）。FOREST CAMP AREA内に移設しリニューアルオープン",
+        "sourceUrl": "https://aoshimapicnicclub.com/experience/sauna-park",
         "checkedAt": "2026-12-02"
       }
     ]
