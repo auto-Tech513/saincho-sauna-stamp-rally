@@ -92280,5 +92280,2003 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-704",
     "officialUrl": "http://www.ookurayu.com/"
+  },
+  {
+    "id": "manual-osaka-fukakusa-onsen",
+    "name": "深草温泉",
+    "prefecture": "大阪府",
+    "address": "〒536-0007 大阪府大阪市城東区成育5-18-12",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市城東区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/⑰共同プロジェクト-深草温泉/",
+    "officialUrl": "https://ja-jp.facebook.com/fukakusa4126"
+  },
+  {
+    "id": "manual-osaka-tensui-yu",
+    "name": "天水湯",
+    "prefecture": "大阪府",
+    "address": "〒557-0014 大阪府大阪市西成区天下茶屋3-18-27",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/⑰天水湯/"
+  },
+  {
+    "id": "manual-osaka-asahi-yu",
+    "name": "あさひ湯",
+    "prefecture": "大阪府",
+    "address": "〒557-0051 大阪府大阪市西成区橘3-12-20",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/あさひ湯/"
+  },
+  {
+    "id": "manual-osaka-irifune-onsen",
+    "name": "いりふね温泉",
+    "prefecture": "大阪府",
+    "address": "〒545-0014 大阪府大阪市阿倍野区西田辺町1-2-22",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市阿倍野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/いりふね温泉/",
+    "officialUrl": "https://irifune-onsen.net"
+  },
+  {
+    "id": "manual-osaka-shikishima-onsen",
+    "name": "しきしま温泉",
+    "prefecture": "大阪府",
+    "address": "〒536-0011 大阪府大阪市城東区放出西2-7-15",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市城東区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/しきしま温泉/"
+  },
+  {
+    "id": "manual-osaka-tsubohana-onsen",
+    "name": "つぼ花温泉",
+    "prefecture": "大阪府",
+    "address": "〒536-0001 大阪府大阪市城東区古市2-8-13",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市城東区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/つぼ花温泉/"
+  },
+  {
+    "id": "manual-osaka-tsurugaoka-onsen",
+    "name": "つるが丘温泉",
+    "prefecture": "大阪府",
+    "address": "〒546-0035 大阪府大阪市東住吉区山坂5-4-13",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市東住吉区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/つるが丘温泉/",
+    "officialUrl": "https://tsurugaoka-onsen.com/"
+  },
+  {
+    "id": "manual-osaka-nagomi-yu",
+    "name": "なごみ湯",
+    "prefecture": "大阪府",
+    "address": "〒598-0044 大阪府泉佐野市笠松1-3-23",
+    "addressSource": "公式/参照ページ",
+    "city": "泉佐野市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/なごみ湯/",
+    "officialUrl": "https://www.twitter.com/nagomiyu753"
+  },
+  {
+    "id": "manual-osaka-midori-onsen",
+    "name": "みどり温泉",
+    "prefecture": "大阪府",
+    "address": "〒546-0014 大阪府大阪市東住吉区鷹合3-17-19",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市東住吉区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/みどり温泉/"
+  },
+  {
+    "id": "manual-osaka-national-onsen",
+    "name": "ナショナル温泉",
+    "prefecture": "大阪府",
+    "address": "〒571-0047 大阪府門真市栄町6-14",
+    "addressSource": "公式/参照ページ",
+    "city": "門真市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/ナショナル温泉/"
+  },
+  {
+    "id": "manual-osaka-new-miyoshi-yu",
+    "name": "ニューみよし湯",
+    "prefecture": "大阪府",
+    "address": "〒535-0002 大阪府大阪市旭区大宮4-5-26",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市旭区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/ニューみよし湯/"
+  },
+  {
+    "id": "manual-osaka-new-national-onsen",
+    "name": "ニューナショナル温泉",
+    "prefecture": "大阪府",
+    "address": "〒557-0014 大阪府大阪市西成区天下茶屋1-10-2",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/ニューナショナル温泉/"
+  },
+  {
+    "id": "manual-osaka-new-yoku-house-wellness",
+    "name": "ニュー浴ハウスウエルネス",
+    "prefecture": "大阪府",
+    "address": "〒557-0043 大阪府大阪市西成区玉出東2-2-6",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/ニュー浴ハウス-ウエルネス/"
+  },
+  {
+    "id": "manual-osaka-new-kiyotaki-onsen",
+    "name": "ニュー清滝温泉",
+    "prefecture": "大阪府",
+    "address": "〒544-0033 大阪府大阪市生野区勝山北5-14-18",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/ニュー清滝温泉/"
+  },
+  {
+    "id": "manual-osaka-for-you",
+    "name": "フォーユー",
+    "prefecture": "大阪府",
+    "address": "〒591-8046 大阪府堺市北区東三国ケ丘町5-8-7",
+    "addressSource": "公式/参照ページ",
+    "city": "堺市北区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/フォーユー/",
+    "officialUrl": "https://twitter.com/foryouinsakai"
+  },
+  {
+    "id": "manual-osaka-healthy-bath-new-sakae",
+    "name": "ヘルシーバスニュー栄",
+    "prefecture": "大阪府",
+    "address": "〒581-0084 大阪府八尾市植松町8-1-24",
+    "addressSource": "公式/参照ページ",
+    "city": "八尾市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/ヘルシーバスニュー栄/",
+    "officialUrl": "https://www.newsakae.com/"
+  },
+  {
+    "id": "manual-osaka-shichifuku-onsen",
+    "name": "七福温泉",
+    "prefecture": "大阪府",
+    "address": "〒538-0042 大阪府大阪市鶴見区今津中1-6-6",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市鶴見区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/七福温泉/"
+  },
+  {
+    "id": "manual-osaka-shichifuku-yu",
+    "name": "七福湯",
+    "prefecture": "大阪府",
+    "address": "〒557-0032 大阪府大阪市西成区旭2-6-23",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/七福湯/"
+  },
+  {
+    "id": "manual-osaka-sampo-yu",
+    "name": "三宝湯",
+    "prefecture": "大阪府",
+    "address": "〒533-0015 大阪府大阪市東淀川区大隅2丁目7-21",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市東淀川区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/三-宝-湯/",
+    "officialUrl": "https://www.instagram.com/sanpoyu/?hl=ja"
+  },
+  {
+    "id": "manual-osaka-mitsuya-onsen",
+    "name": "三津屋温泉",
+    "prefecture": "大阪府",
+    "address": "〒532-0036 大阪府大阪市淀川区三津屋中2-11-19",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市淀川区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/三津屋温泉/"
+  },
+  {
+    "id": "manual-osaka-chuo-onsen",
+    "name": "中央温泉",
+    "prefecture": "大阪府",
+    "address": "〒582-0004 大阪府柏原市河原町1-94",
+    "addressSource": "公式/参照ページ",
+    "city": "柏原市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/中央温泉/",
+    "officialUrl": "http://osaka268.com"
+  },
+  {
+    "id": "manual-osaka-maruno-yu",
+    "name": "丸の湯",
+    "prefecture": "大阪府",
+    "address": "〒555-0024 大阪府大阪市西淀川区野里1-30-12",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西淀川区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/丸-の-湯/"
+  },
+  {
+    "id": "manual-osaka-satsuki-yu",
+    "name": "五月湯",
+    "prefecture": "大阪府",
+    "address": "〒563-0057 大阪府池田市槻木町5-3",
+    "addressSource": "公式/参照ページ",
+    "city": "池田市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/五-月-湯/"
+  },
+  {
+    "id": "manual-osaka-sumiyoshi-onsen",
+    "name": "住吉温泉",
+    "prefecture": "大阪府",
+    "address": "〒555-0024 大阪府大阪市西淀川区野里1-14-3",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西淀川区",
+    "trait": "urban",
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/住吉温泉/"
+  },
+  {
+    "id": "manual-osaka-yoki-onsen",
+    "name": "余喜温泉",
+    "prefecture": "大阪府",
+    "address": "〒537-0002 大阪府大阪市東成区深江南3-17-25",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市東成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/余喜温泉/"
+  },
+  {
+    "id": "manual-osaka-hatcho-onsen",
+    "name": "八丁温泉",
+    "prefecture": "大阪府",
+    "address": "〒555-0012 大阪府大阪市西淀川区御幣島3-10-2",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西淀川区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/八丁温泉/",
+    "officialUrl": "https://hacchou-onsen-81010.amebaownd.com/"
+  },
+  {
+    "id": "manual-osaka-yasaka-onsen",
+    "name": "八坂温泉",
+    "prefecture": "大阪府",
+    "address": "〒553-0007 大阪府大阪市福島区大開2-8-21",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市福島区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/八坂温泉/",
+    "officialUrl": "http://osaka268.com"
+  },
+  {
+    "id": "manual-osaka-yaenosato-onsen",
+    "name": "八戸ノ里温泉",
+    "prefecture": "大阪府",
+    "address": "〒577-0034 大阪府東大阪市御厨南1-1-27",
+    "addressSource": "公式/参照ページ",
+    "city": "東大阪市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/八戸ノ里温泉/"
+  },
+  {
+    "id": "manual-osaka-shusse-onsen",
+    "name": "出世温泉",
+    "prefecture": "大阪府",
+    "address": "〒531-0076 大阪府大阪市北区大淀中5-2-11",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市北区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/出世温泉/"
+  },
+  {
+    "id": "manual-osaka-hatsushiba-onsen",
+    "name": "初芝温泉",
+    "prefecture": "大阪府",
+    "address": "〒599-8111 大阪府堺市東区日置荘北町1-2-15",
+    "addressSource": "公式/参照ページ",
+    "city": "堺市東区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/初-芝-湯/"
+  },
+  {
+    "id": "manual-osaka-inada-shinmachi-kaga-onsen",
+    "name": "稲田新町 加賀温泉",
+    "prefecture": "大阪府",
+    "address": "〒577-0004 大阪府東大阪市稲田新町1-23-51",
+    "addressSource": "公式/参照ページ",
+    "city": "東大阪市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/加賀温泉-2/"
+  },
+  {
+    "id": "manual-osaka-tatsumi-nishi-kaga-onsen",
+    "name": "巽西 加賀温泉",
+    "prefecture": "大阪府",
+    "address": "〒544-0012 大阪府大阪市生野区巽西4-3-37",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/加賀温泉/"
+  },
+  {
+    "id": "manual-osaka-katsu-onsen",
+    "name": "勝温泉",
+    "prefecture": "大阪府",
+    "address": "〒572-0035 大阪府寝屋川市池田旭町12-14",
+    "addressSource": "公式/参照ページ",
+    "city": "寝屋川市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/勝-温-泉/",
+    "officialUrl": "https://www.instagram.com/masaruonsen/"
+  },
+  {
+    "id": "manual-osaka-chitose-onsen",
+    "name": "千歳温泉",
+    "prefecture": "大阪府",
+    "address": "〒544-0031 大阪府大阪市生野区鶴橋5-12-2",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/千歳温泉/"
+  },
+  {
+    "id": "manual-osaka-chidori-onsen",
+    "name": "千鳥温泉",
+    "prefecture": "大阪府",
+    "address": "〒554-0013 大阪府大阪市此花区梅香2-12-20",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市此花区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/千鳥温泉/",
+    "officialUrl": "https://jitenshayu.jp/"
+  },
+  {
+    "id": "manual-osaka-daiei-yu",
+    "name": "大栄湯",
+    "prefecture": "大阪府",
+    "address": "〒537-0013 大阪府大阪市東成区大今里南5丁目17番18号",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市東成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/大-栄-湯/"
+  },
+  {
+    "id": "manual-osaka-nishikujo-daifuku-yu",
+    "name": "西九条 大福湯",
+    "prefecture": "大阪府",
+    "address": "〒554-0012 大阪府大阪市此花区西九条1-14-8",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市此花区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/大-福-湯/"
+  },
+  {
+    "id": "manual-osaka-daiichi-onsen",
+    "name": "大一温泉",
+    "prefecture": "大阪府",
+    "address": "〒571-0067 大阪府門真市石原町39-27",
+    "addressSource": "公式/参照ページ",
+    "city": "門真市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/大−温泉/",
+    "officialUrl": "http://www5c.biglobe.ne.jp/~moritaka/"
+  },
+  {
+    "id": "manual-osaka-tengachaya-daifuku-yu",
+    "name": "天下茶屋 大福湯",
+    "prefecture": "大阪府",
+    "address": "〒557-0014 大阪府大阪市西成区天下茶屋1-22-18",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/大福湯/"
+  },
+  {
+    "id": "manual-osaka-tenroku-onsen",
+    "name": "天六温泉",
+    "prefecture": "大阪府",
+    "address": "〒531-0061 大阪府大阪市北区長柄西1-1-19",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市北区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/天六温泉/",
+    "officialUrl": "http://osaka268.com"
+  },
+  {
+    "id": "manual-osaka-nosato-no-yu",
+    "name": "天然温泉 光 野里の湯",
+    "prefecture": "大阪府",
+    "address": "〒555-0024 大阪府大阪市西淀川区野里2-22-30",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西淀川区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/天然温泉　野里の湯/"
+  },
+  {
+    "id": "manual-osaka-himematsu-onsen",
+    "name": "姫松温泉",
+    "prefecture": "大阪府",
+    "address": "〒559-0013 大阪府大阪市住之江区御崎2-5-1",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市住之江区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/姫松温泉/",
+    "officialUrl": "https://ja-jp.facebook.com/pages/category/Personal-Blog/姫松温泉-1324642764328335/"
+  },
+  {
+    "id": "manual-osaka-yasui-onsen",
+    "name": "安井温泉",
+    "prefecture": "大阪府",
+    "address": "〒590-0063 大阪府堺市堺区中安井町1-1-6",
+    "addressSource": "公式/参照ページ",
+    "city": "堺市堺区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/安井温泉/",
+    "officialUrl": "https://twitter.com/yasuionsen_1010"
+  },
+  {
+    "id": "manual-osaka-uryudo-horai-yu",
+    "name": "瓜生堂 宝来湯",
+    "prefecture": "大阪府",
+    "address": "〒578-0946 大阪府東大阪市瓜生堂1-20-12",
+    "addressSource": "公式/参照ページ",
+    "city": "東大阪市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/宝-来-湯/"
+  },
+  {
+    "id": "manual-osaka-takara-yu",
+    "name": "宝湯",
+    "prefecture": "大阪府",
+    "address": "〒532-0023 大阪府大阪市淀川区十三東3-24-3",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市淀川区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/宝-湯/"
+  },
+  {
+    "id": "manual-osaka-shioji-horai-yu",
+    "name": "潮路 宝来湯",
+    "prefecture": "大阪府",
+    "address": "〒557-0052 大阪府大阪市西成区潮路1-6-16",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西成区",
+    "trait": "urban",
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/宝来湯/"
+  },
+  {
+    "id": "manual-osaka-kotobuki-onsen",
+    "name": "寿温泉",
+    "prefecture": "大阪府",
+    "address": "〒536-0006 大阪府大阪市城東区野江3-15-9",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市城東区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/寿温泉-2/"
+  },
+  {
+    "id": "manual-osaka-koharu-yu",
+    "name": "小春湯",
+    "prefecture": "大阪府",
+    "address": "〒555-0032 大阪府大阪市西淀川区大和田3-4-7",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西淀川区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/小-春-湯/"
+  },
+  {
+    "id": "manual-osaka-yamamoto-shin-onsen",
+    "name": "山本新温泉",
+    "prefecture": "大阪府",
+    "address": "〒581-0831 大阪府八尾市山本町北8-1-22",
+    "addressSource": "公式/参照ページ",
+    "city": "八尾市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/山本新温泉/"
+  },
+  {
+    "id": "manual-osaka-sumoto-onsen",
+    "name": "巣本温泉",
+    "prefecture": "大阪府",
+    "address": "〒571-0001 大阪府門真市巣本町5-20",
+    "addressSource": "公式/参照ページ",
+    "city": "門真市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/巣本温泉/",
+    "officialUrl": "http://sumoto-onsen.net"
+  },
+  {
+    "id": "manual-osaka-tokiwa-onsen",
+    "name": "常盤温泉",
+    "prefecture": "大阪府",
+    "address": "〒571-0078 大阪府門真市常盤町20-10",
+    "addressSource": "公式/参照ページ",
+    "city": "門真市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/常盤温泉/",
+    "officialUrl": "https://page.line.me/fft4144m"
+  },
+  {
+    "id": "manual-osaka-minami-nakafuri-heiwa-onsen",
+    "name": "南中振 平和温泉",
+    "prefecture": "大阪府",
+    "address": "〒573-0094 大阪府枚方市南中振2-12-7",
+    "addressSource": "公式/参照ページ",
+    "city": "枚方市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/平和温泉-2/"
+  },
+  {
+    "id": "manual-osaka-ishibashi-heiwa-onsen",
+    "name": "石橋 平和温泉",
+    "prefecture": "大阪府",
+    "address": "〒563-0032 大阪府池田市石橋1-1-5",
+    "addressSource": "公式/参照ページ",
+    "city": "池田市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/平和温泉-3/",
+    "officialUrl": "http://heiwaonsen.com"
+  },
+  {
+    "id": "manual-osaka-shin-maneki-onsen",
+    "name": "新マネキ温泉",
+    "prefecture": "大阪府",
+    "address": "〒580-0033 大阪府松原市天美南5-17-10",
+    "addressSource": "公式/参照ページ",
+    "city": "松原市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/新マネキ温泉/"
+  },
+  {
+    "id": "manual-osaka-shingu-onsen",
+    "name": "新宮温泉",
+    "prefecture": "大阪府",
+    "address": "〒536-0013 大阪府大阪市城東区鴫野東3-28-13",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市城東区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/新宮温泉/"
+  },
+  {
+    "id": "manual-osaka-shin-koharu-onsen",
+    "name": "新小春温泉",
+    "prefecture": "大阪府",
+    "address": "〒570-0061 大阪府守口市小春町5-31",
+    "addressSource": "公式/参照ページ",
+    "city": "守口市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/新小春温泉/"
+  },
+  {
+    "id": "manual-osaka-shinjo-onsen",
+    "name": "新庄温泉",
+    "prefecture": "大阪府",
+    "address": "〒533-0021 大阪府大阪市東淀川区下新庄4-3-16",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市東淀川区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/新庄温泉/",
+    "officialUrl": "http://shinjou-onsen.life.coocan.jp/"
+  },
+  {
+    "id": "manual-osaka-shin-asahi-onsen",
+    "name": "新旭温泉",
+    "prefecture": "大阪府",
+    "address": "〒534-0011 大阪府大阪市都島区高倉町3-7-3",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市都島区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/新旭温泉/"
+  },
+  {
+    "id": "manual-osaka-shin-kashiwara-onsen",
+    "name": "新柏原温泉",
+    "prefecture": "大阪府",
+    "address": "〒582-0009 大阪府柏原市大正1-3-21",
+    "addressSource": "公式/参照ページ",
+    "city": "柏原市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/新柏原温泉/",
+    "officialUrl": "https://www.instagram.com/shinkashiwara"
+  },
+  {
+    "id": "manual-osaka-shinmachi-onsen",
+    "name": "新町温泉",
+    "prefecture": "大阪府",
+    "address": "〒572-0824 大阪府寝屋川市萱島東2-2-10",
+    "addressSource": "公式/参照ページ",
+    "city": "寝屋川市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/新町温泉/",
+    "officialUrl": "https://twitter.com/@shinmachi26"
+  },
+  {
+    "id": "manual-osaka-hinomoto-yu",
+    "name": "日の本湯",
+    "prefecture": "大阪府",
+    "address": "〒570-0006 大阪府守口市八雲西町4-20-1",
+    "addressSource": "公式/参照ページ",
+    "city": "守口市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/日の本湯/",
+    "officialUrl": "https://twitter.com/hinomotoyu_268"
+  },
+  {
+    "id": "manual-osaka-hinode-onsen",
+    "name": "日之出温泉",
+    "prefecture": "大阪府",
+    "address": "〒553-0002 大阪府大阪市福島区鷺洲3-8-20",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市福島区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/日之出温泉-2/",
+    "officialUrl": "https://www.facebook.com/日之出温泉-105679798130696"
+  },
+  {
+    "id": "manual-osaka-nikko-onsen",
+    "name": "日光温泉",
+    "prefecture": "大阪府",
+    "address": "〒534-0021 大阪府大阪市都島区都島本通3-9-18",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市都島区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/日光温泉/",
+    "officialUrl": "http://nikkouonsen.a.la9.jp"
+  },
+  {
+    "id": "manual-osaka-sakai-asahi-yu",
+    "name": "旭湯",
+    "prefecture": "大阪府",
+    "address": "〒599-8114 大阪府堺市東区日置荘西町3-8-7",
+    "addressSource": "公式/参照ページ",
+    "city": "堺市東区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/旭-湯/"
+  },
+  {
+    "id": "manual-osaka-kasuga-yu",
+    "name": "春日湯",
+    "prefecture": "大阪府",
+    "address": "〒535-0013 大阪府大阪市旭区森小路1-7-16",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市旭区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/春日湯/",
+    "officialUrl": "https://twitter.com/kasugayu268"
+  },
+  {
+    "id": "manual-osaka-showa-yu",
+    "name": "昭和湯",
+    "prefecture": "大阪府",
+    "address": "〒533-0032 大阪府大阪市東淀川区淡路4-33-12",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市東淀川区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/昭-和-湯/",
+    "officialUrl": "http://morikawashoji.co.jp"
+  },
+  {
+    "id": "manual-osaka-yuraku-onsen",
+    "name": "有楽温泉",
+    "prefecture": "大阪府",
+    "address": "〒594-0071 大阪府和泉市府中町7-5-52",
+    "addressSource": "公式/参照ページ",
+    "city": "和泉市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/有楽温泉/",
+    "officialUrl": "https://sauna-ikitai.com/saunas/4425"
+  },
+  {
+    "id": "manual-osaka-suehiro-yu",
+    "name": "末広湯",
+    "prefecture": "大阪府",
+    "address": "〒542-0073 大阪府大阪市中央区日本橋1-16-5",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市中央区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/末-広-湯/"
+  },
+  {
+    "id": "manual-osaka-tojo-onsen",
+    "name": "東上温泉",
+    "prefecture": "大阪府",
+    "address": "〒543-0026 大阪府大阪市天王寺区東上町7-30",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市天王寺区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/東上温泉/"
+  },
+  {
+    "id": "manual-osaka-baika-onsen",
+    "name": "梅香温泉",
+    "prefecture": "大阪府",
+    "address": "〒554-0013 大阪府大阪市此花区梅香3-30-7",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市此花区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/梅香温泉/"
+  },
+  {
+    "id": "manual-osaka-hattori-gokuraku-onsen",
+    "name": "服部 極楽温泉",
+    "prefecture": "大阪府",
+    "address": "〒561-0857 大阪府豊中市服部寿町2-14-5",
+    "addressSource": "公式/参照ページ",
+    "city": "豊中市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/極楽温泉-2/"
+  },
+  {
+    "id": "manual-osaka-katsuyama-kita-gokuraku-onsen",
+    "name": "勝山北 極楽温泉",
+    "prefecture": "大阪府",
+    "address": "〒544-0033 大阪府大阪市生野区勝山北1-6-19",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/極楽温泉/"
+  },
+  {
+    "id": "manual-osaka-kami-tachibana-yu",
+    "name": "加美 橘湯",
+    "prefecture": "大阪府",
+    "address": "〒547-0006 大阪府大阪市平野区加美正覚寺1-16-18",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市平野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/橘-湯/"
+  },
+  {
+    "id": "manual-osaka-tajima-tachibana-yu",
+    "name": "田島 橘湯",
+    "prefecture": "大阪府",
+    "address": "〒544-0011 大阪府大阪市生野区田島3-6-11",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/橘湯/"
+  },
+  {
+    "id": "manual-osaka-eiwa-yu",
+    "name": "永和湯",
+    "prefecture": "大阪府",
+    "address": "〒577-0809 大阪府東大阪市永和2-19-12",
+    "addressSource": "公式/参照ページ",
+    "city": "東大阪市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/永-和-湯/"
+  },
+  {
+    "id": "manual-osaka-hamaguchi-onsen",
+    "name": "浜口温泉",
+    "prefecture": "大阪府",
+    "address": "〒558-0033 大阪府大阪市住吉区清水丘1-31-15",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市住吉区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/浜口温泉/",
+    "officialUrl": "https://www.youtube.com/watch?v=CQQVDfPuj5w"
+  },
+  {
+    "id": "manual-osaka-naniwa-onsen-jabujabu-land",
+    "name": "浪華温泉 ジャブジャブランド",
+    "prefecture": "大阪府",
+    "address": "〒554-0021 大阪府大阪市此花区春日出北3-9-27",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市此花区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/浪華温泉-ジャブジャブランド/"
+  },
+  {
+    "id": "manual-osaka-minato-shio-yu",
+    "name": "湊潮湯",
+    "prefecture": "大阪府",
+    "address": "〒590-0833 大阪府堺市堺区出島海岸通1-2-13",
+    "addressSource": "公式/参照ページ",
+    "city": "堺市堺区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/湊-潮-湯/"
+  },
+  {
+    "id": "manual-osaka-tamamizu-onsen",
+    "name": "玉水温泉",
+    "prefecture": "大阪府",
+    "address": "〒557-0052 大阪府大阪市西成区潮路2-4-40",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/玉水温泉/"
+  },
+  {
+    "id": "manual-osaka-uriwari-onsen",
+    "name": "瓜破温泉",
+    "prefecture": "大阪府",
+    "address": "〒547-0022 大阪府大阪市平野区瓜破東1-12-31",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市平野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/瓜破温泉/"
+  },
+  {
+    "id": "manual-osaka-eirakucho-ikoma-yu",
+    "name": "永楽町 生駒湯",
+    "prefecture": "大阪府",
+    "address": "〒569-0083 大阪府高槻市永楽町7-8",
+    "addressSource": "公式/参照ページ",
+    "city": "高槻市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/生-駒-湯-2/"
+  },
+  {
+    "id": "manual-osaka-mikuriya-ikoma-yu",
+    "name": "御厨 生駒湯",
+    "prefecture": "大阪府",
+    "address": "〒577-0034 大阪府東大阪市御厨南2-2-22",
+    "addressSource": "公式/参照ページ",
+    "city": "東大阪市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/生-駒-湯/"
+  },
+  {
+    "id": "manual-osaka-ikoma-onsen",
+    "name": "生駒温泉",
+    "prefecture": "大阪府",
+    "address": "〒537-0025 大阪府大阪市東成区中道4-2-5",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市東成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/生駒温泉/"
+  },
+  {
+    "id": "manual-osaka-tajima-shin-onsen",
+    "name": "田島新温泉",
+    "prefecture": "大阪府",
+    "address": "〒544-0011 大阪府大阪市生野区田島5-15-6",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/田島新温泉/",
+    "officialUrl": "http://tashimashinonsen.ddns.net"
+  },
+  {
+    "id": "manual-osaka-shiragiku-onsen",
+    "name": "白菊温泉",
+    "prefecture": "大阪府",
+    "address": "〒572-0066 大阪府寝屋川市仁和寺町24-8",
+    "addressSource": "公式/参照ページ",
+    "city": "寝屋川市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/白菊温泉/"
+  },
+  {
+    "id": "manual-osaka-momokusa-yu",
+    "name": "百草湯",
+    "prefecture": "大阪府",
+    "address": "〒544-0031 大阪府大阪市生野区鶴橋5-21-5",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/百草湯/"
+  },
+  {
+    "id": "manual-osaka-tsukawaki-minasama-onsen",
+    "name": "塚脇 皆様温泉",
+    "prefecture": "大阪府",
+    "address": "〒575-0024 大阪府四條畷市塚脇町6-18",
+    "addressSource": "公式/参照ページ",
+    "city": "四條畷市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/皆様温泉-2/"
+  },
+  {
+    "id": "manual-osaka-ishiharacho-minasama-onsen",
+    "name": "石原町 皆様温泉",
+    "prefecture": "大阪府",
+    "address": "〒571-0067 大阪府門真市石原町11-1",
+    "addressSource": "公式/参照ページ",
+    "city": "門真市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/皆様温泉/"
+  },
+  {
+    "id": "manual-osaka-kobai-onsen",
+    "name": "紅梅温泉",
+    "prefecture": "大阪府",
+    "address": "〒530-0041 大阪府大阪市北区天神橋3-1-25",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市北区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/紅梅温泉/",
+    "officialUrl": "https://twitter.com/koubaionsen"
+  },
+  {
+    "id": "manual-osaka-mitsuwa-onsen",
+    "name": "美津和温泉",
+    "prefecture": "大阪府",
+    "address": "〒592-0014 大阪府高石市綾園町7-5-60",
+    "addressSource": "公式/参照ページ",
+    "city": "高石市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/美津和温泉/"
+  },
+  {
+    "id": "manual-osaka-horai-onsen",
+    "name": "蓬莱温泉",
+    "prefecture": "大阪府",
+    "address": "〒577-0827 大阪府東大阪市衣摺2-14-3",
+    "addressSource": "公式/参照ページ",
+    "city": "東大阪市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/蓬莱温泉-2/",
+    "officialUrl": "https://e-sento.com/%E8%93%AC%E8%8E%B1%E6%B8%A9%E6%B3%89/"
+  },
+  {
+    "id": "manual-osaka-fujiidera-onsen",
+    "name": "藤井寺温泉",
+    "prefecture": "大阪府",
+    "address": "〒583-0024 大阪府藤井寺市藤井寺1-2-20",
+    "addressSource": "公式/参照ページ",
+    "city": "藤井寺市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/藤井寺温泉/"
+  },
+  {
+    "id": "manual-osaka-fujita-onsen",
+    "name": "藤田温泉",
+    "prefecture": "大阪府",
+    "address": "〒570-0014 大阪府守口市藤田町5-34-1",
+    "addressSource": "公式/参照ページ",
+    "city": "守口市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/藤田温泉/"
+  },
+  {
+    "id": "manual-osaka-kanko-onsen",
+    "name": "観幸温泉",
+    "prefecture": "大阪府",
+    "address": "〒536-0023 大阪府大阪市城東区東中浜4-4-3",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市城東区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/観幸温泉/"
+  },
+  {
+    "id": "manual-osaka-yutaka-onsen",
+    "name": "豊温泉",
+    "prefecture": "大阪府",
+    "address": "〒581-0802 大阪府八尾市北本町4-8-13",
+    "addressSource": "公式/参照ページ",
+    "city": "八尾市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/豊-温-泉/"
+  },
+  {
+    "id": "manual-osaka-hoei-onsen",
+    "name": "豊栄温泉",
+    "prefecture": "大阪府",
+    "address": "〒581-0847 大阪府八尾市東山本町1-8-12",
+    "addressSource": "公式/参照ページ",
+    "city": "八尾市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/豊栄温泉/"
+  },
+  {
+    "id": "manual-osaka-miyako-onsen",
+    "name": "都温泉",
+    "prefecture": "大阪府",
+    "address": "〒557-0025 大阪府大阪市西成区長橋1-13-5",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/都温泉/"
+  },
+  {
+    "id": "manual-osaka-kanaoka-onsen",
+    "name": "金岡温泉",
+    "prefecture": "大阪府",
+    "address": "〒591-8043 大阪府堺市北区北長尾町1-7-16",
+    "addressSource": "公式/参照ページ",
+    "city": "堺市北区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/金岡温泉/"
+  },
+  {
+    "id": "manual-osaka-suzuran-onsen",
+    "name": "鈴蘭温泉",
+    "prefecture": "大阪府",
+    "address": "〒536-0007 大阪府大阪市城東区成育4-22-7",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市城東区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/鈴蘭温泉/"
+  },
+  {
+    "id": "manual-osaka-kamitabe-nishiki-onsen",
+    "name": "上田辺 錦温泉",
+    "prefecture": "大阪府",
+    "address": "〒569-0805 大阪府高槻市上田辺町3-30",
+    "addressSource": "公式/参照ページ",
+    "city": "高槻市",
+    "trait": "urban",
+    "tags": [
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/錦温泉-2/"
+  },
+  {
+    "id": "manual-osaka-karita-nishiki-onsen",
+    "name": "苅田 錦温泉",
+    "prefecture": "大阪府",
+    "address": "〒558-0011 大阪府大阪市住吉区苅田8-10-27",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市住吉区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/錦温泉/",
+    "officialUrl": "https://nishiki-onsen.com"
+  },
+  {
+    "id": "manual-osaka-aoyama-onsen",
+    "name": "青山温泉",
+    "prefecture": "大阪府",
+    "address": "〒532-0006 大阪府大阪市淀川区西三国3-18-35",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市淀川区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/青山温泉/"
+  },
+  {
+    "id": "manual-osaka-ogon-yu",
+    "name": "おーごん湯",
+    "prefecture": "大阪府",
+    "address": "〒547-0025 大阪府大阪市平野区瓜破西2-4-28",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市平野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/おーごん湯/"
+  },
+  {
+    "id": "manual-osaka-healthy-bath-matsuno-yu",
+    "name": "ヘルシーバス松の湯",
+    "prefecture": "大阪府",
+    "address": "〒555-0025 大阪府大阪市西淀川区姫里1-19-24",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西淀川区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/ヘルシーバス松の湯/"
+  },
+  {
+    "id": "manual-osaka-radium-onsen",
+    "name": "ラジウム温泉",
+    "prefecture": "大阪府",
+    "address": "〒556-0002 大阪府大阪市浪速区恵美須東1-4-13",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市浪速区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/ラジウム温泉/",
+    "officialUrl": "http://www.radium.co.jp"
+  },
+  {
+    "id": "manual-osaka-minami-ikuno-onsen",
+    "name": "南生野温泉",
+    "prefecture": "大阪府",
+    "address": "〒544-0024 大阪府大阪市生野区生野西4-7-15",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/南生野温泉/",
+    "officialUrl": "http://spa3719.web.fc2.com"
+  },
+  {
+    "id": "manual-osaka-wako-yokujo",
+    "name": "和光浴場",
+    "prefecture": "大阪府",
+    "address": "〒557-0001 大阪府大阪市西成区山王1-7-10",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市西成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/和光浴場/",
+    "officialUrl": "https://www.ofuroya-wako.com"
+  },
+  {
+    "id": "manual-osaka-jonan-onsen",
+    "name": "城南温泉",
+    "prefecture": "大阪府",
+    "address": "〒563-0025 大阪府池田市城南1-2-14",
+    "addressSource": "公式/参照ページ",
+    "city": "池田市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/城南温泉/"
+  },
+  {
+    "id": "manual-osaka-sakai-shin-onsen",
+    "name": "堺新温泉",
+    "prefecture": "大阪府",
+    "address": "〒590-0950 大阪府堺市堺区甲斐町西2-2-13",
+    "addressSource": "公式/参照ページ",
+    "city": "堺市堺区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/堺新温泉/"
+  },
+  {
+    "id": "manual-osaka-tatsumi-higashi-heiwa-onsen",
+    "name": "巽東 平和温泉",
+    "prefecture": "大阪府",
+    "address": "〒544-0014 大阪府大阪市生野区巽東2-16-7",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/平和温泉/"
+  },
+  {
+    "id": "manual-osaka-kofuku-onsen",
+    "name": "幸福温泉",
+    "prefecture": "大阪府",
+    "address": "〒560-0034 大阪府豊中市蛍池南町3-3-3",
+    "addressSource": "公式/参照ページ",
+    "city": "豊中市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/幸福温泉/"
+  },
+  {
+    "id": "manual-osaka-koshin-yu",
+    "name": "庚申湯",
+    "prefecture": "大阪府",
+    "address": "〒554-0002 大阪府大阪市此花区伝法5-3-41",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市此花区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/庚-申-湯/"
+  },
+  {
+    "id": "manual-osaka-kotoku-onsen",
+    "name": "弘徳温泉",
+    "prefecture": "大阪府",
+    "address": "〒544-0032 大阪府大阪市生野区中川西1-10-21",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/弘徳温泉/"
+  },
+  {
+    "id": "manual-osaka-onchi-onsen",
+    "name": "恩智温泉",
+    "prefecture": "大阪府",
+    "address": "〒581-0883 大阪府八尾市恩智中町1-178",
+    "addressSource": "公式/参照ページ",
+    "city": "八尾市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/恩智温泉/"
+  },
+  {
+    "id": "manual-osaka-hirano-ebisu-yu",
+    "name": "平野 戎湯",
+    "prefecture": "大阪府",
+    "address": "〒547-0044 大阪府大阪市平野区平野本町5-8-7",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市平野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/戎-湯/",
+    "officialUrl": "https://twitter.com/ebisuyu4126"
+  },
+  {
+    "id": "manual-osaka-shoji-ebisu-yu",
+    "name": "小路 戎湯",
+    "prefecture": "大阪府",
+    "address": "〒544-0003 大阪府大阪市生野区小路東1-20-6",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/戎湯/"
+  },
+  {
+    "id": "manual-osaka-narita-onsen",
+    "name": "成田温泉",
+    "prefecture": "大阪府",
+    "address": "〒572-0006 大阪府寝屋川市美井元町7-8",
+    "addressSource": "公式/参照ページ",
+    "city": "寝屋川市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/成田温泉/"
+  },
+  {
+    "id": "manual-osaka-settsu-onsen",
+    "name": "摂津温泉",
+    "prefecture": "大阪府",
+    "address": "〒569-0826 大阪府高槻市寿町1-2-22",
+    "addressSource": "公式/参照ページ",
+    "city": "高槻市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/摂津温泉/"
+  },
+  {
+    "id": "manual-osaka-shikishima-yu",
+    "name": "敷島湯",
+    "prefecture": "大阪府",
+    "address": "〒544-0023 大阪府大阪市生野区林寺3-4-28",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/敷島湯/"
+  },
+  {
+    "id": "manual-osaka-shinmachi-yu",
+    "name": "新町湯",
+    "prefecture": "大阪府",
+    "address": "〒570-0012 大阪府守口市大久保町5-10-10",
+    "addressSource": "公式/参照ページ",
+    "city": "守口市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/新-町-湯/"
+  },
+  {
+    "id": "manual-osaka-matsunohama-onsen",
+    "name": "松之浜温泉",
+    "prefecture": "大阪府",
+    "address": "〒595-0072 大阪府泉大津市松之浜町2-7-1",
+    "addressSource": "公式/参照ページ",
+    "city": "泉大津市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/松之浜温泉/"
+  },
+  {
+    "id": "manual-osaka-shochiku-onsen",
+    "name": "松竹温泉",
+    "prefecture": "大阪府",
+    "address": "〒547-0022 大阪府大阪市平野区瓜破東2丁目1-36",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市平野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/松竹温泉/"
+  },
+  {
+    "id": "manual-osaka-noda-sakae-yu",
+    "name": "野田 栄湯",
+    "prefecture": "大阪府",
+    "address": "〒553-0005 大阪府大阪市福島区野田3-15-16",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市福島区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/栄-湯/"
+  },
+  {
+    "id": "manual-osaka-hayashiji-sakae-yu",
+    "name": "林寺 栄湯",
+    "prefecture": "大阪府",
+    "address": "〒544-0023 大阪府大阪市生野区林寺4-11-14",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/栄湯/"
+  },
+  {
+    "id": "manual-osaka-momono-yu",
+    "name": "桃の湯",
+    "prefecture": "大阪府",
+    "address": "〒534-0013 大阪府大阪市都島区内代町4-1-14",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市都島区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/桃-の-湯/"
+  },
+  {
+    "id": "manual-osaka-momodani-onsen",
+    "name": "桃谷温泉",
+    "prefecture": "大阪府",
+    "address": "〒544-0033 大阪府大阪市生野区勝山北1-1-8",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/桃谷温泉/"
+  },
+  {
+    "id": "manual-osaka-yunohana-onsen",
+    "name": "湯乃華温泉",
+    "prefecture": "大阪府",
+    "address": "〒569-0825 大阪府高槻市栄町2-21-1",
+    "addressSource": "公式/参照ページ",
+    "city": "高槻市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/湯乃華温泉/"
+  },
+  {
+    "id": "manual-osaka-yada-onsen",
+    "name": "矢田温泉",
+    "prefecture": "大阪府",
+    "address": "〒546-0021 大阪府大阪市東住吉区照ケ丘矢田3-3-29",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市東住吉区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/矢田温泉/"
+  },
+  {
+    "id": "manual-osaka-fukumizu-onsen",
+    "name": "福水温泉",
+    "prefecture": "大阪府",
+    "address": "〒545-0021 大阪府大阪市阿倍野区阪南町2-2-16",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市阿倍野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/福水温泉/"
+  },
+  {
+    "id": "manual-osaka-daini-kotobuki-yu",
+    "name": "第二寿湯",
+    "prefecture": "大阪府",
+    "address": "〒577-0056 大阪府東大阪市長堂2-17-21",
+    "addressSource": "公式/参照ページ",
+    "city": "東大阪市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/第二寿湯/",
+    "officialUrl": "https://dai2kotobukiyu.sakura.ne.jp"
+  },
+  {
+    "id": "manual-osaka-kono-yu",
+    "name": "鴻之湯",
+    "prefecture": "大阪府",
+    "address": "〒578-0972 大阪府東大阪市鴻池町2-8-10",
+    "addressSource": "公式/参照ページ",
+    "city": "東大阪市",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/鴻-之-湯/"
+  },
+  {
+    "id": "manual-osaka-tsurumachi-yu",
+    "name": "鶴町湯",
+    "prefecture": "大阪府",
+    "address": "〒551-0023 大阪府大阪市大正区鶴町2-13-3",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市大正区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/鶴-町-湯/"
+  },
+  {
+    "id": "manual-osaka-tsurukame-onsen",
+    "name": "鶴亀温泉",
+    "prefecture": "大阪府",
+    "address": "〒544-0032 大阪府大阪市生野区中川西2-25-10",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市生野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/鶴亀温泉/"
+  },
+  {
+    "id": "manual-osaka-kashima-yu",
+    "name": "鹿島湯",
+    "prefecture": "大阪府",
+    "address": "〒537-0003 大阪府大阪市東成区神路3-10-7",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市東成区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/鹿-島-湯/"
+  },
+  {
+    "id": "manual-osaka-ryubi-onsen",
+    "name": "龍美温泉",
+    "prefecture": "大阪府",
+    "address": "〒553-0001 大阪府大阪市福島区海老江4-8-13",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市福島区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/龍美温泉/"
+  },
+  {
+    "id": "manual-osaka-tsurumi-shin-asahi-onsen",
+    "name": "新朝日温泉",
+    "prefecture": "大阪府",
+    "address": "〒538-0043 大阪府大阪市鶴見区今津南2-2-39",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市鶴見区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/⑰立花産業-新朝日温泉/",
+    "officialUrl": "https://www.facebook.com/sinasahitosibo"
+  },
+  {
+    "id": "manual-osaka-hirano-asahi-onsen",
+    "name": "平野 朝日温泉",
+    "prefecture": "大阪府",
+    "address": "〒547-0033 大阪府大阪市平野区平野西1-8-21",
+    "addressSource": "公式/参照ページ",
+    "city": "大阪市平野区",
+    "trait": "urban",
+    "tags": [
+      "水風呂あり",
+      "露天風呂"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://osaka268.com/sento/朝日温泉-2/"
   }
 ];

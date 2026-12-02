@@ -138811,6 +138811,5364 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "manual-osaka-fukakusa-onsen"
+    ],
+    "name": "深草温泉",
+    "officialUrl": "https://ja-jp.facebook.com/fukakusa4126",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒536-0007 大阪府大阪市城東区成育5-18-12",
+        "sourceUrl": "https://osaka268.com/sento/⑰共同プロジェクト-深草温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6933-3965",
+        "sourceUrl": "https://osaka268.com/sento/⑰共同プロジェクト-深草温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/⑰共同プロジェクト-深草温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/⑰共同プロジェクト-深草温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、薬湯、コインランドリー、ランナーズ銭湯、飲み物販売、ジェット（超音波）、ぬるい湯、座風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、血圧計",
+        "sourceUrl": "https://osaka268.com/sento/⑰共同プロジェクト-深草温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tensui-yu"
+    ],
+    "name": "天水湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒557-0014 大阪府大阪市西成区天下茶屋3-18-27",
+        "sourceUrl": "https://osaka268.com/sento/⑰天水湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-4398-2107",
+        "sourceUrl": "https://osaka268.com/sento/⑰天水湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:30〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/⑰天水湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/⑰天水湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、電気風呂、水風呂、薬湯、炭酸泉、無料駐車場、アイスの販売、飲み物販売、ジェット（超音波）、立ちシャワー、マッサージ機、ベビーベッド、庭",
+        "sourceUrl": "https://osaka268.com/sento/⑰天水湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-asahi-yu"
+    ],
+    "name": "あさひ湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒557-0051 大阪府大阪市西成区橘3-12-20",
+        "sourceUrl": "https://osaka268.com/sento/あさひ湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6661-4377",
+        "sourceUrl": "https://osaka268.com/sento/あさひ湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:30〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/あさひ湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://osaka268.com/sento/あさひ湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、ラドン風呂、露天風呂、無料駐車場、コインランドリー、飲食コーナー、アイスの販売、飲み物販売、ジェット（超音波）、座風呂、寝風呂、岩風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/あさひ湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-irifune-onsen"
+    ],
+    "name": "いりふね温泉",
+    "officialUrl": "https://irifune-onsen.net",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒545-0014 大阪府大阪市阿倍野区西田辺町1-2-22",
+        "sourceUrl": "https://osaka268.com/sento/いりふね温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6692-6205",
+        "sourceUrl": "https://osaka268.com/sento/いりふね温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 15:00〜23:30、日曜 13:00〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/いりふね温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日、毎月第1月曜日",
+        "sourceUrl": "https://osaka268.com/sento/いりふね温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、薬湯、露天風呂、有料駐車場、ランナーズ銭湯、無料シャンプー、飲食コーナー、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、備長炭、岩風呂、マッサージ機、ドライヤー、ベビーベッド、浴室のタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/いりふね温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shikishima-onsen"
+    ],
+    "name": "しきしま温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒536-0011 大阪府大阪市城東区放出西2-7-15",
+        "sourceUrl": "https://osaka268.com/sento/しきしま温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6962-1836",
+        "sourceUrl": "https://osaka268.com/sento/しきしま温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://osaka268.com/sento/しきしま温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/しきしま温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、電気風呂、水風呂、露天風呂、無料駐車場、コインランドリー、ランナーズ銭湯、アイスの販売、飲み物販売、ジェット（超音波）、座風呂、寝風呂、ドライヤー、お釜型ドライヤー",
+        "sourceUrl": "https://osaka268.com/sento/しきしま温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tsubohana-onsen"
+    ],
+    "name": "つぼ花温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒536-0001 大阪府大阪市城東区古市2-8-13",
+        "sourceUrl": "https://osaka268.com/sento/つぼ花温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6939-0407",
+        "sourceUrl": "https://osaka268.com/sento/つぼ花温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/つぼ花温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/つぼ花温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、湿式サウナ、電気風呂、水風呂、露天風呂、ランナーズ銭湯、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、寝風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー",
+        "sourceUrl": "https://osaka268.com/sento/つぼ花温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tsurugaoka-onsen"
+    ],
+    "name": "つるが丘温泉",
+    "officialUrl": "https://tsurugaoka-onsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒546-0035 大阪府大阪市東住吉区山坂5-4-13",
+        "sourceUrl": "https://osaka268.com/sento/つるが丘温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6697-9355",
+        "sourceUrl": "https://osaka268.com/sento/つるが丘温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/つるが丘温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/つるが丘温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、湿式サウナ、電気風呂、水風呂、軟水風呂、露天風呂、無料駐車場、有料駐車場、ランナーズ銭湯、無料シャンプー、アイスの販売、飲み物販売、熱い湯、ぬるい湯、立ちシャワー、マッサージ機、ドライヤー、ベビーベッド、バリアフリー、オリジナルグッズ販売",
+        "sourceUrl": "https://osaka268.com/sento/つるが丘温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-nagomi-yu"
+    ],
+    "name": "なごみ湯",
+    "officialUrl": "https://www.twitter.com/nagomiyu753",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒598-0044 大阪府泉佐野市笠松1-3-23",
+        "sourceUrl": "https://osaka268.com/sento/なごみ湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-462-8247",
+        "sourceUrl": "https://osaka268.com/sento/なごみ湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 15:00〜0:00、日曜日 8:00〜12:00・15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/なごみ湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/なごみ湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、朝風呂、電気風呂、水風呂、軟水風呂、露天風呂、無料駐車場、ランナーズ銭湯、飲食コーナー、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、岩風呂、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/なごみ湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-midori-onsen"
+    ],
+    "name": "みどり温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒546-0014 大阪府大阪市東住吉区鷹合3-17-19",
+        "sourceUrl": "https://osaka268.com/sento/みどり温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6691-4720",
+        "sourceUrl": "https://osaka268.com/sento/みどり温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "月・火・木・金・土曜日 14:00〜0:00、日曜日 9:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/みどり温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/みどり温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、湿式サウナ、朝風呂、電気風呂、水風呂、露天風呂、無料駐車場、コインランドリー、ランナーズ銭湯、アイスの販売、飲み物販売、熱い湯、ぬるい湯、寝風呂、マッサージ機、ドライヤー、ベビーベッド、ペンキ絵（浴室）",
+        "sourceUrl": "https://osaka268.com/sento/みどり温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-national-onsen"
+    ],
+    "name": "ナショナル温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒571-0047 大阪府門真市栄町6-14",
+        "sourceUrl": "https://osaka268.com/sento/ナショナル温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6909-7413",
+        "sourceUrl": "https://osaka268.com/sento/ナショナル温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/ナショナル温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第1・3・5木曜日",
+        "sourceUrl": "https://osaka268.com/sento/ナショナル温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、電気風呂、水風呂、無料駐車場、コインランドリー、ジェット（超音波）、座風呂、寝風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/ナショナル温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-new-miyoshi-yu"
+    ],
+    "name": "ニューみよし湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒535-0002 大阪府大阪市旭区大宮4-5-26",
+        "sourceUrl": "https://osaka268.com/sento/ニューみよし湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6951-2146",
+        "sourceUrl": "https://osaka268.com/sento/ニューみよし湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/ニューみよし湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/ニューみよし湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、軟水風呂、薬湯、露天風呂、アイスの販売、飲み物販売、ジェット（超音波）、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/ニューみよし湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-new-national-onsen"
+    ],
+    "name": "ニューナショナル温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒557-0014 大阪府大阪市西成区天下茶屋1-10-2",
+        "sourceUrl": "https://osaka268.com/sento/ニューナショナル温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6652-2482",
+        "sourceUrl": "https://osaka268.com/sento/ニューナショナル温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:30〜1:00",
+        "sourceUrl": "https://osaka268.com/sento/ニューナショナル温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/ニューナショナル温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、アイスの販売、飲み物販売、ジェット（超音波）、座風呂、寝風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/ニューナショナル温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-new-yoku-house-wellness"
+    ],
+    "name": "ニュー浴ハウスウエルネス",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒557-0043 大阪府大阪市西成区玉出東2-2-6",
+        "sourceUrl": "https://osaka268.com/sento/ニュー浴ハウス-ウエルネス/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6661-1833",
+        "sourceUrl": "https://osaka268.com/sento/ニュー浴ハウス-ウエルネス/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/ニュー浴ハウス-ウエルネス/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/ニュー浴ハウス-ウエルネス/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、湿式サウナ、電気風呂、水風呂、軟水風呂、薬湯、無料駐車場、コインランドリー、アイスの販売、飲み物販売、ジェット（超音波）、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/ニュー浴ハウス-ウエルネス/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-new-kiyotaki-onsen"
+    ],
+    "name": "ニュー清滝温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0033 大阪府大阪市生野区勝山北5-14-18",
+        "sourceUrl": "https://osaka268.com/sento/ニュー清滝温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6741-2683",
+        "sourceUrl": "https://osaka268.com/sento/ニュー清滝温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 14:00〜1:00、土・日6:00〜1:00",
+        "sourceUrl": "https://osaka268.com/sento/ニュー清滝温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/ニュー清滝温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、朝風呂、電気風呂、水風呂、薬湯、ラドン風呂、露天風呂、無料駐車場、深夜の営業、アイスの販売、飲み物販売、ジェット（超音波）、座風呂、寝風呂、立ちシャワー、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/ニュー清滝温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-for-you"
+    ],
+    "name": "フォーユー",
+    "officialUrl": "https://twitter.com/foryouinsakai",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒591-8046 大阪府堺市北区東三国ケ丘町5-8-7",
+        "sourceUrl": "https://osaka268.com/sento/フォーユー/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-252-0902",
+        "sourceUrl": "https://osaka268.com/sento/フォーユー/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜22:00",
+        "sourceUrl": "https://osaka268.com/sento/フォーユー/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://osaka268.com/sento/フォーユー/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、電気風呂、水風呂、露天風呂、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、寝風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/フォーユー/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-healthy-bath-new-sakae"
+    ],
+    "name": "ヘルシーバスニュー栄",
+    "officialUrl": "https://www.newsakae.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒581-0084 大阪府八尾市植松町8-1-24",
+        "sourceUrl": "https://osaka268.com/sento/ヘルシーバスニュー栄/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-996-0268",
+        "sourceUrl": "https://osaka268.com/sento/ヘルシーバスニュー栄/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜11:30（最終受付 23:00）",
+        "sourceUrl": "https://osaka268.com/sento/ヘルシーバスニュー栄/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/ヘルシーバスニュー栄/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、軟水風呂、薬湯、露天風呂、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、寝風呂、岩風呂、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/ヘルシーバスニュー栄/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shichifuku-onsen"
+    ],
+    "name": "七福温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒538-0042 大阪府大阪市鶴見区今津中1-6-6",
+        "sourceUrl": "https://osaka268.com/sento/七福温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6968-8126",
+        "sourceUrl": "https://osaka268.com/sento/七福温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/七福温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "年中無休 ※8/20日(木) 臨時休業",
+        "sourceUrl": "https://osaka268.com/sento/七福温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、露天風呂、無料駐車場、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、マッサージ機、ドライヤー、バリアフリー",
+        "sourceUrl": "https://osaka268.com/sento/七福温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shichifuku-yu"
+    ],
+    "name": "七福湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒557-0032 大阪府大阪市西成区旭2-6-23",
+        "sourceUrl": "https://osaka268.com/sento/七福湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6561-5265",
+        "sourceUrl": "https://osaka268.com/sento/七福湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:40〜22:40",
+        "sourceUrl": "https://osaka268.com/sento/七福湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週日曜日",
+        "sourceUrl": "https://osaka268.com/sento/七福湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、電気風呂、水風呂、炭酸泉、無料駐車場、アイスの販売、飲み物販売、熱い湯、ぬるい湯、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/七福湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-sampo-yu"
+    ],
+    "name": "三宝湯",
+    "officialUrl": "https://www.instagram.com/sanpoyu/?hl=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒533-0015 大阪府大阪市東淀川区大隅2丁目7-21",
+        "sourceUrl": "https://osaka268.com/sento/三-宝-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6324-7558",
+        "sourceUrl": "https://osaka268.com/sento/三-宝-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/三-宝-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/三-宝-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、軟水風呂、露天風呂、有料駐車場、コインランドリー、アイスの販売、飲み物販売、ジェット（超音波）、座風呂、寝風呂、備長炭、立ちシャワー、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/三-宝-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-mitsuya-onsen"
+    ],
+    "name": "三津屋温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒532-0036 大阪府大阪市淀川区三津屋中2-11-19",
+        "sourceUrl": "https://osaka268.com/sento/三津屋温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6301-2741",
+        "sourceUrl": "https://osaka268.com/sento/三津屋温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 13:30〜23:00、日曜日 6:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/三津屋温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://osaka268.com/sento/三津屋温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、薬湯、コインランドリー、飲み物販売、ジェット（超音波）、熱い湯、寝風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/三津屋温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-chuo-onsen"
+    ],
+    "name": "中央温泉",
+    "officialUrl": "http://osaka268.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒582-0004 大阪府柏原市河原町1-94",
+        "sourceUrl": "https://osaka268.com/sento/中央温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-972-0734",
+        "sourceUrl": "https://osaka268.com/sento/中央温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 14:00〜1:00、日曜日 7:00〜1:00",
+        "sourceUrl": "https://osaka268.com/sento/中央温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第1・3水曜日",
+        "sourceUrl": "https://osaka268.com/sento/中央温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、湿式サウナ、朝風呂、電気風呂、水風呂、薬湯、無料駐車場、深夜の営業、ランナーズ銭湯、アイスの販売、飲み物販売、座風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/中央温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-maruno-yu"
+    ],
+    "name": "丸の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒555-0024 大阪府大阪市西淀川区野里1-30-12",
+        "sourceUrl": "https://osaka268.com/sento/丸-の-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6473-3079",
+        "sourceUrl": "https://osaka268.com/sento/丸-の-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/丸-の-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/丸-の-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、ジェット（超音波）、熱い湯、ぬるい湯、備長炭、マッサージ機、ドライヤー、お釜型ドライヤー",
+        "sourceUrl": "https://osaka268.com/sento/丸-の-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-satsuki-yu"
+    ],
+    "name": "五月湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒563-0057 大阪府池田市槻木町5-3",
+        "sourceUrl": "https://osaka268.com/sento/五-月-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-753-8807",
+        "sourceUrl": "https://osaka268.com/sento/五-月-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/五-月-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://osaka268.com/sento/五-月-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、薬湯、無料駐車場、コインランドリー、ランナーズ銭湯、アイスの販売、ジェット（超音波）、熱い湯、座風呂、立ちシャワー、マッサージ機、ドライヤー、ＡＥＤ、ペンキ絵（浴室）、オリジナルグッズ販売",
+        "sourceUrl": "https://osaka268.com/sento/五-月-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-sumiyoshi-onsen"
+    ],
+    "name": "住吉温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒555-0024 大阪府大阪市西淀川区野里1-14-3",
+        "sourceUrl": "https://osaka268.com/sento/住吉温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6471-2241",
+        "sourceUrl": "https://osaka268.com/sento/住吉温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/住吉温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週土曜日",
+        "sourceUrl": "https://osaka268.com/sento/住吉温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、無料シャンプー、飲み物販売、ジェット（超音波）、立ちシャワー、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/住吉温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-yoki-onsen"
+    ],
+    "name": "余喜温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒537-0002 大阪府大阪市東成区深江南3-17-25",
+        "sourceUrl": "https://osaka268.com/sento/余喜温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6971-6074",
+        "sourceUrl": "https://osaka268.com/sento/余喜温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/余喜温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/余喜温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、飲み物販売、マッサージ機、ドライヤー",
+        "sourceUrl": "https://osaka268.com/sento/余喜温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-hatcho-onsen"
+    ],
+    "name": "八丁温泉",
+    "officialUrl": "https://hacchou-onsen-81010.amebaownd.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒555-0012 大阪府大阪市西淀川区御幣島3-10-2",
+        "sourceUrl": "https://osaka268.com/sento/八丁温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6472-2761",
+        "sourceUrl": "https://osaka268.com/sento/八丁温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜1:00、日曜朝風呂 8:30〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/八丁温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/八丁温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、朝風呂、電気風呂、水風呂、軟水風呂、薬湯、露天風呂、無料駐車場、コインランドリー、ランナーズ銭湯、アイスの販売、飲み物販売、ジェット（超音波）、座風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、血圧計",
+        "sourceUrl": "https://osaka268.com/sento/八丁温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-yasaka-onsen"
+    ],
+    "name": "八坂温泉",
+    "officialUrl": "http://osaka268.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒553-0007 大阪府大阪市福島区大開2-8-21",
+        "sourceUrl": "https://osaka268.com/sento/八坂温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6461-0255",
+        "sourceUrl": "https://osaka268.com/sento/八坂温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜1:00",
+        "sourceUrl": "https://osaka268.com/sento/八坂温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第2・4木曜日",
+        "sourceUrl": "https://osaka268.com/sento/八坂温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、軟水風呂、露天風呂、無料駐車場、深夜の営業、アイスの販売、飲み物販売、ジェット（超音波）、座風呂、寝風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/八坂温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-yaenosato-onsen"
+    ],
+    "name": "八戸ノ里温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒577-0034 大阪府東大阪市御厨南1-1-27",
+        "sourceUrl": "https://osaka268.com/sento/八戸ノ里温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6782-5873",
+        "sourceUrl": "https://osaka268.com/sento/八戸ノ里温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日10:00〜3:00 土日6:00〜3:00",
+        "sourceUrl": "https://osaka268.com/sento/八戸ノ里温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "年中無休",
+        "sourceUrl": "https://osaka268.com/sento/八戸ノ里温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、朝風呂、電気風呂、水風呂、薬湯、無料駐車場、深夜の営業、ジェット（超音波）、熱い湯",
+        "sourceUrl": "https://osaka268.com/sento/八戸ノ里温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shusse-onsen"
+    ],
+    "name": "出世温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒531-0076 大阪府大阪市北区大淀中5-2-11",
+        "sourceUrl": "https://osaka268.com/sento/出世温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6451-2161",
+        "sourceUrl": "https://osaka268.com/sento/出世温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/出世温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/出世温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、コインランドリー、アイスの販売、飲み物販売、ジェット（超音波）、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、籐の脱衣籠、庭",
+        "sourceUrl": "https://osaka268.com/sento/出世温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-hatsushiba-onsen"
+    ],
+    "name": "初芝温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒599-8111 大阪府堺市東区日置荘北町1-2-15",
+        "sourceUrl": "https://osaka268.com/sento/初-芝-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-285-3131",
+        "sourceUrl": "https://osaka268.com/sento/初-芝-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週 月曜日・金曜日",
+        "sourceUrl": "https://osaka268.com/sento/初-芝-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、無料駐車場、飲み物販売、ジェット（超音波）、寝風呂、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/初-芝-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-inada-shinmachi-kaga-onsen"
+    ],
+    "name": "稲田新町 加賀温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒577-0004 大阪府東大阪市稲田新町1-23-51",
+        "sourceUrl": "https://osaka268.com/sento/加賀温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6745-0475",
+        "sourceUrl": "https://osaka268.com/sento/加賀温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/加賀温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第１・３月曜日 9/18（金）臨時休業",
+        "sourceUrl": "https://osaka268.com/sento/加賀温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、薬湯、露天風呂、無料駐車場、飲み物販売、寝風呂、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/加賀温泉-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tatsumi-nishi-kaga-onsen"
+    ],
+    "name": "巽西 加賀温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0012 大阪府大阪市生野区巽西4-3-37",
+        "sourceUrl": "https://osaka268.com/sento/加賀温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6754-2172",
+        "sourceUrl": "https://osaka268.com/sento/加賀温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜22:00",
+        "sourceUrl": "https://osaka268.com/sento/加賀温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第2・4日曜日",
+        "sourceUrl": "https://osaka268.com/sento/加賀温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、湿式サウナ、電気風呂、水風呂、露天風呂、無料駐車場、飲み物販売、寝風呂、備長炭、ドライヤー、お釜型ドライヤー",
+        "sourceUrl": "https://osaka268.com/sento/加賀温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-katsu-onsen"
+    ],
+    "name": "勝温泉",
+    "officialUrl": "https://www.instagram.com/masaruonsen/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒572-0035 大阪府寝屋川市池田旭町12-14",
+        "sourceUrl": "https://osaka268.com/sento/勝-温-泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-826-1737",
+        "sourceUrl": "https://osaka268.com/sento/勝-温-泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/勝-温-泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第2・4・5月曜日",
+        "sourceUrl": "https://osaka268.com/sento/勝-温-泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、薬湯、有料駐車場、飲み物販売、ジェット（超音波）、寝風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/勝-温-泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-chitose-onsen"
+    ],
+    "name": "千歳温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0031 大阪府大阪市生野区鶴橋5-12-2",
+        "sourceUrl": "https://osaka268.com/sento/千歳温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6731-7313",
+        "sourceUrl": "https://osaka268.com/sento/千歳温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/千歳温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第1・3火曜日",
+        "sourceUrl": "https://osaka268.com/sento/千歳温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、薬湯、飲み物販売、ぬるい湯、座風呂、寝風呂、立ちシャワー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/千歳温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-chidori-onsen"
+    ],
+    "name": "千鳥温泉",
+    "officialUrl": "https://jitenshayu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒554-0013 大阪府大阪市此花区梅香2-12-20",
+        "sourceUrl": "https://osaka268.com/sento/千鳥温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6463-3888",
+        "sourceUrl": "https://osaka268.com/sento/千鳥温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜22:30",
+        "sourceUrl": "https://osaka268.com/sento/千鳥温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/千鳥温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、有料駐車場、コインランドリー、ランナーズ銭湯、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、浴室のタイル絵、モザイクタイル絵、オリジナルグッズ販売",
+        "sourceUrl": "https://osaka268.com/sento/千鳥温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-daiei-yu"
+    ],
+    "name": "大栄湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒537-0013 大阪府大阪市東成区大今里南5丁目17番18号",
+        "sourceUrl": "https://osaka268.com/sento/大-栄-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6976-2039",
+        "sourceUrl": "https://osaka268.com/sento/大-栄-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/大-栄-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週土曜日  ※12/2（水）～12/5（土）臨時休業",
+        "sourceUrl": "https://osaka268.com/sento/大-栄-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、湿式サウナ、電気風呂、水風呂、薬湯、無料シャンプー、ジェット（超音波）、備長炭、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/大-栄-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-nishikujo-daifuku-yu"
+    ],
+    "name": "西九条 大福湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒554-0012 大阪府大阪市此花区西九条1-14-8",
+        "sourceUrl": "https://osaka268.com/sento/大-福-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6465-2867",
+        "sourceUrl": "https://osaka268.com/sento/大-福-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/大-福-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/大-福-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、炭酸泉、有料駐車場、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、寝風呂、立ちシャワー、マッサージ機、ドライヤー、ベビーベッド、バリアフリー、血圧計、庭",
+        "sourceUrl": "https://osaka268.com/sento/大-福-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-daiichi-onsen"
+    ],
+    "name": "大一温泉",
+    "officialUrl": "http://www5c.biglobe.ne.jp/~moritaka/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒571-0067 大阪府門真市石原町39-27",
+        "sourceUrl": "https://osaka268.com/sento/大−温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6901-6437",
+        "sourceUrl": "https://osaka268.com/sento/大−温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/大−温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第2・3月曜日",
+        "sourceUrl": "https://osaka268.com/sento/大−温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、休憩室、乾式サウナ、湿式サウナ、朝風呂、電気風呂、水風呂、薬湯、露天風呂、無料駐車場、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、バリアフリー、庭、浴室のタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/大−温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tengachaya-daifuku-yu"
+    ],
+    "name": "天下茶屋 大福湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒557-0014 大阪府大阪市西成区天下茶屋1-22-18",
+        "sourceUrl": "https://osaka268.com/sento/大福湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6651-0872",
+        "sourceUrl": "https://osaka268.com/sento/大福湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00〜21:00",
+        "sourceUrl": "https://osaka268.com/sento/大福湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週土曜日 ※9/22（火）臨時休業",
+        "sourceUrl": "https://osaka268.com/sento/大福湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、電気風呂、水風呂、コインランドリー",
+        "sourceUrl": "https://osaka268.com/sento/大福湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tenroku-onsen"
+    ],
+    "name": "天六温泉",
+    "officialUrl": "http://osaka268.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒531-0061 大阪府大阪市北区長柄西1-1-19",
+        "sourceUrl": "https://osaka268.com/sento/天六温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6353-0888",
+        "sourceUrl": "https://osaka268.com/sento/天六温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/天六温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/天六温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、休憩室、乾式サウナ、電気風呂、水風呂、露天風呂、コインランドリー、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/天六温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-nosato-no-yu"
+    ],
+    "name": "天然温泉 光 野里の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒555-0024 大阪府大阪市西淀川区野里2-22-30",
+        "sourceUrl": "https://osaka268.com/sento/天然温泉　野里の湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6474-1018",
+        "sourceUrl": "https://osaka268.com/sento/天然温泉　野里の湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/天然温泉　野里の湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/天然温泉　野里の湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、炭酸泉、無料駐車場、飲み物販売、ジェット（超音波）、岩風呂、マッサージ機、ドライヤー、ベビーベッド、バリアフリー",
+        "sourceUrl": "https://osaka268.com/sento/天然温泉　野里の湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-himematsu-onsen"
+    ],
+    "name": "姫松温泉",
+    "officialUrl": "https://ja-jp.facebook.com/pages/category/Personal-Blog/姫松温泉-1324642764328335/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒559-0013 大阪府大阪市住之江区御崎2-5-1",
+        "sourceUrl": "https://osaka268.com/sento/姫松温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6681-0567",
+        "sourceUrl": "https://osaka268.com/sento/姫松温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/姫松温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/姫松温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、休憩室、乾式サウナ、電気風呂、水風呂、薬湯、ラドン風呂、露天風呂、コインランドリー、ランナーズ銭湯、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、寝風呂、立ちシャワー、岩風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、庭、オリジナルグッズ販売",
+        "sourceUrl": "https://osaka268.com/sento/姫松温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-yasui-onsen"
+    ],
+    "name": "安井温泉",
+    "officialUrl": "https://twitter.com/yasuionsen_1010",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒590-0063 大阪府堺市堺区中安井町1-1-6",
+        "sourceUrl": "https://osaka268.com/sento/安井温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-233-2087",
+        "sourceUrl": "https://osaka268.com/sento/安井温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/安井温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/安井温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、朝風呂、電気風呂、水風呂、ラドン風呂、無料駐車場、コインランドリー、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、寝風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、血圧計、浴室のタイル絵、モザイクタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/安井温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-uryudo-horai-yu"
+    ],
+    "name": "瓜生堂 宝来湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒578-0946 大阪府東大阪市瓜生堂1-20-12",
+        "sourceUrl": "https://osaka268.com/sento/宝-来-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-961-4790",
+        "sourceUrl": "https://osaka268.com/sento/宝-来-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://osaka268.com/sento/宝-来-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/宝-来-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、軟水風呂、無料駐車場、無料シャンプー、飲み物販売、ジェット（超音波）、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/宝-来-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-takara-yu"
+    ],
+    "name": "宝湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒532-0023 大阪府大阪市淀川区十三東3-24-3",
+        "sourceUrl": "https://osaka268.com/sento/宝-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6301-6716",
+        "sourceUrl": "https://osaka268.com/sento/宝-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/宝-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/宝-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、炭酸泉、有料駐車場、コインランドリー、ランナーズ銭湯、アイスの販売、飲み物販売、ジェット（超音波）、マッサージ機、ペンキ絵（浴室）",
+        "sourceUrl": "https://osaka268.com/sento/宝-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shioji-horai-yu"
+    ],
+    "name": "潮路 宝来湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒557-0052 大阪府大阪市西成区潮路1-6-16",
+        "sourceUrl": "https://osaka268.com/sento/宝来湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6651-2153",
+        "sourceUrl": "https://osaka268.com/sento/宝来湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 10:00〜17:30／日曜日7:00〜17:30",
+        "sourceUrl": "https://osaka268.com/sento/宝来湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/宝来湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/宝来湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-kotobuki-onsen"
+    ],
+    "name": "寿温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒536-0006 大阪府大阪市城東区野江3-15-9",
+        "sourceUrl": "https://osaka268.com/sento/寿温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/寿温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://osaka268.com/sento/寿温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、電気風呂、水風呂、飲み物販売、ジェット（超音波）、座風呂、ドライヤー",
+        "sourceUrl": "https://osaka268.com/sento/寿温泉-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-koharu-yu"
+    ],
+    "name": "小春湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒555-0032 大阪府大阪市西淀川区大和田3-4-7",
+        "sourceUrl": "https://osaka268.com/sento/小-春-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6471-2169",
+        "sourceUrl": "https://osaka268.com/sento/小-春-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/小-春-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://osaka268.com/sento/小-春-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、薬湯、露天風呂、無料駐車場、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、寝風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/小-春-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-yamamoto-shin-onsen"
+    ],
+    "name": "山本新温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒581-0831 大阪府八尾市山本町北8-1-22",
+        "sourceUrl": "https://osaka268.com/sento/山本新温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-999-0927",
+        "sourceUrl": "https://osaka268.com/sento/山本新温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/山本新温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://osaka268.com/sento/山本新温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、薬湯、飲み物販売、ジェット（超音波）、立ちシャワー、マッサージ機、ドライヤー、浴室のタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/山本新温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-sumoto-onsen"
+    ],
+    "name": "巣本温泉",
+    "officialUrl": "http://sumoto-onsen.net",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒571-0001 大阪府門真市巣本町5-20",
+        "sourceUrl": "https://osaka268.com/sento/巣本温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-882-5301",
+        "sourceUrl": "https://osaka268.com/sento/巣本温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/巣本温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/巣本温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、軟水風呂、薬湯、無料駐車場、ランナーズ銭湯、無料シャンプー、飲食コーナー、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、寝風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、バリアフリー、浴室のタイル絵、オリジナルグッズ販売",
+        "sourceUrl": "https://osaka268.com/sento/巣本温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tokiwa-onsen"
+    ],
+    "name": "常盤温泉",
+    "officialUrl": "https://page.line.me/fft4144m",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒571-0078 大阪府門真市常盤町20-10",
+        "sourceUrl": "https://osaka268.com/sento/常盤温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-881-4022",
+        "sourceUrl": "https://osaka268.com/sento/常盤温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/常盤温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/常盤温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、薬湯、無料駐車場、コインランドリー、深夜の営業、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、立ちシャワー、マッサージ機、ドライヤー、ベビーベッド、バリアフリー",
+        "sourceUrl": "https://osaka268.com/sento/常盤温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-minami-nakafuri-heiwa-onsen"
+    ],
+    "name": "南中振 平和温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒573-0094 大阪府枚方市南中振2-12-7",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-833-8557",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 15:00〜0:00／日曜日 7:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第１・３・５月曜日",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、番台、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、薬湯、無料駐車場、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、座風呂、寝風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-ishibashi-heiwa-onsen"
+    ],
+    "name": "石橋 平和温泉",
+    "officialUrl": "http://heiwaonsen.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒563-0032 大阪府池田市石橋1-1-5",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉-3/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-761-8196",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉-3/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉-3/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉-3/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、薬湯、有料駐車場、コインランドリー、ランナーズ銭湯、飲み物販売、ジェット（超音波）、ぬるい湯、座風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、浴室のタイル絵、モザイクタイル絵、オリジナルグッズ販売",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉-3/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shin-maneki-onsen"
+    ],
+    "name": "新マネキ温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒580-0033 大阪府松原市天美南5-17-10",
+        "sourceUrl": "https://osaka268.com/sento/新マネキ温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-337-1126",
+        "sourceUrl": "https://osaka268.com/sento/新マネキ温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00（最終入場 21:30）",
+        "sourceUrl": "https://osaka268.com/sento/新マネキ温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日・水曜日",
+        "sourceUrl": "https://osaka268.com/sento/新マネキ温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、水風呂、露天風呂、無料駐車場、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、寝風呂、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/新マネキ温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shingu-onsen"
+    ],
+    "name": "新宮温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒536-0013 大阪府大阪市城東区鴫野東3-28-13",
+        "sourceUrl": "https://osaka268.com/sento/新宮温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6961-3582",
+        "sourceUrl": "https://osaka268.com/sento/新宮温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/新宮温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/新宮温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、湿式サウナ、電気風呂、水風呂、軟水風呂、薬湯、露天風呂、無料駐車場、深夜の営業、ランナーズ銭湯、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、寝風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、オリジナル桶",
+        "sourceUrl": "https://osaka268.com/sento/新宮温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shin-koharu-onsen"
+    ],
+    "name": "新小春温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒570-0061 大阪府守口市小春町5-31",
+        "sourceUrl": "https://osaka268.com/sento/新小春温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6991-1403",
+        "sourceUrl": "https://osaka268.com/sento/新小春温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/新小春温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火・木曜日",
+        "sourceUrl": "https://osaka268.com/sento/新小春温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、湿式サウナ、電気風呂、水風呂、露天風呂、無料駐車場、アイスの販売、飲み物販売、ジェット（超音波）、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/新小春温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shinjo-onsen"
+    ],
+    "name": "新庄温泉",
+    "officialUrl": "http://shinjou-onsen.life.coocan.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒533-0021 大阪府大阪市東淀川区下新庄4-3-16",
+        "sourceUrl": "https://osaka268.com/sento/新庄温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6325-0026",
+        "sourceUrl": "https://osaka268.com/sento/新庄温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/新庄温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://osaka268.com/sento/新庄温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、休憩室、乾式サウナ、電気風呂、水風呂、露天風呂、無料駐車場、コインランドリー、アイスの販売、飲み物販売、ジェット（超音波）、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/新庄温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shin-asahi-onsen"
+    ],
+    "name": "新旭温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒534-0011 大阪府大阪市都島区高倉町3-7-3",
+        "sourceUrl": "https://osaka268.com/sento/新旭温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6922-0317",
+        "sourceUrl": "https://osaka268.com/sento/新旭温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/新旭温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日＆第３火曜日（祝日の場合は翌日が休日）",
+        "sourceUrl": "https://osaka268.com/sento/新旭温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、湿式サウナ、電気風呂、水風呂、軟水風呂、ラドン風呂、無料駐車場、飲み物販売、立ちシャワー、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/新旭温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shin-kashiwara-onsen"
+    ],
+    "name": "新柏原温泉",
+    "officialUrl": "https://www.instagram.com/shinkashiwara",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒582-0009 大阪府柏原市大正1-3-21",
+        "sourceUrl": "https://osaka268.com/sento/新柏原温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-972-3458",
+        "sourceUrl": "https://osaka268.com/sento/新柏原温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日・土曜日 14:00〜1:00、日曜日 7:00〜1:00",
+        "sourceUrl": "https://osaka268.com/sento/新柏原温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第1・3・5月曜日（祝日の場合は翌日休み）",
+        "sourceUrl": "https://osaka268.com/sento/新柏原温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、湿式サウナ、朝風呂、電気風呂、水風呂、軟水風呂、薬湯、露天風呂、無料駐車場、コインランドリー、ランナーズ銭湯、アイスの販売、飲み物販売、ジェット（超音波）、備長炭、マッサージ機、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/新柏原温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shinmachi-onsen"
+    ],
+    "name": "新町温泉",
+    "officialUrl": "https://twitter.com/@shinmachi26",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒572-0824 大阪府寝屋川市萱島東2-2-10",
+        "sourceUrl": "https://osaka268.com/sento/新町温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-821-6976",
+        "sourceUrl": "https://osaka268.com/sento/新町温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:20〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/新町温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日   ※7/30（木）臨時休業",
+        "sourceUrl": "https://osaka268.com/sento/新町温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、軟水風呂、薬湯、炭酸泉、露天風呂、無料駐車場、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、寝風呂、立ちシャワー、岩風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、浴室のタイル絵、モザイクタイル絵、オリジナルグッズ販売",
+        "sourceUrl": "https://osaka268.com/sento/新町温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-hinomoto-yu"
+    ],
+    "name": "日の本湯",
+    "officialUrl": "https://twitter.com/hinomotoyu_268",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒570-0006 大阪府守口市八雲西町4-20-1",
+        "sourceUrl": "https://osaka268.com/sento/日の本湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6992-7652",
+        "sourceUrl": "https://osaka268.com/sento/日の本湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/日の本湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日及び金曜日",
+        "sourceUrl": "https://osaka268.com/sento/日の本湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、湿式サウナ、電気風呂、水風呂、軟水風呂、薬湯、露天風呂、無料駐車場、コインランドリー、ランナーズ銭湯、飲み物販売、ジェット（超音波）、ぬるい湯、座風呂、寝風呂、立ちシャワー、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/日の本湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-hinode-onsen"
+    ],
+    "name": "日之出温泉",
+    "officialUrl": "https://www.facebook.com/日之出温泉-105679798130696",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒553-0002 大阪府大阪市福島区鷺洲3-8-20",
+        "sourceUrl": "https://osaka268.com/sento/日之出温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6458-1487",
+        "sourceUrl": "https://osaka268.com/sento/日之出温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/日之出温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週 月曜日・水曜日",
+        "sourceUrl": "https://osaka268.com/sento/日之出温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、湿式サウナ、電気風呂、水風呂、ランナーズ銭湯、飲食コーナー、アイスの販売、飲み物販売、ジェット（超音波）、座風呂、立ちシャワー、マッサージ機、ドライヤー、ベビーベッド、モザイクタイル絵、オリジナルグッズ販売",
+        "sourceUrl": "https://osaka268.com/sento/日之出温泉-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-nikko-onsen"
+    ],
+    "name": "日光温泉",
+    "officialUrl": "http://nikkouonsen.a.la9.jp",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒534-0021 大阪府大阪市都島区都島本通3-9-18",
+        "sourceUrl": "https://osaka268.com/sento/日光温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6929-1870（営業時間内に限ります）",
+        "sourceUrl": "https://osaka268.com/sento/日光温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/日光温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/日光温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、薬湯、飲み物販売、ジェット（超音波）、座風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/日光温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-sakai-asahi-yu"
+    ],
+    "name": "旭湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒599-8114 大阪府堺市東区日置荘西町3-8-7",
+        "sourceUrl": "https://osaka268.com/sento/旭-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-285-3338",
+        "sourceUrl": "https://osaka268.com/sento/旭-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/旭-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/旭-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、電気風呂、水風呂、薬湯、ラドン風呂、露天風呂、無料駐車場、コインランドリー、飲み物販売、ジェット（超音波）、寝風呂、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/旭-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-kasuga-yu"
+    ],
+    "name": "春日湯",
+    "officialUrl": "https://twitter.com/kasugayu268",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒535-0013 大阪府大阪市旭区森小路1-7-16",
+        "sourceUrl": "https://osaka268.com/sento/春日湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6951-1079",
+        "sourceUrl": "https://osaka268.com/sento/春日湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "月〜土曜日 14:00〜0:00、日曜日 7:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/春日湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第2・3水曜日",
+        "sourceUrl": "https://osaka268.com/sento/春日湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、湿式サウナ、朝風呂、電気風呂、水風呂、ラドン風呂、露天風呂、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、座風呂、立ちシャワー、岩風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、オリジナルグッズ販売",
+        "sourceUrl": "https://osaka268.com/sento/春日湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-showa-yu"
+    ],
+    "name": "昭和湯",
+    "officialUrl": "http://morikawashoji.co.jp",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒533-0032 大阪府大阪市東淀川区淡路4-33-12",
+        "sourceUrl": "https://osaka268.com/sento/昭-和-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6322-2645",
+        "sourceUrl": "https://osaka268.com/sento/昭-和-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:45〜23:00 朝風呂（土曜日 7:00～9:30）",
+        "sourceUrl": "https://osaka268.com/sento/昭-和-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/昭-和-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、朝風呂、電気風呂、水風呂、軟水風呂、ラドン風呂、有料駐車場、コインランドリー、ランナーズ銭湯、無料シャンプー、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、寝風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、オリジナルグッズ販売",
+        "sourceUrl": "https://osaka268.com/sento/昭-和-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-yuraku-onsen"
+    ],
+    "name": "有楽温泉",
+    "officialUrl": "https://sauna-ikitai.com/saunas/4425",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒594-0071 大阪府和泉市府中町7-5-52",
+        "sourceUrl": "https://osaka268.com/sento/有楽温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0725-41-0264",
+        "sourceUrl": "https://osaka268.com/sento/有楽温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/有楽温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "基本火曜日 （営業することもあります。お問合せ下さい。）",
+        "sourceUrl": "https://osaka268.com/sento/有楽温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、薬湯、無料駐車場、ランナーズ銭湯、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、座風呂、寝風呂、岩風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、バリアフリー、浴室のタイル絵、モザイクタイル絵、ペンキ絵（浴室）、オリジナル桶",
+        "sourceUrl": "https://osaka268.com/sento/有楽温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-suehiro-yu"
+    ],
+    "name": "末広湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒542-0073 大阪府大阪市中央区日本橋1-16-5",
+        "sourceUrl": "https://osaka268.com/sento/末-広-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6641-5965",
+        "sourceUrl": "https://osaka268.com/sento/末-広-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00〜1:30",
+        "sourceUrl": "https://osaka268.com/sento/末-広-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/末-広-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、湿式サウナ、朝風呂、電気風呂、水風呂、コインランドリー、深夜の営業、飲み物販売、ジェット（超音波）、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、浴室のタイル絵、ペンキ絵（浴室）",
+        "sourceUrl": "https://osaka268.com/sento/末-広-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tojo-onsen"
+    ],
+    "name": "東上温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒543-0026 大阪府大阪市天王寺区東上町7-30",
+        "sourceUrl": "https://osaka268.com/sento/東上温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6771-6830",
+        "sourceUrl": "https://osaka268.com/sento/東上温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:30",
+        "sourceUrl": "https://osaka268.com/sento/東上温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/東上温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、ランナーズ銭湯、飲み物販売、ジェット（超音波）、寝風呂、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/東上温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-baika-onsen"
+    ],
+    "name": "梅香温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒554-0013 大阪府大阪市此花区梅香3-30-7",
+        "sourceUrl": "https://osaka268.com/sento/梅香温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6461-1115",
+        "sourceUrl": "https://osaka268.com/sento/梅香温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:05〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/梅香温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/梅香温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、湿式サウナ、水風呂、露天風呂、無料駐車場、マッサージ機",
+        "sourceUrl": "https://osaka268.com/sento/梅香温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-hattori-gokuraku-onsen"
+    ],
+    "name": "服部 極楽温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒561-0857 大阪府豊中市服部寿町2-14-5",
+        "sourceUrl": "https://osaka268.com/sento/極楽温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6866-1126",
+        "sourceUrl": "https://osaka268.com/sento/極楽温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 13:00〜1:00、日曜日 7:00〜1:00",
+        "sourceUrl": "https://osaka268.com/sento/極楽温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第2・4火曜日",
+        "sourceUrl": "https://osaka268.com/sento/極楽温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、湿式サウナ、朝風呂、電気風呂、水風呂、軟水風呂、薬湯、フリーWi-Fi、コインランドリー、深夜の営業、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、寝風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、血圧計、浴室のタイル絵、モザイクタイル絵、オリジナル桶",
+        "sourceUrl": "https://osaka268.com/sento/極楽温泉-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-katsuyama-kita-gokuraku-onsen"
+    ],
+    "name": "勝山北 極楽温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0033 大阪府大阪市生野区勝山北1-6-19",
+        "sourceUrl": "https://osaka268.com/sento/極楽温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6731-4713",
+        "sourceUrl": "https://osaka268.com/sento/極楽温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/極楽温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/極楽温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、露天風呂、無料駐車場、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、寝風呂、立ちシャワー、マッサージ機、ドライヤー、ベビーベッド、庭、浴室のタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/極楽温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-kami-tachibana-yu"
+    ],
+    "name": "加美 橘湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒547-0006 大阪府大阪市平野区加美正覚寺1-16-18",
+        "sourceUrl": "https://osaka268.com/sento/橘-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "090-3201-0268",
+        "sourceUrl": "https://osaka268.com/sento/橘-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00（金曜日・土曜日）  15:00〜22:00（火曜日～木曜日・日曜日）",
+        "sourceUrl": "https://osaka268.com/sento/橘-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/橘-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、無料駐車場、ランナーズ銭湯、飲み物販売、ジェット（超音波）、熱い湯、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、籐の脱衣籠、庭、モザイクタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/橘-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tajima-tachibana-yu"
+    ],
+    "name": "田島 橘湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0011 大阪府大阪市生野区田島3-6-11",
+        "sourceUrl": "https://osaka268.com/sento/橘湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6757-7771",
+        "sourceUrl": "https://osaka268.com/sento/橘湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/橘湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://osaka268.com/sento/橘湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、湿式サウナ、電気風呂、水風呂",
+        "sourceUrl": "https://osaka268.com/sento/橘湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-eiwa-yu"
+    ],
+    "name": "永和湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒577-0809 大阪府東大阪市永和2-19-12",
+        "sourceUrl": "https://osaka268.com/sento/永-和-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6721-8229",
+        "sourceUrl": "https://osaka268.com/sento/永-和-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜1:00",
+        "sourceUrl": "https://osaka268.com/sento/永-和-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第3火曜日",
+        "sourceUrl": "https://osaka268.com/sento/永-和-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、薬湯、炭酸泉、露天風呂、無料駐車場、コインランドリー、深夜の営業、飲食コーナー、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、寝風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、ＡＥＤ",
+        "sourceUrl": "https://osaka268.com/sento/永-和-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-hamaguchi-onsen"
+    ],
+    "name": "浜口温泉",
+    "officialUrl": "https://www.youtube.com/watch?v=CQQVDfPuj5w",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒558-0033 大阪府大阪市住吉区清水丘1-31-15",
+        "sourceUrl": "https://osaka268.com/sento/浜口温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6671-0526",
+        "sourceUrl": "https://osaka268.com/sento/浜口温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/浜口温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/浜口温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、薬湯、露天風呂、無料駐車場、飲み物販売、ジェット（超音波）、ぬるい湯、岩風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、モザイクタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/浜口温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-naniwa-onsen-jabujabu-land"
+    ],
+    "name": "浪華温泉 ジャブジャブランド",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒554-0021 大阪府大阪市此花区春日出北3-9-27",
+        "sourceUrl": "https://osaka268.com/sento/浪華温泉-ジャブジャブランド/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6468-4576",
+        "sourceUrl": "https://osaka268.com/sento/浪華温泉-ジャブジャブランド/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/浪華温泉-ジャブジャブランド/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://osaka268.com/sento/浪華温泉-ジャブジャブランド/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、炭酸泉、露天風呂、無料駐車場、コインランドリー、飲食コーナー、飲み物販売、ジェット（超音波）、寝風呂、岩風呂、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/浪華温泉-ジャブジャブランド/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-minato-shio-yu"
+    ],
+    "name": "湊潮湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒590-0833 大阪府堺市堺区出島海岸通1-2-13",
+        "sourceUrl": "https://osaka268.com/sento/湊-潮-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-241-9676",
+        "sourceUrl": "https://osaka268.com/sento/湊-潮-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://osaka268.com/sento/湊-潮-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/湊-潮-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、炭酸泉、露天風呂、無料駐車場、コインランドリー、深夜の営業、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/湊-潮-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tamamizu-onsen"
+    ],
+    "name": "玉水温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒557-0052 大阪府大阪市西成区潮路2-4-40",
+        "sourceUrl": "https://osaka268.com/sento/玉水温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6651-0585",
+        "sourceUrl": "https://osaka268.com/sento/玉水温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:30〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/玉水温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火・土曜日",
+        "sourceUrl": "https://osaka268.com/sento/玉水温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、湿式サウナ、電気風呂、水風呂、薬湯、コインランドリー、アイスの販売、飲み物販売、ジェット（超音波）、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/玉水温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-uriwari-onsen"
+    ],
+    "name": "瓜破温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒547-0022 大阪府大阪市平野区瓜破東1-12-31",
+        "sourceUrl": "https://osaka268.com/sento/瓜破温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6704-8941",
+        "sourceUrl": "https://osaka268.com/sento/瓜破温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/瓜破温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日（祝日の場合は営業します）",
+        "sourceUrl": "https://osaka268.com/sento/瓜破温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、電気風呂、水風呂、無料駐車場、ランナーズ銭湯、飲み物販売、ジェット（超音波）、座風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、ＡＥＤ",
+        "sourceUrl": "https://osaka268.com/sento/瓜破温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-eirakucho-ikoma-yu"
+    ],
+    "name": "永楽町 生駒湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒569-0083 大阪府高槻市永楽町7-8",
+        "sourceUrl": "https://osaka268.com/sento/生-駒-湯-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-675-1014",
+        "sourceUrl": "https://osaka268.com/sento/生-駒-湯-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/生-駒-湯-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/生-駒-湯-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、水風呂、飲み物販売、ジェット（超音波）、ドライヤー、お釜型ドライヤー、ベビーベッド、浴室のタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/生-駒-湯-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-mikuriya-ikoma-yu"
+    ],
+    "name": "御厨 生駒湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒577-0034 大阪府東大阪市御厨南2-2-22",
+        "sourceUrl": "https://osaka268.com/sento/生-駒-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6787-5515",
+        "sourceUrl": "https://osaka268.com/sento/生-駒-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜22:30",
+        "sourceUrl": "https://osaka268.com/sento/生-駒-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/生-駒-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、休憩室、湿式サウナ、電気風呂、水風呂、無料駐車場、飲み物販売、ジェット（超音波）、寝風呂、備長炭、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/生-駒-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-ikoma-onsen"
+    ],
+    "name": "生駒温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒537-0025 大阪府大阪市東成区中道4-2-5",
+        "sourceUrl": "https://osaka268.com/sento/生駒温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6971-5423",
+        "sourceUrl": "https://osaka268.com/sento/生駒温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜22:30",
+        "sourceUrl": "https://osaka268.com/sento/生駒温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週日曜日",
+        "sourceUrl": "https://osaka268.com/sento/生駒温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、休憩室、乾式サウナ、電気風呂、水風呂、薬湯、飲み物販売、熱い湯、ぬるい湯、座風呂、寝風呂、マッサージ機、ドライヤー、ベビーベッド、モザイクタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/生駒温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tajima-shin-onsen"
+    ],
+    "name": "田島新温泉",
+    "officialUrl": "http://tashimashinonsen.ddns.net",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0011 大阪府大阪市生野区田島5-15-6",
+        "sourceUrl": "https://osaka268.com/sento/田島新温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6758-1596",
+        "sourceUrl": "https://osaka268.com/sento/田島新温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:30〜0:30",
+        "sourceUrl": "https://osaka268.com/sento/田島新温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月2回不定休",
+        "sourceUrl": "https://osaka268.com/sento/田島新温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、湿式サウナ、電気風呂、水風呂、無料駐車場、ランナーズ銭湯、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、座風呂、寝風呂、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/田島新温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shiragiku-onsen"
+    ],
+    "name": "白菊温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒572-0066 大阪府寝屋川市仁和寺町24-8",
+        "sourceUrl": "https://osaka268.com/sento/白菊温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-828-3254",
+        "sourceUrl": "https://osaka268.com/sento/白菊温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜",
+        "sourceUrl": "https://osaka268.com/sento/白菊温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/白菊温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、露天風呂、無料駐車場、飲み物販売、ジェット（超音波）、座風呂、寝風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/白菊温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-momokusa-yu"
+    ],
+    "name": "百草湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0031 大阪府大阪市生野区鶴橋5-21-5",
+        "sourceUrl": "https://osaka268.com/sento/百草湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6741-6502",
+        "sourceUrl": "https://osaka268.com/sento/百草湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "7:00〜20:00",
+        "sourceUrl": "https://osaka268.com/sento/百草湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://osaka268.com/sento/百草湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、朝風呂、電気風呂、水風呂、薬湯、飲み物販売、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/百草湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tsukawaki-minasama-onsen"
+    ],
+    "name": "塚脇 皆様温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒575-0024 大阪府四條畷市塚脇町6-18",
+        "sourceUrl": "https://osaka268.com/sento/皆様温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-876-1208",
+        "sourceUrl": "https://osaka268.com/sento/皆様温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/皆様温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/皆様温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、薬湯、有料駐車場、飲み物販売、ジェット（超音波）、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/皆様温泉-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-ishiharacho-minasama-onsen"
+    ],
+    "name": "石原町 皆様温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒571-0067 大阪府門真市石原町11-1",
+        "sourceUrl": "https://osaka268.com/sento/皆様温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6902-0913",
+        "sourceUrl": "https://osaka268.com/sento/皆様温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/皆様温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週日曜日",
+        "sourceUrl": "https://osaka268.com/sento/皆様温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂",
+        "sourceUrl": "https://osaka268.com/sento/皆様温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-kobai-onsen"
+    ],
+    "name": "紅梅温泉",
+    "officialUrl": "https://twitter.com/koubaionsen",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒530-0041 大阪府大阪市北区天神橋3-1-25",
+        "sourceUrl": "https://osaka268.com/sento/紅梅温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6351-5838",
+        "sourceUrl": "https://osaka268.com/sento/紅梅温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/紅梅温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週土曜日、第3日曜日",
+        "sourceUrl": "https://osaka268.com/sento/紅梅温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、薬湯、ランナーズ銭湯、飲み物販売、ジェット（超音波）",
+        "sourceUrl": "https://osaka268.com/sento/紅梅温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-mitsuwa-onsen"
+    ],
+    "name": "美津和温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒592-0014 大阪府高石市綾園町7-5-60",
+        "sourceUrl": "https://osaka268.com/sento/美津和温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-261-8114",
+        "sourceUrl": "https://osaka268.com/sento/美津和温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜22:00",
+        "sourceUrl": "https://osaka268.com/sento/美津和温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/美津和温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、湿式サウナ、電気風呂、水風呂、ラドン風呂、無料駐車場、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、立ちシャワー、マッサージ機、ドライヤー、ＡＥＤ",
+        "sourceUrl": "https://osaka268.com/sento/美津和温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-horai-onsen"
+    ],
+    "name": "蓬莱温泉",
+    "officialUrl": "https://e-sento.com/%E8%93%AC%E8%8E%B1%E6%B8%A9%E6%B3%89/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒577-0827 大阪府東大阪市衣摺2-14-3",
+        "sourceUrl": "https://osaka268.com/sento/蓬莱温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6727-6465",
+        "sourceUrl": "https://osaka268.com/sento/蓬莱温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/蓬莱温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/蓬莱温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、休憩室、乾式サウナ、電気風呂、水風呂、軟水風呂、薬湯、無料駐車場、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、寝風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、バリアフリー、庭",
+        "sourceUrl": "https://osaka268.com/sento/蓬莱温泉-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-fujiidera-onsen"
+    ],
+    "name": "藤井寺温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒583-0024 大阪府藤井寺市藤井寺1-2-20",
+        "sourceUrl": "https://osaka268.com/sento/藤井寺温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-954-4065",
+        "sourceUrl": "https://osaka268.com/sento/藤井寺温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/藤井寺温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/藤井寺温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、コインランドリー、無料シャンプー、飲食コーナー、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、立ちシャワー、ドライヤー",
+        "sourceUrl": "https://osaka268.com/sento/藤井寺温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-fujita-onsen"
+    ],
+    "name": "藤田温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒570-0014 大阪府守口市藤田町5-34-1",
+        "sourceUrl": "https://osaka268.com/sento/藤田温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6902-9421",
+        "sourceUrl": "https://osaka268.com/sento/藤田温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/藤田温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日（祝・祭日でも休み）",
+        "sourceUrl": "https://osaka268.com/sento/藤田温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、薬湯、無料駐車場、無料シャンプー、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、備長炭、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/藤田温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-kanko-onsen"
+    ],
+    "name": "観幸温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒536-0023 大阪府大阪市城東区東中浜4-4-3",
+        "sourceUrl": "https://osaka268.com/sento/観幸温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6962-1182",
+        "sourceUrl": "https://osaka268.com/sento/観幸温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/観幸温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週土曜日",
+        "sourceUrl": "https://osaka268.com/sento/観幸温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、飲み物販売、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/観幸温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-yutaka-onsen"
+    ],
+    "name": "豊温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒581-0802 大阪府八尾市北本町4-8-13",
+        "sourceUrl": "https://osaka268.com/sento/豊-温-泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-922-2738",
+        "sourceUrl": "https://osaka268.com/sento/豊-温-泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00、サウナ利用時間は21：00まで",
+        "sourceUrl": "https://osaka268.com/sento/豊-温-泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月5・15・25日",
+        "sourceUrl": "https://osaka268.com/sento/豊-温-泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、軟水風呂、露天風呂、無料駐車場",
+        "sourceUrl": "https://osaka268.com/sento/豊-温-泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-hoei-onsen"
+    ],
+    "name": "豊栄温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒581-0847 大阪府八尾市東山本町1-8-12",
+        "sourceUrl": "https://osaka268.com/sento/豊栄温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-922-7809",
+        "sourceUrl": "https://osaka268.com/sento/豊栄温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:40〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/豊栄温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/豊栄温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、薬湯、露天風呂、無料駐車場、コインランドリー、ジェット（超音波）、寝風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー",
+        "sourceUrl": "https://osaka268.com/sento/豊栄温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-miyako-onsen"
+    ],
+    "name": "都温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒557-0025 大阪府大阪市西成区長橋1-13-5",
+        "sourceUrl": "https://osaka268.com/sento/都温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6631-6216",
+        "sourceUrl": "https://osaka268.com/sento/都温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/都温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/都温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、湿式サウナ、電気風呂、水風呂、薬湯、露天風呂、コインランドリー、飲み物販売、ジェット（超音波）、座風呂、立ちシャワー、岩風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/都温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-kanaoka-onsen"
+    ],
+    "name": "金岡温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒591-8043 大阪府堺市北区北長尾町1-7-16",
+        "sourceUrl": "https://osaka268.com/sento/金岡温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-252-2582",
+        "sourceUrl": "https://osaka268.com/sento/金岡温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:00〜21:00",
+        "sourceUrl": "https://osaka268.com/sento/金岡温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日・水曜日",
+        "sourceUrl": "https://osaka268.com/sento/金岡温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、飲み物販売、ジェット（超音波）、寝風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、庭",
+        "sourceUrl": "https://osaka268.com/sento/金岡温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-suzuran-onsen"
+    ],
+    "name": "鈴蘭温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒536-0007 大阪府大阪市城東区成育4-22-7",
+        "sourceUrl": "https://osaka268.com/sento/鈴蘭温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6932-6182",
+        "sourceUrl": "https://osaka268.com/sento/鈴蘭温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00〜1:00",
+        "sourceUrl": "https://osaka268.com/sento/鈴蘭温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第3木曜日",
+        "sourceUrl": "https://osaka268.com/sento/鈴蘭温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、朝風呂、電気風呂、水風呂、薬湯、無料駐車場、コインランドリー、深夜の営業、ランナーズ銭湯、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、マッサージ機、ドライヤー、お釜型ドライヤー、オリジナルグッズ販売",
+        "sourceUrl": "https://osaka268.com/sento/鈴蘭温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-kamitabe-nishiki-onsen"
+    ],
+    "name": "上田辺 錦温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒569-0805 大阪府高槻市上田辺町3-30",
+        "sourceUrl": "https://osaka268.com/sento/錦温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-682-2026",
+        "sourceUrl": "https://osaka268.com/sento/錦温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 14:00〜24:00",
+        "sourceUrl": "https://osaka268.com/sento/錦温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第1・3水曜日",
+        "sourceUrl": "https://osaka268.com/sento/錦温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "湿式サウナ、軟水風呂、薬湯、露天風呂、無料駐車場、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、寝風呂、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/錦温泉-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-karita-nishiki-onsen"
+    ],
+    "name": "苅田 錦温泉",
+    "officialUrl": "https://nishiki-onsen.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒558-0011 大阪府大阪市住吉区苅田8-10-27",
+        "sourceUrl": "https://osaka268.com/sento/錦温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6696-0419",
+        "sourceUrl": "https://osaka268.com/sento/錦温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 14:00〜0:00、土曜日 14:00〜日曜日0:00  ※12月31日（木）～ 1月3日（日） 臨時休業",
+        "sourceUrl": "https://osaka268.com/sento/錦温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://osaka268.com/sento/錦温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、湿式サウナ、電気風呂、水風呂、軟水風呂、露天風呂、無料駐車場、深夜の営業、飲食コーナー、アイスの販売、飲み物販売、ジェット（超音波）、座風呂、寝風呂、立ちシャワー、ドライヤー、バリアフリー、籐の脱衣籠",
+        "sourceUrl": "https://osaka268.com/sento/錦温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-aoyama-onsen"
+    ],
+    "name": "青山温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒532-0006 大阪府大阪市淀川区西三国3-18-35",
+        "sourceUrl": "https://osaka268.com/sento/青山温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6396-7005",
+        "sourceUrl": "https://osaka268.com/sento/青山温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/青山温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/青山温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、湿式サウナ、電気風呂、水風呂、薬湯、コインランドリー、飲み物販売、ジェット（超音波）、寝風呂、備長炭、マッサージ機、ドライヤー、お釜型ドライヤー、モザイクタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/青山温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-ogon-yu"
+    ],
+    "name": "おーごん湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒547-0025 大阪府大阪市平野区瓜破西2-4-28",
+        "sourceUrl": "https://osaka268.com/sento/おーごん湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6701-0895",
+        "sourceUrl": "https://osaka268.com/sento/おーごん湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜22:30（最終御入浴受付時刻・サウナ営業終了時刻 22:00）",
+        "sourceUrl": "https://osaka268.com/sento/おーごん湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/おーごん湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、ランナーズ銭湯、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/おーごん湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-healthy-bath-matsuno-yu"
+    ],
+    "name": "ヘルシーバス松の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒555-0025 大阪府大阪市西淀川区姫里1-19-24",
+        "sourceUrl": "https://osaka268.com/sento/ヘルシーバス松の湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6472-3519",
+        "sourceUrl": "https://osaka268.com/sento/ヘルシーバス松の湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/ヘルシーバス松の湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休 9/17（木）臨時休業",
+        "sourceUrl": "https://osaka268.com/sento/ヘルシーバス松の湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、無料駐車場、コインランドリー、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/ヘルシーバス松の湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-radium-onsen"
+    ],
+    "name": "ラジウム温泉",
+    "officialUrl": "http://www.radium.co.jp",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒556-0002 大阪府大阪市浪速区恵美須東1-4-13",
+        "sourceUrl": "https://osaka268.com/sento/ラジウム温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6641-3093",
+        "sourceUrl": "https://osaka268.com/sento/ラジウム温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "朝風呂 6:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/ラジウム温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第2・4木曜日",
+        "sourceUrl": "https://osaka268.com/sento/ラジウム温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、休憩室、湿式サウナ、朝風呂、電気風呂、水風呂、薬湯、炭酸泉、露天風呂、無料駐車場、深夜の営業、ランナーズ銭湯、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、マッサージ機、ドライヤー、お釜型ドライヤー",
+        "sourceUrl": "https://osaka268.com/sento/ラジウム温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-minami-ikuno-onsen"
+    ],
+    "name": "南生野温泉",
+    "officialUrl": "http://spa3719.web.fc2.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0024 大阪府大阪市生野区生野西4-7-15",
+        "sourceUrl": "https://osaka268.com/sento/南生野温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6731-1817",
+        "sourceUrl": "https://osaka268.com/sento/南生野温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/南生野温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/南生野温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、湿式サウナ、電気風呂、水風呂、薬湯、無料駐車場、アイスの販売、飲み物販売、ジェット（超音波）、ぬるい湯、備長炭、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/南生野温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-wako-yokujo"
+    ],
+    "name": "和光浴場",
+    "officialUrl": "https://www.ofuroya-wako.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒557-0001 大阪府大阪市西成区山王1-7-10",
+        "sourceUrl": "https://osaka268.com/sento/和光浴場/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6641-6675",
+        "sourceUrl": "https://osaka268.com/sento/和光浴場/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/和光浴場/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/和光浴場/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、湿式サウナ、朝風呂、電気風呂、水風呂、軟水風呂、薬湯、炭酸泉、露天風呂、無料駐車場、フリーWi-Fi、コインランドリー、ランナーズ銭湯、岩風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、庭",
+        "sourceUrl": "https://osaka268.com/sento/和光浴場/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-jonan-onsen"
+    ],
+    "name": "城南温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒563-0025 大阪府池田市城南1-2-14",
+        "sourceUrl": "https://osaka268.com/sento/城南温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-751-7489",
+        "sourceUrl": "https://osaka268.com/sento/城南温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日・土曜日 14:30〜23:30、日曜日 8:00〜11:30・14:30〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/城南温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/城南温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、朝風呂、電気風呂、水風呂、炭酸泉、無料駐車場、コインランドリー、ランナーズ銭湯、飲食コーナー、アイスの販売、飲み物販売、ジェット（超音波）、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/城南温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-sakai-shin-onsen"
+    ],
+    "name": "堺新温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒590-0950 大阪府堺市堺区甲斐町西2-2-13",
+        "sourceUrl": "https://osaka268.com/sento/堺新温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-233-0756",
+        "sourceUrl": "https://osaka268.com/sento/堺新温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/堺新温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/堺新温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、湿式サウナ、電気風呂、水風呂、露天風呂、飲み物販売、ジェット（超音波）、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/堺新温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tatsumi-higashi-heiwa-onsen"
+    ],
+    "name": "巽東 平和温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0014 大阪府大阪市生野区巽東2-16-7",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6751-2512",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜22:30",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週土曜日",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、アイスの販売、飲み物販売、ジェット（超音波）、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、モザイクタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/平和温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-kofuku-onsen"
+    ],
+    "name": "幸福温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒560-0034 大阪府豊中市蛍池南町3-3-3",
+        "sourceUrl": "https://osaka268.com/sento/幸福温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6855-4267",
+        "sourceUrl": "https://osaka268.com/sento/幸福温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/幸福温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/幸福温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、寝風呂、立ちシャワー、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/幸福温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-koshin-yu"
+    ],
+    "name": "庚申湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒554-0002 大阪府大阪市此花区伝法5-3-41",
+        "sourceUrl": "https://osaka268.com/sento/庚-申-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6464-3291",
+        "sourceUrl": "https://osaka268.com/sento/庚-申-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://osaka268.com/sento/庚-申-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://osaka268.com/sento/庚-申-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂",
+        "sourceUrl": "https://osaka268.com/sento/庚-申-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-kotoku-onsen"
+    ],
+    "name": "弘徳温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0032 大阪府大阪市生野区中川西1-10-21",
+        "sourceUrl": "https://osaka268.com/sento/弘徳温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/弘徳温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/弘徳温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、薬湯、コインランドリー、ランナーズ銭湯、飲み物販売、熱い湯、ぬるい湯、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/弘徳温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-onchi-onsen"
+    ],
+    "name": "恩智温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒581-0883 大阪府八尾市恩智中町1-178",
+        "sourceUrl": "https://osaka268.com/sento/恩智温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-943-6620",
+        "sourceUrl": "https://osaka268.com/sento/恩智温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/恩智温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://osaka268.com/sento/恩智温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、無料駐車場、飲み物販売、ジェット（超音波）、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/恩智温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-hirano-ebisu-yu"
+    ],
+    "name": "平野 戎湯",
+    "officialUrl": "https://twitter.com/ebisuyu4126",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒547-0044 大阪府大阪市平野区平野本町5-8-7",
+        "sourceUrl": "https://osaka268.com/sento/戎-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6792-6454",
+        "sourceUrl": "https://osaka268.com/sento/戎-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/戎-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/戎-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、薬湯、無料駐車場、フリーWi-Fi、ランナーズ銭湯、飲み物販売、ジェット（超音波）、座風呂、寝風呂、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/戎-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shoji-ebisu-yu"
+    ],
+    "name": "小路 戎湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0003 大阪府大阪市生野区小路東1-20-6",
+        "sourceUrl": "https://osaka268.com/sento/戎湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6751-4353",
+        "sourceUrl": "https://osaka268.com/sento/戎湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:30〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/戎湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/戎湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、湿式サウナ、電気風呂、水風呂、軟水風呂、薬湯、炭酸泉、ラドン風呂、露天風呂、有料駐車場、ランナーズ銭湯、アイスの販売、飲み物販売、ジェット（超音波）、座風呂、寝風呂、岩風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、血圧計",
+        "sourceUrl": "https://osaka268.com/sento/戎湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-narita-onsen"
+    ],
+    "name": "成田温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒572-0006 大阪府寝屋川市美井元町7-8",
+        "sourceUrl": "https://osaka268.com/sento/成田温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-832-2137",
+        "sourceUrl": "https://osaka268.com/sento/成田温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/成田温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "8日・18日・28日（但し、当日が日曜日の場合は翌日の月曜日が休み）",
+        "sourceUrl": "https://osaka268.com/sento/成田温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、炭酸泉、露天風呂、無料駐車場、コインランドリー、飲み物販売、ジェット（超音波）、熱い湯、岩風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、モザイクタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/成田温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-settsu-onsen"
+    ],
+    "name": "摂津温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒569-0826 大阪府高槻市寿町1-2-22",
+        "sourceUrl": "https://osaka268.com/sento/摂津温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-696-0297",
+        "sourceUrl": "https://osaka268.com/sento/摂津温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/摂津温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://osaka268.com/sento/摂津温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、飲み物販売、マッサージ機、ドライヤー",
+        "sourceUrl": "https://osaka268.com/sento/摂津温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shikishima-yu"
+    ],
+    "name": "敷島湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0023 大阪府大阪市生野区林寺3-4-28",
+        "sourceUrl": "https://osaka268.com/sento/敷島湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6731-8188",
+        "sourceUrl": "https://osaka268.com/sento/敷島湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/敷島湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/敷島湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、薬湯、飲み物販売、ジェット（超音波）、熱い湯、マッサージ機、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/敷島湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shinmachi-yu"
+    ],
+    "name": "新町湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒570-0012 大阪府守口市大久保町5-10-10",
+        "sourceUrl": "https://osaka268.com/sento/新-町-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6903-8614",
+        "sourceUrl": "https://osaka268.com/sento/新-町-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/新-町-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月6・16・26日（定休日が日曜祝日と重なる場合は翌日）",
+        "sourceUrl": "https://osaka268.com/sento/新-町-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、水風呂",
+        "sourceUrl": "https://osaka268.com/sento/新-町-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-matsunohama-onsen"
+    ],
+    "name": "松之浜温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒595-0072 大阪府泉大津市松之浜町2-7-1",
+        "sourceUrl": "https://osaka268.com/sento/松之浜温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0725-32-2421",
+        "sourceUrl": "https://osaka268.com/sento/松之浜温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:30（入場は23:00まで）",
+        "sourceUrl": "https://osaka268.com/sento/松之浜温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/松之浜温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、露天風呂、無料駐車場、アイスの販売、飲み物販売、寝風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、ＡＥＤ",
+        "sourceUrl": "https://osaka268.com/sento/松之浜温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-shochiku-onsen"
+    ],
+    "name": "松竹温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒547-0022 大阪府大阪市平野区瓜破東2丁目1-36",
+        "sourceUrl": "https://osaka268.com/sento/松竹温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6709-5430",
+        "sourceUrl": "https://osaka268.com/sento/松竹温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/松竹温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://osaka268.com/sento/松竹温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、薬湯、炭酸泉、露天風呂、無料駐車場、ランナーズ銭湯、無料シャンプー、アイスの販売、飲み物販売、ジェット（超音波）、ぬるい湯、座風呂、寝風呂、岩風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/松竹温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-noda-sakae-yu"
+    ],
+    "name": "野田 栄湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒553-0005 大阪府大阪市福島区野田3-15-16",
+        "sourceUrl": "https://osaka268.com/sento/栄-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6461-0063",
+        "sourceUrl": "https://osaka268.com/sento/栄-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/栄-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/栄-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、軟水風呂、飲み物販売、マッサージ機、ドライヤー",
+        "sourceUrl": "https://osaka268.com/sento/栄-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-hayashiji-sakae-yu"
+    ],
+    "name": "林寺 栄湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0023 大阪府大阪市生野区林寺4-11-14",
+        "sourceUrl": "https://osaka268.com/sento/栄湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6719-4610",
+        "sourceUrl": "https://osaka268.com/sento/栄湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00（最終受付 22:30）",
+        "sourceUrl": "https://osaka268.com/sento/栄湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://osaka268.com/sento/栄湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、マッサージ機、ドライヤー",
+        "sourceUrl": "https://osaka268.com/sento/栄湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-momono-yu"
+    ],
+    "name": "桃の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒534-0013 大阪府大阪市都島区内代町4-1-14",
+        "sourceUrl": "https://osaka268.com/sento/桃-の-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6951-1404",
+        "sourceUrl": "https://osaka268.com/sento/桃-の-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/桃-の-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://osaka268.com/sento/桃-の-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、湿式サウナ、電気風呂、水風呂、軟水風呂、ラドン風呂、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/桃-の-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-momodani-onsen"
+    ],
+    "name": "桃谷温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0033 大阪府大阪市生野区勝山北1-1-8",
+        "sourceUrl": "https://osaka268.com/sento/桃谷温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6717-5701",
+        "sourceUrl": "https://osaka268.com/sento/桃谷温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜1:00",
+        "sourceUrl": "https://osaka268.com/sento/桃谷温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/桃谷温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、電気風呂、水風呂、露天風呂、フリーWi-Fi、コインランドリー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/桃谷温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-yunohana-onsen"
+    ],
+    "name": "湯乃華温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒569-0825 大阪府高槻市栄町2-21-1",
+        "sourceUrl": "https://osaka268.com/sento/湯乃華温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "072-696-2918",
+        "sourceUrl": "https://osaka268.com/sento/湯乃華温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜0:00",
+        "sourceUrl": "https://osaka268.com/sento/湯乃華温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "定休日なし",
+        "sourceUrl": "https://osaka268.com/sento/湯乃華温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、無料駐車場、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、庭",
+        "sourceUrl": "https://osaka268.com/sento/湯乃華温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-yada-onsen"
+    ],
+    "name": "矢田温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒546-0021 大阪府大阪市東住吉区照ケ丘矢田3-3-29",
+        "sourceUrl": "https://osaka268.com/sento/矢田温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6702-4536",
+        "sourceUrl": "https://osaka268.com/sento/矢田温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/矢田温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週土曜日・第１日曜日",
+        "sourceUrl": "https://osaka268.com/sento/矢田温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、湿式サウナ、電気風呂、水風呂、無料駐車場、飲み物販売、ジェット（超音波）、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、ペンキ絵（浴室）",
+        "sourceUrl": "https://osaka268.com/sento/矢田温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-fukumizu-onsen"
+    ],
+    "name": "福水温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒545-0021 大阪府大阪市阿倍野区阪南町2-2-16",
+        "sourceUrl": "https://osaka268.com/sento/福水温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6623-7470",
+        "sourceUrl": "https://osaka268.com/sento/福水温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/福水温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://osaka268.com/sento/福水温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、軟水風呂、薬湯、露天風呂",
+        "sourceUrl": "https://osaka268.com/sento/福水温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-daini-kotobuki-yu"
+    ],
+    "name": "第二寿湯",
+    "officialUrl": "https://dai2kotobukiyu.sakura.ne.jp",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒577-0056 大阪府東大阪市長堂2-17-21",
+        "sourceUrl": "https://osaka268.com/sento/第二寿湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6781-3751",
+        "sourceUrl": "https://osaka268.com/sento/第二寿湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:00〜23:00（受付は22:40まで）",
+        "sourceUrl": "https://osaka268.com/sento/第二寿湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/第二寿湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、湿式サウナ、電気風呂、水風呂、軟水風呂、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、備長炭、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、血圧計",
+        "sourceUrl": "https://osaka268.com/sento/第二寿湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-kono-yu"
+    ],
+    "name": "鴻之湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒578-0972 大阪府東大阪市鴻池町2-8-10",
+        "sourceUrl": "https://osaka268.com/sento/鴻-之-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6745-6594",
+        "sourceUrl": "https://osaka268.com/sento/鴻-之-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜22:30",
+        "sourceUrl": "https://osaka268.com/sento/鴻-之-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://osaka268.com/sento/鴻-之-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、電気風呂、水風呂、軟水風呂、露天風呂、飲み物販売、ジェット（超音波）、マッサージ機、ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/鴻-之-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tsurumachi-yu"
+    ],
+    "name": "鶴町湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒551-0023 大阪府大阪市大正区鶴町2-13-3",
+        "sourceUrl": "https://osaka268.com/sento/鶴-町-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6551-3420",
+        "sourceUrl": "https://osaka268.com/sento/鶴-町-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:30〜21:30",
+        "sourceUrl": "https://osaka268.com/sento/鶴-町-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://osaka268.com/sento/鶴-町-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、無料駐車場、飲み物販売、座風呂、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/鶴-町-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tsurukame-onsen"
+    ],
+    "name": "鶴亀温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒544-0032 大阪府大阪市生野区中川西2-25-10",
+        "sourceUrl": "https://osaka268.com/sento/鶴亀温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6712-6413",
+        "sourceUrl": "https://osaka268.com/sento/鶴亀温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/鶴亀温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://osaka268.com/sento/鶴亀温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、軟水風呂、薬湯、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、備長炭、立ちシャワー、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/鶴亀温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-kashima-yu"
+    ],
+    "name": "鹿島湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒537-0003 大阪府大阪市東成区神路3-10-7",
+        "sourceUrl": "https://osaka268.com/sento/鹿-島-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜23:00",
+        "sourceUrl": "https://osaka268.com/sento/鹿-島-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://osaka268.com/sento/鹿-島-湯/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式サウナ、電気風呂、水風呂、薬湯、コインランドリー、飲み物販売、ジェット（超音波）、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド",
+        "sourceUrl": "https://osaka268.com/sento/鹿-島-湯/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-ryubi-onsen"
+    ],
+    "name": "龍美温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒553-0001 大阪府大阪市福島区海老江4-8-13",
+        "sourceUrl": "https://osaka268.com/sento/龍美温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6451-2741",
+        "sourceUrl": "https://osaka268.com/sento/龍美温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "火曜日～金曜日：19:00～23:30 土曜日・日曜日：14:45〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/龍美温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "https://osaka268.com/sento/龍美温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、炭酸泉、無料駐車場、コインランドリー、ランナーズ銭湯、飲食コーナー、アイスの販売、飲み物販売、ジェット（超音波）、熱い湯、ぬるい湯、座風呂、寝風呂、備長炭、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、血圧計、モザイクタイル絵",
+        "sourceUrl": "https://osaka268.com/sento/龍美温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-tsurumi-shin-asahi-onsen"
+    ],
+    "name": "新朝日温泉",
+    "officialUrl": "https://www.facebook.com/sinasahitosibo",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒538-0043 大阪府大阪市鶴見区今津南2-2-39",
+        "sourceUrl": "https://osaka268.com/sento/⑰立花産業-新朝日温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6968-6354",
+        "sourceUrl": "https://osaka268.com/sento/⑰立花産業-新朝日温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00~23:30",
+        "sourceUrl": "https://osaka268.com/sento/⑰立花産業-新朝日温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休   ※9/13（日）から営業再開します。",
+        "sourceUrl": "https://osaka268.com/sento/⑰立花産業-新朝日温泉/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、乾式サウナ、電気風呂、水風呂、炭酸泉、露天風呂、コインランドリー、ランナーズ銭湯、飲食コーナー、アイスの販売、飲み物販売、ジェット（超音波）、マッサージ機、ドライヤー、お釜型ドライヤー、ベビーベッド、血圧計",
+        "sourceUrl": "https://osaka268.com/sento/⑰立花産業-新朝日温泉/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-osaka-hirano-asahi-onsen"
+    ],
+    "name": "平野 朝日温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒547-0033 大阪府大阪市平野区平野西1-8-21",
+        "sourceUrl": "https://osaka268.com/sento/朝日温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6702-0840",
+        "sourceUrl": "https://osaka268.com/sento/朝日温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:30",
+        "sourceUrl": "https://osaka268.com/sento/朝日温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://osaka268.com/sento/朝日温泉-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント、休憩室、乾式サウナ、電気風呂、水風呂、軟水風呂、薬湯、露天風呂、無料駐車場",
+        "sourceUrl": "https://osaka268.com/sento/朝日温泉-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
