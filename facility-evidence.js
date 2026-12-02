@@ -63478,7 +63478,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "st-nagasaki-3980"
+      "st-nagasaki-3980",
+      "si-nagasaki-3957"
     ],
     "name": "ハウステンボス温泉",
     "officialUrl": "https://www.huistenbosch.co.jp",
@@ -63496,7 +63497,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.huistenbosch.co.jp",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"料金","value":"一般料金の入湯（大浴場）は大人800円、子供600円（子供は4歳以上12歳未満）","sourceUrl":"https://www.huistenbosch.co.jp/hot-spring","checkedAt":"2026-11-29"}, {"label":"営業状況","value":"2027年1月12日～1月15日は休館予定（公式の休館日のお知らせ）","sourceUrl":"https://www.huistenbosch.co.jp/hot-spring","checkedAt":"2026-11-29"}]
+    , {"label":"料金","value":"一般料金の入湯（大浴場）は大人800円、子供600円（子供は4歳以上12歳未満）","sourceUrl":"https://www.huistenbosch.co.jp/hot-spring","checkedAt":"2026-11-29"}, {"label":"営業状況","value":"2027年1月12日～1月15日は休館予定（公式の休館日のお知らせ）","sourceUrl":"https://www.huistenbosch.co.jp/hot-spring","checkedAt":"2026-11-29"}, ]
   },
   {
     "ids": [
@@ -125093,6 +125094,102 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "営業時間",
         "value": "9:30～21:30",
         "sourceUrl": "https://plusone-okayama.com/information/857/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-kochi-80716"
+    ],
+    "name": "EN+",
+    "officialUrl": "https://enplus-kochi.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "2種類のガスサウナがある。「SAUNA 宴」は四万十ヒノキと土佐組子が織りなす和の空間で全自動ロウリュ（温度85〜90℃）。「SAUNA 園」は北欧の小屋をイメージした空間で、フィンランド産香花石を使ったセルフロウリュ（温度80〜85℃）。水風呂と外気浴スペースもある",
+        "sourceUrl": "https://enplus-kochi.com/sauna",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日8:00〜22:00、土日7:00〜22:00（10:00〜11:00は清掃時間）",
+        "sourceUrl": "https://enplus-kochi.com/sauna",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "サウナ通常利用は2時間2,000円（延長30分500円）。高知県民割は平日8:00〜15:00で2時間1,200円",
+        "sourceUrl": "https://enplus-kochi.com/sauna",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "高知県高知市帯屋町（帯屋町アーケード内）",
+        "sourceUrl": "https://enplus-kochi.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-kochi-11676"
+    ],
+    "name": "Niyodo Adventure",
+    "officialUrl": "https://niyodoadventure.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "仁淀川の河畔で利用するテントサウナのレンタル（貸切利用）。テント・薪・休憩用の大きなテントとチェア・エッセンシャルオイルを含み、ガイドは同行しない",
+        "sourceUrl": "https://www.niyodoadventure.com/river-sauna-tent",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "テントサウナレンタルは4時間10,000円",
+        "sourceUrl": "https://www.niyodoadventure.com/river-sauna-tent",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒781-1802 高知県吾川郡仁淀川町高瀬3869",
+        "sourceUrl": "https://niyodoadventure.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-nagasaki-13847"
+    ],
+    "name": "ISARIBI SAUNA(LAMP壱岐)",
+    "officialUrl": "https://lampinc.co.jp/iki/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "LAMP壱岐に併設のルーフトップサウナ。フィンランド式サウナ（セルフロウリュ）でサウナ室温度は85〜90℃、ストーブはHarvia Legend（サウナストーン200kg）。酒樽の水風呂が2つ（12〜16℃／20〜24℃）あり、海と港町を眺めながら外気浴ができる",
+        "sourceUrl": "https://lampinc.co.jp/iki/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "ルーフトップサウナは1枠6,000円（定員4名。追加料金で6名まで利用可能）",
+        "sourceUrl": "https://lampinc.co.jp/iki/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒811-5501 長崎県壱岐市勝本町勝本浦253",
+        "sourceUrl": "https://lampinc.co.jp/iki/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "050-1808-4210",
+        "sourceUrl": "https://lampinc.co.jp/iki/",
         "checkedAt": "2026-12-02"
       }
     ]
