@@ -121963,6 +121963,376 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-504"
+    ],
+    "name": "フォックスバーデンスパドーム",
+    "officialUrl": "https://foxbaden.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "泡風呂や電気サウナが楽しめる、100％天然温泉（公益財団法人岩手県観光協会の施設紹介）",
+        "sourceUrl": "https://iwatetabi.jp/spots/69368",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00〜23:00（休館日は毎月第3水曜日。11月〜3月・8月は毎日営業）",
+        "sourceUrl": "https://foxbaden.com/home/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金は大人780円、小人400円、2歳以下120円",
+        "sourceUrl": "https://foxbaden.com/home/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "岩手県滝沢市鵜飼笹森41-2",
+        "sourceUrl": "https://foxbaden.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "019-684-2737",
+        "sourceUrl": "https://foxbaden.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5903"
+    ],
+    "name": "つるの湯",
+    "officialUrl": "https://1010tsurunoyu.jimdofree.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "無料でご利用いただける乾式サウナと、地下水を使用した水風呂（水温約18℃）がある",
+        "sourceUrl": "https://1010tsurunoyu.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜21:30（当面の間、閉店時間を30分早めた営業時間。最終受付は閉店の30分前）。休業日は毎週水曜日",
+        "sourceUrl": "https://1010tsurunoyu.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（高校生以上）500円、中学生350円、小学生200円、幼児100円（2026年4月1日改定）",
+        "sourceUrl": "https://1010tsurunoyu.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "愛媛県宇和島市鶴島町1-11",
+        "sourceUrl": "https://1010tsurunoyu.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0895-22-4529",
+        "sourceUrl": "https://1010tsurunoyu.jimdofree.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3722"
+    ],
+    "name": "南道後温泉ホテル ていれぎ館",
+    "officialUrl": "https://teiregikan.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "全室に天然温泉風呂があり、部屋によって「サウナ付きのお風呂」など趣が異なる（客室付帯のプライベートサウナ）",
+        "sourceUrl": "https://teiregikan.jp/hotsprings/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰りプラン（90分）はサウナ付のお部屋5,000円、岩盤浴付のお部屋5,000円（いずれも4名までの料金）",
+        "sourceUrl": "https://teiregikan.jp/hotsprings/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "チェックイン・チェックアウト",
+        "value": "チェックイン16:00、チェックアウト10:00",
+        "sourceUrl": "https://teiregikan.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "愛媛県伊予郡砥部町拾町92-2",
+        "sourceUrl": "https://teiregikan.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "089-957-8585",
+        "sourceUrl": "https://teiregikan.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-kagawa-9627"
+    ],
+    "name": "SANA MANE",
+    "officialUrl": "https://sanamane.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ「SAZAE」があり、宿泊者限定で利用できる",
+        "sourceUrl": "https://sanamane.jp/activity/586/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "サウナの利用可能時間は14:00〜19:00",
+        "sourceUrl": "https://sanamane.jp/activity/586/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "サウナの利用は大人最大10名まで（18歳以下は利用不可）。時間内はサウナ入り放題",
+        "sourceUrl": "https://sanamane.jp/activity/586/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "香川県香川郡直島町横防2182",
+        "sourceUrl": "https://sanamane.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0878-13-3177",
+        "sourceUrl": "https://sanamane.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80701"
+    ],
+    "name": "おぢやサウナDEN",
+    "officialUrl": "https://ojiyasauna-den.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "バレルサウナを3棟設置。水風呂は馬場清水の湧水を使用している",
+        "sourceUrl": "https://ojiyasauna-den.com/sauna-map/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日10:00〜21:30（最終受付20:30）、土日10:00〜20:00（最終受付19:00）",
+        "sourceUrl": "https://ojiyasauna-den.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "利用料金（2時間制）は一般2,500円、小千谷市民2,300円。ショートタイム（1時間）1,500円",
+        "sourceUrl": "https://ojiyasauna-den.com/sauna-map/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "新潟県小千谷市大字時水字中ノ沢1398-子",
+        "sourceUrl": "https://ojiyasauna-den.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0258-84-7444",
+        "sourceUrl": "https://ojiyasauna-den.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-76774"
+    ],
+    "name": "ゲストハウス男鹿",
+    "officialUrl": "http://guesthouse-oga.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "ロウリュができるサウナがある（要予約）",
+        "sourceUrl": "http://guesthouse-oga.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "サウナは2名様から10,000円（3時間）、1名増4,000円。1度に4名まで入室可。宿泊のお客様は20％off",
+        "sourceUrl": "http://guesthouse-oga.com/lime",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "サウナの利用時間帯は9時〜12時、12時〜15時",
+        "sourceUrl": "http://guesthouse-oga.com/lime",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9130"
+    ],
+    "name": "倉吉シティホテル",
+    "officialUrl": "https://www.kc-hotel.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "温泉施設として温泉大浴場と高温サウナがある",
+        "sourceUrl": "https://www.kc-hotel.com/facilities/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "鳥取県倉吉市山根543-7",
+        "sourceUrl": "https://www.kc-hotel.com/facilities/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0858-26-6111",
+        "sourceUrl": "https://www.kc-hotel.com/facilities/index.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-519"
+    ],
+    "name": "ホテル森の風鶯宿",
+    "officialUrl": "https://morinokaze.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "室内大浴場から、半露天風呂、空中露天風呂、ドライサウナも利用できる",
+        "sourceUrl": "https://morinokaze.com/hotspring/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場の利用時間は5:30〜10:00、14:00〜24:00",
+        "sourceUrl": "https://morinokaze.com/hotspring/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "岩手県岩手郡雫石町鶯宿10-64-1",
+        "sourceUrl": "https://morinokaze.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0120-123-389（ホテル代表、24時間受付）",
+        "sourceUrl": "https://morinokaze.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-938"
+    ],
+    "name": "バーデン明日",
+    "officialUrl": "https://baden-akebi.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にサウナ・ジャグジーがある（宿泊者向け案内でのサウナ・ジャグジーの利用時間は10:30〜22:00）",
+        "sourceUrl": "https://baden-akebi.jp/onsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴は10:30〜20:00（受付時間10:00〜19:00）",
+        "sourceUrl": "https://baden-akebi.jp/onsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は大人（中学生以上）700円、小人（3歳以上）400円",
+        "sourceUrl": "https://baden-akebi.jp/onsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "富山県下新川郡入善町舟見1677-1",
+        "sourceUrl": "https://baden-akebi.jp/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0765-78-2525",
+        "sourceUrl": "https://baden-akebi.jp/facilities/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2259"
+    ],
+    "name": "アーバンスパ",
+    "officialUrl": "https://www.u-spa-sauna.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場と2種のサウナを備える、厚木アーバンホテル直営のリラクゼーション施設",
+        "sourceUrl": "https://www.u-spa-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜23:00（最終入館は閉館の1時間前）。休館日は毎週月曜日",
+        "sourceUrl": "https://www.u-spa-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "10時〜18時は1,400円（税込）、18時〜閉館は火〜金曜日1,000円・土日祝1,100円（税込）",
+        "sourceUrl": "https://www.u-spa-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "神奈川県厚木市中町3-3-9",
+        "sourceUrl": "https://www.u-spa-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "046-222-8879",
+        "sourceUrl": "https://www.u-spa-sauna.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
