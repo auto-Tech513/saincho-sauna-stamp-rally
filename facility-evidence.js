@@ -115826,6 +115826,390 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-aomori-1214"
+    ],
+    "name": "バーデハウスふくち",
+    "officialUrl": "https://www.badepark.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "かぶり湯、圧注浴、打たせ湯、気泡浴、寝浴、イス浴、全身・部分浴、屋外リラクゼーション浴、サウナ（バーデゾーン。南部町の施設ページのフロア案内）",
+        "sourceUrl": "https://www.town.aomori-nanbu.lg.jp/page/1099.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0178-84-2850",
+        "sourceUrl": "https://www.town.aomori-nanbu.lg.jp/page/1099.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉浴場は6:00～8:00（朝風呂）と10:00～22:00",
+        "sourceUrl": "https://www.town.aomori-nanbu.lg.jp/page/1099.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "温泉入浴料は大人（高校生以上）530円、小人（小学生以上）200円、高齢者（70歳以上）530円。全館入館料は大人1,340円、小人690円、高齢者860円",
+        "sourceUrl": "https://www.town.aomori-nanbu.lg.jp/page/1099.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-iwate-1325"
+    ],
+    "name": "高繁旅館",
+    "officialUrl": "http://www.takashige.net/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女各2か所に大浴場、黄金風呂、露天風呂、サウナ等、8つの浴槽（西和賀町の施設紹介）",
+        "sourceUrl": "https://www.town.nishiwaga.lg.jp/soshikikarasagasu/kankoshokoka/3/3/2/6/1005.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "岩手県和賀郡西和賀町湯川52地割140-15",
+        "sourceUrl": "http://www.takashige.net/top.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0197-82-2333",
+        "sourceUrl": "http://www.takashige.net/top.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は入湯のみ300円、入湯＋お部屋休憩1,000円～",
+        "sourceUrl": "http://www.takashige.net/plann.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴（入湯のみ）は8:00～18:00",
+        "sourceUrl": "http://www.takashige.net/plann.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-iwate-1343"
+    ],
+    "name": "綿帽子温泉館あずみの湯",
+    "officialUrl": "https://azuminoyu.amebaownd.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴槽、エレキ風呂、ドライサウナ、水風呂（施設自身の基本情報ページの「お風呂の種類」）",
+        "sourceUrl": "https://azuminoyu.amebaownd.com/pages/3574308/page_202002101827",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴11:00～20:00（最終受付19:00）、定休日は毎週木曜日",
+        "sourceUrl": "https://azuminoyu.amebaownd.com/pages/3574308/page_202002101827",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人600円、小学生300円、未就学幼児は無料",
+        "sourceUrl": "https://azuminoyu.amebaownd.com/pages/3574308/page_202002101827",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-aomori-1206"
+    ],
+    "name": "さかた温泉",
+    "officialUrl": "https://aomori-tourism.com/spot/detail_2883.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場のほかに高温サウナ、ミストサウナ、水風呂、泡風呂",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2883.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "青森県上北郡七戸町字東上川原20-20",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2883.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0176-62-6376",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2883.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "4:30～11:00、14:00～22:00（11:00～14:00は清掃のため閉館。日曜日は通し営業）",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2883.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人400円、小学生100円、幼児50円",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2883.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-miyagi-1435"
+    ],
+    "name": "陶芸の里ゆ～らんど",
+    "officialUrl": "https://kami-tabi.com/facility/1859",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女別の浴室、水着で入る混浴の大浴場「ゆ～ルーム」、サウナ、フィットネスルーム（加美町の施設紹介）",
+        "sourceUrl": "https://www.town.kami.miyagi.jp/soshikikarasagasu/shoukoukankou/kanko_tokusan/4/741.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00～21:00（最終受付20:30）、休館日は毎月第2・4月曜日",
+        "sourceUrl": "https://kami-tabi.com/facility/1859",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入館料（1日券）は大人700円、小人350円。夜間券（16時以降）は大人500円、小人200円",
+        "sourceUrl": "https://kami-tabi.com/facility/1859",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0229-69-6600",
+        "sourceUrl": "https://www.town.kami.miyagi.jp/soshikikarasagasu/shoukoukankou/kanko_tokusan/4/741.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-akita-1254"
+    ],
+    "name": "上畑温泉さわらび",
+    "officialUrl": "https://www.city.yokote.lg.jp/shisei/1001179/1001469/1001474/1006538/1006544.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "横手市の公共温泉施設の方向性（令和6年4月公表）で「廃止する（再建を目指さない）施設」とされ、大規模な故障が発生したほか源泉の汲み上げ自体が困難な状況となったことから再建を断念すると明記されている",
+        "sourceUrl": "https://www.city.yokote.lg.jp/shisei/1001179/1001469/1001474/1006538/1006544.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-aomori-1214"
+    ],
+    "name": "バーデハウスふくち",
+    "officialUrl": "https://www.badepark.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "かぶり湯、圧注浴、打たせ湯、気泡浴、寝浴、イス浴、全身・部分浴、屋外リラクゼーション浴、サウナ（バーデゾーン。南部町の施設ページのフロア案内）",
+        "sourceUrl": "https://www.town.aomori-nanbu.lg.jp/page/1099.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0178-84-2850",
+        "sourceUrl": "https://www.town.aomori-nanbu.lg.jp/page/1099.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉浴場は6:00～8:00（朝風呂）と10:00～22:00",
+        "sourceUrl": "https://www.town.aomori-nanbu.lg.jp/page/1099.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "温泉入浴料は大人（高校生以上）530円、小人（小学生以上）200円、高齢者（70歳以上）530円。全館入館料は大人1,340円、小人690円、高齢者860円",
+        "sourceUrl": "https://www.town.aomori-nanbu.lg.jp/page/1099.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-iwate-1325"
+    ],
+    "name": "高繁旅館",
+    "officialUrl": "http://www.takashige.net/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女各2か所に大浴場、黄金風呂、露天風呂、サウナ等、8つの浴槽（西和賀町の施設紹介）",
+        "sourceUrl": "https://www.town.nishiwaga.lg.jp/soshikikarasagasu/kankoshokoka/3/3/2/6/1005.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "岩手県和賀郡西和賀町湯川52地割140-15",
+        "sourceUrl": "http://www.takashige.net/top.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0197-82-2333",
+        "sourceUrl": "http://www.takashige.net/top.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は入湯のみ300円、入湯＋お部屋休憩1,000円～",
+        "sourceUrl": "http://www.takashige.net/plann.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴（入湯のみ）は8:00～18:00",
+        "sourceUrl": "http://www.takashige.net/plann.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-iwate-1343"
+    ],
+    "name": "綿帽子温泉館あずみの湯",
+    "officialUrl": "https://azuminoyu.amebaownd.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴槽、エレキ風呂、ドライサウナ、水風呂（施設自身の基本情報ページの「お風呂の種類」）",
+        "sourceUrl": "https://azuminoyu.amebaownd.com/pages/3574308/page_202002101827",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴11:00～20:00（最終受付19:00）、定休日は毎週木曜日",
+        "sourceUrl": "https://azuminoyu.amebaownd.com/pages/3574308/page_202002101827",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人600円、小学生300円、未就学幼児は無料",
+        "sourceUrl": "https://azuminoyu.amebaownd.com/pages/3574308/page_202002101827",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-aomori-1206"
+    ],
+    "name": "さかた温泉",
+    "officialUrl": "https://aomori-tourism.com/spot/detail_2883.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場のほかに高温サウナ、ミストサウナ、水風呂、泡風呂",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2883.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "青森県上北郡七戸町字東上川原20-20",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2883.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0176-62-6376",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2883.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "4:30～11:00、14:00～22:00（11:00～14:00は清掃のため閉館。日曜日は通し営業）",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2883.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人400円、小学生100円、幼児50円",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2883.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-miyagi-1435"
+    ],
+    "name": "陶芸の里ゆ～らんど",
+    "officialUrl": "https://kami-tabi.com/facility/1859",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女別の浴室、水着で入る混浴の大浴場「ゆ～ルーム」、サウナ、フィットネスルーム（加美町の施設紹介）",
+        "sourceUrl": "https://www.town.kami.miyagi.jp/soshikikarasagasu/shoukoukankou/kanko_tokusan/4/741.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00～21:00（最終受付20:30）、休館日は毎月第2・4月曜日",
+        "sourceUrl": "https://kami-tabi.com/facility/1859",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入館料（1日券）は大人700円、小人350円。夜間券（16時以降）は大人500円、小人200円",
+        "sourceUrl": "https://kami-tabi.com/facility/1859",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0229-69-6600",
+        "sourceUrl": "https://www.town.kami.miyagi.jp/soshikikarasagasu/shoukoukankou/kanko_tokusan/4/741.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-akita-1254"
+    ],
+    "name": "上畑温泉さわらび",
+    "officialUrl": "https://www.city.yokote.lg.jp/shisei/1001179/1001469/1001474/1006538/1006544.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "横手市の公共温泉施設の方向性（令和6年4月公表）で「廃止する（再建を目指さない）施設」とされ、大規模な故障が発生したほか源泉の汲み上げ自体が困難な状況となったことから再建を断念すると明記されている",
+        "sourceUrl": "https://www.city.yokote.lg.jp/shisei/1001179/1001469/1001474/1006538/1006544.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
