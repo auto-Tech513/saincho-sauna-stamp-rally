@@ -126710,6 +126710,376 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-4206"
+    ],
+    "name": "かじき温泉ホテル",
+    "officialUrl": "https://kajikionsen-hotel.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にサウナ・水風呂を完備している",
+        "sourceUrl": "https://kajikionsen-hotel.com/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "年中無休。5:00〜10:00（朝風呂）、13:00〜23:30",
+        "sourceUrl": "https://kajikionsen-hotel.com/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金は大人（中学生以上）500円、小学生150円、3歳〜小学生未満80円。宿泊者は無料",
+        "sourceUrl": "https://kajikionsen-hotel.com/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "鹿児島県姶良市加治木町木田2041-1",
+        "sourceUrl": "https://kajikionsen-hotel.com/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0995-63-2626",
+        "sourceUrl": "https://kajikionsen-hotel.com/hotspring",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78956"
+    ],
+    "name": "TADAYOI 海士グランピング",
+    "officialUrl": "https://ama-tadayoi.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "アクティビティとしてテントサウナを提供している。テント内は60℃〜80℃で、温まったあとは目の前の海に入れる",
+        "sourceUrl": "https://ama-tadayoi.jp/activity",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00-20:00。定休日なし（施設メンテナンス等により休館する場合がある）",
+        "sourceUrl": "https://ama-tadayoi.jp/activity",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒684-0404 島根県隠岐郡海士町福井1425番地3",
+        "sourceUrl": "https://ama-tadayoi.jp/activity",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "050-5482-3332",
+        "sourceUrl": "https://ama-tadayoi.jp/activity",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4268"
+    ],
+    "name": "ゆたか温泉",
+    "officialUrl": "https://yutakaonsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "設備としてシャワー・気泡・電気・寝湯・うたせ・サウナ・水風呂を備える",
+        "sourceUrl": "https://yutakaonsen.com/?page_id=14",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:45〜22:00（受付21:30）。第2・4火曜日は定休日",
+        "sourceUrl": "https://yutakaonsen.com/?page_id=16",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人460円、小学生150円、小学生未満80円",
+        "sourceUrl": "https://yutakaonsen.com/?page_id=16",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "鹿児島県鹿屋市田崎町319-1",
+        "sourceUrl": "https://yutakaonsen.com/?page_id=14",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0994-41-7128",
+        "sourceUrl": "https://yutakaonsen.com/?page_id=14",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-10039"
+    ],
+    "name": "ゴールデンユートピアおおち",
+    "officialUrl": "https://hpdsp.jp/utopia-iwami/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "温水プール併設の温浴施設にサウナを完備している（サウナは水着着用）",
+        "sourceUrl": "https://hpdsp.jp/utopia-iwami/hot_spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "プール・お風呂の利用時間は11:00〜20:00（最終受付19:00）",
+        "sourceUrl": "https://hpdsp.jp/utopia-iwami/hot_spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "お風呂のみ一般600円、高校生以下・75歳以上・身障者300円。プール・お風呂セットは一般1,100円。宿泊者は無料",
+        "sourceUrl": "https://hpdsp.jp/utopia-iwami/hot_spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒699-4621 島根県邑智郡美郷町粕渕57-1",
+        "sourceUrl": "https://hpdsp.jp/utopia-iwami/hot_spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0855-75-1670",
+        "sourceUrl": "https://hpdsp.jp/utopia-iwami/hot_spring",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5127"
+    ],
+    "name": "めいわ温泉",
+    "officialUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-35.php",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "設備はサウナ・水風呂・電気風呂・ジェットバス・気泡浴・鍵付きロッカー",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-35.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜21:00。毎週水曜日休み",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-35.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒890-0024 鹿児島市明和1-25-1",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-35.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "099-283-2010",
+        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-35.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4182"
+    ],
+    "name": "このはなの湯（宮崎市自然休養村センター）",
+    "officialUrl": "https://www.city.miyazaki.miyazaki.jp/culture/facilities/89165.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "お風呂施設に湿式サウナ（男性用）と乾式サウナ（女性用）を備える",
+        "sourceUrl": "https://www.city.miyazaki.miyazaki.jp/culture/facilities/89165.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金は一般500円、中学生以下400円",
+        "sourceUrl": "https://www.city.miyazaki.miyazaki.jp/culture/facilities/89165.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前10時〜午後9時（最終受付午後8時半）。毎週火曜日定休（火曜日が祝祭日の場合は翌日）",
+        "sourceUrl": "https://www.city.miyazaki.miyazaki.jp/culture/facilities/89165.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒889-2161 宮崎県宮崎市大字加江田6896番地",
+        "sourceUrl": "https://www.city.miyazaki.miyazaki.jp/culture/facilities/89165.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0985-65-1921",
+        "sourceUrl": "https://www.city.miyazaki.miyazaki.jp/culture/facilities/89165.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7145"
+    ],
+    "name": "グリーンリッチホテル出雲",
+    "officialUrl": "https://greenrichhotels.jp/izumo",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ付人工温泉大浴場を用意している（無料）。サウナは男性のみ",
+        "sourceUrl": "https://greenrichhotels.jp/izumo",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場の利用時間は15:00〜深夜1:00、6:00〜10:00",
+        "sourceUrl": "https://greenrichhotels.jp/izumo",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "島根県出雲市今市町1489-2",
+        "sourceUrl": "https://greenrichhotels.jp/izumo",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0853-25-3300",
+        "sourceUrl": "https://greenrichhotels.jp/izumo",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3751"
+    ],
+    "name": "こうの湯温泉",
+    "officialUrl": "https://www.crossroadfukuoka.jp/spot/12958",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場に乾式サウナを完備している（施設仕様欄でも「サウナの有無：あり」）",
+        "sourceUrl": "https://www.crossroadfukuoka.jp/spot/12958",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 9:00〜23:00",
+        "sourceUrl": "https://www.crossroadfukuoka.jp/spot/12958",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 830円",
+        "sourceUrl": "https://www.crossroadfukuoka.jp/spot/12958",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒820-0054 福岡県飯塚市伊川82-33",
+        "sourceUrl": "https://www.crossroadfukuoka.jp/spot/12958",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0948-28-4126",
+        "sourceUrl": "https://www.crossroadfukuoka.jp/spot/12958",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11226"
+    ],
+    "name": "ホットランドやくも",
+    "officialUrl": "https://www.kankou-shimane.com/destination/20831",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "温泉プールと巨大ジャグジーを備え、サウナがある",
+        "sourceUrl": "https://www.kankou-shimane.com/destination/20831",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日10:30〜20:30、土・日・祝10:00〜18:00（受付は閉館30分前まで）。水曜日定休",
+        "sourceUrl": "https://www.kankou-shimane.com/destination/20831",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（高校生以上）810円、中学生660円、小人（4才以上）510円",
+        "sourceUrl": "https://www.kankou-shimane.com/destination/20831",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒690-2104 島根県松江市八雲町熊野772-3",
+        "sourceUrl": "https://www.kankou-shimane.com/destination/20831",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0852-54-2600",
+        "sourceUrl": "https://www.kankou-shimane.com/destination/20831",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78791"
+    ],
+    "name": "Big Dipper Yufuin",
+    "officialUrl": "https://yufuinbase.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "テントサウナのレンタルを提供している。レンタル料には薪ストーブ付テントサウナ一式・入浴料・水風呂用ドラム缶・薪・サウナポンチョ／サウナハットが含まれる",
+        "sourceUrl": "https://yufuinbase.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "テントサウナレンタル料（入浴料込み）は基本料金5,500円（大人2名分）。テントサウナのみ利用の場合（入浴料込み）は6,600円",
+        "sourceUrl": "https://yufuinbase.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "080-3900-8981（受付時間 9:00〜17:00）",
+        "sourceUrl": "https://yufuinbase.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
