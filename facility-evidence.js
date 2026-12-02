@@ -124370,6 +124370,182 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-okinawa-4312"
+    ],
+    "name": "ウッドペッカー今帰仁",
+    "officialUrl": "https://woodpecker-nakijin.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "公式サイトの大浴場ページに「サウナ(男女各1) / 露天風呂(男女各1) / 内風呂 / 水風呂 / 洗い場」と記載",
+        "sourceUrl": "https://woodpecker-nakijin.com/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場の利用時間は7:00〜10:00 / 16:00〜21:00",
+        "sourceUrl": "https://woodpecker-nakijin.com/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大浴場の料金は宿泊者無料、一般は大人1,000円・小学生500円・幼児無料",
+        "sourceUrl": "https://woodpecker-nakijin.com/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "沖縄県国頭郡今帰仁村今泊681",
+        "sourceUrl": "https://woodpecker-nakijin.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0980-56-1010",
+        "sourceUrl": "https://woodpecker-nakijin.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-aomori-387"
+    ],
+    "name": "青森ねぶたサウナ",
+    "officialUrl": "https://hoshinoresorts.com/ja/hotels/aomoriya/activities/14134",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "青森屋 by 星野リゾートの公式アクティビティページに「サウナの種類はドライサウナ」と記載。宿泊者向けのアクティビティとして提供されている",
+        "sourceUrl": "https://hoshinoresorts.com/ja/hotels/aomoriya/activities/14134",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "開催時間は6:00 AM～11:30 AM / 2:30 PM～11:00 PM（期間は通年）",
+        "sourceUrl": "https://hoshinoresorts.com/ja/hotels/aomoriya/activities/14134",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "対象は10歳以上、定員12名",
+        "sourceUrl": "https://hoshinoresorts.com/ja/hotels/aomoriya/activities/14134",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "青森県三沢市字古間木山56（青森屋 by 星野リゾートの所在地）",
+        "sourceUrl": "https://hoshinoresorts.com/jp/cards/zjcj3cpxl",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-shimane-3618"
+    ],
+    "name": "香遊館（いわみ温泉 霧の湯）",
+    "officialUrl": "https://kouboku.sakuraline.org/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "しまね観光ナビ（公益社団法人島根県観光連盟）の施設ページに「源泉かけ流しの内風呂と二つの露天風呂が楽しめ、サウナにもハーブの香りが漂います」と記載",
+        "sourceUrl": "https://www.kankou-shimane.com/destination/20495",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:00（最終受付20:00）、火曜定休",
+        "sourceUrl": "https://kouboku.sakuraline.org/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人750円（島根県民650円・邑南町民600円・障がい者600円）、4歳～小学生350円、3歳以下無料",
+        "sourceUrl": "https://kouboku.sakuraline.org/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "島根県邑智郡邑南町矢上8532-2",
+        "sourceUrl": "https://kouboku.sakuraline.org/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0855-95-3505",
+        "sourceUrl": "https://kouboku.sakuraline.org/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-shimane-751"
+    ],
+    "name": "ビジネスホテル ルート9",
+    "officialUrl": "https://hotelroute9.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "公式サイトのご宿泊ページに「大浴場（サウナ付き・男性のみ利用可）」「大浴場、サウナ（男性のみ利用可能）」と記載",
+        "sourceUrl": "https://hotelroute9.com/lodging",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場・サウナの営業時間は14:00～21:30。宿泊者は無料で利用できる",
+        "sourceUrl": "https://hotelroute9.com/lodging",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "島根県松江市東出雲町出雲郷470-1",
+        "sourceUrl": "https://hotelroute9.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0852-52-3359",
+        "sourceUrl": "https://hotelroute9.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-yamagata-662"
+    ],
+    "name": "沼木温泉 辻ヶ花",
+    "officialUrl": "https://yamagatakanko.com/attractions/detail_2768.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "山形県公式観光サイト「やまがたへの旅」の施設ページに「天井の高い洗い場つきの大浴場、屋根付きの露天風呂、サウナ完備です」と記載",
+        "sourceUrl": "https://yamagatakanko.com/attractions/detail_2768.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "山形県山形市大字羽黒堂63",
+        "sourceUrl": "https://yamagatakanko.com/attractions/detail_2768.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "023-646-2410",
+        "sourceUrl": "https://yamagatakanko.com/attractions/detail_2768.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
