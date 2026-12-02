@@ -573,12 +573,12 @@ export const CURATED_FACILITY_EVIDENCE = [
     ],
   },
   {
-    ids: ["manual-nara-ume-sauna"], name: "ume,sauna", officialUrl: "https://www.ume-yamazoe.com/sauna",
+    ids: ["manual-nara-ume-sauna", "si-nara-8931"], name: "ume,sauna", officialUrl: "https://www.ume-yamazoe.com/sauna",
     address: "〒630-2356 奈良県山辺郡山添村片平452", city: "山辺郡山添村",
     features: [],
     facts: [
       factNov8("営業形態", "アウトドアフィンランド式サウナ（水着着用）。宿「ume, yamazoe」の宿泊客は枠制で貸切利用でき、日帰りプランもある（要予約）", "https://www.ume-yamazoe.com/sauna"),
-    ],
+     ],
   },
   {
     ids: ["manual-tokyo-steams"], name: "SteaMs.", status: "closed", officialUrl: "https://steams-tokyo.com/",
@@ -1669,11 +1669,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-hokkaido-1083"], name: "シャトレーゼ ガトーキングダムサッポロ", officialUrl: "http://www.gateauxkingdom.com/pool-spa/",
+    ids: ["st-hokkaido-1083", "si-126"], name: "シャトレーゼ ガトーキングダムサッポロ", officialUrl: "http://www.gateauxkingdom.com/pool-spa/",
     features: ["温泉付き", "宿泊可"],
     facts: [
       factNov14("設備", "本格的なドイツ式のサウナ。多彩な浴槽と、温泉がそそぐ露天風呂・陶器風呂あり（公式トップページ記載）", "http://www.gateauxkingdom.com/pool-spa/"),
-    ],
+     {"label":"営業時間","value":"温泉は10:00～23:00（最終入場22:30）、プールは10:00～21:00（最終入場20:30）（公式サウナページ）","sourceUrl":"https://sapporo.gateauxkingdom.com/pool-spa/sauna/","checkedAt":"2026-12-02"}, {"label":"設備","value":"大浴場内サウナは男女各3室（高温サウナ85℃～95℃、塩サウナ55℃～65℃、スチームサウナ40℃）と水風呂（20℃～22℃）。プール内には水着のまま男女で入れるサウナ（70℃～85℃）があり、アウフグースの開催日がある（公式サウナページ）","sourceUrl":"https://sapporo.gateauxkingdom.com/pool-spa/sauna/","checkedAt":"2026-12-02"}],
   },
   {
     ids: ["st-hokkaido-409", "si-hokkaido-131"], name: "スパ・イン メープルロッジ", officialUrl: "http://www.maplelodge.or.jp/",
@@ -4382,7 +4382,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["manual-aichi-midori-rakunoyu"], name: "天然温泉 みどり楽の湯", officialUrl: "https://rakunoyu.com/midori/",
+    ids: ["manual-aichi-midori-rakunoyu", "si-2579"], name: "天然温泉 みどり楽の湯", officialUrl: "https://rakunoyu.com/midori/",
     features: ["温泉付き", "水風呂あり", "サ飯あり"],
     facts: [
       factNov14("料金", "入泉料 大人（会員）平日850円・土日祝900円、大人（一般）平日950円・土日祝1,000円、小学生400円、幼児（4歳～小学生未満）200円。岩盤房 大人 会員450円・一般550円", "https://rakunoyu.com/midori/"),
@@ -4391,7 +4391,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "自家源泉の天然温泉（室内風呂・大自然露天風呂、炭酸泉）、サウナ、岩盤房、食事処「楽然」、無料コミックコーナー（6,000冊）", "https://rakunoyu.com/midori/"),
       factNov14("水風呂", "サウナ後に利用できる冷水浴を用意。男性露天には水風呂あり", "https://rakunoyu.com/midori/"),
       factNov14("利用条件", "入れ墨・タトゥー（シール・ペイント等含む）のある方は入館不可。小学生以下のお子様のみでの入浴は不可", "https://rakunoyu.com/midori/"),
-    ],
+     ],
   },
   {
     ids: ["manual-aichi-korona-anjo"], name: "天然温泉コロナの湯 安城店", officialUrl: "https://www.korona.co.jp/onsen/anj/",
@@ -8119,11 +8119,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-yamanashi-2420"], name: "山梨日帰り温泉 湯めみの丘", officialUrl: "http://yumemionsen.pepper.jp/",
+    ids: ["st-yamanashi-2420", "si-yamanashi-1853"], name: "山梨日帰り温泉 湯めみの丘", officialUrl: "http://yumemionsen.pepper.jp/",
     features: ["温泉付き"],
     facts: [
       factNov14("利用条件", "介護用パンツご使用の方、オムツが取れていないお子様、生理中の方、泥酔されている方、入れ墨のある方、おでき等のある方は入浴できない（公式サイトの案内）", "http://yumemionsen.pepper.jp/"),
-    ],
+     {"label":"定休日","value":"休館日は偶数月の第一木曜日（公式サイト）","sourceUrl":"https://yumemionsen.pepper.jp/","checkedAt":"2026-12-02"}],
   },
   {
     ids: ["st-yamanashi-2411"], name: "石和健康ランド", officialUrl: "https://www.kur-hotel.co.jp/isawa/",
@@ -118177,6 +118177,267 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話番号",
         "value": "050-8892-0040",
         "sourceUrl": "https://akiyato.jp/villa/akiyato-sei-jima-retreat/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78160"
+    ],
+    "name": "tower eleven onsen & sauna(エスコンフィールド)",
+    "officialUrl": "https://www.hkdballpark.com/activity/10/",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業時間",
+        "value": "通常営業・デーゲーム試合開催日は11:00～21:00（最終受付20:30）。ナイター試合開催日は11:00～14:30（最終受付14:00）／16:00～22:00（最終受付21:00）",
+        "sourceUrl": "https://www.hkdballpark.com/activity/10/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "一般温浴チケットは試合のない日2,500円、試合観戦付きは4,000円～。ととのえテラスシートチケット8,000円～など（公式ページのチケット表）",
+        "sourceUrl": "https://www.hkdballpark.com/activity/10/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "球場内天然温泉・サウナ施設。フィールドを一望できるサウナ室と浴槽があり、半屋外の水着着用ゾーンには24席の「ととのえテラスシート」がある（公式ページ）",
+        "sourceUrl": "https://www.hkdballpark.com/activity/10/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "ととのえテラス（温泉・サウナ・水風呂含む）と屋内バーゾーンは水着着用必須。水着の有料レンタルあり（1,000円）",
+        "sourceUrl": "https://www.hkdballpark.com/activity/10/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-yamanashi-10788"
+    ],
+    "name": "水之元オートキャンプ場（サウナ堂）",
+    "officialUrl": "https://doushi-mizunomoto.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "第1キャンプ場に川沿いのサウナを設置。湧水を使った水風呂と、自然の中での外気浴ができる（公式サイト）",
+        "sourceUrl": "https://doushi-mizunomoto.com/camping.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "サウナは電話予約制で、別途料金が必要（公式サイト）",
+        "sourceUrl": "https://doushi-mizunomoto.com/camping.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒402-0222 山梨県南都留郡道志村下善之木10220",
+        "sourceUrl": "https://doushi-mizunomoto.com/camping.php",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0554-52-2577",
+        "sourceUrl": "https://doushi-mizunomoto.com/camping.php",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-12608"
+    ],
+    "name": "ふれあい農園 モンファーム",
+    "officialUrl": "https://monfarm.club/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "手作り五右衛門風呂の中にフィンランド式サウナ「セルフロウリュ」を設置。大村湾に沈む夕日を見ながら利用できる（公式サイト）",
+        "sourceUrl": "http://monfarm.club/goemon",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "施設は完全貸切制。終日貸切コースは平日10:00～15:00で8,000円、土・日・祝日12,000円（いずれも4名まで）。セルフロウリュ（フィンランド式サウナ）の使用は別途薪代金1,000円が必要（公式の料金表）",
+        "sourceUrl": "http://monfarm.club/new-kashikiriryoukin.pdf",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0957-27-3015（または090-5722-6357）",
+        "sourceUrl": "https://monfarm.club/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-12579"
+    ],
+    "name": "ヒルトン長崎 Hot Baths",
+    "officialUrl": "https://www.hilton-nagasaki.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "フィットネスジムに併設の温浴施設にドライサウナを完備（公式サイト）",
+        "sourceUrl": "https://www.hilton-nagasaki.com/facilities/hot-bath",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "7:00～11:00、17:00～22:00",
+        "sourceUrl": "https://www.hilton-nagasaki.com/facilities/hot-bath",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "ご宿泊のお客様専用で無料。15歳未満は大人の同伴が必要（公式サイト）",
+        "sourceUrl": "https://www.hilton-nagasaki.com/facilities/hot-bath",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7130"
+    ],
+    "name": "きみまち阪 壱ノ座",
+    "officialUrl": "https://k-ichinokura.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "料金",
+        "value": "入浴料は大人500円、子ども（小学生）150円。回数券は10回券4,000円、3回券1,300円（公式サイト）",
+        "sourceUrl": "https://k-ichinokura.com/%E3%81%8A%E9%A2%A8%E5%91%82",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴時間10:00～20:00、サウナ時間15:00～19:30。定休日は不定休（公式サイト）",
+        "sourceUrl": "https://k-ichinokura.com/%E3%81%8A%E9%A2%A8%E5%91%82",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナと広々としたお風呂がある。なお女性浴場のサウナは、公式ページに現在故障中のため入浴のみとなる旨の案内がある（2026-12-02確認）",
+        "sourceUrl": "https://k-ichinokura.com/%E3%81%8A%E9%A2%A8%E5%91%82",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒018-3102 秋田県能代市二ツ井町小繋字泉20",
+        "sourceUrl": "https://k-ichinokura.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-8587"
+    ],
+    "name": "水晶湯",
+    "officialUrl": "http://1010ehime.com/cms?p=100",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛媛県松山市柳井町1-8-13",
+        "sourceUrl": "http://1010ehime.com/cms?p=100",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "089-941-3616",
+        "sourceUrl": "http://1010ehime.com/cms?p=100",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜21:00",
+        "sourceUrl": "http://1010ehime.com/cms?p=100",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日・土曜日",
+        "sourceUrl": "http://1010ehime.com/cms?p=100",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "水風呂の水がとても冷たいのでサウナが人気です、と愛媛県公衆浴場業生活衛生同業組合の施設ページに紹介されている",
+        "sourceUrl": "http://1010ehime.com/cms?p=100",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-98204"
+    ],
+    "name": "フィットイージー 徳島出来島店",
+    "officialUrl": "https://shops.fiteasy.jp/shop184",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒770-0824 徳島県徳島市南出来島町1丁目38-7",
+        "sourceUrl": "https://shops.fiteasy.jp/shop184",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "088-677-9110",
+        "sourceUrl": "https://shops.fiteasy.jp/shop184",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "月会費6,980円（税込7,678円）。入会金3,300円（税込）、事務手数料2,200円（税込）（公式店舗ページ）",
+        "sourceUrl": "https://shops.fiteasy.jp/shop184",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "対応サービスにFIT-SAUNA（サウナ）がある。FIT-SAUNAの利用は原則スタッフタイムのみ（公式店舗ページ）",
+        "sourceUrl": "https://shops.fiteasy.jp/shop184",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-chiba-348"
+    ],
+    "name": "湯の郷かずさ",
+    "officialUrl": "https://spa-tokyo.net/z-c-k-y-s/index.html",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "2022年（令和4年）9月30日をもって閉店（公式ページの告知。営業期間は1999年3月29日～2022年9月30日）",
+        "sourceUrl": "https://spa-tokyo.net/z-c-k-y-s/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "千葉県木更津市潮見5-7-1",
+        "sourceUrl": "https://spa-tokyo.net/z-c-k-y-s/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0438-30-2345",
+        "sourceUrl": "https://spa-tokyo.net/z-c-k-y-s/index.html",
         "checkedAt": "2026-12-02"
       }
     ]
