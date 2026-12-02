@@ -101934,7 +101934,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "st-tochigi-1524"
+      "st-tochigi-1524",
+      "si-908"
     ],
     "name": "日帰り温泉 塩原温泉あかつきの湯",
     "officialUrl": "http://www.acatsuki.co.jp/shiobara/",
@@ -101958,7 +101959,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.acatsuki.co.jp/shiobara/bath/index.html",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"10:00～22:00（最終受付21:00）、定休日は毎月第3水曜日（祝日の場合は翌日）","sourceUrl":"http://www.acatsuki.co.jp/shiobara/","checkedAt":"2026-12-02"}]
   },
   {
     "ids": [
@@ -125720,6 +125721,346 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "設備",
         "value": "サウナ特化型の会員制施設で、個室サウナ5台（80℃・90℃・100℃の3段階に温度設定でき、セルフロウリュウもできる）とフリーザーサウナ（冷蔵室）がある",
         "sourceUrl": "https://hotters24.com/facilities/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5050"
+    ],
+    "name": "ベッセルホテルカンパーナ京都五条",
+    "officialUrl": "https://www.vessel-hotel.jp/campana/kyoto/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女とも大浴場にサウナがあり（男女とも90℃）、サウナ後のクールダウンに水風呂（14℃）も利用できる",
+        "sourceUrl": "https://www.vessel-hotel.jp/campana/kyoto/bath/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場の利用時間は6:00～10:00（9:30最終入場）と15:00～25:00（24:30最終入場）で、宿泊者は無料",
+        "sourceUrl": "https://www.vessel-hotel.jp/campana/kyoto/bath/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "京都府京都市下京区東洞院通五条下る下万寿寺町498番地（〒600-8180）",
+        "sourceUrl": "https://www.dreamnews.jp/press/0000118485",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-353-1000",
+        "sourceUrl": "https://www.vessel-hotel.jp/campana/kyoto/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-38890"
+    ],
+    "name": "サウナグランピングキャビン（エンゼルフォレスト白河高原）",
+    "officialUrl": "https://www.ang-sk.com/glamping/saunaglampingcabin/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "定員4名のキャビン（58.87㎡）とは別棟にプライベートサウナと浴室があり、サウナでは本格フィンランド式薪ストーブでロウリュが楽しめる。宿泊者向けの客室付帯サウナ",
+        "sourceUrl": "https://www.ang-sk.com/glamping/saunaglampingcabin/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福島県岩瀬郡天栄村大字羽鳥字高戸屋39番地（〒962-0623）",
+        "sourceUrl": "https://www.ang-sk.com/glamping/saunaglampingcabin/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0248-85-2525",
+        "sourceUrl": "https://www.ang-sk.com/glamping/saunaglampingcabin/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1058"
+    ],
+    "name": "やまがたすこやかランド三太の湯",
+    "officialUrl": "https://santanoyu.server-shared.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "東館・西館のいずれにもドライサウナがあり、内風呂・ジェットバス・気泡風呂・露天風呂もある",
+        "sourceUrl": "http://www.santanoyu.server-shared.com/facility.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～20:30（土日祝は21:00閉館）で、最終受付は平日19:45・土日祝20:00。休館日は毎週水曜日",
+        "sourceUrl": "http://www.santanoyu.server-shared.com/guidance.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "茨城県常陸大宮市諸沢5071（〒319-3105）",
+        "sourceUrl": "https://santanoyu.server-shared.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0295-57-4126",
+        "sourceUrl": "https://santanoyu.server-shared.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1399"
+    ],
+    "name": "おがわ温泉花和楽の湯",
+    "officialUrl": "https://kawaranoyu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "Teraヘルツストーン高温サウナがあり、サウナストーンにアロマオイル水を振りかけるロウリュウも楽しめる。井戸水の水風呂もある",
+        "sourceUrl": "https://kawaranoyu.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～22:00（最終受付21:00）",
+        "sourceUrl": "https://kawaranoyu.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "埼玉県比企郡小川町角山26番地2",
+        "sourceUrl": "https://kawaranoyu.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0493-73-2683",
+        "sourceUrl": "https://kawaranoyu.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-60109"
+    ],
+    "name": "かたしな高原しらかばサウナ",
+    "officialUrl": "https://katashinakogen.co.jp/green/sauna-reserve",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "かたしな高原の滞在型サウナ。運営者のお知らせでは「当サウナの特徴である『滞在型サウナ』」と紹介されている",
+        "sourceUrl": "https://katashinakogen.co.jp/20250917media",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "群馬県利根郡片品村越本2990（〒378-0413）",
+        "sourceUrl": "https://katashinakogen.co.jp/green/sauna-reserve",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0278-58-2161",
+        "sourceUrl": "https://katashinakogen.co.jp/green/sauna-reserve",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3076"
+    ],
+    "name": "クア武庫川",
+    "officialUrl": "https://hyogo1010.com/sento_list/nishinomiya-kurmukogawa",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "入浴設備はサウナ（スチーム・有料）、サウナ（高温・有料）、うたせ湯、ジェット、天然温泉、水風呂、電気風呂、露天風呂（兵庫県公衆浴場業生活衛生同業組合の施設ページによる）",
+        "sourceUrl": "https://hyogo1010.com/sento_list/nishinomiya-kurmukogawa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～24:00、休業日は木曜日",
+        "sourceUrl": "https://hyogo1010.com/sento_list/nishinomiya-kurmukogawa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "兵庫県西宮市笠屋町3-10（〒663-8136）",
+        "sourceUrl": "https://hyogo1010.com/sento_list/nishinomiya-kurmukogawa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0798-47-8565",
+        "sourceUrl": "https://hyogo1010.com/sento_list/nishinomiya-kurmukogawa",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79696"
+    ],
+    "name": "BOTANICAL POOL CLUB",
+    "officialUrl": "https://botanicalpoolclub.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナは2つあり、ジャングルの絵が描かれたアートサウナ「SWEAT LODGE」（室温90℃、水風呂13℃）と、プールサイドのコンテナサウナ「SWEAT BOX」（室温100℃）",
+        "sourceUrl": "https://botanicalpoolclub.com/en/facility",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "千葉県安房郡鋸南町下佐久間1510-2",
+        "sourceUrl": "https://botanicalpoolclub.com/en/facility",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0470-29-3425",
+        "sourceUrl": "https://botanicalpoolclub.com/en/facility",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-852"
+    ],
+    "name": "きつねうち温泉",
+    "officialUrl": "https://kitsuneuchi-fukushima.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "木の香りが漂うサウナ室があり、広々とした大浴場や自然を感じられる露天風呂もある",
+        "sourceUrl": "https://kitsuneuchi-fukushima.jp/1",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人800円・子ども600円（17:00以降は大人550円・子ども350円）",
+        "sourceUrl": "https://kitsuneuchi-fukushima.jp/1",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴は9:30～21:00（最終受付20:00）。宿泊者の入浴は6:00～22:00",
+        "sourceUrl": "https://kitsuneuchi-fukushima.jp/1",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福島県白河市東釜子狐内47（〒961-0303）",
+        "sourceUrl": "https://kitsuneuchi-fukushima.jp/1",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0248-34-1126",
+        "sourceUrl": "https://kitsuneuchi-fukushima.jp/1",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79385"
+    ],
+    "name": "CAMPiece横芝光 学校サウナ",
+    "officialUrl": "https://www.gakkosauna.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "廃校のプールサイドエリア全体を貸し切る貸切サウナで、水風呂・25mプール・外気浴エリア・個室シャワー（4室）がある",
+        "sourceUrl": "https://www.gakkosauna.com/sauna",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "貸切サウナは4名まで2時間16,500円～、5時間33,000円～、8時間49,500円～",
+        "sourceUrl": "https://www.gakkosauna.com/sauna",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "定休日は火・水・木",
+        "sourceUrl": "https://www.gakkosauna.com/sauna",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "千葉県山武郡横芝光町小田部1054",
+        "sourceUrl": "https://www.gakkosauna.com/sauna",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "080-9011-3096",
+        "sourceUrl": "https://www.gakkosauna.com/sauna",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-845"
+    ],
+    "name": "まつだい芝峠温泉 雲海",
+    "officialUrl": "https://shibatouge.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女それぞれに内湯と寝湯、サウナを完備。展望露天風呂「雲海の湯」と貸切露天風呂もある",
+        "sourceUrl": "https://shibatouge.com/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴の入館料は800円（小学生400円）",
+        "sourceUrl": "https://shibatouge.com/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴は10:00～20:00、定休日は毎週水曜日",
+        "sourceUrl": "https://shibatouge.com/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "新潟県十日町市蓬平11-1（〒942-1544）",
+        "sourceUrl": "https://shibatouge.com/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "025-597-3939",
+        "sourceUrl": "https://shibatouge.com/spa/",
         "checkedAt": "2026-12-02"
       }
     ]
