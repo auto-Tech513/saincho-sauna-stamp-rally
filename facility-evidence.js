@@ -7923,7 +7923,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-ibaraki-4410"], name: "つくばウェルネスパーク", officialUrl: "https://tsukuba-wp.com/",
+    ids: ["st-ibaraki-4410", "si-9570"], name: "つくばウェルネスパーク", officialUrl: "https://tsukuba-wp.com/",
     features: ["外気あり"],
     facts: [
       factNov14("料金", "ヘルスプラザ利用料（1回につき）大人（中学生以上）730円、小人（満3歳以上）410円、満65歳以上410円。上記料金で温浴施設・トレーニングルーム・プールが利用可", "https://tsukuba-wp.com/area_A/"),
@@ -7931,7 +7931,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("定休日", "エリアA・Dは毎月第1・第3木曜日（祝日の場合はその翌週）。全エリア12月31日・1月1日", "https://tsukuba-wp.com/sisetu/"),
       factNov14("設備", "温浴施設（浴室・露天風呂・サウナ）、25mプール・幼児用プール、トレーニングルーム、研修室", "https://tsukuba-wp.com/sisetu/"),
       factNov14("利用条件", "貸切風呂あり（身体等不自由な方・介助者が必要な高齢者に限る）", "https://tsukuba-wp.com/area_A/"),
-    ],
+     ],
   },
   {
     ids: ["st-hokkaido-970"], name: "極楽湯さっぽろ弥生店", officialUrl: "", status: "closed",
@@ -11115,7 +11115,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-yamagata-1403"], name: "こまつの湯", officialUrl: "http://komatsunoyu.com/",
+    ids: ["st-yamagata-1403", "si-627"], name: "こまつの湯", officialUrl: "http://komatsunoyu.com/",
     features: ["温泉付き", "宿泊可"],
     facts: [
       { label: "営業時間", value: "6:00～22:00（最終受付21:30）", sourceUrl: "http://komatsunoyu.com/", checkedAt: "2026-11-26" },
@@ -11127,7 +11127,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label":"定休日","value":"年中無休","sourceUrl":"http://komatsunoyu.com/top.html","checkedAt":"2026-11-29"},
       {"label":"設備","value":"日帰り温泉「こまつの湯」に露天風呂と内湯、サウナがある。サウナは温度65度～70度、湿度30%～35%に調整されている","sourceUrl":"http://komatsunoyu.com/top.html","checkedAt":"2026-11-29"},
       {"label":"電話","value":"0237-42-1551（電話受付 9:00～21:00）","sourceUrl":"http://komatsunoyu.com/top.html","checkedAt":"2026-11-29"},
-],
+ ],
   },
   {
     ids: ["st-kagawa-3725"], name: "オーキドホテル", officialUrl: "http://www.ohkido.com/", status: "closed",
@@ -126431,6 +126431,282 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "住所",
         "value": "〒774-0030 徳島県阿南市富岡町滝ノ下42-4",
         "sourceUrl": "https://hpg.hospitality-partners.co.jp/wp/wp-content/uploads/2024/04/7097086be1a413be86dd7b621c82e468.pdf",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-81024"
+    ],
+    "name": "ALOHA GLAMPING RESORT",
+    "officialUrl": "https://www.aloha-glamping.com/sakai/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "アウトドアサウナ（事前予約制、対象年齢は中学生以上）がある",
+        "sourceUrl": "https://www.aloha-glamping.com/sakai/activity/004/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "アウトドアサウナ 50分制／1グループ3,000円（税込）",
+        "sourceUrl": "https://www.aloha-glamping.com/sakai/activity/004/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用時間",
+        "value": "アウトドアサウナの利用時間は16時～20時50分（16時・17時・18時・19時・20時からの5枠）",
+        "sourceUrl": "https://www.aloha-glamping.com/sakai/activity/004/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒306-0431 茨城県猿島郡境町大字西泉田1224-2",
+        "sourceUrl": "https://www.aloha-glamping.com/sakai/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "050-7112-2982",
+        "sourceUrl": "https://www.aloha-glamping.com/sakai/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-8456"
+    ],
+    "name": "AMANEMU",
+    "officialUrl": "https://www.aman.com/ja-jp/resorts/amanemu",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "アマン・スパ（2,000平方メートル）に、ドライサウナ・スチームルームが備わったハイドロセラピーエリア、サーマル・スプリング、貸切り温泉などがある（宿泊者向け）",
+        "sourceUrl": "https://www.aman.com/ja-jp/resorts/amanemu/wellness",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒517-0403 三重県志摩市浜島町迫子2165",
+        "sourceUrl": "https://www.aman.com/ja-jp/resorts/amanemu/wellness",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0599-52-5000",
+        "sourceUrl": "https://www.aman.com/ja-jp/resorts/amanemu/wellness",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5376"
+    ],
+    "name": "ホテル ドマーニ水戸",
+    "officialUrl": "https://www.hotenavi.com/domani-m",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "一部の客室（202・303・503・601号室）にドライサウナを完備",
+        "sourceUrl": "https://www.hotenavi.com/domani-m/service",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒310-0805 茨城県水戸市中央2-1-23",
+        "sourceUrl": "https://www.hotenavi.com/domani-m",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "029-227-5501",
+        "sourceUrl": "https://www.hotenavi.com/domani-m",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7670"
+    ],
+    "name": "HOTEL Jyedo",
+    "officialUrl": "https://www.hotenavi.com/jyedo",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "一部の客室にドライサウナ（310・311・405・406号室）とスチームサウナ（211・408号室）を完備",
+        "sourceUrl": "https://www.hotenavi.com/jyedo/service",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒321-0111 栃木県宇都宮市川田町869",
+        "sourceUrl": "https://www.hotenavi.com/jyedo",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "028-632-0233",
+        "sourceUrl": "https://www.hotenavi.com/jyedo",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-83839"
+    ],
+    "name": "オールドルーキーサウナホテル木更津金田",
+    "officialUrl": "https://saunahotel-kk.oldrookiesauna.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "全客室に本格派サウナ室とチラー付き水風呂を完備した、全客室サウナ付きホテル（宿泊者限定）",
+        "sourceUrl": "https://saunahotel-kk.oldrookiesauna.com/concept",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ室には中部水研製のオリジナルサウナストーブを導入し、セルフロウリュが楽しめる",
+        "sourceUrl": "https://saunahotel-kk.oldrookiesauna.com/sauna",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "千葉県木更津市江川1347",
+        "sourceUrl": "https://saunahotel-kk.oldrookiesauna.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79096"
+    ],
+    "name": "In the Outdoor白浜志原海岸",
+    "officialUrl": "https://intheoutdoor.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "本格フィンランド式サウナ「Sauna Aalto」がある（宿泊者向け）",
+        "sourceUrl": "https://intheoutdoor.co.jp/howto/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒649-2511 和歌山県白浜町日置1875",
+        "sourceUrl": "https://intheoutdoor.co.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0739-34-3311（9:00～19:00対応）",
+        "sourceUrl": "https://intheoutdoor.co.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-94462"
+    ],
+    "name": "ログキャビン富夢想野",
+    "officialUrl": "https://logcabin-tomsawyer.netlify.app/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "一棟貸し切りのログキャビン（宿泊者限定）に、薪サウナ（フィンランド製HARVIAストーブ、100℃）と石組みの水風呂（15℃）がある",
+        "sourceUrl": "https://logcabin-tomsawyer.netlify.app/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒697-0514 島根県浜田市旭町市木早水2582",
+        "sourceUrl": "https://logcabin-tomsawyer.netlify.app/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "070-2001-1559",
+        "sourceUrl": "https://logcabin-tomsawyer.netlify.app/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6241"
+    ],
+    "name": "出雲ドーム健康温泉",
+    "officialUrl": "https://sports21.jp/pages/274/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "出雲健康公園クラブハウス1Fの温浴施設（人工温泉［準天然温泉］光明石温泉）に、男女サウナ室（低温サウナ／定員4名）がある",
+        "sourceUrl": "https://sports21.jp/pages/232/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～22:00（温浴施設の最終受付21:30）",
+        "sourceUrl": "https://sports21.jp/pages/274/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日（火曜日が祝日の場合、翌平日が休館）",
+        "sourceUrl": "https://sports21.jp/pages/274/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "温浴施設の使用料（1人1回）一般700円、65歳以上500円、小中学生400円、3歳以上就学前200円、3歳未満無料",
+        "sourceUrl": "https://sports21.jp/pages/232/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒693-0058 島根県出雲市矢野町999",
+        "sourceUrl": "https://sports21.jp/pages/274/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11831"
+    ],
+    "name": "HOTEL MYTH U",
+    "officialUrl": "https://hotel-myth.jp/u/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "スイート客室（301・315・417号室）の浴室にミストサウナを完備（客室付帯の設備）",
+        "sourceUrl": "https://hotel-myth.jp/u/room_suite.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "和歌山市中47-2",
+        "sourceUrl": "https://hotel-myth.jp/u/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "073-480-5566",
+        "sourceUrl": "https://hotel-myth.jp/u/",
         "checkedAt": "2026-12-02"
       }
     ]
