@@ -4435,7 +4435,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "ご入浴 朝6:00～深夜2:30（最終受付 深夜1:45）。フォレストヴィラ 朝6:00～深夜2:00（最終受付 深夜1:00）。朝風呂 朝6:00～9:00", "https://www.ryusenjinoyu.com/moriyama"),
       factNov14("定休日", "年中無休（メンテナンス点検による休館日あり）", "https://www.ryusenjinoyu.com/moriyama"),
       factNov14("設備", "絶景露天風呂（天然温泉）、高濃度炭酸泉など全13種の浴槽、天然アロマの岩盤浴、大人の癒し空間「フォレストヴィラ」、貸しタオルセット（有料）", "https://www.ryusenjinoyu.com/moriyama"),
-     {"label":"住所","value":"愛知県名古屋市守山区竜泉寺1丁目1501番地","sourceUrl":"http://www.ryusenjinoyu.com/moriyama","checkedAt":"2026-11-29"}, {"label":"電話","value":"052-793-2601","sourceUrl":"http://www.ryusenjinoyu.com/moriyama","checkedAt":"2026-11-29"}],
+     {"label":"住所","value":"愛知県名古屋市守山区竜泉寺1丁目1501番地","sourceUrl":"http://www.ryusenjinoyu.com/moriyama","checkedAt":"2026-11-29"}, {"label":"電話","value":"052-793-2601","sourceUrl":"http://www.ryusenjinoyu.com/moriyama","checkedAt":"2026-11-29"}, {"label":"料金","value":"ご入浴 大人（中学生以上）平日850円・土日祝950円、小人（小学生）平日300円・土日祝400円、幼児（幼稚園児以下）無料。朝風呂 大人 平日750円・土日祝850円、小人 平日300円・土日祝400円。フォレストヴィラ 大人 平日600円・土日祝800円（フォレストヴィラのみの利用は不可）","sourceUrl":"https://www.ryusenjinoyu.com/moriyama/fee","checkedAt":"2026-12-02"}],
   },
   {
     ids: ["manual-aichi-tatsuki-sauna"], name: "龍城さうな", officialUrl: "https://tatsukisauna.com/",
@@ -5021,14 +5021,14 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-yamaguchi-4634"], name: "アクアヒルやない", officialUrl: "https://shisetsu.mizuno.jp/m-7108",
+    ids: ["st-yamaguchi-4634", "si-6838"], name: "アクアヒルやない", officialUrl: "https://shisetsu.mizuno.jp/m-7108",
     features: [],
     facts: [
       factNov14("料金", "温浴施設（個人使用）大人（高校生以上）520円、小人（中学生以下）260円。回数券（6枚綴り）は大人2,600円・小人1,300円", "https://shisetsu.mizuno.jp/m-7108/guide"),
       factNov14("営業時間", "火～土曜日10:00～21:00、日曜・祝祭日10:00～18:00（最終受付は閉館時間の1時間前）", "https://shisetsu.mizuno.jp/m-7108/guide"),
       factNov14("定休日", "毎週月曜日・年末年始（月曜日が祝日の場合はその翌日）", "https://shisetsu.mizuno.jp/m-7108/guide"),
       factNov14("利用条件", "温浴施設には全身シャンプーを備え付け。タオル・ブラシ等は備え付けがないため持参が必要（タオルの販売はあり）", "https://shisetsu.mizuno.jp/m-7108/guide"),
-    ],
+     ],
   },
   {
     ids: ["st-yamaguchi-4624"], name: "エクストールイン山陽小野田厚狭駅前", officialUrl: "https://kawaroku.co.jp/exas/appeal/",
@@ -7663,11 +7663,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-yamaguchi-3653"], name: "海眺の宿 あいお荘", officialUrl: "http://www.aioso.com/spa/", status: "suspended",
+    ids: ["st-yamaguchi-3653", "si-3631"], name: "海眺の宿 あいお荘", officialUrl: "http://www.aioso.com/spa/", status: "suspended",
     features: [],
     facts: [
       factNov14("営業状況", "休館中（山口市所有の国民宿舎秋穂荘。指定管理者の解散に伴い2026年8月31日で営業を終え、9月1日から当分の間利用休止。山口市と運営者が会見で発表）", "https://newsdig.tbs.co.jp/articles/tys/2850012?display=1"),
-    ],
+     ],
   },
   {
     ids: ["st-kumamoto-4521"], name: "阿蘇白水温泉 瑠璃", officialUrl: "https://ruri.aso-hakusui.com/",
@@ -117511,6 +117511,292 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "住所",
         "value": "〒410-2412 静岡県伊豆市瓜生野410-1",
         "sourceUrl": "https://tokinosumika.com/kulta/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3661"
+    ],
+    "name": "マリッサリゾート サザンセト周防大島",
+    "officialUrl": "https://marissa-resort.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒742-2512 山口県大島郡周防大島町大字平野1347-1",
+        "sourceUrl": "https://www.marissa-resort.jp/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0820-78-2121",
+        "sourceUrl": "https://www.marissa-resort.jp/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場 6:00～10:00・13:00～23:00（月曜・金曜～日曜）、6:00～10:00・15:00～23:00（火曜日～木曜日）。サウナ 15:00～23:00",
+        "sourceUrl": "https://www.marissa-resort.jp/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "片添ヶ浜温泉の大浴場。温泉大浴場基本情報の「風呂の種類」は大浴場・露天風呂・水風呂・サウナ",
+        "sourceUrl": "https://www.marissa-resort.jp/facility/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-13002"
+    ],
+    "name": "Island Camp 百島",
+    "officialUrl": "https://momoshima-camp.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "キャンプ場のアクティビティとしてのテントサウナのレンタル（セルフロウリュ可。目の前の海へ入って外気浴ができる）",
+        "sourceUrl": "https://momoshima-camp.com/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "テントサウナレンタル（税込）キャンプ場ご宿泊の方 5,000円～、日帰り利用の方 6,000円～。いずれも3名までの料金で、4名以上の場合は超過人数1名につき＋1,000円。時季により変動",
+        "sourceUrl": "https://momoshima-camp.com/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "テントサウナの利用時間は5時間以内（10時～17時の間）",
+        "sourceUrl": "https://momoshima-camp.com/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒722-0061 広島県尾道市百島町2529番地",
+        "sourceUrl": "https://momoshima-camp.com/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0848-38-9176（9:00-17:00）",
+        "sourceUrl": "https://momoshima-camp.com/sauna/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5403"
+    ],
+    "name": "ホテル羅賀荘",
+    "officialUrl": "https://hpdsp.jp/hotel_ragaso",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "展望大浴場（内湯のみ、男女各1）のほか、ドライサウナと電気風呂を併設",
+        "sourceUrl": "https://hpdsp.jp/hotel_ragaso/hot_spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴 5:00～9:00 / 15:00～23:00。日帰り入浴は15:00～21:00のみ（最終受付20:00）",
+        "sourceUrl": "https://hpdsp.jp/hotel_ragaso/hot_spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人600円 / 小学生400円",
+        "sourceUrl": "https://hpdsp.jp/hotel_ragaso/hot_spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒028-8403 岩手県下閉伊郡田野畑村羅賀60-1",
+        "sourceUrl": "https://hpdsp.jp/hotel_ragaso/hot_spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0194-33-2611",
+        "sourceUrl": "https://hpdsp.jp/hotel_ragaso/hot_spring",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-544"
+    ],
+    "name": "志賀来温泉 沢内バーデン",
+    "officialUrl": "https://www.nishiwaga.biz/hot-spring/sawauchi-baden/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "源泉掛け流しの大浴場と、源泉熱を使って温泉のミストに包まれる「源泉サウナ」（西和賀町の施設紹介ページの本文）",
+        "sourceUrl": "https://www.town.nishiwaga.lg.jp/soshikikarasagasu/kankoshokoka/3/3/2/6/999.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前10時00分～午後9時00分",
+        "sourceUrl": "https://www.nishiwaga.biz/hot-spring/sawauchi-baden/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人440円・小学生260円・幼児無料",
+        "sourceUrl": "https://www.nishiwaga.biz/hot-spring/sawauchi-baden/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第3水曜日",
+        "sourceUrl": "https://www.nishiwaga.biz/hot-spring/sawauchi-baden/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "岩手県和賀郡西和賀町沢内大野17地割140",
+        "sourceUrl": "https://www.nishiwaga.biz/hot-spring/sawauchi-baden/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0197-85-2601",
+        "sourceUrl": "https://www.nishiwaga.biz/hot-spring/sawauchi-baden/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-444"
+    ],
+    "name": "スパドーム",
+    "officialUrl": "https://iwatetabi.jp/spots/60597/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女とも電気風呂と遠赤外線のサウナ、水風呂があり、男性用の露天風呂もある（公益財団法人岩手県観光協会「いわての旅」の施設紹介の本文）",
+        "sourceUrl": "https://iwatetabi.jp/spots/60597/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人500円、小人250円、幼児100円",
+        "sourceUrl": "https://iwatetabi.jp/spots/60597/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 8:00～23:30",
+        "sourceUrl": "https://iwatetabi.jp/spots/60597/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒028-5711 岩手県二戸市金田一湯田53",
+        "sourceUrl": "https://iwatetabi.jp/spots/60597/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0195-27-2511",
+        "sourceUrl": "https://iwatetabi.jp/spots/60597/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5270"
+    ],
+    "name": "鳥越健康ランド",
+    "officialUrl": "https://iwatetabi.jp/spots/4698/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にはサウナ、寝風呂、塩風呂、薬風呂などの様々な種類のお風呂がある（公益財団法人岩手県観光協会「いわての旅」の施設紹介の本文）",
+        "sourceUrl": "https://iwatetabi.jp/spots/4698/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:00～21:00",
+        "sourceUrl": "https://iwatetabi.jp/spots/4698/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://iwatetabi.jp/spots/4698/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入場料金 大人680円・子供350円・幼児150円",
+        "sourceUrl": "https://iwatetabi.jp/spots/4698/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒028-5312 岩手県二戸郡一戸町一戸北舘65-105-1",
+        "sourceUrl": "https://iwatetabi.jp/spots/4698/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0195-32-3333",
+        "sourceUrl": "https://iwatetabi.jp/spots/4698/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4569"
+    ],
+    "name": "ふくろうの湯",
+    "officialUrl": "https://aomori-tourism.com/spot/detail_2866.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場のほか、サウナ、水風呂、家族風呂、ちびっこルーム（託児所）やフィットネス施設も備えている",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2866.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "青森県上北郡七戸町字道ノ上63-3",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2866.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0176-69-1124",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2866.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00～22:00",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2866.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）380円・小学生150円・幼児80円・3歳以下無料",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_2866.html",
         "checkedAt": "2026-12-02"
       }
     ]
