@@ -7445,7 +7445,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-nagano-2324"], name: "もみの湯", status: "suspended", officialUrl: "http://mominokisou.com/",
+    ids: ["st-nagano-2324", "si-1447"], name: "もみの湯", status: "suspended", officialUrl: "http://mominokisou.com/",
     features: ["温泉付き", "貸切可"],
     facts: [
       factNov14("料金", "入浴料 原村村民 500円、一般 650円、子ども 300円、未就学児 無料", "http://mominokisou.com/"),
@@ -7454,7 +7454,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "大浴場、露天風呂、サウナ、リフレッシュルーム、大休憩室、貸切家族風呂（宿泊者限定）。地下1,300mから湧出する源泉かけ流し", "http://mominokisou.com/"),
       factNov14("利用条件", "貸切家族風呂は宿泊者限定。樅の木荘の宿泊者はもみの湯を無料で利用可", "http://mominokisou.com/"),
       factNov14("営業状況", "休館中（改修工事のため2026年11月1日〜2027年3月31日は休業。期間中は日帰り入浴も休業。樅の木荘の公式サイトで確認）", "http://mominokisou.com/"),
-    ],
+     ],
   },
   {
     ids: ["st-nagano-2344"], name: "ロイヤルホテル長野", officialUrl: "https://mercure-naganomatsushiro-resortandspa.jp/",
@@ -8696,14 +8696,14 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["shiga-user-1e0rf80"], name: "天然温泉 比良とぴあ", officialUrl: "http://www.hiratopia.com/",
+    ids: ["shiga-user-1e0rf80", "si-5646"], name: "天然温泉 比良とぴあ", officialUrl: "http://www.hiratopia.com/",
     features: ["温泉付き", "外気あり"],
     facts: [
       factNov14("営業時間", "10:00～21:00（受付終了20:30）", "http://www.hiratopia.com/intro/index.html"),
       factNov14("定休日", "年末年始・不定期メンテナンス有", "http://www.hiratopia.com/"),
       factNov14("設備", "大浴場（八雲乃湯・武奈乃湯）と露天風呂あり。泉質は単純温泉（低張性弱アルカリ性低温泉）", "http://www.hiratopia.com/"),
       factNov14("利用条件", "入れ墨・ボディアート（タトゥー、ペイント、シール）のある方は入館不可", "http://www.hiratopia.com/intro/index.html"),
-    ],
+     ],
   },
   {
     ids: ["shiga-user-1m6zl2m"], name: "都湯-ZEZE-", officialUrl: "https://miyakoyu.jp/",
@@ -77672,7 +77672,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-755"
+      "si-755",
+      "st-fukushima-4629"
     ],
     "name": "メルキュール裏磐梯リゾート&スパ(旧:Active Resorts 裏磐梯)",
     "officialUrl": "https://mercure-urabandai-resortandspa.jp",
@@ -77696,7 +77697,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://mercure-urabandai-resortandspa.jp",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , ]
   },
   {
     "ids": [
@@ -120426,6 +120427,223 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話",
         "value": "059-353-2500",
         "sourceUrl": "https://www.chapel-hotel.co.jp/mie/h024/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-kochi-3792"
+    ],
+    "name": "ホテル松葉川温泉",
+    "officialUrl": "https://www.matsubakawa.jp/hotsprings/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "内湯にサウナ・水風呂があり、露天風呂もある。公式ページに「森に溶け込むような、サウナ浴のひとときを」との紹介文がある",
+        "sourceUrl": "https://www.matsubakawa.jp/hotsprings/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 10:30～21:00（受付20:30まで）。水曜日のみ設備点検のため16:00オープン。定休日なし（設備点検等による臨時休業あり）",
+        "sourceUrl": "https://www.matsubakawa.jp/hotsprings/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人700円・小人350円・未就学児無料（四万十町在住者は大人500円・小人250円）",
+        "sourceUrl": "https://www.matsubakawa.jp/hotsprings/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒786-0097 高知県高岡郡四万十町日野地605-1",
+        "sourceUrl": "https://www.matsubakawa.jp/hotsprings/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0880-23-0611",
+        "sourceUrl": "https://www.matsubakawa.jp/hotsprings/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-52783"
+    ],
+    "name": "こもれびサウナ",
+    "officialUrl": "https://kisokodo.jp/facility/sauna/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "炊事場を改修して作られたセルフロウリュができるフィンランド式サウナで、6名まで利用できる完全貸切制。水温8～15℃の水風呂と外気浴デッキがある",
+        "sourceUrl": "https://kisokodo.jp/facility/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "平日 2名まで6,000円（追加1名ごとに3,000円）、土日祝日 2名まで7,000円（追加1名ごとに3,500円）",
+        "sourceUrl": "https://kisokodo.jp/facility/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "1回90分の時間貸切制（2部12:00～13:30・3部14:00～15:30・4部16:00～17:30。1部は休止中）。10月末～ゴールデンウィーク明けまでは冬期休業で、ゴールデンウィーク・お盆等の連休繁忙期も営業しない。日帰り利用も可で、利用2日前までにWEB予約が必要",
+        "sourceUrl": "https://kisokodo.jp/facility/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒397-0001 長野県木曽郡木曽町福島3-1（キャンピングフィールド木曽古道）",
+        "sourceUrl": "https://kisokodo.jp/facility/sauna/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4184"
+    ],
+    "name": "ルートイングランティア あおしま太陽閣",
+    "officialUrl": "https://hotel-grantia.co.jp/aoshima/spa",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "天然温泉「華の湯」があり、女性浴場にはTV付きのサウナルームがある",
+        "sourceUrl": "https://hotel-grantia.co.jp/aoshima/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "宿泊者 15:00～23:00／6:00～10:00（10:00～15:00は利用不可。毎週木曜日の朝のみ8:30～10:00に変更）",
+        "sourceUrl": "https://hotel-grantia.co.jp/aoshima/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "公式お知らせにより、2025年3月31日をもって温浴の外来（日帰り）営業を終了し、宿泊者のみの営業となっている",
+        "sourceUrl": "https://hotel-grantia.co.jp/aoshima/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒889-2163 宮崎県宮崎市青島西1-16-2",
+        "sourceUrl": "https://hotel-grantia.co.jp/aoshima/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0985-65-1531",
+        "sourceUrl": "https://hotel-grantia.co.jp/aoshima/spa",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-wakayama-9006"
+    ],
+    "name": "カンデオホテルズ南海和歌山",
+    "officialUrl": "https://www.candeohotels.com/ja/wakayama/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "最上階のスカイスパ（大浴場・露天風呂）に、男性はドライサウナと水風呂、女性はミストサウナがある",
+        "sourceUrl": "https://www.candeohotels.com/ja/wakayama/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "スカイスパ 15:00～翌11:00（サウナは2:00～6:00は利用不可）",
+        "sourceUrl": "https://www.candeohotels.com/ja/wakayama/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "スカイスパは日帰り利用（ビジター）も可能",
+        "sourceUrl": "https://www.candeohotels.com/ja/wakayama/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒640-8203 和歌山県和歌山市東蔵前丁39 キーノ和歌山（フロント11F）",
+        "sourceUrl": "https://www.candeohotels.com/ja/wakayama/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "073-424-2500",
+        "sourceUrl": "https://www.candeohotels.com/ja/wakayama/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6481"
+    ],
+    "name": "鏡石湯",
+    "officialUrl": "https://www.kagamiishiyu.com/pages/2361134/eigyou",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴場にサウナ・水風呂・一般浴がある（公式サイトの歴史ページに、建て替え時に「浴場にはサウナ・水風呂・一般浴を新設しました」との記載）",
+        "sourceUrl": "https://www.kagamiishiyu.com/pages/2383838/rekisi",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00～20:00（受付19:30まで）。燃料費高騰により月・火・水曜日は12:00～20:00、金・土・日曜日・祝日は9:00～20:00",
+        "sourceUrl": "https://www.kagamiishiyu.com/pages/2361134/eigyou",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://www.kagamiishiyu.com/pages/2361134/eigyou",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）460円・小学生150円・幼児（3才～）50円・3才未満無料",
+        "sourceUrl": "https://www.kagamiishiyu.com/pages/2361134/eigyou",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒897-0203 鹿児島県南九州市川辺町野崎8290",
+        "sourceUrl": "https://www.kagamiishiyu.com/pages/2361134/eigyou",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0993-56-5104",
+        "sourceUrl": "https://www.kagamiishiyu.com/pages/2361134/eigyou",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-fukui-2270"
+    ],
+    "name": "すかっとランド九頭竜",
+    "officialUrl": "https://www.city.fukui.lg.jp/fukusi/kfukusi/ikigai/p015196.html",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "入浴設備は閉館しており、現在は体育館部分のみ開館している（福井市の公式ページ。天然温泉を引いた入浴設備は利用できない）",
+        "sourceUrl": "https://www.city.fukui.lg.jp/fukusi/kfukusi/ikigai/p015196.html",
         "checkedAt": "2026-12-02"
       }
     ]
