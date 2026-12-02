@@ -128062,6 +128062,2310 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-taiseikan"
+    ],
+    "name": "ねぎしの湯 大盛舘",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒235-0001 神奈川県横浜市磯子区上町5-13",
+        "sourceUrl": "https://k-o-i.jp/koten/taiseikan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-751-4204",
+        "sourceUrl": "https://k-o-i.jp/koten/taiseikan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜25:00",
+        "sourceUrl": "https://k-o-i.jp/koten/taiseikan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/taiseikan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、気泡風呂、電気風呂、座風呂、寝風呂、露天風呂、水風呂、駐車場、貸しタオル、炭酸風呂",
+        "sourceUrl": "https://k-o-i.jp/koten/taiseikan/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-konparuyu"
+    ],
+    "name": "金晴湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒235-0021 神奈川県横浜市磯子区岡村1-7-27",
+        "sourceUrl": "https://k-o-i.jp/koten/konparuyu-yoko/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-751-2173",
+        "sourceUrl": "https://k-o-i.jp/koten/konparuyu-yoko/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:10〜22:00",
+        "sourceUrl": "https://k-o-i.jp/koten/konparuyu-yoko/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/konparuyu-yoko/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、薬湯、水風呂、貸しタオル",
+        "sourceUrl": "https://k-o-i.jp/koten/konparuyu-yoko/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-dai2kouyou"
+    ],
+    "name": "第二江陽館",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒235-0014 神奈川県横浜市磯子区中浜町4-16",
+        "sourceUrl": "https://k-o-i.jp/koten/dai2kouyou/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-751-6330",
+        "sourceUrl": "https://k-o-i.jp/koten/dai2kouyou/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:10〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/dai2kouyou/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/dai2kouyou/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、座風呂、薬湯、水風呂、駐車場、コインランドリー、貸しタオル、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/dai2kouyou/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-nakamura"
+    ],
+    "name": "中村浴場",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒232-0033 神奈川県横浜市南区中村町2-117-7",
+        "sourceUrl": "https://k-o-i.jp/koten/nakamura/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-261-3867",
+        "sourceUrl": "https://k-o-i.jp/koten/nakamura/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/nakamura/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "8日・18日・28日",
+        "sourceUrl": "https://k-o-i.jp/koten/nakamura/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、薬湯、水風呂、駐車場、コインランドリー、貸しタオル",
+        "sourceUrl": "https://k-o-i.jp/koten/nakamura/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-nakajimakan"
+    ],
+    "name": "中島館",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒232-0055 神奈川県横浜市南区中島町4-75",
+        "sourceUrl": "https://k-o-i.jp/koten/nakajimakan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-731-5309",
+        "sourceUrl": "https://k-o-i.jp/koten/nakajimakan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:00〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/nakajimakan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/nakajimakan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、湿式（スチーム）サウナ、超音波風呂、電気風呂、座風呂、寝風呂、露天風呂、水風呂、駐車場、コインランドリー、貸しタオル、ボディーマッサージ、天然温泉",
+        "sourceUrl": "https://k-o-i.jp/koten/nakajimakan/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-koganeyu"
+    ],
+    "name": "横浜温泉 黄金湯",
+    "officialUrl": "https://www.yokohama-koganeyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒240-0044 神奈川県横浜市保土ヶ谷区仏向町245-1",
+        "sourceUrl": "https://k-o-i.jp/koten/koganeyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-331-2707",
+        "sourceUrl": "https://k-o-i.jp/koten/koganeyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:30（23:00まで延長可）",
+        "sourceUrl": "https://k-o-i.jp/koten/koganeyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/koganeyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式（ドライ）サウナ、超音波風呂、気泡風呂、座風呂、寝風呂、駐車場、コインランドリー、貸しタオル、天然温泉、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/koganeyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-kikunoyu-yoko"
+    ],
+    "name": "喜久の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒240-0001 神奈川県横浜市保土ヶ谷区川辺町15-5 星川シュロス",
+        "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-yoko/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-331-4071",
+        "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-yoko/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-yoko/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-yoko/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、寝風呂、薬湯、水風呂、駐車場、コインランドリー、貸しタオル、ボディーマッサージ",
+        "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-yoko/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-kamihoshikawa"
+    ],
+    "name": "上星川浴場",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒240-0042 神奈川県横浜市保土ヶ谷区上星川3-3-1",
+        "sourceUrl": "https://k-o-i.jp/koten/kamihoshikawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-371-2528",
+        "sourceUrl": "https://k-o-i.jp/koten/kamihoshikawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜22:00",
+        "sourceUrl": "https://k-o-i.jp/koten/kamihoshikawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週 月・火曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/kamihoshikawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、座風呂、薬湯、水風呂、駐車場、コインランドリー、貸しタオル",
+        "sourceUrl": "https://k-o-i.jp/koten/kamihoshikawa/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-koyamayu"
+    ],
+    "name": "小山湯",
+    "officialUrl": "http://www.koyamayu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒231-0868 神奈川県横浜市中区石川町3-106-4",
+        "sourceUrl": "https://k-o-i.jp/koten/koyamayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-641-5708",
+        "sourceUrl": "https://k-o-i.jp/koten/koyamayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:30〜21:00",
+        "sourceUrl": "https://k-o-i.jp/koten/koyamayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週 木曜日・金曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/koyamayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、湿式（スチーム）サウナ、超音波風呂、気泡風呂、薬湯、駐車場、貸しタオル、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/koyamayu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-yuasobikan"
+    ],
+    "name": "本牧ゆあそび館",
+    "officialUrl": "http://www.yuasobikan.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒231-0864 神奈川県横浜市中区千代崎町2-41",
+        "sourceUrl": "https://k-o-i.jp/koten/yuasobikan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-624-1126",
+        "sourceUrl": "https://k-o-i.jp/koten/yuasobikan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:00〜24:50",
+        "sourceUrl": "https://k-o-i.jp/koten/yuasobikan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "5日・15日・25日（土・日・祭日の場合は翌日）",
+        "sourceUrl": "https://k-o-i.jp/koten/yuasobikan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、湿式（スチーム）サウナ、超音波風呂、気泡風呂、電気風呂、座風呂、寝風呂、露天風呂、薬湯、水風呂、駐車場、コインランドリー、貸しタオル、打たせ湯、ボディーマッサージ、ミスト（霧吹き）風呂、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/yuasobikan/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-riseikan"
+    ],
+    "name": "利世館",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒231-0045 神奈川県横浜市中区伊勢佐木町5-127",
+        "sourceUrl": "https://k-o-i.jp/koten/riseikan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-251-1017",
+        "sourceUrl": "https://k-o-i.jp/koten/riseikan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:15",
+        "sourceUrl": "https://k-o-i.jp/koten/riseikan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "7日・8日・17日・18日・27日・28日",
+        "sourceUrl": "https://k-o-i.jp/koten/riseikan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、座風呂、水風呂、コインランドリー、貸しタオル、天然温泉、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/riseikan/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-kinenyu"
+    ],
+    "name": "記念湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒220-0041 神奈川県横浜市西区戸部本町45-4",
+        "sourceUrl": "https://k-o-i.jp/koten/kinenyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-322-6244",
+        "sourceUrl": "https://k-o-i.jp/koten/kinenyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:30",
+        "sourceUrl": "https://k-o-i.jp/koten/kinenyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日（祝日も月曜日は休み）",
+        "sourceUrl": "https://k-o-i.jp/koten/kinenyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、座風呂、寝風呂、露天風呂、歩行浴、薬湯、水風呂、駐車場、コインランドリー、貸しタオル、打たせ湯、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/kinenyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-shinmatsunoyu"
+    ],
+    "name": "親松の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒221-0802 神奈川県横浜市神奈川区六角橋2-15-5",
+        "sourceUrl": "https://k-o-i.jp/koten/shinmatsunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-491-8196",
+        "sourceUrl": "https://k-o-i.jp/koten/shinmatsunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/shinmatsunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日、他不定休あり",
+        "sourceUrl": "https://k-o-i.jp/koten/shinmatsunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、座風呂、薬湯、ラドン温泉、水風呂、駐車場、コインランドリー、貸しタオル、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/shinmatsunoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-sakurayu"
+    ],
+    "name": "ファミリーアイランドさくらゆ",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒246-0022 神奈川県横浜市瀬谷区三ツ境12-10",
+        "sourceUrl": "https://k-o-i.jp/koten/sakurayu-4/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-391-0034",
+        "sourceUrl": "https://k-o-i.jp/koten/sakurayu-4/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:30",
+        "sourceUrl": "https://k-o-i.jp/koten/sakurayu-4/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火・金曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/sakurayu-4/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、座風呂、寝風呂、露天風呂、歩行浴、薬湯、水風呂、駐車場、コインランドリー、貸しタオル、打たせ湯、ボディーマッサージ",
+        "sourceUrl": "https://k-o-i.jp/koten/sakurayu-4/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-kotobukiyu"
+    ],
+    "name": "寿湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒230-0024 神奈川県横浜市鶴見区市場下町10-32",
+        "sourceUrl": "https://k-o-i.jp/koten/kotobukiyu-yoko/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-501-8466",
+        "sourceUrl": "https://k-o-i.jp/koten/kotobukiyu-yoko/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/kotobukiyu-yoko/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://k-o-i.jp/koten/kotobukiyu-yoko/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、湿式（スチーム）サウナ、超音波風呂、気泡風呂、座風呂、ラドン温泉、貸しタオル",
+        "sourceUrl": "https://k-o-i.jp/koten/kotobukiyu-yoko/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-takenoyu"
+    ],
+    "name": "竹の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒230-0052 神奈川県横浜市鶴見区生麦3-14-2",
+        "sourceUrl": "https://k-o-i.jp/koten/takenoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-502-7654",
+        "sourceUrl": "https://k-o-i.jp/koten/takenoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://k-o-i.jp/koten/takenoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://k-o-i.jp/koten/takenoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、湿式（スチーム）サウナ、超音波風呂、気泡風呂、露天風呂、薬湯、水風呂、コインランドリー、貸しタオル、ボディーマッサージ、炭酸風呂、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/takenoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-asahiyu"
+    ],
+    "name": "朝日湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒230-0052 神奈川県横浜市鶴見区生麦3-6-24",
+        "sourceUrl": "https://k-o-i.jp/koten/asahiyu-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-501-5863",
+        "sourceUrl": "https://k-o-i.jp/koten/asahiyu-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://k-o-i.jp/koten/asahiyu-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "5日・15日・25日（日曜日の場合は翌日）と不定休",
+        "sourceUrl": "https://k-o-i.jp/koten/asahiyu-2/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台、乾式（ドライ）サウナ、超音波風呂、気泡風呂、座風呂、水風呂、駐車場、コインランドリー、貸しタオル、天然温泉",
+        "sourceUrl": "https://k-o-i.jp/koten/asahiyu-2/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-fujinoyu"
+    ],
+    "name": "冨士の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒230-0001 神奈川県横浜市鶴見区矢向3-28-12",
+        "sourceUrl": "https://k-o-i.jp/koten/fujinoyu-3/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-581-0333",
+        "sourceUrl": "https://k-o-i.jp/koten/fujinoyu-3/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/fujinoyu-3/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜定休（祭日は営業）",
+        "sourceUrl": "https://k-o-i.jp/koten/fujinoyu-3/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、露天風呂、歩行浴、水風呂、駐車場、コインランドリー、貸しタオル、打たせ湯、ボディーマッサージ、天然温泉",
+        "sourceUrl": "https://k-o-i.jp/koten/fujinoyu-3/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-yakouyu"
+    ],
+    "name": "矢向湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒230-0001 神奈川県横浜市鶴見区矢向5-3-19",
+        "sourceUrl": "https://k-o-i.jp/koten/yakouyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "045-581-1153",
+        "sourceUrl": "https://k-o-i.jp/koten/yakouyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00 サウナ・浴室の利用時間は21:45まで",
+        "sourceUrl": "https://k-o-i.jp/koten/yakouyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://k-o-i.jp/koten/yakouyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、電気風呂、寝風呂、歩行浴、水風呂、駐車場、コインランドリー、貸しタオル、ボディーマッサージ、天然温泉、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/yakouyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-tachibanaonsen"
+    ],
+    "name": "たちばな温泉 たちばな湯",
+    "officialUrl": "http://www2s.biglobe.ne.jp/~hd1wuz/sentou.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒213-0023 神奈川県川崎市高津区子母口403-1",
+        "sourceUrl": "https://k-o-i.jp/koten/tachibanaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-788-4399",
+        "sourceUrl": "https://k-o-i.jp/koten/tachibanaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜23:30",
+        "sourceUrl": "https://k-o-i.jp/koten/tachibanaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/tachibanaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、座風呂、寝風呂、薬湯、水風呂、駐車場、コインランドリー、貸しタオル、ボディーマッサージ、天然温泉、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/tachibanaonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-suzunoyu"
+    ],
+    "name": "鈴の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒213-0027 神奈川県川崎市高津区野川3644",
+        "sourceUrl": "https://k-o-i.jp/koten/suzunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-766-1502",
+        "sourceUrl": "https://k-o-i.jp/koten/suzunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜22:30 日曜祝日 13:00〜22:30",
+        "sourceUrl": "https://k-o-i.jp/koten/suzunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日（祝日の場合は翌日）",
+        "sourceUrl": "https://k-o-i.jp/koten/suzunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、電気風呂、座風呂、露天風呂、薬湯、水風呂、駐車場、コインランドリー、貸しタオル",
+        "sourceUrl": "https://k-o-i.jp/koten/suzunoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-matsuba"
+    ],
+    "name": "松葉浴場",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒215-0011 神奈川県川崎市麻生区百合丘3-3-5",
+        "sourceUrl": "https://k-o-i.jp/koten/matsuba/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-951-2683",
+        "sourceUrl": "https://k-o-i.jp/koten/matsuba/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "火〜金 15:00〜23:00 土日祝祭日 13:00〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/matsuba/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日（祝祭日の場合は営業)",
+        "sourceUrl": "https://k-o-i.jp/koten/matsuba/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "現在露天風呂は休業中",
+        "sourceUrl": "https://k-o-i.jp/koten/matsuba/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、座風呂、寝風呂、ラドン温泉、水風呂、駐車場、コインランドリー、貸しタオル、打たせ湯",
+        "sourceUrl": "https://k-o-i.jp/koten/matsuba/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-syukugawara"
+    ],
+    "name": "宿河原浴場",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒214-0021 神奈川県川崎市多摩区宿河原3-5-13",
+        "sourceUrl": "https://k-o-i.jp/koten/syukugawara/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:30 日曜日14:00〜22:30",
+        "sourceUrl": "https://k-o-i.jp/koten/syukugawara/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/syukugawara/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、水風呂、駐車場、コインランドリー、貸しタオル",
+        "sourceUrl": "https://k-o-i.jp/koten/syukugawara/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-koshinoyu"
+    ],
+    "name": "越の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒212-0052 神奈川県川崎市幸区古市場2-105",
+        "sourceUrl": "https://k-o-i.jp/koten/koshinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-511-5959",
+        "sourceUrl": "https://k-o-i.jp/koten/koshinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:30",
+        "sourceUrl": "https://k-o-i.jp/koten/koshinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日（祝日は振替あり）",
+        "sourceUrl": "https://k-o-i.jp/koten/koshinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、湿式（スチーム）サウナ、超音波風呂、気泡風呂、電気風呂、座風呂、寝風呂、薬湯、水風呂、コインランドリー、貸しタオル、朝湯、ミスト（霧吹き）風呂",
+        "sourceUrl": "https://k-o-i.jp/koten/koshinoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-ogurayu"
+    ],
+    "name": "小倉湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒212-0054 神奈川県川崎市幸区小倉4-7-6",
+        "sourceUrl": "https://k-o-i.jp/koten/ogurayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-599-2085",
+        "sourceUrl": "https://k-o-i.jp/koten/ogurayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/ogurayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "だいたい4のつく日（連休あり）",
+        "sourceUrl": "https://k-o-i.jp/koten/ogurayu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、寝風呂、薬湯、水風呂、コインランドリー、貸しタオル",
+        "sourceUrl": "https://k-o-i.jp/koten/ogurayu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-akebonoyu"
+    ],
+    "name": "あけぼの湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒210-0814 神奈川県川崎市川崎区台町5-12",
+        "sourceUrl": "https://k-o-i.jp/koten/akebonoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-288-4891",
+        "sourceUrl": "https://k-o-i.jp/koten/akebonoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜20:30",
+        "sourceUrl": "https://k-o-i.jp/koten/akebonoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://k-o-i.jp/koten/akebonoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、座風呂、薬湯、水風呂、コインランドリー",
+        "sourceUrl": "https://k-o-i.jp/koten/akebonoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-kamaburoonsen"
+    ],
+    "name": "かまぶろ温泉",
+    "officialUrl": "http://kamaburoyu.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒210-0804 神奈川県川崎市川崎区藤崎4-7-3",
+        "sourceUrl": "https://k-o-i.jp/koten/kamaburoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-211-2626",
+        "sourceUrl": "https://k-o-i.jp/koten/kamaburoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00〜25:00",
+        "sourceUrl": "https://k-o-i.jp/koten/kamaburoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日（不定休あり）",
+        "sourceUrl": "https://k-o-i.jp/koten/kamaburoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、座風呂、寝風呂、水風呂、駐車場、貸しタオル、朝湯、天然温泉、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/kamaburoonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-bardenhouse"
+    ],
+    "name": "バーデンハウス",
+    "officialUrl": "https://baden-house.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒210-0804 神奈川県川崎市川崎区大島上町1-17",
+        "sourceUrl": "https://k-o-i.jp/koten/bardenhouse/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-322-4364",
+        "sourceUrl": "https://k-o-i.jp/koten/bardenhouse/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "月〜土 15:30〜23:30 日曜日 11:00〜23:30",
+        "sourceUrl": "https://k-o-i.jp/koten/bardenhouse/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://k-o-i.jp/koten/bardenhouse/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、露天風呂、薬湯、水風呂、駐車場、コインランドリー、貸しタオル、朝湯",
+        "sourceUrl": "https://k-o-i.jp/koten/bardenhouse/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-sakaeyu-kawasaki"
+    ],
+    "name": "栄湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒210-0843 神奈川県川崎市川崎区小田栄1-11-23",
+        "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-kawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-344-0627",
+        "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-kawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-kawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-kawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、座風呂、寝風呂、薬湯、水風呂、コインランドリー",
+        "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-kawa/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-sanyoukan"
+    ],
+    "name": "山陽館",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒210-0837 神奈川県川崎市川崎区渡田3-14-7",
+        "sourceUrl": "https://k-o-i.jp/koten/sanyoukan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-333-7683",
+        "sourceUrl": "https://k-o-i.jp/koten/sanyoukan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:40〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/sanyoukan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "7日・17日・27日（土日祝の場合は変更あり）",
+        "sourceUrl": "https://k-o-i.jp/koten/sanyoukan/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、寝風呂、露天風呂、薬湯、水風呂、コインランドリー、貸しタオル",
+        "sourceUrl": "https://k-o-i.jp/koten/sanyoukan/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-suehiroyu"
+    ],
+    "name": "寿恵弘湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒210-0802 神奈川県川崎市川崎区大師駅前1-6-20",
+        "sourceUrl": "https://k-o-i.jp/koten/suehiroyu-kawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-266-6231",
+        "sourceUrl": "https://k-o-i.jp/koten/suehiroyu-kawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜24:00 最終受付23:30",
+        "sourceUrl": "https://k-o-i.jp/koten/suehiroyu-kawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://k-o-i.jp/koten/suehiroyu-kawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、気泡風呂、電気風呂、水風呂、コインランドリー、貸しタオル、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/suehiroyu-kawa/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-masanoyu"
+    ],
+    "name": "政の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒210-0015 神奈川県川崎市川崎区南町2-4",
+        "sourceUrl": "https://k-o-i.jp/koten/masanoyu-kawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-222-3256",
+        "sourceUrl": "https://k-o-i.jp/koten/masanoyu-kawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜24:00",
+        "sourceUrl": "https://k-o-i.jp/koten/masanoyu-kawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "６日・１６日・２６日",
+        "sourceUrl": "https://k-o-i.jp/koten/masanoyu-kawa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、薬湯、水風呂、コインランドリー、貸しタオル、天然温泉、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/masanoyu-kawa/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-hoshinoyu"
+    ],
+    "name": "星乃湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒210-0835 神奈川県川崎市川崎区追分町15-2",
+        "sourceUrl": "https://k-o-i.jp/koten/hoshinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-333-2800",
+        "sourceUrl": "https://k-o-i.jp/koten/hoshinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00（毎週日曜日は8:00〜12:00も営業）",
+        "sourceUrl": "https://k-o-i.jp/koten/hoshinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://k-o-i.jp/koten/hoshinoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、薬湯、コインランドリー、貸しタオル、朝湯、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/hoshinoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-asadaonsen"
+    ],
+    "name": "浅田湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒210-0847 神奈川県川崎市川崎区浅田1-10-14",
+        "sourceUrl": "https://k-o-i.jp/koten/asadaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-344-0456",
+        "sourceUrl": "https://k-o-i.jp/koten/asadaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00 土日7:00〜11:00/15:00〜2200",
+        "sourceUrl": "https://k-o-i.jp/koten/asadaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/asadaonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、水風呂、駐車場、貸しタオル、朝湯、ミニプール",
+        "sourceUrl": "https://k-o-i.jp/koten/asadaonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-tatsumiyu"
+    ],
+    "name": "辰巳湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒210-0846 神奈川県川崎市川崎区小田5-22-6",
+        "sourceUrl": "https://k-o-i.jp/koten/tatsumiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-344-1093",
+        "sourceUrl": "https://k-o-i.jp/koten/tatsumiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://k-o-i.jp/koten/tatsumiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/tatsumiyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、薬湯、水風呂、駐車場、コインランドリー、貸しタオル、ボディーマッサージ、桧の浴槽",
+        "sourceUrl": "https://k-o-i.jp/koten/tatsumiyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-hinodeofuro"
+    ],
+    "name": "日の出おふろセンター",
+    "officialUrl": "http://www.hocenter.co.jp",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒210-0813 神奈川県川崎市川崎区昭和2-5-12",
+        "sourceUrl": "https://k-o-i.jp/koten/hinodeofuro/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "044-288-7713",
+        "sourceUrl": "https://k-o-i.jp/koten/hinodeofuro/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/hinodeofuro/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://k-o-i.jp/koten/hinodeofuro/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、湿式（スチーム）サウナ、超音波風呂、電気風呂、座風呂、露天風呂、歩行浴、水風呂、コインランドリー、貸しタオル、天然温泉、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/hinodeofuro/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-kikunoyu-sho"
+    ],
+    "name": "菊の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒242-0005 神奈川県大和市西鶴間1-23-7",
+        "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-sho/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-sho/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-sho/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、座風呂、水風呂、駐車場、コインランドリー、貸しタオル",
+        "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-sho/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-sakaeyu-shonan"
+    ],
+    "name": "栄湯湘南館",
+    "officialUrl": "http://www.cityfujisawa.ne.jp/~shouten/shop/6i13/6i13.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒252-0813 神奈川県藤沢市亀井野1-10-13",
+        "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-sho/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0466-81-2967",
+        "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-sho/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-sho/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-sho/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、座風呂、寝風呂、露天風呂、薬湯、水風呂、駐車場、コインランドリー、貸しタオル、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-sho/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-nodanoyu"
+    ],
+    "name": "野田の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒247-0061 神奈川県鎌倉市台3-11-21",
+        "sourceUrl": "https://k-o-i.jp/koten/nodanoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0467-43-0126",
+        "sourceUrl": "https://k-o-i.jp/koten/nodanoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜22:30",
+        "sourceUrl": "https://k-o-i.jp/koten/nodanoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日・第3月曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/nodanoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、座風呂、薬湯、水風呂、駐車場、貸しタオル、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/nodanoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-sagami"
+    ],
+    "name": "相模浴場",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒252-0232 神奈川県相模原市中央区矢部1-4-15",
+        "sourceUrl": "https://k-o-i.jp/koten/sagami/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-752-7264",
+        "sourceUrl": "https://k-o-i.jp/koten/sagami/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://k-o-i.jp/koten/sagami/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日（月曜日が祝日の場合は火曜日）",
+        "sourceUrl": "https://k-o-i.jp/koten/sagami/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、座風呂、寝風呂、薬湯、水風呂、駐車場、コインランドリー、貸しタオル",
+        "sourceUrl": "https://k-o-i.jp/koten/sagami/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-nichiei"
+    ],
+    "name": "日栄浴場",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒228-0812 神奈川県相模原市相南4-1-25",
+        "sourceUrl": "https://k-o-i.jp/koten/nichiei/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-742-2876",
+        "sourceUrl": "https://k-o-i.jp/koten/nichiei/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00（日曜日は10:00〜営業）",
+        "sourceUrl": "https://k-o-i.jp/koten/nichiei/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/nichiei/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、座風呂、寝風呂、薬湯、水風呂、駐車場、コインランドリー、貸しタオル、朝湯",
+        "sourceUrl": "https://k-o-i.jp/koten/nichiei/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-misaki"
+    ],
+    "name": "クアーズミサキ",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒238-0241 神奈川県三浦市天神町7-11",
+        "sourceUrl": "https://k-o-i.jp/koten/misaki/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "046-881-4171",
+        "sourceUrl": "https://k-o-i.jp/koten/misaki/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:50",
+        "sourceUrl": "https://k-o-i.jp/koten/misaki/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日・木曜日（祝日は営業）",
+        "sourceUrl": "https://k-o-i.jp/koten/misaki/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、電気風呂、薬湯、水風呂、貸しタオル、桧の浴槽、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/misaki/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-newmatsunoyu"
+    ],
+    "name": "アクアスポットニュー松の湯",
+    "officialUrl": "https://newmatsunoyu.wixsite.com/kikucafe",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒237-0063 神奈川県横須賀市追浜東町3-47",
+        "sourceUrl": "https://k-o-i.jp/koten/newmatsunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "046-865-4546",
+        "sourceUrl": "https://k-o-i.jp/koten/newmatsunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜22:00",
+        "sourceUrl": "https://k-o-i.jp/koten/newmatsunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "当面の間、不定休営業。ご迷惑をお掛けしますが、 店舗ホームページ をご覧下さい。",
+        "sourceUrl": "https://k-o-i.jp/koten/newmatsunoyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、気泡風呂、電気風呂、寝風呂、露天風呂、水風呂、駐車場、コインランドリー、貸しタオル、打たせ湯",
+        "sourceUrl": "https://k-o-i.jp/koten/newmatsunoyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-miyamotoonsen"
+    ],
+    "name": "宮本温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒239-0808 神奈川県横須賀市大津町3-7-3",
+        "sourceUrl": "https://k-o-i.jp/koten/miyamotoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "046-836-6404",
+        "sourceUrl": "https://k-o-i.jp/koten/miyamotoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/miyamotoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週金曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/miyamotoonsen/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、露天風呂、薬湯、水風呂、駐車場、貸しタオル",
+        "sourceUrl": "https://k-o-i.jp/koten/miyamotoonsen/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-manyouyu"
+    ],
+    "name": "万葉湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒239-0831 神奈川県横須賀市久里浜1-6-1",
+        "sourceUrl": "https://k-o-i.jp/koten/manyouyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "046-837-4133",
+        "sourceUrl": "https://k-o-i.jp/koten/manyouyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:00〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/manyouyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/manyouyu/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、気泡風呂、電気風呂、座風呂、露天風呂、歩行浴、水風呂、駐車場、貸しタオル、ボディーマッサージ、桧の浴槽",
+        "sourceUrl": "https://k-o-i.jp/koten/manyouyu/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-kanagawa-yasuragi"
+    ],
+    "name": "やすらぎ温泉",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒238-0032 神奈川県横須賀市平作1-2-20",
+        "sourceUrl": "https://k-o-i.jp/koten/yasuragi/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "046-851-1126",
+        "sourceUrl": "https://k-o-i.jp/koten/yasuragi/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:30〜23:00",
+        "sourceUrl": "https://k-o-i.jp/koten/yasuragi/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://k-o-i.jp/koten/yasuragi/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント式、乾式（ドライ）サウナ、超音波風呂、電気風呂、座風呂、薬湯、水風呂、駐車場、貸しタオル、ランナーズステーション",
+        "sourceUrl": "https://k-o-i.jp/koten/yasuragi/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-chiba-yamatoyu"
+    ],
+    "name": "大和湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "千葉県千葉市中央区寒川町3-47",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=134",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "043-264-3268",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=134",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜22:00",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=134",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日・木曜日",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=134",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、ジェットバス、水風呂",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=134",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-chiba-ishinoyu"
+    ],
+    "name": "石の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "千葉県千葉市中央区寒川町2-16",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=144",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "043-261-4400",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=144",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 14:00〜22:00",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=144",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日、第2火曜日",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=144",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、露天風呂、寝風呂、水風呂、電気風呂、ウキウキ風呂",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=144",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-chiba-asahiyu"
+    ],
+    "name": "朝日湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "千葉県市川市市川2-12-7",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=169",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "047-322-1024",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=169",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜23:00",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=169",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週土曜日",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=169",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、水風呂、ジェット風呂",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=169",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-chiba-hamachoyokujo"
+    ],
+    "name": "浜町浴場",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "千葉県船橋市浜町1-31-21",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=210",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "047-431-5817",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=210",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=210",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日（祝日の場合翌日）",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=210",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "露天風呂、スチームサウナ、全身シャワー、流れ風呂",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=210",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-chiba-takinoyu"
+    ],
+    "name": "滝の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "千葉県船橋市本中山2-3-1",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=249",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "047-334-4984",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=249",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜22:00",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=249",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日・火曜日（祝日の場合は営業）",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=249",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "スチームサウナ、マッサージ機、シャワー、コインランドリー有",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=249",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-chiba-miyanoyu-funabashi"
+    ],
+    "name": "船橋 宮の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "千葉県船橋市宮本6-10-20",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=266",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "047-422-8937",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=266",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜23:00",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=266",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "5日、15日（日・祝日は翌日休み）",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=266",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、気泡風呂、超音波風呂、薬湯、コインランドリー有",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=266",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-chiba-heiwayuland"
+    ],
+    "name": "平和湯ランド",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "千葉県松戸市五香西1-12-12",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=278",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "047-387-2044",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=278",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:00",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=278",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=278",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "遠赤サウナ、森林浴（薬湯）、歩行湯、ゲルマニウム鉱石湯、水風呂",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=278",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-chiba-miyanoyu-kisarazu"
+    ],
+    "name": "木更津 宮の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "千葉県木更津市富士見1-13-17",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=447",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0438-22-2871",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=447",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜22:00",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=447",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日、第2木曜日",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=447",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、草津温泉の湯、水風呂",
+        "sourceUrl": "https://chiba1126sento.com/?page_id=447",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-saitama-kashimayu"
+    ],
+    "name": "鹿島湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒336-0021 埼玉県さいたま市南区別所3-3-10",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/107",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜21:30",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/107",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/107",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "サウナ料金 250円",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/107",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、薬湯、駐車場（4台）、フロント式",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/107",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-saitama-iwatsukijumbo"
+    ],
+    "name": "いわつき温泉ジャンボ",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒339-0057 埼玉県さいたま市岩槻区本町4-2-33",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/504",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00〜19:00",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/504",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/504",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "サウナ料金 250円",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/504",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "乾式サウナ、薬湯、駐車場（20台）、コインランドリー、フロント式",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/504",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-saitama-yuparkradium"
+    ],
+    "name": "湯パークラヂウム",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒332-0001 埼玉県川口市朝日1-7-18",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/1020",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00〜22:00",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/1020",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日・金曜日（連休）",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/1020",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "サウナ料金 350円",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/1020",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "乾式サウナ（男性のみ）、露天風呂、薬湯、駐車場（16台）、コインランドリー、フロント式",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/1020",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-saitama-sankoyu"
+    ],
+    "name": "サン光湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒335-0023 埼玉県戸田市本町1-2-6",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/212",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30〜24:00",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/212",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/212",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "サウナ料金 0円",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/212",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "湿式サウナ、露天風呂（男湯のみ）、薬湯、駐車場（10台）、コインランドリー、フロント式",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/212",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-saitama-kenkoyu"
+    ],
+    "name": "健晃湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒335-0015 埼玉県戸田市川岸2-7-26",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/213",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00〜23:30",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/213",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/213",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "サウナ料金 0円",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/213",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "湿式サウナ、薬湯、駐車場（2台）、フロント式",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/213",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 

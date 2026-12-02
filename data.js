@@ -88208,42 +88208,936 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://gachisauna.netlify.app/",
     "officialUrl": "https://gachisauna.netlify.app/"
   },
-{
- "id": "manual-tokyo-carappo-toranomon",
- "name": "CARAPPO 虎ノ門ヒルズ",
- "prefecture": "東京都",
- "address": "東京都港区虎ノ門2-6-3 虎ノ門ヒルズステーションタワー5F",
- "addressSource": "運営会社プレスリリース",
- "addressCheckedAt": "2026-12-02",
- "city": "港区",
- "trait": "urban",
- "tags": [
-  "リニューアル予定"
- ],
- "features": [
-  "水風呂あり"
- ],
- "source": "公式",
- "sourceUrl": "https://www.carappo-official.com/",
- "officialUrl": "https://www.carappo-official.com/"
-},
-{
- "id": "manual-ishikawa-hotel-zen-wakura",
- "name": "HOTEL ZEN SAUNA RESORT -和倉-",
- "prefecture": "石川県",
- "address": "〒926-0175 石川県七尾市和倉町6-6-5",
- "addressSource": "運営会社プレスリリース",
- "addressCheckedAt": "2026-12-02",
- "city": "七尾市",
- "trait": "onsen",
- "tags": [
-  "開業予定"
- ],
- "features": [
-  "水風呂あり"
- ],
- "source": "公式",
- "sourceUrl": "https://news.jp/i/1498821762428158263",
- "officialUrl": "https://news.jp/i/1498821762428158263"
-}
+  {
+    "id": "manual-tokyo-carappo-toranomon",
+    "name": "CARAPPO 虎ノ門ヒルズ",
+    "prefecture": "東京都",
+    "address": "東京都港区虎ノ門2-6-3 虎ノ門ヒルズステーションタワー5F",
+    "addressSource": "運営会社プレスリリース",
+    "addressCheckedAt": "2026-12-02",
+    "city": "港区",
+    "trait": "urban",
+    "tags": [
+      "リニューアル予定"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.carappo-official.com/",
+    "officialUrl": "https://www.carappo-official.com/"
+  },
+  {
+    "id": "manual-ishikawa-hotel-zen-wakura",
+    "name": "HOTEL ZEN SAUNA RESORT -和倉-",
+    "prefecture": "石川県",
+    "address": "〒926-0175 石川県七尾市和倉町6-6-5",
+    "addressSource": "運営会社プレスリリース",
+    "addressCheckedAt": "2026-12-02",
+    "city": "七尾市",
+    "trait": "onsen",
+    "tags": [
+      "開業予定"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://news.jp/i/1498821762428158263",
+    "officialUrl": "https://news.jp/i/1498821762428158263"
+  },
+  {
+    "id": "manual-kanagawa-taiseikan",
+    "name": "ねぎしの湯 大盛舘",
+    "prefecture": "神奈川県",
+    "address": "〒235-0001 神奈川県横浜市磯子区上町5-13",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市磯子区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/taiseikan/"
+  },
+  {
+    "id": "manual-kanagawa-konparuyu",
+    "name": "金晴湯",
+    "prefecture": "神奈川県",
+    "address": "〒235-0021 神奈川県横浜市磯子区岡村1-7-27",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市磯子区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/konparuyu-yoko/"
+  },
+  {
+    "id": "manual-kanagawa-dai2kouyou",
+    "name": "第二江陽館",
+    "prefecture": "神奈川県",
+    "address": "〒235-0014 神奈川県横浜市磯子区中浜町4-16",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市磯子区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/dai2kouyou/"
+  },
+  {
+    "id": "manual-kanagawa-nakamura",
+    "name": "中村浴場",
+    "prefecture": "神奈川県",
+    "address": "〒232-0033 神奈川県横浜市南区中村町2-117-7",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市南区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/nakamura/"
+  },
+  {
+    "id": "manual-kanagawa-nakajimakan",
+    "name": "中島館",
+    "prefecture": "神奈川県",
+    "address": "〒232-0055 神奈川県横浜市南区中島町4-75",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市南区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/nakajimakan/"
+  },
+  {
+    "id": "manual-kanagawa-koganeyu",
+    "name": "横浜温泉 黄金湯",
+    "prefecture": "神奈川県",
+    "address": "〒240-0044 神奈川県横浜市保土ヶ谷区仏向町245-1",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市保土ヶ谷区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/koganeyu/",
+    "officialUrl": "https://www.yokohama-koganeyu.com/"
+  },
+  {
+    "id": "manual-kanagawa-kikunoyu-yoko",
+    "name": "喜久の湯",
+    "prefecture": "神奈川県",
+    "address": "〒240-0001 神奈川県横浜市保土ヶ谷区川辺町15-5 星川シュロス",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市保土ヶ谷区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-yoko/"
+  },
+  {
+    "id": "manual-kanagawa-kamihoshikawa",
+    "name": "上星川浴場",
+    "prefecture": "神奈川県",
+    "address": "〒240-0042 神奈川県横浜市保土ヶ谷区上星川3-3-1",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市保土ヶ谷区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/kamihoshikawa/"
+  },
+  {
+    "id": "manual-kanagawa-koyamayu",
+    "name": "小山湯",
+    "prefecture": "神奈川県",
+    "address": "〒231-0868 神奈川県横浜市中区石川町3-106-4",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市中区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/koyamayu/",
+    "officialUrl": "http://www.koyamayu.jp/"
+  },
+  {
+    "id": "manual-kanagawa-yuasobikan",
+    "name": "本牧ゆあそび館",
+    "prefecture": "神奈川県",
+    "address": "〒231-0864 神奈川県横浜市中区千代崎町2-41",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市中区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/yuasobikan/",
+    "officialUrl": "http://www.yuasobikan.com"
+  },
+  {
+    "id": "manual-kanagawa-riseikan",
+    "name": "利世館",
+    "prefecture": "神奈川県",
+    "address": "〒231-0045 神奈川県横浜市中区伊勢佐木町5-127",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市中区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/riseikan/"
+  },
+  {
+    "id": "manual-kanagawa-kinenyu",
+    "name": "記念湯",
+    "prefecture": "神奈川県",
+    "address": "〒220-0041 神奈川県横浜市西区戸部本町45-4",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市西区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/kinenyu/"
+  },
+  {
+    "id": "manual-kanagawa-shinmatsunoyu",
+    "name": "親松の湯",
+    "prefecture": "神奈川県",
+    "address": "〒221-0802 神奈川県横浜市神奈川区六角橋2-15-5",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市神奈川区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/shinmatsunoyu/"
+  },
+  {
+    "id": "manual-kanagawa-sakurayu",
+    "name": "ファミリーアイランドさくらゆ",
+    "prefecture": "神奈川県",
+    "address": "〒246-0022 神奈川県横浜市瀬谷区三ツ境12-10",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市瀬谷区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/sakurayu-4/"
+  },
+  {
+    "id": "manual-kanagawa-kotobukiyu",
+    "name": "寿湯",
+    "prefecture": "神奈川県",
+    "address": "〒230-0024 神奈川県横浜市鶴見区市場下町10-32",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市鶴見区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/kotobukiyu-yoko/"
+  },
+  {
+    "id": "manual-kanagawa-takenoyu",
+    "name": "竹の湯",
+    "prefecture": "神奈川県",
+    "address": "〒230-0052 神奈川県横浜市鶴見区生麦3-14-2",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市鶴見区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/takenoyu/"
+  },
+  {
+    "id": "manual-kanagawa-asahiyu",
+    "name": "朝日湯",
+    "prefecture": "神奈川県",
+    "address": "〒230-0052 神奈川県横浜市鶴見区生麦3-6-24",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市鶴見区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/asahiyu-2/"
+  },
+  {
+    "id": "manual-kanagawa-fujinoyu",
+    "name": "冨士の湯",
+    "prefecture": "神奈川県",
+    "address": "〒230-0001 神奈川県横浜市鶴見区矢向3-28-12",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市鶴見区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/fujinoyu-3/"
+  },
+  {
+    "id": "manual-kanagawa-yakouyu",
+    "name": "矢向湯",
+    "prefecture": "神奈川県",
+    "address": "〒230-0001 神奈川県横浜市鶴見区矢向5-3-19",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横浜市鶴見区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/yakouyu/"
+  },
+  {
+    "id": "manual-kanagawa-tachibanaonsen",
+    "name": "たちばな温泉 たちばな湯",
+    "prefecture": "神奈川県",
+    "address": "〒213-0023 神奈川県川崎市高津区子母口403-1",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市高津区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/tachibanaonsen/",
+    "officialUrl": "http://www2s.biglobe.ne.jp/~hd1wuz/sentou.html"
+  },
+  {
+    "id": "manual-kanagawa-suzunoyu",
+    "name": "鈴の湯",
+    "prefecture": "神奈川県",
+    "address": "〒213-0027 神奈川県川崎市高津区野川3644",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市高津区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/suzunoyu/"
+  },
+  {
+    "id": "manual-kanagawa-matsuba",
+    "name": "松葉浴場",
+    "prefecture": "神奈川県",
+    "address": "〒215-0011 神奈川県川崎市麻生区百合丘3-3-5",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市麻生区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/matsuba/"
+  },
+  {
+    "id": "manual-kanagawa-syukugawara",
+    "name": "宿河原浴場",
+    "prefecture": "神奈川県",
+    "address": "〒214-0021 神奈川県川崎市多摩区宿河原3-5-13",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市多摩区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/syukugawara/"
+  },
+  {
+    "id": "manual-kanagawa-koshinoyu",
+    "name": "越の湯",
+    "prefecture": "神奈川県",
+    "address": "〒212-0052 神奈川県川崎市幸区古市場2-105",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市幸区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/koshinoyu/"
+  },
+  {
+    "id": "manual-kanagawa-ogurayu",
+    "name": "小倉湯",
+    "prefecture": "神奈川県",
+    "address": "〒212-0054 神奈川県川崎市幸区小倉4-7-6",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市幸区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/ogurayu/"
+  },
+  {
+    "id": "manual-kanagawa-akebonoyu",
+    "name": "あけぼの湯",
+    "prefecture": "神奈川県",
+    "address": "〒210-0814 神奈川県川崎市川崎区台町5-12",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市川崎区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/akebonoyu/"
+  },
+  {
+    "id": "manual-kanagawa-kamaburoonsen",
+    "name": "かまぶろ温泉",
+    "prefecture": "神奈川県",
+    "address": "〒210-0804 神奈川県川崎市川崎区藤崎4-7-3",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市川崎区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/kamaburoonsen/",
+    "officialUrl": "http://kamaburoyu.com"
+  },
+  {
+    "id": "manual-kanagawa-bardenhouse",
+    "name": "バーデンハウス",
+    "prefecture": "神奈川県",
+    "address": "〒210-0804 神奈川県川崎市川崎区大島上町1-17",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市川崎区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/bardenhouse/",
+    "officialUrl": "https://baden-house.com/"
+  },
+  {
+    "id": "manual-kanagawa-sakaeyu-kawasaki",
+    "name": "栄湯",
+    "prefecture": "神奈川県",
+    "address": "〒210-0843 神奈川県川崎市川崎区小田栄1-11-23",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市川崎区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-kawa/"
+  },
+  {
+    "id": "manual-kanagawa-sanyoukan",
+    "name": "山陽館",
+    "prefecture": "神奈川県",
+    "address": "〒210-0837 神奈川県川崎市川崎区渡田3-14-7",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市川崎区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/sanyoukan/"
+  },
+  {
+    "id": "manual-kanagawa-suehiroyu",
+    "name": "寿恵弘湯",
+    "prefecture": "神奈川県",
+    "address": "〒210-0802 神奈川県川崎市川崎区大師駅前1-6-20",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市川崎区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/suehiroyu-kawa/"
+  },
+  {
+    "id": "manual-kanagawa-masanoyu",
+    "name": "政の湯",
+    "prefecture": "神奈川県",
+    "address": "〒210-0015 神奈川県川崎市川崎区南町2-4",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市川崎区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/masanoyu-kawa/"
+  },
+  {
+    "id": "manual-kanagawa-hoshinoyu",
+    "name": "星乃湯",
+    "prefecture": "神奈川県",
+    "address": "〒210-0835 神奈川県川崎市川崎区追分町15-2",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市川崎区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/hoshinoyu/"
+  },
+  {
+    "id": "manual-kanagawa-asadaonsen",
+    "name": "浅田湯",
+    "prefecture": "神奈川県",
+    "address": "〒210-0847 神奈川県川崎市川崎区浅田1-10-14",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市川崎区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/asadaonsen/"
+  },
+  {
+    "id": "manual-kanagawa-tatsumiyu",
+    "name": "辰巳湯",
+    "prefecture": "神奈川県",
+    "address": "〒210-0846 神奈川県川崎市川崎区小田5-22-6",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市川崎区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/tatsumiyu/"
+  },
+  {
+    "id": "manual-kanagawa-hinodeofuro",
+    "name": "日の出おふろセンター",
+    "prefecture": "神奈川県",
+    "address": "〒210-0813 神奈川県川崎市川崎区昭和2-5-12",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川崎市川崎区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/hinodeofuro/",
+    "officialUrl": "http://www.hocenter.co.jp"
+  },
+  {
+    "id": "manual-kanagawa-kikunoyu-sho",
+    "name": "菊の湯",
+    "prefecture": "神奈川県",
+    "address": "〒242-0005 神奈川県大和市西鶴間1-23-7",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "大和市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-sho/"
+  },
+  {
+    "id": "manual-kanagawa-sakaeyu-shonan",
+    "name": "栄湯湘南館",
+    "prefecture": "神奈川県",
+    "address": "〒252-0813 神奈川県藤沢市亀井野1-10-13",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "藤沢市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-sho/",
+    "officialUrl": "http://www.cityfujisawa.ne.jp/~shouten/shop/6i13/6i13.html"
+  },
+  {
+    "id": "manual-kanagawa-nodanoyu",
+    "name": "野田の湯",
+    "prefecture": "神奈川県",
+    "address": "〒247-0061 神奈川県鎌倉市台3-11-21",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "鎌倉市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/nodanoyu/"
+  },
+  {
+    "id": "manual-kanagawa-sagami",
+    "name": "相模浴場",
+    "prefecture": "神奈川県",
+    "address": "〒252-0232 神奈川県相模原市中央区矢部1-4-15",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "相模原市中央区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/sagami/"
+  },
+  {
+    "id": "manual-kanagawa-nichiei",
+    "name": "日栄浴場",
+    "prefecture": "神奈川県",
+    "address": "〒228-0812 神奈川県相模原市相南4-1-25",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "相模原市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/nichiei/"
+  },
+  {
+    "id": "manual-kanagawa-misaki",
+    "name": "クアーズミサキ",
+    "prefecture": "神奈川県",
+    "address": "〒238-0241 神奈川県三浦市天神町7-11",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "三浦市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/misaki/"
+  },
+  {
+    "id": "manual-kanagawa-newmatsunoyu",
+    "name": "アクアスポットニュー松の湯",
+    "prefecture": "神奈川県",
+    "address": "〒237-0063 神奈川県横須賀市追浜東町3-47",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横須賀市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/newmatsunoyu/",
+    "officialUrl": "https://newmatsunoyu.wixsite.com/kikucafe"
+  },
+  {
+    "id": "manual-kanagawa-miyamotoonsen",
+    "name": "宮本温泉",
+    "prefecture": "神奈川県",
+    "address": "〒239-0808 神奈川県横須賀市大津町3-7-3",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横須賀市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/miyamotoonsen/"
+  },
+  {
+    "id": "manual-kanagawa-manyouyu",
+    "name": "万葉湯",
+    "prefecture": "神奈川県",
+    "address": "〒239-0831 神奈川県横須賀市久里浜1-6-1",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横須賀市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/manyouyu/"
+  },
+  {
+    "id": "manual-kanagawa-yasuragi",
+    "name": "やすらぎ温泉",
+    "prefecture": "神奈川県",
+    "address": "〒238-0032 神奈川県横須賀市平作1-2-20",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "横須賀市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://k-o-i.jp/koten/yasuragi/"
+  },
+  {
+    "id": "manual-chiba-yamatoyu",
+    "name": "大和湯",
+    "prefecture": "千葉県",
+    "address": "千葉県千葉市中央区寒川町3-47",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "千葉市中央区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://chiba1126sento.com/?page_id=134"
+  },
+  {
+    "id": "manual-chiba-ishinoyu",
+    "name": "石の湯",
+    "prefecture": "千葉県",
+    "address": "千葉県千葉市中央区寒川町2-16",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "千葉市中央区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://chiba1126sento.com/?page_id=144"
+  },
+  {
+    "id": "manual-chiba-asahiyu",
+    "name": "朝日湯",
+    "prefecture": "千葉県",
+    "address": "千葉県市川市市川2-12-7",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "市川市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://chiba1126sento.com/?page_id=169"
+  },
+  {
+    "id": "manual-chiba-hamachoyokujo",
+    "name": "浜町浴場",
+    "prefecture": "千葉県",
+    "address": "千葉県船橋市浜町1-31-21",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "船橋市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://chiba1126sento.com/?page_id=210"
+  },
+  {
+    "id": "manual-chiba-takinoyu",
+    "name": "滝の湯",
+    "prefecture": "千葉県",
+    "address": "千葉県船橋市本中山2-3-1",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "船橋市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://chiba1126sento.com/?page_id=249"
+  },
+  {
+    "id": "manual-chiba-miyanoyu-funabashi",
+    "name": "船橋 宮の湯",
+    "prefecture": "千葉県",
+    "address": "千葉県船橋市宮本6-10-20",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "船橋市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://chiba1126sento.com/?page_id=266"
+  },
+  {
+    "id": "manual-chiba-heiwayuland",
+    "name": "平和湯ランド",
+    "prefecture": "千葉県",
+    "address": "千葉県松戸市五香西1-12-12",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "松戸市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://chiba1126sento.com/?page_id=278"
+  },
+  {
+    "id": "manual-chiba-miyanoyu-kisarazu",
+    "name": "木更津 宮の湯",
+    "prefecture": "千葉県",
+    "address": "千葉県木更津市富士見1-13-17",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "木更津市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://chiba1126sento.com/?page_id=447"
+  },
+  {
+    "id": "manual-saitama-kashimayu",
+    "name": "鹿島湯",
+    "prefecture": "埼玉県",
+    "address": "〒336-0021 埼玉県さいたま市南区別所3-3-10",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "さいたま市南区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.saiyoku.jp/id-1/107"
+  },
+  {
+    "id": "manual-saitama-iwatsukijumbo",
+    "name": "いわつき温泉ジャンボ",
+    "prefecture": "埼玉県",
+    "address": "〒339-0057 埼玉県さいたま市岩槻区本町4-2-33",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "さいたま市岩槻区",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.saiyoku.jp/id-1/504"
+  },
+  {
+    "id": "manual-saitama-yuparkradium",
+    "name": "湯パークラヂウム",
+    "prefecture": "埼玉県",
+    "address": "〒332-0001 埼玉県川口市朝日1-7-18",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "川口市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.saiyoku.jp/id-1/1020"
+  },
+  {
+    "id": "manual-saitama-sankoyu",
+    "name": "サン光湯",
+    "prefecture": "埼玉県",
+    "address": "〒335-0023 埼玉県戸田市本町1-2-6",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "戸田市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.saiyoku.jp/id-1/212"
+  },
+  {
+    "id": "manual-saitama-kenkoyu",
+    "name": "健晃湯",
+    "prefecture": "埼玉県",
+    "address": "〒335-0015 埼玉県戸田市川岸2-7-26",
+    "addressSource": "浴場組合の公式ページ",
+    "addressCheckedAt": "2026-12-02",
+    "city": "戸田市",
+    "trait": "urban",
+    "tags": [
+      "銭湯"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.saiyoku.jp/id-1/213"
+  }
 ];
