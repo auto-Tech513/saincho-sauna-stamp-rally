@@ -121564,6 +121564,405 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-5567"
+    ],
+    "name": "カプセルホテルグロリア てんぐの湯",
+    "officialUrl": "https://gloria-g.com/gpalace/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女ともにサウナを完備。大浴場は天然温泉100％かけ流し（泉質はナトリウム・マグネシウム 炭酸水素塩泉）で、家族風呂が4つある",
+        "sourceUrl": "https://gloria-g.com/gpalace/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴時間は24時間（大掃除のため毎日11:00～13:00は利用できない）",
+        "sourceUrl": "https://gloria-g.com/gpalace/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "立寄り湯は一般2時間700円。家族風呂は60分1,600円",
+        "sourceUrl": "https://gloria-g.com/gpalace/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒874-0944 大分県別府市元町1-25",
+        "sourceUrl": "https://gloria-g.com/gpalace/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0977-27-1126",
+        "sourceUrl": "https://gloria-g.com/gpalace/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-shizuoka-yuraginosato"
+    ],
+    "name": "富士・湯らぎの里",
+    "officialUrl": "https://www.yuraginosato.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "高温サウナ（約95〜100度）、スチームサウナ（40〜50度）、富士山の天然水の水風呂（約14〜16度）、県下最大級の外気浴スペースがある",
+        "sourceUrl": "https://yuraginosato.com/複製-お風呂",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00～23:00（最終受付22:30）。休館日は第3水曜日",
+        "sourceUrl": "https://www.yuraginosato.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "平日は大人1,000円・子供700円、土日祝は大人1,200円・子供700円（税込）",
+        "sourceUrl": "https://www.yuraginosato.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒416-0931 静岡県富士市蓼原227-1",
+        "sourceUrl": "https://www.yuraginosato.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0545-63-2641",
+        "sourceUrl": "https://www.yuraginosato.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-106754"
+    ],
+    "name": "ゆ〜とぴあ温泉 時の湯",
+    "officialUrl": "https://tokinoyu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業時間",
+        "value": "温泉/サウナは8:00～26:00（最終入館25:00）",
+        "sourceUrl": "https://tokinoyu.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "平日は大人（中学生以上）1,050円・小人（3歳以上～小学生）350円、土・日・祝日は大人1,280円・小人450円、幼児（3歳未満）は無料",
+        "sourceUrl": "https://tokinoyu.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福島県いわき市葉山2丁目25-1",
+        "sourceUrl": "https://tokinoyu.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0246-84-1012",
+        "sourceUrl": "https://tokinoyu.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-13580"
+    ],
+    "name": "SAUNA GYM MISOGI 袋井駅前店",
+    "officialUrl": "https://sauna-gym-misogi.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "複数の利用者が同じ空間でサウナ・水風呂・外気浴を共有するパブリックサウナで、4種類のサウナと外気浴スペースがある",
+        "sourceUrl": "https://sauna-gym-misogi.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "平日は男性3,300円・女性2,500円、土日祝は男性3,800円・女性3,000円。貸切は18,000円・20,000円",
+        "sourceUrl": "https://sauna-gym-misogi.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "静岡県袋井市高尾1129-1 新産業会館キラット1F",
+        "sourceUrl": "https://sauna-gym-misogi.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0538-31-3751",
+        "sourceUrl": "https://sauna-gym-misogi.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-98368"
+    ],
+    "name": "Akatsuki village",
+    "officialUrl": "https://akatsuki-village.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "キャンプ場内のサウナ。ケロサウナ（定員10名、室温95℃）、水風呂（約18℃）、ととのいスペース（定員20名）があり、外気浴ができる。男女混浴で貸切はできない。浴室はない",
+        "sourceUrl": "https://akatsuki-village.jp/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "キャンプ・グランピング利用者は2,500円（時間制限なし）。サウナのみの利用（要予約）は2時間30分3,500円、お試し1時間1,500円。料金にはタオル・水着・サウナハットのレンタルを含む",
+        "sourceUrl": "https://akatsuki-village.jp/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "AM 7:00～11:00・PM 13:00～22:00",
+        "sourceUrl": "https://akatsuki-village.jp/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒370-3502 群馬県北群馬郡榛東村山子田1992-71",
+        "sourceUrl": "https://akatsuki-village.jp/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "027-254-0897（平日9:00〜17:00）。17時以降・土日祝は080-8043-2717",
+        "sourceUrl": "https://akatsuki-village.jp/sauna/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-okayama-3305"
+    ],
+    "name": "SPA & Wellness ぽかぽか",
+    "officialUrl": "https://pokaon.net/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ、塩サウナ、水風呂などがある。サウナ・塩サウナの利用には別途サウナ料金が必要",
+        "sourceUrl": "https://pokaon.net/hot-spring/index.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "お風呂は8:00〜23:00（最終受付22:30）",
+        "sourceUrl": "https://pokaon.net/guide/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第3木曜日（祝日の場合は営業）",
+        "sourceUrl": "https://pokaon.net/guide/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "お風呂は大人（中学生以上）480円・中人（小学生）200円・小人（0歳～幼児）100円。サウナ（お風呂付き）は800円",
+        "sourceUrl": "https://pokaon.net/guide/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "086-221-0010",
+        "sourceUrl": "https://pokaon.net/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-783"
+    ],
+    "name": "会津東山温泉 御宿東鳳",
+    "officialUrl": "https://toho.orixhotelsandresorts.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "露天大浴場「宙（そら）の湯」にはミストサウナ、「棚雲（たなぐも）の湯」にはドライサウナがある。5:00より男女入替制",
+        "sourceUrl": "https://toho.orixhotelsandresorts.com/contents/contents-3076/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "棚雲の湯・宙の湯の入浴時間は5:00～10:30／13:30～24:00（清掃時間10:30～13:30）",
+        "sourceUrl": "https://toho.orixhotelsandresorts.com/contents/contents-3076/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴（受付13:30～15:00、事前に電話で問い合わせが必要）は平日 大人（中学生以上）1,400円・子供（3歳～小学生）700円、土・日・祝祭日 大人1,800円・子供1,000円（税込）",
+        "sourceUrl": "https://toho.orixhotelsandresorts.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒965-0813 福島県会津若松市東山町大字石山字院内706",
+        "sourceUrl": "https://toho.orixhotelsandresorts.com/contents/contents-3076/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0242-26-4141（受付時間10:00～18:00）",
+        "sourceUrl": "https://toho.orixhotelsandresorts.com/contents/contents-3076/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-ehime-3788"
+    ],
+    "name": "天山トロン温泉",
+    "officialUrl": "https://fujiko-gp.com/toron",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "一般大浴場、トロン湯、岩盤浴がある。家族風呂（貸切風呂）のBタイプはサウナ付き（またはトロン湯）で、サウナは家族風呂の付帯設備",
+        "sourceUrl": "https://fujiko-gp.com/toron",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "一般大浴場は大人（12歳以上）600円・子供（3歳〜11歳）200円。家族風呂Bタイプ（サウナ付orトロン湯）はご休憩（100分）3,500円",
+        "sourceUrl": "https://fujiko-gp.com/toron",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "一般大浴場は12:00〜翌10:00、家族風呂は24時間営業",
+        "sourceUrl": "https://fujiko-gp.com/toron",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒790-0921 愛媛県松山市福音寺町750",
+        "sourceUrl": "https://fujiko-gp.com/toron",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "089-931-1126",
+        "sourceUrl": "https://fujiko-gp.com/toron",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4305"
+    ],
+    "name": "オクマ プライベートビーチ & リゾート",
+    "officialUrl": "https://okumaresort.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "展望浴場「シーサイドサウナ」にジェットバスとサウナがある",
+        "sourceUrl": "https://okumaresort.com/relaxation/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "展望浴場 シーサイドサウナは10:00～23:00（最終入店時間は営業時間の30分前）",
+        "sourceUrl": "https://okumaresort.com/relaxation/seaside-sauna.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "展望浴場の外来料金は小学生以上2,000円・小学生未満1,000円（宿泊者は無料）",
+        "sourceUrl": "https://okumaresort.com/relaxation/seaside-sauna.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒905-1412 沖縄県国頭郡国頭村字奥間913",
+        "sourceUrl": "https://okumaresort.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0980-41-2222",
+        "sourceUrl": "https://okumaresort.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-10049"
+    ],
+    "name": "デザインホテル グラマーラリゾート 香芝店",
+    "officialUrl": "https://www.angelo-jp.com/hotel?shop_id=25",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "202・302号室で本格サウナが楽しめる客室（サウナルーム）がある。露天風呂やドライサウナが楽しめる部屋もある（いずれも客室付帯の設備）",
+        "sourceUrl": "https://www.angelo-jp.com/hotel?shop_id=25",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒639-0263 奈良県香芝市平野361-9",
+        "sourceUrl": "https://www.angelo-jp.com/hotel?shop_id=25",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0745-44-3238",
+        "sourceUrl": "https://www.angelo-jp.com/hotel?shop_id=25",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-70802"
+    ],
+    "name": "さんかく山 CAMP FIELD",
+    "officialUrl": "https://sankakuyama.camp/",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "閉館",
+        "value": "2026年9月27日をもって営業を終了した。公式サイトの「営業終了のお知らせ」に「さんかく山 CAMP FIELD は、2026年9月27日（日）をもちまして、営業を終了いたしました」と明記されている",
+        "sourceUrl": "https://sankakuyama.camp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒421-2118 静岡県静岡市葵区内牧955",
+        "sourceUrl": "https://sankakuyama.camp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
