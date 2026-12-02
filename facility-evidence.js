@@ -130366,6 +130366,8451 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-minatoyu"
+    ],
+    "name": "湊湯",
+    "officialUrl": "http://www.minatoyu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒104-0043 東京都中央区湊１−６−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-58",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3551-0667",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-58",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００ （最終受付２３：００）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-58",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-58",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・軟水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・ジェット（超音波）・バイブラ・シルク風呂・電気風呂・立ちシャワー・深夜の営業・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・バリアフリー・綿棒・ドライヤー・木の下足札・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-58",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-chuo-hinodeyu"
+    ],
+    "name": "佃 日の出湯",
+    "officialUrl": "http://www.268chuou.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒104-0051 東京都中央区佃１−６−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-63",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3532-1629",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-63",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-63",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-63",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・ジェット（超音波）・電気風呂・体重計（現代型）・ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-63",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-tsukishimaonsen"
+    ],
+    "name": "月島温泉",
+    "officialUrl": "http://www.268chuou.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒104-0052 東京都中央区月島３−４−５−２F",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-65",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3531-1126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-65",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：３０－２２：００、土・日・祝日１４：００－２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-65",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-65",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・軟水風呂・ランドリー・ジェット（超音波）・バイブラ・電気風呂・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-65",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kachidokiyu"
+    ],
+    "name": "勝どき湯",
+    "officialUrl": "http://www.268chuou.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒104-0054 東京都中央区勝どき３−９−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-66",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-5560-1019",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-66",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-66",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火・日曜 （土曜は営業）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-66",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・荷物一時預かり・ランドリー・ジェット（超音波）・バイブラ・無料シャンプー＆ボディーソープ・バリアフリー・ドライヤー・体重計（レトロ）・木の下足札・ベビーベッド・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-66",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-jisshiyu"
+    ],
+    "name": "十思湯",
+    "officialUrl": "http://www.268chuou.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒103-0001 東京都中央区日本橋小伝馬町５−１９",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-67",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-6264-9920",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-67",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００ （最終受付２２：３０）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-67",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "日曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-67",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ジェット（超音波）・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（現代型）・バリアフリー・ドライヤー・ＡＥＤ・ベビーベッド・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-67",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-taito-hinodeyu"
+    ],
+    "name": "元浅草 日の出湯",
+    "officialUrl": "http://hinodeyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒111-0041 東京都台東区元浅草２−１０−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-72",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3841-0969",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-72",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２２：４０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-72",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-72",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・サウナ・荷物一時預かり・ランドリー・ジェット（超音波）・飲み物の販売・ドライヤー",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-72",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-akuapureisuasahi"
+    ],
+    "name": "アクアプレイス旭",
+    "officialUrl": "https://www.taitosento.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒111-0032 東京都台東区浅草５−１０−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-77",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3872-3091",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-77",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２５：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-77",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-77",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・深夜の営業・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・籐の脱衣籠・浴室のタイル絵・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-77",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-taito-tsurunoyu"
+    ],
+    "name": "浅草 鶴の湯",
+    "officialUrl": "https://www.taitosento.com/tsurunoyu-asakusa/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒111-0032 東京都台東区浅草５−４８−４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-78",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3872-7753",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-78",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-78",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜 （祝日の場合は営業、前日休）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-78",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・シルク風呂・電気風呂・座風呂・ラドン浴・立ちシャワー・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・木の下足札・お釜型ドライヤー・宮造り建築・格天井・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-78",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-teiryuusen"
+    ],
+    "name": "堤柳泉",
+    "officialUrl": "https://www.taitosento.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒111-0031 東京都台東区千束４−５−４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-80",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3871-2395",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-80",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１３：００−２２：００ 日曜、祝日は１２：００から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-80",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-80",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・薬湯・サウナ・水風呂・ぬる湯の浴槽（41度以下）・ランドリー・ジェット（超音波）・バイブラ・座風呂・寝風呂・立ちシャワー・飲食コーナー・体重計（現代型）・ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-80",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-fujinoyu"
+    ],
+    "name": "富士の湯",
+    "officialUrl": "https://www.taitosento.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒111-0023 東京都台東区橋場２−２１−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-81",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3876-9530",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-81",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-81",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-81",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・体重計（レトロ）・木の下足札・籐の脱衣籠・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-81",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-taito-housenyu"
+    ],
+    "name": "根岸 宝泉湯",
+    "officialUrl": "https://www.taitosento.com/housenyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒110-0003 東京都台東区根岸３−１４−１４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-88",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3875-4126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-88",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-88",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-88",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ぬる湯の浴槽（41度以下）・Wi-Fi（無料）・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・ベビーベッド・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-88",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "東京都浴場組合の施設ページに「休業中」と表示されている",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-88",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shiromizuyu"
+    ],
+    "name": "白水湯",
+    "officialUrl": "https://shiromizuyu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒110-0013 東京都台東区入谷１−２１−１２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-89",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-6802-3316",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-89",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "９：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-89",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜 （祝日の場合は営業）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-89",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・Wi-Fi（無料）・ペンキ絵・朝湯・午前営業（休日）・朝湯・午前営業（平日）・ジェット（超音波）・バイブラ・電気風呂・立ちシャワー・深夜の営業・飲食コーナー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・オリジナル桶・ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-89",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-asahiyu"
+    ],
+    "name": "朝日湯",
+    "officialUrl": "https://www.taitosento.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒110-0001 東京都台東区谷中２−１８−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-96",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3821-5849",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-96",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１０：００−２５：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-96",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "年中無休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-96",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・薬湯・サウナ・あつ湯の浴槽・荷物一時預かり・ランドリー・朝湯・午前営業（平日）・朝湯・午前営業（休日）・ジェット（超音波）・バイブラ・座風呂・備長炭・立ちシャワー・岩盤浴・深夜の営業・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・ドライヤー",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-96",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-bunkyo-daikokuyu"
+    ],
+    "name": "大塚 大黒湯",
+    "officialUrl": "http://www.sentou-bunkyo.com/daikokuyu.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒112-0012 東京都文京区大塚３−８−６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-99",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3941-5826",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-99",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-99",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、最終火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-99",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（現代型）・ドライヤー・体重計（レトロ）・木の下足札・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-99",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-akuagaadenmitsukoshiyu"
+    ],
+    "name": "アクアガーデン三越湯",
+    "officialUrl": "https://minatobranch.com/bath_house#mithukoshiyu",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒108-0072 東京都港区白金５−１２−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-107",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3473-4126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-107",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２２：００ （最終入場２１：３０）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-107",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜～日曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-107",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・岩風呂・駐車場（有料）・無料シャンプー＆ボディーソープ・体重計（現代型）・オリジナル桶・ドライヤー・血圧計・木の下足札・庭",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-107",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-azabukokubisuionsentakenoyu"
+    ],
+    "name": "麻布黒美水温泉 竹の湯",
+    "officialUrl": "https://takenoyuazabu.wixsite.com/takeno-yu",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒106-0047 東京都港区南麻布１−１５−１２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-108",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3453-1446",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-108",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-108",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月、金曜日",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-108",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・荷物一時預かり・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・血圧計・モザイクタイル絵（浴室）・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-108",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-arakawa-koganeyu"
+    ],
+    "name": "東日暮里 黄金湯",
+    "officialUrl": "https://arakawa-sento.jp/2026/03/07/ogonyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒116-0014 東京都荒川区東日暮里３−２７−１０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-114",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3891-4073",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-114",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-114",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-114",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・ランドリー・ジェット（超音波）・立ちシャワー・アイスの販売・飲み物の販売・休憩室・体重計（現代型）・綿棒・ドライヤー・木の下足札・ベビーベッド・煙突・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-114",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-arakawa-fujinoyu"
+    ],
+    "name": "荒川 藤の湯",
+    "officialUrl": "https://fujinoyu.studio.site/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒116-0002 東京都荒川区荒川３−１６−４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-125",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3807-1569",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-125",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-125",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-125",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・炭酸泉・軟水風呂・ぬる湯の浴槽（41度以下）・ランドリー・ジェット（超音波）・バイブラ・シルク風呂・電気風呂・立ちシャワー・深夜の営業・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・体重計（現代型）・ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-125",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kirakuyu"
+    ],
+    "name": "喜楽湯",
+    "officialUrl": "https://arakawa-sento.jp/2026/03/06/kirakuyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒116-0002 東京都荒川区荒川３−５９−１１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-126",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3805-2005",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-126",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００ （入店は22時半まで）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-126",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-126",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・ジェット（超音波）・バイブラ・座風呂・ラドン浴・立ちシャワー・深夜の営業・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・綿棒・ドライヤー・体重計（レトロ）・ベビーベッド・籐の脱衣籠・柱時計・庭・宮造り建築・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-126",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-taimurizooto"
+    ],
+    "name": "タイムリゾート",
+    "officialUrl": "https://arakawa-sento.jp/2026/03/06/taimurizoto/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒116-0001 東京都荒川区町屋４−４−１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-132",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3819-7941",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-132",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-132",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-132",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ぬる湯の浴槽（41度以下）・ランドリー・ジェット（超音波）・バイブラ・座風呂・寝風呂・ラドン浴・立ちシャワー・冷水枕・岩風呂・アイスの販売・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・綿棒・ドライヤー・血圧計・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-132",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nyuuebisu"
+    ],
+    "name": "ニュー恵美須",
+    "officialUrl": "https://arakawa-sento.jp/2026/03/06/nyuebisu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒116-0012 東京都荒川区東尾久４−１７−９",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-134",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3894-7602",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-134",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：３０−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-134",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第１、３月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-134",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・ランドリー・駐車場（無料）・ジェット（超音波）・電気風呂・座風呂・寝風呂・立ちシャワー・岩風呂・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・綿棒・ドライヤー・ＡＥＤ・血圧計・ベビーベッド・籐の脱衣籠・柱時計・お釜型ドライヤー・庭・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-134",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-oguyuurando"
+    ],
+    "name": "尾久ゆ～ランド",
+    "officialUrl": "https://arakawa-sento.jp/2026/03/08/yurando/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒116-0012 東京都荒川区東尾久５−２７−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-135",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-5692-1504",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-135",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２５：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-135",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜、水曜、木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-135",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・荷物一時預かり・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・深夜の営業・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・綿棒・ドライヤー・血圧計・木の下足札・ガス・ヒートポンプ",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-135",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "東京都浴場組合の施設ページに「休業中」と表示されている",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-135",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-arakawa-umenoyu"
+    ],
+    "name": "西尾久 梅の湯",
+    "officialUrl": "https://umenoyu.web-change.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒116-0011 東京都荒川区西尾久４−１３−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-137",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3893-1695",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-137",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２５：００ 日曜は８：００～１２：００も営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-137",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-137",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・荷物一時預かり・ランドリー・朝湯・午前営業（休日）・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・岩風呂・深夜の営業・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・バリアフリー・ドライヤー・ＡＥＤ・体重計（レトロ）・ぶらさがり健康器・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-137",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-sumida-takasagoyu"
+    ],
+    "name": "立川 高砂湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒130-0023 東京都墨田区立川４−１１−１２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-141",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3631-3233",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-141",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-141",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-141",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・荷物一時預かり・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・冷水枕・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・綿棒・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・籐の脱衣籠・柱時計・お釜型ドライヤー・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-141",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-sumida-matsunoyu"
+    ],
+    "name": "緑 松の湯",
+    "officialUrl": "http://www.matsuno-yu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒130-0021 東京都墨田区緑３−４−６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-143",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3846-8988",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-143",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００ 土曜、日曜は８：００～１３：００も営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-143",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-143",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・朝湯・午前営業（休日）・ジェット（超音波）・電気風呂・座風呂・寝風呂・立ちシャワー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・血圧計・木の下足札・ベビーベッド・柱時計・お釜型ドライヤー・宮造り建築・浴室のタイル絵・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-143",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-sumida-sakurayu"
+    ],
+    "name": "業平 さくら湯",
+    "officialUrl": "http://sakurayu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒130-0002 東京都墨田区業平４−６−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-151",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3623-6917",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-151",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-151",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 （祝日の場合は営業、翌日休）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-151",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・シルク風呂・立ちシャワー・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-151",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yakushiyu"
+    ],
+    "name": "薬師湯",
+    "officialUrl": "https://yakushiyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒131-0033 東京都墨田区向島３−４６−１０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-152",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3622-1545",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-152",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２６：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-152",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜（祝日の場合は要ホームページ確認）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-152",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・あつ湯の浴槽・荷物一時預かり・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・立ちシャワー・深夜の営業・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・血圧計・体重計（レトロ）・木の下足札・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-152",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-denkiyu"
+    ],
+    "name": "電気湯",
+    "officialUrl": "https://twitter.com/denkiyu1010",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒131-0046 東京都墨田区京島３−１０−１０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-159",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3610-8998",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-159",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００（最終受付２３：３０） 日曜は８：００−１２：００も営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-159",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "土曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-159",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・座風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・ドライヤー・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-159",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-dainihisanoyu"
+    ],
+    "name": "第二久の湯",
+    "officialUrl": "https://sites.google.com/view/hisanoyu",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒136-0072 東京都江東区大島１−３６−６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-180",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3637-1226",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-180",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-180",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-180",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・あつ湯の浴槽・荷物一時預かり・ペンキ絵・ランドリー・バイブラ・座風呂・立ちシャワー・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・体重計（レトロ）・ベビーベッド・ぶらさがり健康器・お釜型ドライヤー・庭・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-180",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-rakanyu"
+    ],
+    "name": "らかん湯",
+    "officialUrl": "https://saipon.jp/h/rakanyu",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒136-0072 東京都江東区大島２−３７−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-181",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3684-3775",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-181",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-181",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日は営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-181",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・冷水枕・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・血圧計・ベビーベッド・浴室のタイル絵・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-181",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nikonikoyu"
+    ],
+    "name": "ニコニコ湯",
+    "officialUrl": "https://adachi1010.tokyo/archives/473",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒120-0032 東京都足立区千住柳町２−１０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-202",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3882-6645",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-202",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-202",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜 営業の場合あり",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-202",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・Wi-Fi（無料）・ペンキ絵・ランドリー・ジェット（超音波）・寝風呂・立ちシャワー・冷水枕・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・柱時計・ぶらさがり健康器・お釜型ドライヤー・格天井・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-202",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kanenoyu"
+    ],
+    "name": "金の湯",
+    "officialUrl": "https://adachi1010.tokyo/archives/463",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒120-0032 東京都足立区千住柳町３６−８",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-203",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3881-5869",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-203",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-203",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜、第１水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-203",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・座風呂・寝風呂・立ちシャワー・岩風呂・駐車場（有料）・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・オリジナル桶・綿棒・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・柱時計・お釜型ドライヤー・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-203",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-takarayu"
+    ],
+    "name": "タカラ湯",
+    "officialUrl": "http://slowtime.net/takarayu",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒120-0041 東京都足立区千住元町２７−１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-204",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3881-2660",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-204",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２２：４５ （最終入店２２：１５）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-204",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第１木曜、金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-204",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・荷物一時預かり・ペンキ絵・駐車場（無料）・バイブラ・電気風呂・座風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・血圧計・体重計（レトロ）・ベビーベッド・籐の脱衣籠・柱時計・お釜型ドライヤー・庭・宮造り建築・格天井・浴室のタイル絵・懸魚・煙突・薪・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-204",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-akebonoyu"
+    ],
+    "name": "曙湯",
+    "officialUrl": "https://akebonoyu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒120-0015 東京都足立区足立４−２２−３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-206",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3886-0706",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-206",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-206",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜、第１水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-206",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・ジェット（超音波）・バイブラ・座風呂・寝風呂・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・お釜型ドライヤー・宮造り建築・格天井・浴室のタイル絵・モザイクタイル絵（浴室）・煙突・薪",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-206",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-akemiyu"
+    ],
+    "name": "明美湯",
+    "officialUrl": "https://adachi1010.tokyo/archives/439",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒123-0851 東京都足立区梅田４−４０−２１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-209",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3887-1856",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-209",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-209",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜 ただし第５木曜は営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-209",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・バイブラ・立ちシャワー・岩風呂・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・綿棒・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・お釜型ドライヤー・宮造り建築・格天井・煙突・薪",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-209",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-wakamatsuyu"
+    ],
+    "name": "若松湯",
+    "officialUrl": "https://www.wakamatsuyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒120-0011 東京都足立区中央本町２−１９−１１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-210",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3886-5230",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-210",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-210",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-210",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・軟水風呂・Wi-Fi（無料）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・冷水枕・岩風呂・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・血圧計・ベビーベッド・お釜型ドライヤー・モザイクタイル絵（浴室）・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-210",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-eisenyu"
+    ],
+    "name": "永泉湯",
+    "officialUrl": "https://adachi1010.tokyo/archives/423",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒123-0841 東京都足立区西新井３−１０−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-212",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3897-2641",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-212",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-212",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-212",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・無料シャンプー＆ボディーソープ・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・籐の脱衣籠・お釜型ドライヤー・庭・宮造り建築・格天井・浴室のタイル絵・煙突・薪",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-212",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yudokorojinnobi"
+    ],
+    "name": "湯処じんのび",
+    "officialUrl": "https://adachi1010.tokyo/archives/313",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒123-0841 東京都足立区西新井６−４３−４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-213",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3890-8417",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-213",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２４：００ 日曜は１２時から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-213",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-213",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・荷物一時預かり・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・備長炭・立ちシャワー・飲食コーナー・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・体重計（現代型）・オリジナル桶・バリアフリー・綿棒・ドライヤー・血圧計・ベビーベッド・籐の脱衣籠・庭・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-213",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-adachi-takenoyu"
+    ],
+    "name": "関原 竹の湯",
+    "officialUrl": "https://adachi1010.tokyo/archives/411",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒123-0852 東京都足立区関原１−９−１３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-216",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3887-1501",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-216",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：５０−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-216",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜、水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-216",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・電気風呂・座風呂・寝風呂・立ちシャワー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・綿棒・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・籐の脱衣籠・お釜型ドライヤー・庭・煙突・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-216",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-okadayu"
+    ],
+    "name": "岡田湯",
+    "officialUrl": "http://okadayu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒123-0852 東京都足立区関原３−４３−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-219",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3886-3444",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-219",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２３：４５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-219",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-219",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・軟水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・駐車場（無料）・シルク風呂・電気風呂・壷風呂・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-219",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-adachi-tamanoyu"
+    ],
+    "name": "綾瀬 玉の湯",
+    "officialUrl": "https://adachi1010.tokyo/archives/378",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒120-0005 東京都足立区綾瀬２−３７−４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-227",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3602-2430",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-227",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-227",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜、第１木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-227",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・冷水枕・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・血圧計・お釜型ドライヤー・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-227",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-akuagaadensakaeyu"
+    ],
+    "name": "アクアガーデン栄湯",
+    "officialUrl": "https://katsushika1010.com/sento/%E3%82%A2%E3%82%AF%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%87%E3%83",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒124-0014 東京都葛飾区東四つ木３−４５−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-240",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3692-5206",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-240",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１７：００−２２：００、日・祝日１７：００−２１：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-240",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、火曜、木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-240",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・飲食コーナー・アイスの販売・飲み物の販売・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・木の下足札・ベビーベッド・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-240",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-katsushika-kotobukiyu"
+    ],
+    "name": "東四つ木 寿湯",
+    "officialUrl": "https://katsushika1010.com/sento/%E5%AF%BF%E6%B9%AF/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒124-0014 東京都葛飾区東四つ木４−１９−１４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-241",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3697-4497",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-241",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：１０−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-241",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-241",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・冷水枕・岩風呂・壷風呂・飲み物の販売・マッサージ器・体重計（現代型）・ベビーベッド・籐の脱衣籠・ぶらさがり健康器・お釜型ドライヤー・浴室のタイル絵・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-241",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-seikouyu"
+    ],
+    "name": "成弘湯",
+    "officialUrl": "https://katsushika1010.com/sento/%E6%88%90%E5%BC%98%E6%B9%AF/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒124-0012 東京都葛飾区立石６−３２−１９",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-244",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3697-6843",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-244",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-244",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-244",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・ぬる湯の浴槽（41度以下）・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・座風呂・寝風呂・立ちシャワー・飲み物の販売・体重計（現代型）・ドライヤー・懸魚・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-244",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-akuadorufinrando"
+    ],
+    "name": "アクアドルフィンランド",
+    "officialUrl": "https://katsushika1010.com/sento/アクアドルフィンランド/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒124-0012 東京都葛飾区立石７−１６−３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-245",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3693-2641",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-245",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-245",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜 祝日は営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-245",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・ランドリー・ジェット（超音波）・立ちシャワー・冷水枕・飲み物の販売・バリアフリー・ドライヤー・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-245",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kikunoyu"
+    ],
+    "name": "喜久の湯",
+    "officialUrl": "https://katsushika1010.com/sento/%E5%96%9C%E4%B9%85%E3%81%AE%E6%B9%AF/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒124-0013 東京都葛飾区東立石２−２１−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-246",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3691-3981",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-246",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-246",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-246",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・座風呂・備長炭・体重計（レトロ）・木の下足札・宮造り建築・格天井・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-246",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kouwayokujou"
+    ],
+    "name": "興和浴場",
+    "officialUrl": "https://katsushika1010.com/sento/%E8%88%88%E5%92%8C%E6%B5%B4%E5%A0%B4/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒125-0053 東京都葛飾区鎌倉４−１７−１４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-251",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3658-8359",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-251",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：２０−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-251",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-251",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・ペンキ絵・駐車場（無料）・ジェット（超音波）・バイブラ・寝風呂・立ちシャワー・飲み物の販売・マッサージ器・体重計（現代型）・ドライヤー・体重計（レトロ）・木の下足札・お釜型ドライヤー・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-251",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kanamachiyu"
+    ],
+    "name": "金町湯",
+    "officialUrl": "https://kanamatiyu1943.wixsite.com/kanamachiyu",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒125-0042 東京都葛飾区金町５−１４−９",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-256",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-6326-3805",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-256",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２２：００ （最終受付２１：３０）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-256",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜、木曜、金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-256",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・荷物一時預かり・ペンキ絵・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・体重計（レトロ）・木の下足札・籐の脱衣籠・柱時計・庭・宮造り建築・格天井・懸魚・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-256",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yuutopianijuuichi"
+    ],
+    "name": "ゆートピア２１",
+    "officialUrl": "https://katsushika1010.com/sento/%E3%82%86%E3%83%BC%E3%83%88%E3%83%94%E3%82%A221/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒125-0061 東京都葛飾区亀有３−３０−１２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-259",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3602-5574",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-259",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-259",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "土曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-259",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・軟水風呂・ランドリー・ジェット（超音波）・バイブラ・座風呂・寝風呂・立ちシャワー・冷水枕・飲み物の販売・マッサージ器・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・柱時計・お釜型ドライヤー・浴室のタイル絵・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-259",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-satsukiyu"
+    ],
+    "name": "さつき湯",
+    "officialUrl": "https://katsushika1010.com/sento/%E3%81%95%E3%81%A4%E3%81%8D%E6%B9%AF/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒124-0004 東京都葛飾区東堀切３−２７−９",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-270",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3602-1447",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-270",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：１５−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-270",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-270",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・冷水枕・飲み物の販売・マッサージ器・ドライヤー・血圧計・木の下足札・ベビーベッド・お釜型ドライヤー・薪",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-270",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nakanoyu"
+    ],
+    "name": "中の湯",
+    "officialUrl": "https://www.oyunofuji1010.com/gallery/1838/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒132-0035 東京都江戸川区平井６−４２−１１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-279",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3612-1004",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-279",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：３０ （入店受付２３：００まで）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-279",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-279",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台・サウナ・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・体重計（レトロ）・木の下足札・籐の脱衣籠・柱時計・お釜型ドライヤー・煙突・薪・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-279",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-tsurunoyu"
+    ],
+    "name": "つるの湯",
+    "officialUrl": "http://tsurunoyu.tokyo/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒134-0091 東京都江戸川区船堀２−１１−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-281",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3689-0676",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-281",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２４：００ （最終入店２３：１５）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-281",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-281",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・サウナ・水風呂・Wi-Fi（無料）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・冷水枕・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・木の下足札・籐の脱衣籠・お釜型ドライヤー・モザイクタイル絵（浴室）・煙突・薪・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-281",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-otomeyu"
+    ],
+    "name": "乙女湯",
+    "officialUrl": "https://www.oyunofuji1010.com/gallery/1839/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒134-0091 東京都江戸川区船堀７−３−１３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-283",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3689-1854",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-283",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００ 日・祝日１４：００～２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-283",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-283",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・岩風呂・飲食コーナー・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・綿棒・ドライヤー・木の下足札・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-283",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nigishiyu"
+    ],
+    "name": "仁岸湯",
+    "officialUrl": "https://www.oyunofuji1010.com/gallery/2088/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒132-0021 東京都江戸川区中央２−７−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-297",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3652-2307",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-297",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：３０−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-297",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-297",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・炭酸泉・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ペンキ絵・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（現代型）・オリジナル桶・バリアフリー・綿棒・ドライヤー・血圧計・木の下足札・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-297",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-azumayokusen"
+    ],
+    "name": "あづま浴泉",
+    "officialUrl": "https://www.oyunofuji1010.com/gallery/2067/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒132-0021 東京都江戸川区中央２−３４−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-300",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3654-0034",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-300",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２１：００ （２０：３０最終入店）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-300",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜、第１・第３木曜、第２土曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-300",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・あつ湯の浴槽・駐車場（無料）・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・木の下足札・ベビーベッド・お釜型ドライヤー・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-300",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-tomonoyu"
+    ],
+    "name": "友の湯",
+    "officialUrl": "http://tomonoyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒133-0052 東京都江戸川区東小岩５−１−３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-303",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3659-8160",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-303",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１３：００−２４：００ ※最終受付２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-303",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-303",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・軟水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-303",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shinjuku-takenoyu"
+    ],
+    "name": "改代町 竹の湯",
+    "officialUrl": "http://1010yuge-g.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒162-0802 東京都新宿区改代町２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-321",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3268-8544",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-321",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２２：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-321",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜、土曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-321",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・体重計（レトロ）・木の下足札・ベビーベッド・ぶらさがり健康器・お釜型ドライヤー・モザイクタイル絵（浴室）・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-321",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-daisantamanoyu"
+    ],
+    "name": "第三玉の湯",
+    "officialUrl": "http://1010yuge-g.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒162-0816 東京都新宿区白銀町１−４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-323",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3260-9326",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-323",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２５：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-323",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-323",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・炭酸泉・荷物一時預かり・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・冷水枕・深夜の営業・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・オリジナル桶・ドライヤー・木の下足札・ベビーベッド・ぶらさがり健康器・お釜型ドライヤー・格天井・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-323",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-bentenyu"
+    ],
+    "name": "弁天湯",
+    "officialUrl": "https://bentenyu.jimdo.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒162-0055 東京都新宿区余丁町５−１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-325",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3357-7370",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-325",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：３０−２５：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-325",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜 祝日は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-325",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ぬる湯の浴槽（41度以下）・荷物一時預かり・ペンキ絵・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・座風呂・寝風呂・立ちシャワー・岩風呂・壷風呂・深夜の営業・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・綿棒・ドライヤー・宮造り建築・格天井・浴室のタイル絵・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-325",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-taiseiyu"
+    ],
+    "name": "大星湯",
+    "officialUrl": "http://1010yuge-g.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒162-0066 東京都新宿区市谷台町１８−３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-326",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3351-7625",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-326",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：４５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-326",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 銭湯の日、しょうぶ湯、ゆず湯は営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-326",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・Wi-Fi（無料）・ランドリー・ジェット（超音波）・バイブラ・電気風呂・備長炭・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・ＡＥＤ・ベビーベッド・籐の脱衣籠・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-326",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-sekaiyu"
+    ],
+    "name": "世界湯",
+    "officialUrl": "http://1010yuge-g.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒169-0075 東京都新宿区高田馬場３−８−３１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-336",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3371-2409",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-336",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２５：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-336",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-336",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・岩風呂・深夜の営業・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（現代型）・バリアフリー・ドライヤー・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-336",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-minowayu"
+    ],
+    "name": "三の輪湯",
+    "officialUrl": "http://1010yuge-g.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒161-0034 東京都新宿区上落合３−３１−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-340",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3368-2661",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-340",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２５：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-340",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、第２・第４火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-340",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・シルク風呂・電気風呂・座風呂・寝風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・ベビーベッド・お釜型ドライヤー・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-340",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-fukunoyu"
+    ],
+    "name": "福の湯",
+    "officialUrl": "http://1010yuge-g.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒161-0033 東京都新宿区下落合４−２５−１０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-341",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3951-5925",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-341",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-341",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-341",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（レトロ）・格天井・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-341",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yuuzanakai"
+    ],
+    "name": "ゆ～ザ中井",
+    "officialUrl": "http://1010yuge-g.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒161-0032 東京都新宿区中落合１−１３−８",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-342",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3951-1289",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-342",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２５：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-342",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-342",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・血圧計・ベビーベッド・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-342",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shinjuku-sakaeyu"
+    ],
+    "name": "西落合 栄湯",
+    "officialUrl": "http://1010yuge-g.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒161-0031 東京都新宿区西落合２−６−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-343",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3953-6562",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-343",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-343",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-343",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・軟水風呂・ぬる湯の浴槽（41度以下）・ランドリー・ジェット（超音波）・バイブラ・座風呂・寝風呂・立ちシャワー・冷水枕・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・体重計（レトロ）・木の下足札・ベビーベッド・お釜型ドライヤー・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-343",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-houraiyu"
+    ],
+    "name": "宝来湯",
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_horai.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒150-0013 東京都渋谷区恵比寿３−３９−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-345",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3440-4700",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-345",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-345",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "土曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-345",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・ランドリー・ジェット（超音波）・バイブラ・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・血圧計・お釜型ドライヤー・ガス・ヒートポンプ",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-345",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shibuyasasazukaonsensakaeyu"
+    ],
+    "name": "渋谷笹塚温泉 栄湯",
+    "officialUrl": "http://sasazukasakaeyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒151-0073 東京都渋谷区笹塚２−９−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-350",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3377-3369",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-350",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００、第１・３日曜 １３：００−２４：００ （最終受付は閉店の３０分前まで）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-350",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜、木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-350",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・荷物一時預かり・ランドリー・ジェット（超音波）・立ちシャワー・深夜の営業・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-350",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shibuya-kannonyu"
+    ],
+    "name": "幡ケ谷 観音湯",
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_kannon.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒151-0072 東京都渋谷区幡ケ谷２−４６−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-351",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3377-5349",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-351",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-351",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-351",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・ランドリー・ジェット（超音波）・バイブラ・電気風呂・体重計（現代型）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-351",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-hagoromoyu"
+    ],
+    "name": "羽衣湯",
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_hagoromo.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒151-0071 東京都渋谷区本町３−２４−２０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-354",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3372-4118",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-354",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２５：３０ 日曜は１３時から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-354",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-354",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・荷物一時預かり・ランドリー・駐車場（無料）・ジェット（超音波）・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・岩風呂・深夜の営業・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・ドライヤー・ＡＥＤ・血圧計・ベビーベッド・懸魚・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-354",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "東京都浴場組合の施設ページに「休業中」と表示されている",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-354",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-sengokuyu"
+    ],
+    "name": "仙石湯",
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_sengoku.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒151-0066 東京都渋谷区西原２−２７−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-356",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3466-7219",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-356",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-356",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-356",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台・薬湯・サウナ・ランドリー・ジェット（超音波）・バイブラ・冷水枕・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・ドライヤー・体重計（レトロ）・お釜型ドライヤー・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-356",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shibuya-daikokuyu"
+    ],
+    "name": "代々木上原 大黒湯",
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_daikoku.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒151-0066 東京都渋谷区西原３−２４−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-357",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3485-1701",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-357",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２５：３０ 日曜は１２時から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-357",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-357",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・荷物一時預かり・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・ラドン浴・立ちシャワー・深夜の営業・飲み物の販売・体重計（レトロ）・籐の脱衣籠・ぶらさがり健康器・浴室のタイル絵・モザイクタイル絵（浴室）・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-357",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kenkouyokusen"
+    ],
+    "name": "健康浴泉",
+    "officialUrl": "http://kenkouyokusen.tokyo/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒164-0003 東京都中野区東中野３−１７−３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-359",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3362-3524",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-359",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：３０ 最終入場２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-359",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-359",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・炭酸泉・軟水風呂・ぬる湯の浴槽（41度以下）・ランドリー・ジェット（超音波）・シルク風呂・電気風呂・立ちシャワー・深夜の営業・飲食コーナー・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（現代型）・ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-359",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nakano-terunoyu"
+    ],
+    "name": "中野 照の湯",
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒164-0011 東京都中野区中央３−３０−６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-363",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3381-8051",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-363",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-363",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "土曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-363",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台・サウナ・ペンキ絵・ランドリー・ジェット（超音波）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-363",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nakano-takasagoyu"
+    ],
+    "name": "中野 高砂湯",
+    "officialUrl": "http://takasagoyu.jimdo.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒164-0011 東京都中野区中央４−４９−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-364",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3380-4126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-364",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-364",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-364",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・荷物一時預かり・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・冷水枕・深夜の営業・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（現代型）・バリアフリー・ドライヤー・血圧計・体重計（レトロ）・柱時計・お釜型ドライヤー・煙突・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-364",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shouwayokujou"
+    ],
+    "name": "昭和浴場",
+    "officialUrl": "https://showa-bathhouse.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒164-0011 東京都中野区中央５−２１−１２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-365",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3382-2414",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-365",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２５：３０ 金曜は翌３時まで営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-365",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-365",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・Wi-Fi（無料）・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・備長炭・立ちシャワー・深夜の営業・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・お釜型ドライヤー・モザイクタイル絵（浴室）・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-365",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kiyoharuyu"
+    ],
+    "name": "清春湯",
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒164-0013 東京都中野区弥生町２−１−９",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-369",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3373-0440",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-369",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２６：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-369",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-369",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・軟水風呂・ぬる湯の浴槽（41度以下）・荷物一時預かり・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・立ちシャワー・深夜の営業・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・柱時計・モザイクタイル絵（浴室）・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-369",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-tsukinoyu"
+    ],
+    "name": "月の湯",
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒164-0014 東京都中野区南台２−３０−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-370",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3381-8786",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-370",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-370",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-370",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台・薬湯・サウナ・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・座風呂・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・オリジナル桶・綿棒・ドライヤー・体重計（レトロ）・木の下足札・ベビーベッド・お釜型ドライヤー・格天井・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-370",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shouwayu"
+    ],
+    "name": "昭和湯",
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒165-0027 東京都中野区野方１−２１−１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-372",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3385-3886",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-372",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-372",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "土曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-372",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・あつ湯の浴槽・荷物一時預かり・ランドリー・ジェット（超音波）・バイブラ・電気風呂・立ちシャワー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・血圧計・体重計（レトロ）・ベビーベッド・柱時計・ぶらさがり健康器・お釜型ドライヤー・宮造り建築・浴室のタイル絵・モザイクタイル絵（浴室）・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-372",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-jouetsusen"
+    ],
+    "name": "上越泉",
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒165-0027 東京都中野区野方１−５１−１０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-373",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3388-9445",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-373",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２５：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-373",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-373",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・ジェット（超音波）・バイブラ・シルク風呂・座風呂・深夜の営業・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・体重計（レトロ）・お釜型ドライヤー・宮造り建築・格天井・煙突・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-373",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yamatoyu"
+    ],
+    "name": "大和湯",
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒165-0034 東京都中野区大和町４−１−３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-374",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3339-5089",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-374",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００ （最終入場２２：３０）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-374",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-374",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・炭酸泉・軟水風呂・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・ジェット（超音波）・シルク風呂・電気風呂・座風呂・立ちシャワー・冷水枕・飲食コーナー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・ドライヤー・ＡＥＤ・体重計（レトロ）・庭・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-374",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nakanokotobukiyuonsen"
+    ],
+    "name": "中野寿湯温泉",
+    "officialUrl": "https://nakano-kotobukiyu.studio.site/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒165-0026 東京都中野区新井１−１４−１３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-375",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3387-2047",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-375",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２４：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-375",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-375",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・座風呂・寝風呂・立ちシャワー・冷水枕・深夜の営業・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ぶらさがり健康器・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-375",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shinetsusen"
+    ],
+    "name": "新越泉",
+    "officialUrl": "http://shinetusen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒165-0026 東京都中野区新井５−１７−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-376",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3386-4917",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-376",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-376",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-376",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・軟水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・冷水枕・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・ベビーベッド・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-376",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-ichinoyu"
+    ],
+    "name": "一の湯",
+    "officialUrl": "http://www.ichino-yu.jp",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒165-0025 東京都中野区沼袋１−３９−１０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-378",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3386-2836",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-378",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "男湯１６：００−２６：００、女湯１６：００−２５：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-378",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-378",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台・露天風呂・サウナ・軟水風呂・あつ湯の浴槽・荷物一時預かり・Wi-Fi（無料）・ランドリー・ジェット（超音波）・バイブラ・寝風呂・立ちシャワー・冷水枕・岩風呂・深夜の営業・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・バリアフリー・綿棒・ドライヤー・血圧計・体重計（レトロ）・ベビーベッド・籐の脱衣籠・お釜型ドライヤー・庭・モザイクタイル絵（浴室）・懸魚・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-378",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-koutouyu"
+    ],
+    "name": "香藤湯",
+    "officialUrl": "https://suginami1010.com/kotoyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒166-0003 東京都杉並区高円寺南５−１−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-381",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3316-4514",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-381",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-381",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-381",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-381",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-suginami-tamanoyu"
+    ],
+    "name": "阿佐谷北 玉の湯",
+    "officialUrl": "https://suginami1010.com/tamanoyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒166-0001 東京都杉並区阿佐谷北１−１３−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-384",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3338-7860",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-384",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２５：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-384",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月・火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-384",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ぬる湯の浴槽（41度以下）・荷物一時預かり・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・冷水枕・深夜の営業・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・柱時計・お釜型ドライヤー・宮造り建築・格天井・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-384",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "東京都浴場組合の施設ページに「休業中」と表示されている",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-384",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-asagayaonsententokusen"
+    ],
+    "name": "阿佐ヶ谷温泉 天徳泉",
+    "officialUrl": "https://suginami1010.com/tentokusen/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒166-0001 東京都杉並区阿佐谷北２−２２−１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-385",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3338-6018",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-385",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２５：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-385",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-385",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・冷水枕・深夜の営業・アイスの販売・マッサージ器・ドライヤー・体重計（レトロ）・ぶらさがり健康器・お釜型ドライヤー・浴室のタイル絵・モザイクタイル絵（浴室）・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-385",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-suginamiyu"
+    ],
+    "name": "杉並湯",
+    "officialUrl": "https://suginami1010.com/suginamiyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒166-0011 東京都杉並区梅里１−１３−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-387",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3312-1221",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-387",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：４５−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-387",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-387",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・あつ湯の浴槽・荷物一時預かり・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・寝風呂・立ちシャワー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・柱時計・格天井・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-387",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-suginami-sakurayu"
+    ],
+    "name": "和田 桜湯",
+    "officialUrl": "https://suginami1010.com/sakurayu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒166-0012 東京都杉並区和田３−１１−９",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-390",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3381-8461",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-390",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-390",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-390",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・荷物一時預かり・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・冷水枕・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・血圧計・木の下足札・ベビーベッド・ぶらさがり健康器・お釜型ドライヤー・浴室のタイル絵・モザイクタイル絵（浴室）・煙突・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-390",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-dainitakarayu"
+    ],
+    "name": "第二宝湯",
+    "officialUrl": "https://suginami1010.com/daini-takarayu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒167-0031 東京都杉並区本天沼２−７−１３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-392",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3390-8623",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-392",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-392",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-392",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・電気風呂・備長炭・立ちシャワー・冷水枕・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・ドライヤー・体重計（レトロ）・柱時計・お釜型ドライヤー・煙突・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-392",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-igusayu"
+    ],
+    "name": "井草湯",
+    "officialUrl": "https://suginami1010.com/igusayu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒167-0022 東京都杉並区下井草５−３−１５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-393",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-6913-7226",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-393",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：３０−２２：３０ （最終入店２２：００）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-393",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-393",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・炭酸泉・軟水風呂・ぬる湯の浴槽（41度以下）・駐車場（無料）・ジェット（超音波）・バイブラ・シルク風呂・座風呂・立ちシャワー・飲食コーナー・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・体重計（現代型）・バリアフリー・ドライヤー・お釜型ドライヤー・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-393",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-hidenoyu"
+    ],
+    "name": "秀の湯",
+    "officialUrl": "https://hidenoyu.wixsite.com/index",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒167-0034 東京都杉並区桃井４−２−９",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-395",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3399-6112",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-395",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２５：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-395",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-395",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・炭酸泉・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・ジェット（超音波）・電気風呂・座風呂・立ちシャワー・岩風呂・深夜の営業・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・血圧計・柱時計・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-395",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yunorakudaitabashionsen"
+    ],
+    "name": "湯の楽代田橋温泉",
+    "officialUrl": "https://suginami1010.com/yunoraku/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒168-0063 東京都杉並区和泉１−１−４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-400",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3321-4938",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-400",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００ 日曜は１４：００から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-400",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-400",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・ジェット（超音波）・電気風呂・飲み物の販売・無料シャンプー＆ボディーソープ・綿棒・ドライヤー・血圧計",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-400",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-suginami-daikokuyu"
+    ],
+    "name": "和泉 大黒湯",
+    "officialUrl": "https://suginami1010.com/daikokuyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒168-0063 東京都杉並区和泉１−３４−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-401",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3328-2137",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-401",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-401",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜、水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-401",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・ペンキ絵・ランドリー・バイブラ・座風呂・立ちシャワー・マッサージ器・体重計（現代型）・ドライヤー・血圧計・ベビーベッド・お釜型ドライヤー・煙突・薪",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-401",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shinagawa-midoriyu"
+    ],
+    "name": "西大井 みどり湯",
+    "officialUrl": "http://www.shinagawa1010.jp/list/midoriyu.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒140-0015 東京都品川区西大井１−７−２６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-415",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3774-0744",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-415",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：４５−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-415",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-415",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・体重計（レトロ）・木の下足札・ベビーベッド・お釜型ドライヤー・煙突・薪・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-415",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-piisuyu"
+    ],
+    "name": "ピース湯",
+    "officialUrl": "http://www.shinagawa1010.jp/list/peaceyu.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒140-0015 東京都品川区西大井６−１５−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-416",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3772-5281",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-416",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-416",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、火曜 祝日は営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-416",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・軟水風呂・ぬる湯の浴槽（41度以下）・Wi-Fi（無料）・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・岩風呂・駐車場（有料）・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-416",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nakanobuonsenmatsunoyu"
+    ],
+    "name": "中延温泉 松の湯",
+    "officialUrl": "https://matsunoyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒142-0041 東京都品川区戸越６−２３−１５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-423",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3783-1832",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-423",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００ 日曜１０：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-423",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日月曜は営業（１５：００−２４：００）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-423",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・薬湯・サウナ・水風呂・炭酸泉・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・荷物一時預かり・Wi-Fi（無料）・ペンキ絵・ランドリー・駐車場（無料）・朝湯・午前営業（休日）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・岩風呂・深夜の営業・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・オリジナル桶・バリアフリー・ドライヤー・体重計（レトロ）・木の下足札・籐の脱衣籠・お釜型ドライヤー・庭・宮造り建築・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-423",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nakanobukinenyu"
+    ],
+    "name": "中延記念湯",
+    "officialUrl": "http://www.nakanobukinenyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒142-0064 東京都品川区旗の台４−１１−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-430",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3781-3095",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-430",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２５：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-430",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "年中無休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-430",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・深夜の営業・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・庭・煙突",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-430",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-ota-takenoyu"
+    ],
+    "name": "羽田 竹の湯",
+    "officialUrl": "http://ota1010.com/explore/%E7%AB%B9%E3%81%AE%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0043 東京都大田区羽田１−１２−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-432",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3741-2509",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-432",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-432",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-432",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台・薬湯・サウナ・ジェット（超音波）・バイブラ・座風呂・寝風呂",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-432",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shigenoyu"
+    ],
+    "name": "重の湯",
+    "officialUrl": "http://ota1010.com/explore/%E9%87%8D%E3%81%AE%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0043 東京都大田区羽田３−１６−１０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-433",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3743-3659",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-433",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-433",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜、土曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-433",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台・薬湯・サウナ・荷物一時預かり・ペンキ絵・ジェット（超音波）・バイブラ・座風呂・寝風呂・立ちシャワー・飲み物の販売・マッサージ器・ドライヤー・体重計（レトロ）・木の下足札・ベビーベッド・籐の脱衣籠・お釜型ドライヤー・庭・宮造り建築・格天井・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-433",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-ota-takarayu"
+    ],
+    "name": "宝湯",
+    "officialUrl": "http://ota1010.com/explore/%E5%AE%9D%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0033 東京都大田区東糀谷３−４−８",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-437",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3743-2027",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-437",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：３０ 日曜、祝日は１５時から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-437",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-437",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・ランドリー・駐車場（無料）・ジェット（超音波）・電気風呂・立ちシャワー・冷水枕・飲み物の販売・マッサージ器・体重計（現代型）・ドライヤー・体重計（レトロ）・木の下足札・ベビーベッド・ぶらさがり健康器・お釜型ドライヤー・モザイクタイル絵（浴室）・煙突・薪・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-437",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-sachinoyu"
+    ],
+    "name": "幸の湯",
+    "officialUrl": "http://ota1010.com/explore/%E5%B9%B8%E3%81%AE%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0034 東京都大田区西糀谷１−２５−１５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-438",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3741-4321",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-438",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "６：００−１１：００、１４：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-438",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-438",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・サウナ・水風呂・ランドリー・朝湯・午前営業（休日）・朝湯・午前営業（平日）・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・飲み物の販売・マッサージ器・体重計（現代型）・ドライヤー・ベビーベッド・籐の脱衣籠・お釜型ドライヤー・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-438",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-ota-kannonyu"
+    ],
+    "name": "西糀谷 観音湯",
+    "officialUrl": "http://ota1010.com/explore/%E8%A6%B3%E9%9F%B3%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0034 東京都大田区西糀谷３−２４−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-439",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3741-9410",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-439",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-439",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休 月末に翌月休告知",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-439",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台・サウナ・ランドリー",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-439",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shinnomigawayu"
+    ],
+    "name": "新呑川湯",
+    "officialUrl": "https://ota1010.com/explore/新呑川湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒143-0013 東京都大田区大森南１−２１−１１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-440",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3741-9406",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-440",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１１：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-440",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-440",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・炭酸泉・ランドリー・駐車場（無料）・朝湯・午前営業（平日）・朝湯・午前営業（休日）・ジェット（超音波）・バイブラ・シルク風呂・電気風呂・ラドン浴・立ちシャワー・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・木の下足札・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-440",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yuushitikamata"
+    ],
+    "name": "ゆ～シティー蒲田",
+    "officialUrl": "https://youcity26.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0052 東京都大田区蒲田１−２６−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-442",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-5711-1126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-442",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１１：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-442",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-442",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・サウナ・水風呂・荷物一時預かり・ランドリー・駐車場（無料）・朝湯・午前営業（休日）・朝湯・午前営業（平日）・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・冷水枕・飲食コーナー・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・ドライヤー・ベビーベッド・お釜型ドライヤー・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-442",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-ota-kotobukiyu"
+    ],
+    "name": "蒲田 寿湯",
+    "officialUrl": "http://ota1010.com/explore/%E5%AF%BF%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0052 東京都大田区蒲田３−８−６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-443",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3735-9400",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-443",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：４５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-443",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-443",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・飲み物の販売・マッサージ器・体重計（現代型）・ドライヤー・木の下足札・ベビーベッド・庭・煙突・薪",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-443",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kamataonsen"
+    ],
+    "name": "蒲田温泉",
+    "officialUrl": "https://kamata-onsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0053 東京都大田区蒲田本町２−２３−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-444",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3732-1126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-444",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１０：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-444",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-444",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・サウナ・水風呂・あつ湯の浴槽・荷物一時預かり・Wi-Fi（無料）・ランドリー・駐車場（無料）・朝湯・午前営業（休日）・朝湯・午前営業（平日）・ジェット（超音波）・バイブラ・電気風呂・深夜の営業・飲食コーナー・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・血圧計・木の下足札・お釜型ドライヤー・モザイクタイル絵（浴室）・煙突・薪・液体燃料・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-444",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "東京都浴場組合の施設ページに「休業中」と表示されている",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-444",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-taishouyu"
+    ],
+    "name": "大正湯",
+    "officialUrl": "http://ota1010.com/explore/%E5%A4%A7%E6%AD%A3%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0031 東京都大田区東蒲田１−２１−６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-445",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3731-6944",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-445",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-445",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-445",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・バイブラ・立ちシャワー・飲み物の販売・柱時計・ぶらさがり健康器・お釜型ドライヤー・煙突・薪・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-445",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-hasunumaonsen"
+    ],
+    "name": "はすぬま温泉",
+    "officialUrl": "https://www.hasunuma-onsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0051 東京都大田区西蒲田６−１６−１１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-448",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3734-0081",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-448",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-448",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-448",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・サウナ・水風呂・炭酸泉・ぬる湯の浴槽（41度以下）・荷物一時預かり・ランドリー・駐車場（無料）・バイブラ・立ちシャワー・深夜の営業・飲食コーナー・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（現代型）・バリアフリー・ドライヤー・木の下足札・ベビーベッド・浴室のタイル絵・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-448",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-tenjinyu"
+    ],
+    "name": "天神湯",
+    "officialUrl": "http://www.ota1010.com/tenjinyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0035 東京都大田区南蒲田１−７−２３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-449",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3731-7069",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-449",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２４：００ 土曜、祝日は１２時から、日曜は９時から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-449",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-449",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・あつ湯の浴槽・荷物一時預かり・ランドリー・駐車場（無料）・朝湯・午前営業（休日）・ジェット（超音波）・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・岩風呂・飲食コーナー・飲み物の販売・マッサージ器・体重計（現代型）・ドライヤー・籐の脱衣籠・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-449",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nuurandosagamiyu"
+    ],
+    "name": "ヌーランド さがみゆ",
+    "officialUrl": "http://www.nu-land.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0055 東京都大田区仲六郷２−７−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-452",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3739-1126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-452",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１０：００−２３：００ 火曜日は入浴のみ営業（休憩施設はｃｌｏｓｅ）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-452",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-452",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・サウナ・水風呂・荷物一時預かり・Wi-Fi（無料）・ランドリー・駐車場（無料）・朝湯・午前営業（休日）・朝湯・午前営業（平日）・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・飲食コーナー・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・ＡＥＤ・血圧計・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-452",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-ota-terunoyu"
+    ],
+    "name": "仲六郷 照の湯",
+    "officialUrl": "http://ota1010.com/explore/照の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0055 東京都大田区仲六郷３−２３−６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-454",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "090-8490-8272",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-454",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２２：００ 土、日、祝は１０時から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-454",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜、木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-454",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・薬湯・サウナ・水風呂・ペンキ絵・ランドリー・朝湯・午前営業（休日）・ジェット（超音波）・電気風呂",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-454",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-taiheiyu"
+    ],
+    "name": "太平湯",
+    "officialUrl": "http://ota1010.com/explore/%E5%A4%AA%E5%B9%B3%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0045 東京都大田区南六郷１−５−１７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-456",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3738-1665",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-456",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２１：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-456",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜、金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-456",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台・サウナ・ペンキ絵・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・岩盤浴・飲み物の販売・マッサージ器・体重計（レトロ）・木の下足札・ベビーベッド・ぶらさがり健康器・お釜型ドライヤー・宮造り建築・モザイクタイル絵（浴室）・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-456",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-daigosagamiyu"
+    ],
+    "name": "第五相模湯",
+    "officialUrl": "http://ota1010.com/explore/第五相模湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒144-0045 東京都大田区南六郷２−７−２０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-457",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3738-6249",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-457",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-457",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-457",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・ランドリー",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-457",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kusatsuyu"
+    ],
+    "name": "草津湯",
+    "officialUrl": "http://ota1010.com/explore/%E8%8D%89%E6%B4%A5%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒146-0094 東京都大田区東矢口２−７−２１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-458",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3758-2375",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-458",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１２：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-458",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-458",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・飲食コーナー・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・ベビーベッド・お釜型ドライヤー・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-458",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-miyakoyu"
+    ],
+    "name": "都湯",
+    "officialUrl": "http://ota1010.com/explore/%E9%83%BD%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒146-0092 東京都大田区下丸子４−３−１１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-460",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3759-7575",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-460",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：３０−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-460",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日の場合は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-460",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ペンキ絵・ランドリー・駐車場（無料）・ジェット（超音波）・電気風呂・座風呂・立ちシャワー・マッサージ器・体重計（現代型）・ドライヤー・木の下足札・籐の脱衣籠・柱時計・お釜型ドライヤー・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-460",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-tenguyu"
+    ],
+    "name": "天狗湯",
+    "officialUrl": "http://ota1010.com/explore/%E7%AC%AC%E4%BA%8C%E5%A4%A9%E7%8B%97%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒143-0015 東京都大田区大森西２−１５−３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-463",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3761-0675",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-463",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：３０−２２：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-463",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜、第三水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-463",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・サウナ・水風呂・ランドリー・ジェット（超音波）・電気風呂・立ちシャワー・飲み物の販売・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・木の下足札・ベビーベッド・籐の脱衣籠・柱時計・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-463",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-oomoriyu"
+    ],
+    "name": "大森湯",
+    "officialUrl": "http://ota1010.com/explore/%E5%A4%A7%E6%A3%AE%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒143-0015 東京都大田区大森西３−８−１７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-464",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3764-7844",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-464",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-464",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第２、第４、第５火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-464",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・飲み物の販売・マッサージ器・体重計（現代型）・体重計（レトロ）・ベビーベッド・お釜型ドライヤー・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-464",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-atariyu"
+    ],
+    "name": "あたり湯",
+    "officialUrl": "http://ota1010.com/explore/%E3%81%82%E3%81%9F%E3%82%8A%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒143-0015 東京都大田区大森西３−１１−２７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-465",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3761-7601",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-465",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-465",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-465",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・ランドリー・バイブラ・立ちシャワー・飲み物の販売・ドライヤー・体重計（レトロ）・木の下足札・お釜型ドライヤー・庭・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-465",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-hisamatsuonsen"
+    ],
+    "name": "久松温泉",
+    "officialUrl": "http://www.hisamatsu-onsen.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒146-0082 東京都大田区池上３−３１−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-467",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3751-0119",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-467",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１０：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-467",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜 祝日は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-467",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・サウナ・あつ湯の浴槽・駐車場（無料）・朝湯・午前営業（休日）・朝湯・午前営業（平日）・ジェット（超音波）・バイブラ・立ちシャワー・アイスの販売・飲み物の販売・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・体重計（レトロ）・ベビーベッド・お釜型ドライヤー・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-467",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "東京都浴場組合の施設ページに「休業中」と表示されている",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-467",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-sakurakan"
+    ],
+    "name": "桜館",
+    "officialUrl": "https://sakurakan.info/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒146-0082 東京都大田区池上６−３５−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-468",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3754-2637",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-468",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１２：００−２５：００ 土、日、祝日は１０時から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-468",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-468",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・サウナ・水風呂・荷物一時預かり・ランドリー・駐車場（無料）・朝湯・午前営業（休日）・ジェット（超音波）・バイブラ・電気風呂・立ちシャワー・深夜の営業・飲食コーナー・アイスの販売・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・ドライヤー・木の下足札・ベビーベッド・ガス・ヒートポンプ",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-468",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "東京都浴場組合の施設ページに「休業中」と表示されている",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-468",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kugaharayu"
+    ],
+    "name": "久が原湯",
+    "officialUrl": "http://ota1010.com/explore/%E4%B9%85%E3%81%8C%E5%8E%9F%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒146-0085 東京都大田区久が原２−１４−１５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-469",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3754-4452",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-469",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２４：００ 土・日・祝日は１２：００より営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-469",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、第４火曜 祝日の場合は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-469",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・サウナ・水風呂・炭酸泉・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・駐車場（有料）・アイスの販売・飲み物の販売・マッサージ器・体重計（現代型）・オリジナル桶・バリアフリー・ドライヤー・血圧計・モザイクタイル絵（浴室）・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-469",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-dainikurinoyu"
+    ],
+    "name": "第二栗の湯",
+    "officialUrl": "http://ota1010.com/explore/%E7%AC%AC%E4%BA%8C%E6%A0%97%E3%81%AE%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒146-0091 東京都大田区鵜の木２−４６−１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-474",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3757-1450",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-474",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-474",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-474",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・あつ湯の浴槽・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・冷水枕・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・オリジナル桶・ドライヤー・血圧計・ベビーベッド・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-474",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-choufubentenyu"
+    ],
+    "name": "調布弁天湯",
+    "officialUrl": "http://ota1010.com/explore/%E8%AA%BF%E5%B8%83%E5%BC%81%E5%A4%A9%E6%B9%AF/?lang=ja",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒145-0073 東京都大田区北嶺町１０−１１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-477",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3720-4434",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-477",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-477",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、火曜、木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-477",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・サウナ・駐車場（無料）・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・マッサージ器・綿棒・ドライヤー・体重計（レトロ）・ベビーベッド・ぶらさがり健康器・お釜型ドライヤー・庭・浴室のタイル絵・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-477",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-hachimanyu"
+    ],
+    "name": "八幡湯",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/hachiman-yu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒154-0004 東京都世田谷区太子堂５−２１−４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-479",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3422-3275",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-479",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-479",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜、土曜、第３木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-479",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・電気風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・オリジナル桶・ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-479",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-komanoyu"
+    ],
+    "name": "駒の湯",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/koma-no-yu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒154-0024 東京都世田谷区三軒茶屋２−１７−１３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-480",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3421-4513",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-480",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-480",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜・火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-480",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・荷物一時預かり・ランドリー・ジェット（超音波）・バイブラ・電気風呂・立ちシャワー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・ＡＥＤ・籐の脱衣籠・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-480",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-setagaya-fujimiyu"
+    ],
+    "name": "太子堂 富士見湯",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/fujimi-yu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒154-0004 東京都世田谷区太子堂２−３３−１０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-486",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3421-0771",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-486",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-486",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-486",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・体重計（レトロ）・木の下足札・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-486",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "東京都浴場組合の施設ページに「休業中」と表示されている",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-486",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-chiyonoyu"
+    ],
+    "name": "千代の湯",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/chiyo-no-yu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒154-0024 東京都世田谷区三軒茶屋２−１２−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-487",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3410-2535",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-487",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-487",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-487",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台・薬湯・サウナ・ペンキ絵・ランドリー・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・お釜型ドライヤー・煙突・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-487",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "東京都浴場組合の施設ページに「休業中」と表示されている",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-487",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-setagayaonsenshikinoyu"
+    ],
+    "name": "世田谷温泉 四季の湯",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/setagaya-onsen-shiki-no-yu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒156-0054 東京都世田谷区桜丘２−１８−２６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-488",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3427-6312",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-488",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-488",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-488",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・ランドリー・駐車場（無料）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-488",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-tsukimiyuonsen"
+    ],
+    "name": "月見湯温泉",
+    "officialUrl": "http://tsukimiyu.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒156-0044 東京都世田谷区赤堤５−３６−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-493",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3321-6738",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-493",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-493",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-493",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・荷物一時預かり・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・備長炭・立ちシャワー・冷水枕・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・血圧計・体重計（レトロ）・木の下足札・籐の脱衣籠・お釜型ドライヤー・庭・宮造り建築・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-493",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-masuhoyu"
+    ],
+    "name": "増穂湯",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/masuho-yu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒157-0062 東京都世田谷区南烏山５−２１−１５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-499",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3300-2664",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-499",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：４５−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-499",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-499",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・軟水風呂・あつ湯の浴槽・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・マッサージ器・ドライヤー・体重計（レトロ）・木の下足札・籐の脱衣籠・お釜型ドライヤー・浴室のタイル絵・煙突・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-499",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-marushouyokujou"
+    ],
+    "name": "丸正浴場",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/marusho-yokujou/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒157-0067 東京都世田谷区喜多見４−３６−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-500",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3417-6804",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-500",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-500",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜、第３火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-500",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・駐車場（無料）・ジェット（超音波）・バイブラ・立ちシャワー・ドライヤー・木の下足札・ベビーベッド・浴室のタイル絵・モザイクタイル絵（浴室）・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-500",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yupaakurebirando"
+    ],
+    "name": "湯パークレビランド",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/yu-park-levee-land/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒157-0072 東京都世田谷区祖師谷１−２４−１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-502",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3484-6768",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-502",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-502",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜 祝日は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-502",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・Wi-Fi（無料）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（現代型）・バリアフリー・ドライヤー・ぶらさがり健康器・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-502",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kurinoyu"
+    ],
+    "name": "栗の湯",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/kuri-no-yu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒154-0014 東京都世田谷区新町１−３６−６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-510",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3702-3305",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-510",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-510",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、火曜、水曜 ※変更の場合もあるのでSNS等で要確認",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-510",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・サウナ・水風呂・荷物一時預かり・ランドリー・駐車場（無料）・シルク風呂・無料シャンプー＆ボディーソープ・体重計（現代型）・ドライヤー・木の下足札・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-510",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-setagaya-sakaeyu"
+    ],
+    "name": "用賀 栄湯",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/youga_sakae-yu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒158-0097 東京都世田谷区用賀４−３１−３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-511",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3700-8102",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-511",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-511",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-511",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・ドライヤー・体重計（レトロ）・ベビーベッド・お釜型ドライヤー・モザイクタイル絵（浴室）・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-511",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-meguro-midoriyu"
+    ],
+    "name": "緑が丘 みどり湯",
+    "officialUrl": "http://midoriyururi.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒152-0034 東京都目黒区緑が丘２−７−１４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-520",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3717-4516",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-520",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１３：００−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-520",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-520",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・あつ湯の浴槽・荷物一時預かり・ランドリー・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・飲み物の販売・綿棒・ドライヤー・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-520",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-meguro-asahiyu"
+    ],
+    "name": "平町 旭湯",
+    "officialUrl": "http://1010meguro.tokyo/map/more/asahiyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒152-0032 東京都目黒区平町１−２５−２３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-521",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3717-2641",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-521",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-521",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-521",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・あつ湯の浴槽・荷物一時預かり・Wi-Fi（無料）・ランドリー・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・冷水枕・飲み物の販売・ドライヤー・体重計（レトロ）・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-521",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yuuyurandoazuma"
+    ],
+    "name": "湯〜ゆランドあずま",
+    "officialUrl": "https://toshima-1010.com/public_bath/public_bath-113/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒171-0021 東京都豊島区西池袋４−１３−９",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-528",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3986-6997",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-528",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２５：３０ 日曜は１４：００から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-528",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-528",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・ランドリー",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-528",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kenkourandosuehiroyu"
+    ],
+    "name": "健康ランド末広湯",
+    "officialUrl": "https://toshima-1010.com/public_bath/suehiroyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒171-0044 東京都豊島区千早２−１４−１３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-533",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3957-6274",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-533",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２４：３０ 日祝は１５：００～",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-533",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜 祝日は営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-533",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・ランドリー・駐車場（無料）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-533",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-miyashitayu"
+    ],
+    "name": "宮下湯",
+    "officialUrl": "https://toshima-1010.com/public_bath/miyashitayu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒170-0002 東京都豊島区巣鴨１−３０−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-546",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3941-0379",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-546",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-546",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-546",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・軟水風呂・ランドリー・ジェット（超音波）・バイブラ・座風呂・寝風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・体重計（レトロ）・木の下足札・柱時計・お釜型ドライヤー・ヒートポンプ",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-546",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yasuraginoyunyuutsubaki"
+    ],
+    "name": "やすらぎの湯 ニュー椿",
+    "officialUrl": "https://toshima-1010.com/public_bath/newtsubaki/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒170-0002 東京都豊島区巣鴨５−２０−３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-548",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3918-1720",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-548",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-548",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-548",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・座風呂・寝風呂・立ちシャワー・冷水枕・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・オリジナル桶・ドライヤー・血圧計・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-548",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-ootsukakinenyu"
+    ],
+    "name": "大塚記念湯",
+    "officialUrl": "https://toshima-1010.com/public_bath/otsukakinenyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒170-0005 東京都豊島区南大塚３−３８−１５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-552",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3986-0126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-552",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２５：００ ２Ｆサウナ（別料金）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-552",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-552",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・荷物一時預かり・Wi-Fi（無料）・ランドリー・ジェット（超音波）・バイブラ・シルク風呂・座風呂・寝風呂・立ちシャワー・深夜の営業・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・お釜型ドライヤー・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-552",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-katoriyu"
+    ],
+    "name": "香取湯",
+    "officialUrl": "https://toshima-1010.com/public_bath/katoriyu/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒170-0003 東京都豊島区駒込６−１６−６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-554",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3917-5582",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-554",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：３０−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-554",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-554",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・あつ湯の浴槽・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（現代型）・ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-554",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-ebisuyu"
+    ],
+    "name": "えびす湯",
+    "officialUrl": "https://www.facebook.com/kitasento/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒114-0023 東京都北区滝野川１−１−２０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-556",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3910-7392",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-556",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-556",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-556",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "番台・サウナ・荷物一時預かり・ペンキ絵・ランドリー・駐車場（無料）・ジェット（超音波）・座風呂・立ちシャワー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・籐の脱衣籠・宮造り建築・格天井・煙突・薪",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-556",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kita-tsurunoyu"
+    ],
+    "name": "滝野川 鶴の湯",
+    "officialUrl": "https://x.com/TsuruTava",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒114-0023 東京都北区滝野川１−１８−８",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-557",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3910-7244",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-557",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００ 日曜は１４：００から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-557",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜、第3木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-557",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・冷水枕・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・体重計（レトロ）・ベビーベッド・柱時計・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-557",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-asukayamaonsen"
+    ],
+    "name": "飛鳥山温泉",
+    "officialUrl": "http://asuka1010.main.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒114-0023 東京都北区滝野川２−４３−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-558",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3910-1380",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-558",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：３０−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-558",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜、水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-558",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・ぬる湯の浴槽（41度以下）・荷物一時預かり・ランドリー・ジェット（超音波）・電気風呂・座風呂・立ちシャワー・冷水枕・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・血圧計・木の下足札・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-558",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kuaparesuyuuyuu"
+    ],
+    "name": "クアパレスゆうゆう",
+    "officialUrl": "https://www.facebook.com/kitasento/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒114-0023 東京都北区滝野川７−１１−８",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-561",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3916-0689",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-561",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１３：３０−２４：００ １月２日は朝湯を実施",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-561",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜 １月１日、３日は休業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-561",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・あつ湯の浴槽・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・アイスの販売・飲み物の販売・体重計（現代型）・ドライヤー・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-561",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kita-daikokuyu"
+    ],
+    "name": "上中里 大黒湯",
+    "officialUrl": "https://daikokuyu-kaminakazato.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒114-0016 東京都北区上中里２−３１−１２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-565",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3919-4476",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-565",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００ 日祝は１４：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-565",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-565",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・電気風呂・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ＡＥＤ・血圧計・木の下足札・籐の脱衣籠・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-565",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-toshimayu"
+    ],
+    "name": "豊島湯",
+    "officialUrl": "https://www.facebook.com/kitasento/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒114-0003 東京都北区豊島３−１９−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-569",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3919-0705",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-569",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日・土曜15：30−23：00、日曜・祝日15：00−23：00（最終入場22：30） ※ミストサウナは開店から22：00まで",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-569",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-569",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・ドライヤー・木の下足札・ベビーベッド・籐の脱衣籠・お釜型ドライヤー・宮造り建築・煙突・薪",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-569",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kita-housenyu"
+    ],
+    "name": "豊島 宝泉湯",
+    "officialUrl": "https://www.facebook.com/kitasento/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒114-0003 東京都北区豊島８−２３−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-571",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3919-3906",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-571",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２２：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-571",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜、木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-571",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・オリジナル桶・バリアフリー・ドライヤー・木の下足札・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-571",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yanagiyu"
+    ],
+    "name": "やなぎ湯",
+    "officialUrl": "https://twitter.com/yanagiyu_1010",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒114-0001 東京都北区東十条３−５−１５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-575",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3919-0364",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-575",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：３０−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-575",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 （祝日の場合は翌日休）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-575",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・炭酸泉・ぬる湯の浴槽（41度以下）・荷物一時預かり・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・シルク風呂・電気風呂・座風呂・寝風呂・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・体重計（現代型）・ドライヤー・木の下足札・籐の脱衣籠・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-575",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-juujouyu"
+    ],
+    "name": "十條湯",
+    "officialUrl": "https://x.com/jujoyu_1010",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒114-0031 東京都北区十条仲原１−１４−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-578",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3900-4600",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-578",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００－２３：００、日曜１１：００－２３：００ 喫茶店は月、火曜休み",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-578",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜、第３水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-578",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・朝湯・午前営業（休日）・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・冷水枕・飲み物の販売・マッサージ器・綿棒・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・籐の脱衣籠・お釜型ドライヤー・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-578",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-otamayu"
+    ],
+    "name": "お玉湯",
+    "officialUrl": "https://www.facebook.com/otamayu.akabane",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒115-0052 東京都北区赤羽北１−２５−１３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-580",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3909-5884",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-580",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：４５−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-580",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、水曜 （月曜祝日の場合は火曜）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-580",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・荷物一時預かり・Wi-Fi（無料）・ランドリー・ジェット（超音波）・バイブラ・座風呂・体重計（現代型）・ドライヤー・血圧計・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-580",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kita-fujinoyu"
+    ],
+    "name": "神谷 藤の湯",
+    "officialUrl": "https://www.facebook.com/kitasento/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒115-0043 東京都北区神谷３−２３−１２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-582",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3901-3078",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-582",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：３０−２３：３０ 日曜は8：30−12：00も営業（最終入店11：30）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-582",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-582",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・飲み物の販売・マッサージ器・綿棒・ドライヤー・体重計（レトロ）・木の下足札・お釜型ドライヤー・薪・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-582",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kita-heiwayu"
+    ],
+    "name": "神谷 平和湯",
+    "officialUrl": "https://www.facebook.com/kitasento/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒115-0043 東京都北区神谷３−４１−１３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-583",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3901-5660",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-583",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-583",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-583",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・薬湯・サウナ・水風呂・Wi-Fi（無料）・ランドリー・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・岩風呂・壷風呂・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・血圧計・体重計（レトロ）・ベビーベッド・お釜型ドライヤー・モザイクタイル絵（浴室）・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-583",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-hottorandomidoriyu"
+    ],
+    "name": "ＨＯＴランドみどり湯",
+    "officialUrl": "http://midoriyu.main.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒115-0042 東京都北区志茂３−２５−９",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-585",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-5249-1426",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-585",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００ 日曜１３：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-585",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、火曜（祝日の場合は営業）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-585",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・荷物一時預かり・Wi-Fi（無料）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・備長炭・立ちシャワー・冷水枕・岩風呂・飲食コーナー・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・血圧計・体重計（レトロ）・木の下足札・ベビーベッド・籐の脱衣籠・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-585",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-terumesuehiro"
+    ],
+    "name": "テルメ末広",
+    "officialUrl": "http://www.therme.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒115-0042 東京都北区志茂５−１６−１４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-586",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3901-6316",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-586",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-586",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜 （不定期連休あり）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-586",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・荷物一時預かり・Wi-Fi（無料）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・マッサージ器・ドライヤー・血圧計・体重計（レトロ）・ベビーベッド・籐の脱衣籠・ぶらさがり健康器・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-586",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yuurando"
+    ],
+    "name": "ゆーらんど",
+    "officialUrl": "https://1010itabashi.or.jp/facility/ゆーらんど/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒173-0004 東京都板橋区板橋１−４１−１３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-588",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3579-1126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-588",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１３：３０−２５：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-588",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 （祝日でも月曜休）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-588",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・Wi-Fi（無料）・ランドリー・ジェット（超音波）・バイブラ・座風呂・寝風呂・立ちシャワー・岩風呂・深夜の営業・飲食コーナー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・体重計（レトロ）・ベビーベッド・籐の脱衣籠・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-588",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-itabashi-sakurayu"
+    ],
+    "name": "板橋 さくら湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/さくら湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒173-0004 東京都板橋区板橋３−３９−１２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-590",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3961-3196",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-590",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２０：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-590",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜、木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-590",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・無料シャンプー＆ボディーソープ・体重計（現代型）・バリアフリー・綿棒・ドライヤー・木の下足札・ベビーベッド・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-590",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-dainifujimiyu"
+    ],
+    "name": "第二富士見湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/第二富士見湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒173-0034 東京都板橋区幸町２０−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-592",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3955-5622",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-592",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２４：００ 日曜、祝日は１５時から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-592",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "土曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-592",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・冷水枕・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・体重計（レトロ）・木の下足札・ベビーベッド・お釜型ドライヤー・浴室のタイル絵・煙突・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-592",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-aizenyu"
+    ],
+    "name": "愛染湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/愛染湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒173-0012 東京都板橋区大和町４６−７",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-595",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3962-4576",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-595",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14：30－22：20（女湯閉店22：30／男湯閉店23：00) 男性サウナは2時間まで、開店から22：30まで利用可（受付は22：00まで）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-595",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜、第４木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-595",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・Wi-Fi（無料）・ランドリー・ジェット（超音波）・電気風呂・立ちシャワー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・血圧計・お釜型ドライヤー・庭・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-595",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-akuasezon"
+    ],
+    "name": "アクアセゾン",
+    "officialUrl": "http://aqua-saison.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒174-0071 東京都板橋区常盤台３−１４−６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-599",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3967-4126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-599",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１３：３０−２３：００ 日曜は１２：００～２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-599",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-599",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・炭酸泉・軟水風呂・ぬる湯の浴槽（41度以下）・Wi-Fi（無料）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・シルク風呂・電気風呂・立ちシャワー・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・血圧計・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-599",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-paburibahakkou"
+    ],
+    "name": "パブリバ八光",
+    "officialUrl": "https://1010itabashi.or.jp/facility/パプリバ八光/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒174-0074 東京都板橋区東新町２−５６−１３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-601",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3956-6276",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-601",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２２：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-601",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜、水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-601",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・アイスの販売・ドライヤー・血圧計・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-601",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-itabashi-kotobukiyu"
+    ],
+    "name": "上板橋 寿湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/寿湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒174-0076 東京都板橋区上板橋１−２１−４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-602",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3933-4911",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-602",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-602",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜 ※月1回連休あり（その都度掲示）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-602",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・あつ湯の浴槽・バイブラ・座風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・体重計（レトロ）・木の下足札・ベビーベッド・籐の脱衣籠・柱時計・宮造り建築・格天井・浴室のタイル絵・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-602",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yuhausu"
+    ],
+    "name": "湯～ハウス",
+    "officialUrl": "https://1010itabashi.or.jp/facility/湯～-house/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒174-0076 東京都板橋区上板橋３−１８−１２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-603",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3932-1856",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-603",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：３０（最終入店２３：００） サウナ１５：００−２２：００（最終入店２１：３０）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-603",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜、月末の木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-603",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・炭酸泉・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（現代型）・ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-603",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-itabashi-daikokuyu"
+    ],
+    "name": "大谷口 大黒湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/大黒湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒173-0035 東京都板橋区大谷口１−４７−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-605",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3974-2953",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-605",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-605",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-605",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・岩風呂・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-605",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kuaparesufuji"
+    ],
+    "name": "クアパレス藤",
+    "officialUrl": "https://1010itabashi.or.jp/facility/クアパレス藤/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒173-0027 東京都板橋区南町３９−１０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-606",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3959-1126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-606",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２４：００ 日曜・祝日１４：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-606",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜、第1木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-606",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ぬる湯の浴槽（41度以下）・荷物一時預かり・Wi-Fi（無料）・ランドリー・駐車場（無料）・ジェット（超音波）・シルク風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（現代型）・綿棒・ドライヤー・木の下足札・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-606",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-itabashi-miyakoyu"
+    ],
+    "name": "みやこ湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/みやこ湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒173-0025 東京都板橋区熊野町３４−１４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-607",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3956-0631",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-607",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-607",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-607",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・バリアフリー・綿棒・ドライヤー・血圧計・籐の脱衣籠・柱時計・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-607",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kumanoyu"
+    ],
+    "name": "熊野湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/熊野湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒174-0056 東京都板橋区志村１−３２−２０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-610",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3960-5861",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-610",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-610",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-610",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・オリジナル桶・綿棒・ドライヤー・柱時計・お釜型ドライヤー・浴室のタイル絵・懸魚・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-610",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-itabashi-matsunoyu"
+    ],
+    "name": "志村 松の湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/松の湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒174-0056 東京都板橋区志村３−２８−６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-611",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3966-3911",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-611",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-611",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜、隔週土曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-611",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・あつ湯の浴槽・ペンキ絵・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・血圧計・木の下足札・ベビーベッド・籐の脱衣籠・お釜型ドライヤー・格天井・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-611",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kinokuniyu"
+    ],
+    "name": "紀の国湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/紀の国湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒174-0043 東京都板橋区坂下２−３３−４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-612",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3960-2536",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-612",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-612",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-612",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・飲食コーナー・飲み物の販売・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー・木の下足札・籐の脱衣籠・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-612",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-hatsuneyu"
+    ],
+    "name": "初音湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/初音湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒175-0094 東京都板橋区成増３−４１−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-614",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3930-8668",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-614",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-614",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-614",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・シルク風呂・電気風呂・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-614",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-iwanoyu"
+    ],
+    "name": "岩の湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/岩乃湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒175-0092 東京都板橋区赤塚６−１２−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-616",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3930-3750",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-616",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：００ 日曜は１３～２１時",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-616",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜、金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-616",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・バリアフリー・綿棒・ドライヤー・木の下足札・ベビーベッド・庭・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-616",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-tokiwakenkouonsen"
+    ],
+    "name": "ときわ健康温泉",
+    "officialUrl": "https://1010itabashi.or.jp/facility/ときわ健康温泉/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒174-0064 東京都板橋区中台１−２５−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-617",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3933-1487",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-617",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２３：００ 日曜は９：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-617",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-617",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・朝湯・午前営業（休日）・ジェット（超音波）・バイブラ・電気風呂・寝風呂・立ちシャワー・冷水枕・岩風呂・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・血圧計・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-617",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kousenyu"
+    ],
+    "name": "功泉湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/功泉湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒175-0045 東京都板橋区西台２−１７−２０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-619",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3933-2904",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-619",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-619",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-619",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ペンキ絵・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・備長炭・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・体重計（レトロ）・煙突・薪・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-619",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-koutokuyu"
+    ],
+    "name": "光徳湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/光徳湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒175-0083 東京都板橋区徳丸３−１１−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-621",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3933-8740",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-621",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００ 日曜は８：３０から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-621",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-621",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・炭酸泉・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・朝湯・午前営業（休日）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・体重計（レトロ）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-621",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-itabashi-koganeyu"
+    ],
+    "name": "徳丸 黄金湯",
+    "officialUrl": "https://1010itabashi.or.jp/facility/黄金湯/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒175-0083 東京都板橋区徳丸５−２−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-622",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-5398-3406",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-622",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-622",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日の場合は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-622",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・立ちシャワー・アイスの販売・飲み物の販売・体重計（現代型）・ドライヤー・体重計（レトロ）・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-622",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nerima-heiwayu"
+    ],
+    "name": "中村南 平和湯",
+    "officialUrl": "https://1010nerima.com/heiwayu",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒176-0025 東京都練馬区中村南３−１１−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-630",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3990-1666",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-630",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-630",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-630",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・温泉・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・ジェット（超音波）・バイブラ・飲み物の販売・マッサージ器・体重計（現代型）・ドライヤー・木の下足札・ベビーベッド・お釜型ドライヤー・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-630",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nakamurayokujou"
+    ],
+    "name": "中村浴場",
+    "officialUrl": "https://1010nerima.com/nakamurayokujou",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒176-0023 東京都練馬区中村北３−３−１１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-631",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3999-2610",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-631",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-631",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-631",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・ランドリー",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-631",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nukuiyokujou"
+    ],
+    "name": "貫井浴場",
+    "officialUrl": "https://1010nerima.com/nukuiyokujou",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒176-0021 東京都練馬区貫井２−２０−１６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-633",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3970-4126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-633",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-633",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-633",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・バイブラ・座風呂・寝風呂・ラドン浴・立ちシャワー・冷水枕・飲食コーナー・アイスの販売・飲み物の販売・マッサージ器・体重計（現代型）・ドライヤー・ベビーベッド・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-633",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yupoppo"
+    ],
+    "name": "ゆ～ポッポ",
+    "officialUrl": "https://www.yu-pop.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒179-0081 東京都練馬区北町６−４−１３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-636",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3933-3564",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-636",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００ ※入店は２２：００まで",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-636",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日は営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-636",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・座風呂・冷水枕・飲食コーナー・アイスの販売・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・バリアフリー・ドライヤー",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-636",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-ogawabasumanshon"
+    ],
+    "name": "小川バスマンション",
+    "officialUrl": "https://1010nerima.com/kikunoyu",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒179-0073 東京都練馬区田柄２−３２−２０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-638",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3939-0639",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-638",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-638",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-638",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・軟水風呂・ぬる湯の浴槽（41度以下）・ランドリー・ジェット（超音波）・電気風呂・座風呂・マッサージ器・体重計（レトロ）・木の下足札・お釜型ドライヤー・煙突・薪・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-638",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nerima-tatsumiyu"
+    ],
+    "name": "桜台 辰巳湯",
+    "officialUrl": "http://tatsumiyu-nerima.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒176-0002 東京都練馬区桜台４−４２−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-640",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3994-2680",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-640",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：３０−２４：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-640",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-640",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・シルク風呂・岩盤浴・マッサージ器・体重計（現代型）・ドライヤー・木の下足札・柱時計・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-640",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-nerimayuuyuuteimatsunoyu"
+    ],
+    "name": "練馬湯遊邸 松の湯",
+    "officialUrl": "https://x.com/matsunoyu_1010",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒177-0045 東京都練馬区石神井台７−１１−１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-642",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-6904-7667",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-642",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-642",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-642",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・立ちシャワー・冷水枕・飲食コーナー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・ドライヤー・体重計（レトロ）・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-642",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-misuzuyu"
+    ],
+    "name": "美寿々湯",
+    "officialUrl": "https://1010nerima.com/misuzuyu",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒178-0062 東京都練馬区大泉町６−１０−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-649",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3924-5010",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-649",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２２：３０ 日曜、祝日は１５：００から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-649",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜・金曜 祝日は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-649",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・ランドリー・ジェット（超音波）・座風呂・立ちシャワー・冷水枕・アイスの販売・飲み物の販売・マッサージ器・体重計（現代型）・ドライヤー・木の下足札・ベビーベッド・格天井・浴室のタイル絵・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-649",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-matsumiyu"
+    ],
+    "name": "松見湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒190-0021 東京都立川市羽衣町１−８−１２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-652",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-523-4771",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-652",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-652",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "２、１２、２２日",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-652",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ぬる湯の浴槽（41度以下）・荷物一時預かり・ペンキ絵・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・シルク風呂・電気風呂・寝風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・体重計（現代型）・ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-652",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-tachikawayuyashikiumenoyu"
+    ],
+    "name": "立川湯屋敷 梅の湯",
+    "officialUrl": "https://www.facebook.com/masato.saeki.33",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒190-0011 東京都立川市高松町３−１３−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-653",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-522-3800",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-653",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２４：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-653",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休 正月三が日を除く",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-653",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・荷物一時預かり・Wi-Fi（無料）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・壷風呂・岩盤浴・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・血圧計・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-653",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-hatonoyu"
+    ],
+    "name": "鳩の湯",
+    "officialUrl": "http://hatonoyu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒186-0002 東京都国立市東２−８−１９",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-654",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-572-0918",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-654",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１３：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-654",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-654",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・ペンキ絵・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・シルク風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・血圧計・体重計（レトロ）・木の下足札・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-654",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-fujimiyukenkousentoo"
+    ],
+    "name": "富士見湯健康セントー",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒207-0014 東京都東大和市南街６−１−２５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-655",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-567-1126",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-655",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-655",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜 祝日は営業、月末の火曜は営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-655",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ペンキ絵・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・シルク風呂・座風呂・岩風呂・飲食コーナー・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・ＡＥＤ・血圧計・体重計（レトロ）・ベビーベッド・お釜型ドライヤー・庭・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-655",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-shinmeiyu"
+    ],
+    "name": "神明湯",
+    "officialUrl": "https://shinmeiyu1126.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒207-0012 東京都東大和市新堀１−１４３２−５９",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-656",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-562-2711",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-656",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-656",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-656",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・アイスの販売・無料シャンプー＆ボディーソープ・マッサージ器・ドライヤー・ＡＥＤ・体重計（レトロ）・ベビーベッド・柱時計・ぶらさがり健康器・浴室のタイル絵・煙突・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-656",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-akishima-fujimiyu"
+    ],
+    "name": "中神町 富士見湯",
+    "officialUrl": "https://www.akishimafujimiyu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒196-0022 東京都昭島市中神町１２６０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-660",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-541-2081",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-660",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１２：００－翌日朝９：００まで （待合室は１０：００までご利用可能）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-660",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 （月曜祝日時は営業、翌火曜休業）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-660",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・荷物一時預かり・ランドリー・駐車場（無料）・朝湯・午前営業（休日）・朝湯・午前営業（平日）・ジェット（超音波）・バイブラ・電気風呂・寝風呂・ラドン浴・備長炭・立ちシャワー・アイスの販売・飲み物の販売・休憩室・マッサージ器・ドライヤー・体重計（レトロ）・ベビーベッド・お釜型ドライヤー・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-660",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-fuchu-asahiyu"
+    ],
+    "name": "宮西町 旭湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒183-0022 東京都府中市宮西町３−６−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-664",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-361-9362",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-664",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：００ 日曜は１４：００から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-664",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-664",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・あつ湯の浴槽・ペンキ絵・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・立ちシャワー・飲み物の販売・マッサージ器・体重計（現代型）・ドライヤー・体重計（レトロ）・木の下足札・ベビーベッド・柱時計・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-664",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-fuchuuyurakukansakurayu"
+    ],
+    "name": "府中湯楽館 桜湯",
+    "officialUrl": "https://twitter.com/UmenoyuSakurayu",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒183-0023 東京都府中市宮町１−２３−３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-666",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-319-0043",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-666",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-666",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-666",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・Wi-Fi（無料）・ランドリー・ジェット（超音波）・バイブラ・電気風呂・座風呂・立ちシャワー・駐車場（有料）・飲食コーナー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・オリジナル桶・ドライヤー・体重計（レトロ）・木の下足札・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-666",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-fuchu-matsunoyu"
+    ],
+    "name": "新町 松の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒183-0052 東京都府中市新町３−６−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-667",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-365-0204",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-667",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-667",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-667",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・ランドリー・ジェット（超音波）・バイブラ・座風呂・岩風呂・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・ドライヤー・血圧計・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-667",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-chofu-tsurunoyu"
+    ],
+    "name": "調布鶴の湯",
+    "officialUrl": "https://tsurunoyu1010.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒182-0034 東京都調布市下石原１−１０−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-669",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "６：００−２５：００ ※ １０：００−１２：００  清掃",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-669",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-669",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・ラドン浴・立ちシャワー・飲み物の販売・休憩室・マッサージ器・ドライヤー・体重計（レトロ）・木の下足札・お釜型ドライヤー・煙突・薪・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-669",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-jindaiyu"
+    ],
+    "name": "神代湯",
+    "officialUrl": "http://www.jindaiyu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒182-0007 東京都調布市菊野台１−１３−１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-670",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-489-2641",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-670",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-670",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜 （祝日は翌日休）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-670",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・荷物一時預かり・Wi-Fi（無料）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・岩風呂・飲食コーナー・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・柱時計・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-670",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-chofu-umenoyu"
+    ],
+    "name": "深大寺東町 梅の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒182-0012 東京都調布市深大寺東町６−９−５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-671",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-482-4526",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-671",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２２：３０ 日曜は１３：００から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-671",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-671",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・電気風呂・座風呂・寝風呂・ドライヤー・体重計（レトロ）・煙突・薪",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-671",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yunomorijindaiyu"
+    ],
+    "name": "湯の森 深大湯",
+    "officialUrl": "http://jindaiyu.web.fc2.com",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒182-0011 東京都調布市深大寺北町６−１７−３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-672",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-482-4652",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-672",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００ 日曜は１３：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-672",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜、第３水曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-672",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・炭酸泉・軟水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・アイスの販売・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・オリジナル桶・ドライヤー・木の下足札・ベビーベッド・柱時計・モザイクタイル絵（浴室）・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-672",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-tominoyu"
+    ],
+    "name": "富の湯",
+    "officialUrl": "https://tominoyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒201-0001 東京都狛江市西野川４−５−１４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-673",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3488-2272",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-673",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２４：００ 日曜は８：００−１２：００も営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-673",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-673",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ランドリー・駐車場（無料）・朝湯・午前営業（休日）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・体重計（レトロ）・木の下足札・ベビーベッド・柱時計・お釜型ドライヤー・庭・浴室のタイル絵・モザイクタイル絵（浴室）・煙突・薪・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-673",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "東京都浴場組合の施設ページに「休業中」と表示されている",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-673",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-oyudokoronogawa"
+    ],
+    "name": "お湯どころ野川",
+    "officialUrl": "https://twitter.com/oyudokoronogawa",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒201-0002 東京都狛江市東野川１−３０−１４",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-676",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "03-3488-2642",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-676",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１７：００−２４：００（最終入店２３：３０） 日曜、祝日は１５：００から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-676",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日は翌日休／毎月最後の月、火曜は連休（最終月曜が祝日の場合は前の週の月、火曜連休）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-676",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・荷物一時預かり・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・飲み物の販売・休憩室・マッサージ器・ドライヤー・体重計（レトロ）・木の下足札・浴室のタイル絵・煙突・薪",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-676",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-kyounanyokujou"
+    ],
+    "name": "境南浴場",
+    "officialUrl": "https://twitter.com/kyonan_sento",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒180-0023 東京都武蔵野市境南町３−１１−８",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-681",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0422-31-7347",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-681",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-681",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜、第２・第４木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-681",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・薬湯・サウナ・水風呂・ランドリー・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・冷水枕・飲み物の販売・マッサージ器・体重計（現代型）・ドライヤー・木の下足札・浴室のタイル絵・モザイクタイル絵（浴室）・煙突・薪・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-681",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-harunoyu"
+    ],
+    "name": "春の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒181-0013 東京都三鷹市下連雀３−３７−１２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-682",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0422-43-5832",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-682",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-682",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-682",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・あつ湯の浴槽・ランドリー・バイブラ・座風呂・立ちシャワー・冷水枕・マッサージ器・体重計（現代型）・ドライヤー・ベビーベッド・お釜型ドライヤー・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-682",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-mitaka-chiyonoyu"
+    ],
+    "name": "千代乃湯",
+    "officialUrl": "http://www.chiyonoyu.co.jp",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒181-0011 東京都三鷹市井口２−４−３１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-684",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0422-39-1010",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-684",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：００ （受付は２２：３０まで） 土曜、日曜、祝日は１３：００から営業",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-684",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-684",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・サウナ・水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・シルク風呂・電気風呂・立ちシャワー・壷風呂・飲食コーナー・アイスの販売・飲み物の販売・マッサージ器・バリアフリー・ドライヤー・ＡＥＤ・体重計（レトロ）・庭・浴室のタイル絵・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-684",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-higashimurayama-sakurayu"
+    ],
+    "name": "萩山町 桜湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒189-0012 東京都東村山市萩山町３−１５−１",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-689",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-391-0547",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-689",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-689",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜 祝日は翌日休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-689",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・立ちシャワー・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・綿棒・ドライヤー・血圧計・体重計（レトロ）・ベビーベッド・柱時計・お釜型ドライヤー・浴室のタイル絵・モザイクタイル絵（浴室）・ヒートポンプ",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-689",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-yupauzahibari"
+    ],
+    "name": "ゆパウザひばり",
+    "officialUrl": "http://www.yu-pauza.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒188-0001 東京都西東京市谷戸町３−１７−８",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-692",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-421-6773",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-692",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：３０ 日曜・祝日は１３：００−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-692",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-692",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・冷水枕・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・ドライヤー・血圧計・木の下足札・お釜型ドライヤー・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-692",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-koushinyu"
+    ],
+    "name": "庚申湯",
+    "officialUrl": "http://www.koushin-yu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒188-0014 東京都西東京市芝久保町１−１３−２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-693",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-465-0261",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-693",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-693",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜・第1火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-693",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・ぬる湯の浴槽（41度以下）・荷物一時預かり・ペンキ絵・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・シルク風呂・立ちシャワー・岩風呂・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・ドライヤー・木の下足札・籐の脱衣籠・お釜型ドライヤー・宮造り建築・格天井・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-693",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-gennoyu"
+    ],
+    "name": "源の湯",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒203-0014 東京都東久留米市東本町７−６",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-697",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-471-0005",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-697",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：３０−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-697",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-697",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・立ちシャワー・マッサージ器・体重計（現代型）・ドライヤー・お釜型ドライヤー",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-697",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-dainikitanoyu"
+    ],
+    "name": "第二喜多の湯",
+    "officialUrl": "https://2kitanoyu.business.site/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒203-0052 東京都東久留米市幸町１−５−１０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-698",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-471-2475",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-698",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１５：００−２２：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-698",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-698",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・あつ湯の浴槽・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・冷水枕・アイスの販売・飲み物の販売・休憩室・マッサージ器・体重計（現代型）・ドライヤー・血圧計・体重計（レトロ）・柱時計・お釜型ドライヤー・浴室のタイル絵・煙突・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-698",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-inariyu"
+    ],
+    "name": "稲荷湯",
+    "officialUrl": "http://www.hachinan.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒192-0904 東京都八王子市子安町１−２７−２０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-699",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-642-2825",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-699",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-699",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜 （祝日は翌日休）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-699",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・Wi-Fi（無料）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・電気風呂・座風呂・寝風呂・立ちシャワー・アイスの販売・飲み物の販売・無料シャンプー＆ボディーソープ・マッサージ器・体重計（現代型）・オリジナル桶・綿棒・ドライヤー・ベビーベッド・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-699",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-hachioji-matsunoyu"
+    ],
+    "name": "小門町 松の湯",
+    "officialUrl": "https://hachiouji-matsunoyu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒192-0054 東京都八王子市小門町１１９－３",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-700",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-622-5356",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-700",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１４：００−２３：３０",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-700",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-700",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・露天風呂・薬湯・サウナ・水風呂・炭酸泉・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・Wi-Fi（無料）・ランドリー・駐車場（無料）・ジェット（超音波）・バイブラ・座風呂・立ちシャワー・岩風呂・アイスの販売・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・体重計（現代型）・ドライヤー・体重計（レトロ）・木の下足札・ベビーベッド・柱時計・浴室のタイル絵・煙突・ガス",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-700",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-tokyo-ookurayu"
+    ],
+    "name": "大蔵湯",
+    "officialUrl": "http://www.ookurayu.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒194-0033 東京都町田市木曽町５２２",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-704",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "042-723-5664",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-704",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "１６：００−２３：００",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-704",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "金曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-704",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "フロント・サウナ・水風呂・軟水風呂・あつ湯の浴槽・ぬる湯の浴槽（41度以下）・ランドリー・駐車場（無料）・立ちシャワー・飲み物の販売・休憩室・無料シャンプー＆ボディーソープ・綿棒・ドライヤー・体重計（レトロ）・木の下足札・籐の脱衣籠・柱時計・庭・格天井・浴室のタイル絵・モザイクタイル絵（浴室）・煙突・液体燃料",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-704",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 

@@ -89139,5 +89139,3146 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.saiyoku.jp/id-1/213"
+  },
+  {
+    "id": "manual-tokyo-minatoyu",
+    "name": "湊湯",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "〒104-0043 東京都中央区湊１−６−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "中央区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-58",
+    "officialUrl": "http://www.minatoyu.jp/"
+  },
+  {
+    "id": "manual-tokyo-chuo-hinodeyu",
+    "name": "佃 日の出湯",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "〒104-0051 東京都中央区佃１−６−７",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "中央区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-63",
+    "officialUrl": "http://www.268chuou.com/"
+  },
+  {
+    "id": "manual-tokyo-tsukishimaonsen",
+    "name": "月島温泉",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "〒104-0052 東京都中央区月島３−４−５−２F",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "中央区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-65",
+    "officialUrl": "http://www.268chuou.com/"
+  },
+  {
+    "id": "manual-tokyo-kachidokiyu",
+    "name": "勝どき湯",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "〒104-0054 東京都中央区勝どき３−９−７",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "中央区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-66",
+    "officialUrl": "http://www.268chuou.com/"
+  },
+  {
+    "id": "manual-tokyo-jisshiyu",
+    "name": "十思湯",
+    "prefecture": "東京都",
+    "city": "中央区",
+    "address": "〒103-0001 東京都中央区日本橋小伝馬町５−１９",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "中央区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-67",
+    "officialUrl": "http://www.268chuou.com/"
+  },
+  {
+    "id": "manual-tokyo-taito-hinodeyu",
+    "name": "元浅草 日の出湯",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "〒111-0041 東京都台東区元浅草２−１０−５",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "台東区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-72",
+    "officialUrl": "http://hinodeyu.com/"
+  },
+  {
+    "id": "manual-tokyo-akuapureisuasahi",
+    "name": "アクアプレイス旭",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "〒111-0032 東京都台東区浅草５−１０−５",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "台東区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-77",
+    "officialUrl": "https://www.taitosento.com/"
+  },
+  {
+    "id": "manual-tokyo-taito-tsurunoyu",
+    "name": "浅草 鶴の湯",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "〒111-0032 東京都台東区浅草５−４８−４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "台東区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-78",
+    "officialUrl": "https://www.taitosento.com/tsurunoyu-asakusa/"
+  },
+  {
+    "id": "manual-tokyo-teiryuusen",
+    "name": "堤柳泉",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "〒111-0031 東京都台東区千束４−５−４",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "台東区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-80",
+    "officialUrl": "https://www.taitosento.com/"
+  },
+  {
+    "id": "manual-tokyo-fujinoyu",
+    "name": "富士の湯",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "〒111-0023 東京都台東区橋場２−２１−７",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "台東区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-81",
+    "officialUrl": "https://www.taitosento.com/"
+  },
+  {
+    "id": "manual-tokyo-taito-housenyu",
+    "name": "根岸 宝泉湯",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "〒110-0003 東京都台東区根岸３−１４−１４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "台東区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-88",
+    "officialUrl": "https://www.taitosento.com/housenyu/"
+  },
+  {
+    "id": "manual-tokyo-shiromizuyu",
+    "name": "白水湯",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "〒110-0013 東京都台東区入谷１−２１−１２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "台東区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-89",
+    "officialUrl": "https://shiromizuyu.jp/"
+  },
+  {
+    "id": "manual-tokyo-asahiyu",
+    "name": "朝日湯",
+    "prefecture": "東京都",
+    "city": "台東区",
+    "address": "〒110-0001 東京都台東区谷中２−１８−７",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "台東区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-96",
+    "officialUrl": "https://www.taitosento.com/"
+  },
+  {
+    "id": "manual-tokyo-bunkyo-daikokuyu",
+    "name": "大塚 大黒湯",
+    "prefecture": "東京都",
+    "city": "文京区",
+    "address": "〒112-0012 東京都文京区大塚３−８−６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "文京区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-99",
+    "officialUrl": "http://www.sentou-bunkyo.com/daikokuyu.html"
+  },
+  {
+    "id": "manual-tokyo-akuagaadenmitsukoshiyu",
+    "name": "アクアガーデン三越湯",
+    "prefecture": "東京都",
+    "city": "港区",
+    "address": "〒108-0072 東京都港区白金５−１２−１６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "港区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-107",
+    "officialUrl": "https://minatobranch.com/bath_house#mithukoshiyu"
+  },
+  {
+    "id": "manual-tokyo-azabukokubisuionsentakenoyu",
+    "name": "麻布黒美水温泉 竹の湯",
+    "prefecture": "東京都",
+    "city": "港区",
+    "address": "〒106-0047 東京都港区南麻布１−１５−１２",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "港区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-108",
+    "officialUrl": "https://takenoyuazabu.wixsite.com/takeno-yu"
+  },
+  {
+    "id": "manual-tokyo-arakawa-koganeyu",
+    "name": "東日暮里 黄金湯",
+    "prefecture": "東京都",
+    "city": "荒川区",
+    "address": "〒116-0014 東京都荒川区東日暮里３−２７−１０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "荒川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-114",
+    "officialUrl": "https://arakawa-sento.jp/2026/03/07/ogonyu/"
+  },
+  {
+    "id": "manual-tokyo-arakawa-fujinoyu",
+    "name": "荒川 藤の湯",
+    "prefecture": "東京都",
+    "city": "荒川区",
+    "address": "〒116-0002 東京都荒川区荒川３−１６−４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "荒川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-125",
+    "officialUrl": "https://fujinoyu.studio.site/"
+  },
+  {
+    "id": "manual-tokyo-kirakuyu",
+    "name": "喜楽湯",
+    "prefecture": "東京都",
+    "city": "荒川区",
+    "address": "〒116-0002 東京都荒川区荒川３−５９−１１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "荒川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-126",
+    "officialUrl": "https://arakawa-sento.jp/2026/03/06/kirakuyu/"
+  },
+  {
+    "id": "manual-tokyo-taimurizooto",
+    "name": "タイムリゾート",
+    "prefecture": "東京都",
+    "city": "荒川区",
+    "address": "〒116-0001 東京都荒川区町屋４−４−１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "荒川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-132",
+    "officialUrl": "https://arakawa-sento.jp/2026/03/06/taimurizoto/"
+  },
+  {
+    "id": "manual-tokyo-nyuuebisu",
+    "name": "ニュー恵美須",
+    "prefecture": "東京都",
+    "city": "荒川区",
+    "address": "〒116-0012 東京都荒川区東尾久４−１７−９",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "荒川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-134",
+    "officialUrl": "https://arakawa-sento.jp/2026/03/06/nyuebisu/"
+  },
+  {
+    "id": "manual-tokyo-oguyuurando",
+    "name": "尾久ゆ～ランド",
+    "prefecture": "東京都",
+    "city": "荒川区",
+    "address": "〒116-0012 東京都荒川区東尾久５−２７−５",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "荒川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-135",
+    "officialUrl": "https://arakawa-sento.jp/2026/03/08/yurando/"
+  },
+  {
+    "id": "manual-tokyo-arakawa-umenoyu",
+    "name": "西尾久 梅の湯",
+    "prefecture": "東京都",
+    "city": "荒川区",
+    "address": "〒116-0011 東京都荒川区西尾久４−１３−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "荒川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-137",
+    "officialUrl": "https://umenoyu.web-change.jp/"
+  },
+  {
+    "id": "manual-tokyo-sumida-takasagoyu",
+    "name": "立川 高砂湯",
+    "prefecture": "東京都",
+    "city": "墨田区",
+    "address": "〒130-0023 東京都墨田区立川４−１１−１２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "墨田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-141"
+  },
+  {
+    "id": "manual-tokyo-sumida-matsunoyu",
+    "name": "緑 松の湯",
+    "prefecture": "東京都",
+    "city": "墨田区",
+    "address": "〒130-0021 東京都墨田区緑３−４−６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "墨田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-143",
+    "officialUrl": "http://www.matsuno-yu.com/"
+  },
+  {
+    "id": "manual-tokyo-sumida-sakurayu",
+    "name": "業平 さくら湯",
+    "prefecture": "東京都",
+    "city": "墨田区",
+    "address": "〒130-0002 東京都墨田区業平４−６−５",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "墨田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-151",
+    "officialUrl": "http://sakurayu.jp/"
+  },
+  {
+    "id": "manual-tokyo-yakushiyu",
+    "name": "薬師湯",
+    "prefecture": "東京都",
+    "city": "墨田区",
+    "address": "〒131-0033 東京都墨田区向島３−４６−１０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "墨田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-152",
+    "officialUrl": "https://yakushiyu.com/"
+  },
+  {
+    "id": "manual-tokyo-denkiyu",
+    "name": "電気湯",
+    "prefecture": "東京都",
+    "city": "墨田区",
+    "address": "〒131-0046 東京都墨田区京島３−１０−１０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "墨田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-159",
+    "officialUrl": "https://twitter.com/denkiyu1010"
+  },
+  {
+    "id": "manual-tokyo-dainihisanoyu",
+    "name": "第二久の湯",
+    "prefecture": "東京都",
+    "city": "江東区",
+    "address": "〒136-0072 東京都江東区大島１−３６−６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "江東区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-180",
+    "officialUrl": "https://sites.google.com/view/hisanoyu"
+  },
+  {
+    "id": "manual-tokyo-rakanyu",
+    "name": "らかん湯",
+    "prefecture": "東京都",
+    "city": "江東区",
+    "address": "〒136-0072 東京都江東区大島２−３７−７",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "江東区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-181",
+    "officialUrl": "https://saipon.jp/h/rakanyu"
+  },
+  {
+    "id": "manual-tokyo-nikonikoyu",
+    "name": "ニコニコ湯",
+    "prefecture": "東京都",
+    "city": "足立区",
+    "address": "〒120-0032 東京都足立区千住柳町２−１０",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "足立区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-202",
+    "officialUrl": "https://adachi1010.tokyo/archives/473"
+  },
+  {
+    "id": "manual-tokyo-kanenoyu",
+    "name": "金の湯",
+    "prefecture": "東京都",
+    "city": "足立区",
+    "address": "〒120-0032 東京都足立区千住柳町３６−８",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "足立区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-203",
+    "officialUrl": "https://adachi1010.tokyo/archives/463"
+  },
+  {
+    "id": "manual-tokyo-takarayu",
+    "name": "タカラ湯",
+    "prefecture": "東京都",
+    "city": "足立区",
+    "address": "〒120-0041 東京都足立区千住元町２７−１",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "足立区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-204",
+    "officialUrl": "http://slowtime.net/takarayu"
+  },
+  {
+    "id": "manual-tokyo-akebonoyu",
+    "name": "曙湯",
+    "prefecture": "東京都",
+    "city": "足立区",
+    "address": "〒120-0015 東京都足立区足立４−２２−３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "足立区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-206",
+    "officialUrl": "https://akebonoyu.jp/"
+  },
+  {
+    "id": "manual-tokyo-akemiyu",
+    "name": "明美湯",
+    "prefecture": "東京都",
+    "city": "足立区",
+    "address": "〒123-0851 東京都足立区梅田４−４０−２１",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "足立区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-209",
+    "officialUrl": "https://adachi1010.tokyo/archives/439"
+  },
+  {
+    "id": "manual-tokyo-wakamatsuyu",
+    "name": "若松湯",
+    "prefecture": "東京都",
+    "city": "足立区",
+    "address": "〒120-0011 東京都足立区中央本町２−１９−１１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "足立区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-210",
+    "officialUrl": "https://www.wakamatsuyu.com/"
+  },
+  {
+    "id": "manual-tokyo-eisenyu",
+    "name": "永泉湯",
+    "prefecture": "東京都",
+    "city": "足立区",
+    "address": "〒123-0841 東京都足立区西新井３−１０−２",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "足立区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-212",
+    "officialUrl": "https://adachi1010.tokyo/archives/423"
+  },
+  {
+    "id": "manual-tokyo-yudokorojinnobi",
+    "name": "湯処じんのび",
+    "prefecture": "東京都",
+    "city": "足立区",
+    "address": "〒123-0841 東京都足立区西新井６−４３−４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "足立区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-213",
+    "officialUrl": "https://adachi1010.tokyo/archives/313"
+  },
+  {
+    "id": "manual-tokyo-adachi-takenoyu",
+    "name": "関原 竹の湯",
+    "prefecture": "東京都",
+    "city": "足立区",
+    "address": "〒123-0852 東京都足立区関原１−９−１３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "足立区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-216",
+    "officialUrl": "https://adachi1010.tokyo/archives/411"
+  },
+  {
+    "id": "manual-tokyo-okadayu",
+    "name": "岡田湯",
+    "prefecture": "東京都",
+    "city": "足立区",
+    "address": "〒123-0852 東京都足立区関原３−４３−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "足立区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-219",
+    "officialUrl": "http://okadayu.com/"
+  },
+  {
+    "id": "manual-tokyo-adachi-tamanoyu",
+    "name": "綾瀬 玉の湯",
+    "prefecture": "東京都",
+    "city": "足立区",
+    "address": "〒120-0005 東京都足立区綾瀬２−３７−４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "足立区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-227",
+    "officialUrl": "https://adachi1010.tokyo/archives/378"
+  },
+  {
+    "id": "manual-tokyo-akuagaadensakaeyu",
+    "name": "アクアガーデン栄湯",
+    "prefecture": "東京都",
+    "city": "葛飾区",
+    "address": "〒124-0014 東京都葛飾区東四つ木３−４５−７",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "葛飾区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-240",
+    "officialUrl": "https://katsushika1010.com/sento/%E3%82%A2%E3%82%AF%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%87%E3%83"
+  },
+  {
+    "id": "manual-tokyo-katsushika-kotobukiyu",
+    "name": "東四つ木 寿湯",
+    "prefecture": "東京都",
+    "city": "葛飾区",
+    "address": "〒124-0014 東京都葛飾区東四つ木４−１９−１４",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "葛飾区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-241",
+    "officialUrl": "https://katsushika1010.com/sento/%E5%AF%BF%E6%B9%AF/"
+  },
+  {
+    "id": "manual-tokyo-seikouyu",
+    "name": "成弘湯",
+    "prefecture": "東京都",
+    "city": "葛飾区",
+    "address": "〒124-0012 東京都葛飾区立石６−３２−１９",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "葛飾区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-244",
+    "officialUrl": "https://katsushika1010.com/sento/%E6%88%90%E5%BC%98%E6%B9%AF/"
+  },
+  {
+    "id": "manual-tokyo-akuadorufinrando",
+    "name": "アクアドルフィンランド",
+    "prefecture": "東京都",
+    "city": "葛飾区",
+    "address": "〒124-0012 東京都葛飾区立石７−１６−３",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "葛飾区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-245",
+    "officialUrl": "https://katsushika1010.com/sento/アクアドルフィンランド/"
+  },
+  {
+    "id": "manual-tokyo-kikunoyu",
+    "name": "喜久の湯",
+    "prefecture": "東京都",
+    "city": "葛飾区",
+    "address": "〒124-0013 東京都葛飾区東立石２−２１−１６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "葛飾区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-246",
+    "officialUrl": "https://katsushika1010.com/sento/%E5%96%9C%E4%B9%85%E3%81%AE%E6%B9%AF/"
+  },
+  {
+    "id": "manual-tokyo-kouwayokujou",
+    "name": "興和浴場",
+    "prefecture": "東京都",
+    "city": "葛飾区",
+    "address": "〒125-0053 東京都葛飾区鎌倉４−１７−１４",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "葛飾区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-251",
+    "officialUrl": "https://katsushika1010.com/sento/%E8%88%88%E5%92%8C%E6%B5%B4%E5%A0%B4/"
+  },
+  {
+    "id": "manual-tokyo-kanamachiyu",
+    "name": "金町湯",
+    "prefecture": "東京都",
+    "city": "葛飾区",
+    "address": "〒125-0042 東京都葛飾区金町５−１４−９",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "葛飾区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-256",
+    "officialUrl": "https://kanamatiyu1943.wixsite.com/kanamachiyu"
+  },
+  {
+    "id": "manual-tokyo-yuutopianijuuichi",
+    "name": "ゆートピア２１",
+    "prefecture": "東京都",
+    "city": "葛飾区",
+    "address": "〒125-0061 東京都葛飾区亀有３−３０−１２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "葛飾区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-259",
+    "officialUrl": "https://katsushika1010.com/sento/%E3%82%86%E3%83%BC%E3%83%88%E3%83%94%E3%82%A221/"
+  },
+  {
+    "id": "manual-tokyo-satsukiyu",
+    "name": "さつき湯",
+    "prefecture": "東京都",
+    "city": "葛飾区",
+    "address": "〒124-0004 東京都葛飾区東堀切３−２７−９",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "葛飾区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-270",
+    "officialUrl": "https://katsushika1010.com/sento/%E3%81%95%E3%81%A4%E3%81%8D%E6%B9%AF/"
+  },
+  {
+    "id": "manual-tokyo-nakanoyu",
+    "name": "中の湯",
+    "prefecture": "東京都",
+    "city": "江戸川区",
+    "address": "〒132-0035 東京都江戸川区平井６−４２−１１",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "江戸川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-279",
+    "officialUrl": "https://www.oyunofuji1010.com/gallery/1838/"
+  },
+  {
+    "id": "manual-tokyo-tsurunoyu",
+    "name": "つるの湯",
+    "prefecture": "東京都",
+    "city": "江戸川区",
+    "address": "〒134-0091 東京都江戸川区船堀２−１１−１６",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "江戸川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-281",
+    "officialUrl": "http://tsurunoyu.tokyo/"
+  },
+  {
+    "id": "manual-tokyo-otomeyu",
+    "name": "乙女湯",
+    "prefecture": "東京都",
+    "city": "江戸川区",
+    "address": "〒134-0091 東京都江戸川区船堀７−３−１３",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "江戸川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-283",
+    "officialUrl": "https://www.oyunofuji1010.com/gallery/1839/"
+  },
+  {
+    "id": "manual-tokyo-nigishiyu",
+    "name": "仁岸湯",
+    "prefecture": "東京都",
+    "city": "江戸川区",
+    "address": "〒132-0021 東京都江戸川区中央２−７−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "江戸川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-297",
+    "officialUrl": "https://www.oyunofuji1010.com/gallery/2088/"
+  },
+  {
+    "id": "manual-tokyo-azumayokusen",
+    "name": "あづま浴泉",
+    "prefecture": "東京都",
+    "city": "江戸川区",
+    "address": "〒132-0021 東京都江戸川区中央２−３４−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "江戸川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-300",
+    "officialUrl": "https://www.oyunofuji1010.com/gallery/2067/"
+  },
+  {
+    "id": "manual-tokyo-tomonoyu",
+    "name": "友の湯",
+    "prefecture": "東京都",
+    "city": "江戸川区",
+    "address": "〒133-0052 東京都江戸川区東小岩５−１−３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "江戸川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-303",
+    "officialUrl": "http://tomonoyu.com/"
+  },
+  {
+    "id": "manual-tokyo-shinjuku-takenoyu",
+    "name": "改代町 竹の湯",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "〒162-0802 東京都新宿区改代町２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "新宿区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-321",
+    "officialUrl": "http://1010yuge-g.jp/"
+  },
+  {
+    "id": "manual-tokyo-daisantamanoyu",
+    "name": "第三玉の湯",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "〒162-0816 東京都新宿区白銀町１−４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "新宿区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-323",
+    "officialUrl": "http://1010yuge-g.jp/"
+  },
+  {
+    "id": "manual-tokyo-bentenyu",
+    "name": "弁天湯",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "〒162-0055 東京都新宿区余丁町５−１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "新宿区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-325",
+    "officialUrl": "https://bentenyu.jimdo.com/"
+  },
+  {
+    "id": "manual-tokyo-taiseiyu",
+    "name": "大星湯",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "〒162-0066 東京都新宿区市谷台町１８−３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "新宿区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-326",
+    "officialUrl": "http://1010yuge-g.jp/"
+  },
+  {
+    "id": "manual-tokyo-sekaiyu",
+    "name": "世界湯",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "〒169-0075 東京都新宿区高田馬場３−８−３１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "新宿区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-336",
+    "officialUrl": "http://1010yuge-g.jp/"
+  },
+  {
+    "id": "manual-tokyo-minowayu",
+    "name": "三の輪湯",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "〒161-0034 東京都新宿区上落合３−３１−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "新宿区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-340",
+    "officialUrl": "http://1010yuge-g.jp/"
+  },
+  {
+    "id": "manual-tokyo-fukunoyu",
+    "name": "福の湯",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "〒161-0033 東京都新宿区下落合４−２５−１０",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "新宿区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-341",
+    "officialUrl": "http://1010yuge-g.jp/"
+  },
+  {
+    "id": "manual-tokyo-yuuzanakai",
+    "name": "ゆ～ザ中井",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "〒161-0032 東京都新宿区中落合１−１３−８",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "新宿区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-342",
+    "officialUrl": "http://1010yuge-g.jp/"
+  },
+  {
+    "id": "manual-tokyo-shinjuku-sakaeyu",
+    "name": "西落合 栄湯",
+    "prefecture": "東京都",
+    "city": "新宿区",
+    "address": "〒161-0031 東京都新宿区西落合２−６−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "新宿区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-343",
+    "officialUrl": "http://1010yuge-g.jp/"
+  },
+  {
+    "id": "manual-tokyo-houraiyu",
+    "name": "宝来湯",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "〒150-0013 東京都渋谷区恵比寿３−３９−５",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "渋谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-345",
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_horai.html"
+  },
+  {
+    "id": "manual-tokyo-shibuyasasazukaonsensakaeyu",
+    "name": "渋谷笹塚温泉 栄湯",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "〒151-0073 東京都渋谷区笹塚２−９−５",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "渋谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-350",
+    "officialUrl": "http://sasazukasakaeyu.com/"
+  },
+  {
+    "id": "manual-tokyo-shibuya-kannonyu",
+    "name": "幡ケ谷 観音湯",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "〒151-0072 東京都渋谷区幡ケ谷２−４６−７",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "渋谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-351",
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_kannon.html"
+  },
+  {
+    "id": "manual-tokyo-hagoromoyu",
+    "name": "羽衣湯",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "〒151-0071 東京都渋谷区本町３−２４−２０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "渋谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-354",
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_hagoromo.html"
+  },
+  {
+    "id": "manual-tokyo-sengokuyu",
+    "name": "仙石湯",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "〒151-0066 東京都渋谷区西原２−２７−５",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "渋谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-356",
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_sengoku.html"
+  },
+  {
+    "id": "manual-tokyo-shibuya-daikokuyu",
+    "name": "代々木上原 大黒湯",
+    "prefecture": "東京都",
+    "city": "渋谷区",
+    "address": "〒151-0066 東京都渋谷区西原３−２４−５",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "渋谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-357",
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_daikoku.html"
+  },
+  {
+    "id": "manual-tokyo-kenkouyokusen",
+    "name": "健康浴泉",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "address": "〒164-0003 東京都中野区東中野３−１７−３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "中野区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-359",
+    "officialUrl": "http://kenkouyokusen.tokyo/"
+  },
+  {
+    "id": "manual-tokyo-nakano-terunoyu",
+    "name": "中野 照の湯",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "address": "〒164-0011 東京都中野区中央３−３０−６",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "中野区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-363",
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf"
+  },
+  {
+    "id": "manual-tokyo-nakano-takasagoyu",
+    "name": "中野 高砂湯",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "address": "〒164-0011 東京都中野区中央４−４９−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "中野区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-364",
+    "officialUrl": "http://takasagoyu.jimdo.com/"
+  },
+  {
+    "id": "manual-tokyo-shouwayokujou",
+    "name": "昭和浴場",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "address": "〒164-0011 東京都中野区中央５−２１−１２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "中野区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-365",
+    "officialUrl": "https://showa-bathhouse.com/"
+  },
+  {
+    "id": "manual-tokyo-kiyoharuyu",
+    "name": "清春湯",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "address": "〒164-0013 東京都中野区弥生町２−１−９",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "中野区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-369",
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf"
+  },
+  {
+    "id": "manual-tokyo-tsukinoyu",
+    "name": "月の湯",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "address": "〒164-0014 東京都中野区南台２−３０−７",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "中野区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-370",
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf"
+  },
+  {
+    "id": "manual-tokyo-shouwayu",
+    "name": "昭和湯",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "address": "〒165-0027 東京都中野区野方１−２１−１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "中野区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-372",
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf"
+  },
+  {
+    "id": "manual-tokyo-jouetsusen",
+    "name": "上越泉",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "address": "〒165-0027 東京都中野区野方１−５１−１０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "中野区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-373",
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf"
+  },
+  {
+    "id": "manual-tokyo-yamatoyu",
+    "name": "大和湯",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "address": "〒165-0034 東京都中野区大和町４−１−３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "中野区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-374",
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf"
+  },
+  {
+    "id": "manual-tokyo-nakanokotobukiyuonsen",
+    "name": "中野寿湯温泉",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "address": "〒165-0026 東京都中野区新井１−１４−１３",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "中野区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-375",
+    "officialUrl": "https://nakano-kotobukiyu.studio.site/"
+  },
+  {
+    "id": "manual-tokyo-shinetsusen",
+    "name": "新越泉",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "address": "〒165-0026 東京都中野区新井５−１７−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "中野区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-376",
+    "officialUrl": "http://shinetusen.com/"
+  },
+  {
+    "id": "manual-tokyo-ichinoyu",
+    "name": "一の湯",
+    "prefecture": "東京都",
+    "city": "中野区",
+    "address": "〒165-0025 東京都中野区沼袋１−３９−１０",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "中野区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-378",
+    "officialUrl": "http://www.ichino-yu.jp"
+  },
+  {
+    "id": "manual-tokyo-koutouyu",
+    "name": "香藤湯",
+    "prefecture": "東京都",
+    "city": "杉並区",
+    "address": "〒166-0003 東京都杉並区高円寺南５−１−７",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "杉並区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-381",
+    "officialUrl": "https://suginami1010.com/kotoyu/"
+  },
+  {
+    "id": "manual-tokyo-suginami-tamanoyu",
+    "name": "阿佐谷北 玉の湯",
+    "prefecture": "東京都",
+    "city": "杉並区",
+    "address": "〒166-0001 東京都杉並区阿佐谷北１−１３−７",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "杉並区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-384",
+    "officialUrl": "https://suginami1010.com/tamanoyu/"
+  },
+  {
+    "id": "manual-tokyo-asagayaonsententokusen",
+    "name": "阿佐ヶ谷温泉 天徳泉",
+    "prefecture": "東京都",
+    "city": "杉並区",
+    "address": "〒166-0001 東京都杉並区阿佐谷北２−２２−１",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "杉並区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-385",
+    "officialUrl": "https://suginami1010.com/tentokusen/"
+  },
+  {
+    "id": "manual-tokyo-suginamiyu",
+    "name": "杉並湯",
+    "prefecture": "東京都",
+    "city": "杉並区",
+    "address": "〒166-0011 東京都杉並区梅里１−１３−７",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "杉並区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-387",
+    "officialUrl": "https://suginami1010.com/suginamiyu/"
+  },
+  {
+    "id": "manual-tokyo-suginami-sakurayu",
+    "name": "和田 桜湯",
+    "prefecture": "東京都",
+    "city": "杉並区",
+    "address": "〒166-0012 東京都杉並区和田３−１１−９",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "杉並区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-390",
+    "officialUrl": "https://suginami1010.com/sakurayu/"
+  },
+  {
+    "id": "manual-tokyo-dainitakarayu",
+    "name": "第二宝湯",
+    "prefecture": "東京都",
+    "city": "杉並区",
+    "address": "〒167-0031 東京都杉並区本天沼２−７−１３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "杉並区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-392",
+    "officialUrl": "https://suginami1010.com/daini-takarayu/"
+  },
+  {
+    "id": "manual-tokyo-igusayu",
+    "name": "井草湯",
+    "prefecture": "東京都",
+    "city": "杉並区",
+    "address": "〒167-0022 東京都杉並区下井草５−３−１５",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "杉並区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-393",
+    "officialUrl": "https://suginami1010.com/igusayu/"
+  },
+  {
+    "id": "manual-tokyo-hidenoyu",
+    "name": "秀の湯",
+    "prefecture": "東京都",
+    "city": "杉並区",
+    "address": "〒167-0034 東京都杉並区桃井４−２−９",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "杉並区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-395",
+    "officialUrl": "https://hidenoyu.wixsite.com/index"
+  },
+  {
+    "id": "manual-tokyo-yunorakudaitabashionsen",
+    "name": "湯の楽代田橋温泉",
+    "prefecture": "東京都",
+    "city": "杉並区",
+    "address": "〒168-0063 東京都杉並区和泉１−１−４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "杉並区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-400",
+    "officialUrl": "https://suginami1010.com/yunoraku/"
+  },
+  {
+    "id": "manual-tokyo-suginami-daikokuyu",
+    "name": "和泉 大黒湯",
+    "prefecture": "東京都",
+    "city": "杉並区",
+    "address": "〒168-0063 東京都杉並区和泉１−３４−２",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "杉並区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-401",
+    "officialUrl": "https://suginami1010.com/daikokuyu/"
+  },
+  {
+    "id": "manual-tokyo-shinagawa-midoriyu",
+    "name": "西大井 みどり湯",
+    "prefecture": "東京都",
+    "city": "品川区",
+    "address": "〒140-0015 東京都品川区西大井１−７−２６",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "品川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-415",
+    "officialUrl": "http://www.shinagawa1010.jp/list/midoriyu.html"
+  },
+  {
+    "id": "manual-tokyo-piisuyu",
+    "name": "ピース湯",
+    "prefecture": "東京都",
+    "city": "品川区",
+    "address": "〒140-0015 東京都品川区西大井６−１５−１６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "品川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-416",
+    "officialUrl": "http://www.shinagawa1010.jp/list/peaceyu.html"
+  },
+  {
+    "id": "manual-tokyo-nakanobuonsenmatsunoyu",
+    "name": "中延温泉 松の湯",
+    "prefecture": "東京都",
+    "city": "品川区",
+    "address": "〒142-0041 東京都品川区戸越６−２３−１５",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "品川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-423",
+    "officialUrl": "https://matsunoyu.com/"
+  },
+  {
+    "id": "manual-tokyo-nakanobukinenyu",
+    "name": "中延記念湯",
+    "prefecture": "東京都",
+    "city": "品川区",
+    "address": "〒142-0064 東京都品川区旗の台４−１１−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "品川区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-430",
+    "officialUrl": "http://www.nakanobukinenyu.com/"
+  },
+  {
+    "id": "manual-tokyo-ota-takenoyu",
+    "name": "羽田 竹の湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0043 東京都大田区羽田１−１２−１６",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-432",
+    "officialUrl": "http://ota1010.com/explore/%E7%AB%B9%E3%81%AE%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-shigenoyu",
+    "name": "重の湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0043 東京都大田区羽田３−１６−１０",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-433",
+    "officialUrl": "http://ota1010.com/explore/%E9%87%8D%E3%81%AE%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-ota-takarayu",
+    "name": "宝湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0033 東京都大田区東糀谷３−４−８",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-437",
+    "officialUrl": "http://ota1010.com/explore/%E5%AE%9D%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-sachinoyu",
+    "name": "幸の湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0034 東京都大田区西糀谷１−２５−１５",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-438",
+    "officialUrl": "http://ota1010.com/explore/%E5%B9%B8%E3%81%AE%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-ota-kannonyu",
+    "name": "西糀谷 観音湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0034 東京都大田区西糀谷３−２４−１６",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-439",
+    "officialUrl": "http://ota1010.com/explore/%E8%A6%B3%E9%9F%B3%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-shinnomigawayu",
+    "name": "新呑川湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒143-0013 東京都大田区大森南１−２１−１１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-440",
+    "officialUrl": "https://ota1010.com/explore/新呑川湯/"
+  },
+  {
+    "id": "manual-tokyo-yuushitikamata",
+    "name": "ゆ～シティー蒲田",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0052 東京都大田区蒲田１−２６−１６",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-442",
+    "officialUrl": "https://youcity26.com/"
+  },
+  {
+    "id": "manual-tokyo-ota-kotobukiyu",
+    "name": "蒲田 寿湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0052 東京都大田区蒲田３−８−６",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-443",
+    "officialUrl": "http://ota1010.com/explore/%E5%AF%BF%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-kamataonsen",
+    "name": "蒲田温泉",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0053 東京都大田区蒲田本町２−２３−２",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-444",
+    "officialUrl": "https://kamata-onsen.com/"
+  },
+  {
+    "id": "manual-tokyo-taishouyu",
+    "name": "大正湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0031 東京都大田区東蒲田１−２１−６",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-445",
+    "officialUrl": "http://ota1010.com/explore/%E5%A4%A7%E6%AD%A3%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-hasunumaonsen",
+    "name": "はすぬま温泉",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0051 東京都大田区西蒲田６−１６−１１",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-448",
+    "officialUrl": "https://www.hasunuma-onsen.com/"
+  },
+  {
+    "id": "manual-tokyo-tenjinyu",
+    "name": "天神湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0035 東京都大田区南蒲田１−７−２３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-449",
+    "officialUrl": "http://www.ota1010.com/tenjinyu/"
+  },
+  {
+    "id": "manual-tokyo-nuurandosagamiyu",
+    "name": "ヌーランド さがみゆ",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0055 東京都大田区仲六郷２−７−５",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-452",
+    "officialUrl": "http://www.nu-land.com"
+  },
+  {
+    "id": "manual-tokyo-ota-terunoyu",
+    "name": "仲六郷 照の湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0055 東京都大田区仲六郷３−２３−６",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-454",
+    "officialUrl": "http://ota1010.com/explore/照の湯"
+  },
+  {
+    "id": "manual-tokyo-taiheiyu",
+    "name": "太平湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0045 東京都大田区南六郷１−５−１７",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-456",
+    "officialUrl": "http://ota1010.com/explore/%E5%A4%AA%E5%B9%B3%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-daigosagamiyu",
+    "name": "第五相模湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒144-0045 東京都大田区南六郷２−７−２０",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-457",
+    "officialUrl": "http://ota1010.com/explore/第五相模湯/"
+  },
+  {
+    "id": "manual-tokyo-kusatsuyu",
+    "name": "草津湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒146-0094 東京都大田区東矢口２−７−２１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-458",
+    "officialUrl": "http://ota1010.com/explore/%E8%8D%89%E6%B4%A5%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-miyakoyu",
+    "name": "都湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒146-0092 東京都大田区下丸子４−３−１１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-460",
+    "officialUrl": "http://ota1010.com/explore/%E9%83%BD%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-tenguyu",
+    "name": "天狗湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒143-0015 東京都大田区大森西２−１５−３",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-463",
+    "officialUrl": "http://ota1010.com/explore/%E7%AC%AC%E4%BA%8C%E5%A4%A9%E7%8B%97%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-oomoriyu",
+    "name": "大森湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒143-0015 東京都大田区大森西３−８−１７",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-464",
+    "officialUrl": "http://ota1010.com/explore/%E5%A4%A7%E6%A3%AE%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-atariyu",
+    "name": "あたり湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒143-0015 東京都大田区大森西３−１１−２７",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-465",
+    "officialUrl": "http://ota1010.com/explore/%E3%81%82%E3%81%9F%E3%82%8A%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-hisamatsuonsen",
+    "name": "久松温泉",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒146-0082 東京都大田区池上３−３１−１６",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-467",
+    "officialUrl": "http://www.hisamatsu-onsen.com/"
+  },
+  {
+    "id": "manual-tokyo-sakurakan",
+    "name": "桜館",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒146-0082 東京都大田区池上６−３５−５",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-468",
+    "officialUrl": "https://sakurakan.info/"
+  },
+  {
+    "id": "manual-tokyo-kugaharayu",
+    "name": "久が原湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒146-0085 東京都大田区久が原２−１４−１５",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-469",
+    "officialUrl": "http://ota1010.com/explore/%E4%B9%85%E3%81%8C%E5%8E%9F%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-dainikurinoyu",
+    "name": "第二栗の湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒146-0091 東京都大田区鵜の木２−４６−１",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-474",
+    "officialUrl": "http://ota1010.com/explore/%E7%AC%AC%E4%BA%8C%E6%A0%97%E3%81%AE%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-choufubentenyu",
+    "name": "調布弁天湯",
+    "prefecture": "東京都",
+    "city": "大田区",
+    "address": "〒145-0073 東京都大田区北嶺町１０−１１",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "大田区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-477",
+    "officialUrl": "http://ota1010.com/explore/%E8%AA%BF%E5%B8%83%E5%BC%81%E5%A4%A9%E6%B9%AF/?lang=ja"
+  },
+  {
+    "id": "manual-tokyo-hachimanyu",
+    "name": "八幡湯",
+    "prefecture": "東京都",
+    "city": "世田谷区",
+    "address": "〒154-0004 東京都世田谷区太子堂５−２１−４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "世田谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-479",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/hachiman-yu/"
+  },
+  {
+    "id": "manual-tokyo-komanoyu",
+    "name": "駒の湯",
+    "prefecture": "東京都",
+    "city": "世田谷区",
+    "address": "〒154-0024 東京都世田谷区三軒茶屋２−１７−１３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "世田谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-480",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/koma-no-yu/"
+  },
+  {
+    "id": "manual-tokyo-setagaya-fujimiyu",
+    "name": "太子堂 富士見湯",
+    "prefecture": "東京都",
+    "city": "世田谷区",
+    "address": "〒154-0004 東京都世田谷区太子堂２−３３−１０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "世田谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-486",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/fujimi-yu/"
+  },
+  {
+    "id": "manual-tokyo-chiyonoyu",
+    "name": "千代の湯",
+    "prefecture": "東京都",
+    "city": "世田谷区",
+    "address": "〒154-0024 東京都世田谷区三軒茶屋２−１２−７",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "世田谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-487",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/chiyo-no-yu/"
+  },
+  {
+    "id": "manual-tokyo-setagayaonsenshikinoyu",
+    "name": "世田谷温泉 四季の湯",
+    "prefecture": "東京都",
+    "city": "世田谷区",
+    "address": "〒156-0054 東京都世田谷区桜丘２−１８−２６",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "世田谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-488",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/setagaya-onsen-shiki-no-yu/"
+  },
+  {
+    "id": "manual-tokyo-tsukimiyuonsen",
+    "name": "月見湯温泉",
+    "prefecture": "東京都",
+    "city": "世田谷区",
+    "address": "〒156-0044 東京都世田谷区赤堤５−３６−１６",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "世田谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-493",
+    "officialUrl": "http://tsukimiyu.com"
+  },
+  {
+    "id": "manual-tokyo-masuhoyu",
+    "name": "増穂湯",
+    "prefecture": "東京都",
+    "city": "世田谷区",
+    "address": "〒157-0062 東京都世田谷区南烏山５−２１−１５",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "世田谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-499",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/masuho-yu/"
+  },
+  {
+    "id": "manual-tokyo-marushouyokujou",
+    "name": "丸正浴場",
+    "prefecture": "東京都",
+    "city": "世田谷区",
+    "address": "〒157-0067 東京都世田谷区喜多見４−３６−１６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "世田谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-500",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/marusho-yokujou/"
+  },
+  {
+    "id": "manual-tokyo-yupaakurebirando",
+    "name": "湯パークレビランド",
+    "prefecture": "東京都",
+    "city": "世田谷区",
+    "address": "〒157-0072 東京都世田谷区祖師谷１−２４−１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "世田谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-502",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/yu-park-levee-land/"
+  },
+  {
+    "id": "manual-tokyo-kurinoyu",
+    "name": "栗の湯",
+    "prefecture": "東京都",
+    "city": "世田谷区",
+    "address": "〒154-0014 東京都世田谷区新町１−３６−６",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "世田谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-510",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/kuri-no-yu/"
+  },
+  {
+    "id": "manual-tokyo-setagaya-sakaeyu",
+    "name": "用賀 栄湯",
+    "prefecture": "東京都",
+    "city": "世田谷区",
+    "address": "〒158-0097 東京都世田谷区用賀４−３１−３",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "世田谷区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-511",
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/youga_sakae-yu/"
+  },
+  {
+    "id": "manual-tokyo-meguro-midoriyu",
+    "name": "緑が丘 みどり湯",
+    "prefecture": "東京都",
+    "city": "目黒区",
+    "address": "〒152-0034 東京都目黒区緑が丘２−７−１４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "目黒区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-520",
+    "officialUrl": "http://midoriyururi.com/"
+  },
+  {
+    "id": "manual-tokyo-meguro-asahiyu",
+    "name": "平町 旭湯",
+    "prefecture": "東京都",
+    "city": "目黒区",
+    "address": "〒152-0032 東京都目黒区平町１−２５−２３",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "目黒区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-521",
+    "officialUrl": "http://1010meguro.tokyo/map/more/asahiyu/"
+  },
+  {
+    "id": "manual-tokyo-yuuyurandoazuma",
+    "name": "湯〜ゆランドあずま",
+    "prefecture": "東京都",
+    "city": "豊島区",
+    "address": "〒171-0021 東京都豊島区西池袋４−１３−９",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "豊島区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-528",
+    "officialUrl": "https://toshima-1010.com/public_bath/public_bath-113/"
+  },
+  {
+    "id": "manual-tokyo-kenkourandosuehiroyu",
+    "name": "健康ランド末広湯",
+    "prefecture": "東京都",
+    "city": "豊島区",
+    "address": "〒171-0044 東京都豊島区千早２−１４−１３",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "豊島区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-533",
+    "officialUrl": "https://toshima-1010.com/public_bath/suehiroyu/"
+  },
+  {
+    "id": "manual-tokyo-miyashitayu",
+    "name": "宮下湯",
+    "prefecture": "東京都",
+    "city": "豊島区",
+    "address": "〒170-0002 東京都豊島区巣鴨１−３０−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "豊島区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-546",
+    "officialUrl": "https://toshima-1010.com/public_bath/miyashitayu/"
+  },
+  {
+    "id": "manual-tokyo-yasuraginoyunyuutsubaki",
+    "name": "やすらぎの湯 ニュー椿",
+    "prefecture": "東京都",
+    "city": "豊島区",
+    "address": "〒170-0002 東京都豊島区巣鴨５−２０−３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "豊島区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-548",
+    "officialUrl": "https://toshima-1010.com/public_bath/newtsubaki/"
+  },
+  {
+    "id": "manual-tokyo-ootsukakinenyu",
+    "name": "大塚記念湯",
+    "prefecture": "東京都",
+    "city": "豊島区",
+    "address": "〒170-0005 東京都豊島区南大塚３−３８−１５",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "豊島区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-552",
+    "officialUrl": "https://toshima-1010.com/public_bath/otsukakinenyu/"
+  },
+  {
+    "id": "manual-tokyo-katoriyu",
+    "name": "香取湯",
+    "prefecture": "東京都",
+    "city": "豊島区",
+    "address": "〒170-0003 東京都豊島区駒込６−１６−６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "豊島区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-554",
+    "officialUrl": "https://toshima-1010.com/public_bath/katoriyu/"
+  },
+  {
+    "id": "manual-tokyo-ebisuyu",
+    "name": "えびす湯",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒114-0023 東京都北区滝野川１−１−２０",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-556",
+    "officialUrl": "https://www.facebook.com/kitasento/"
+  },
+  {
+    "id": "manual-tokyo-kita-tsurunoyu",
+    "name": "滝野川 鶴の湯",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒114-0023 東京都北区滝野川１−１８−８",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-557",
+    "officialUrl": "https://x.com/TsuruTava"
+  },
+  {
+    "id": "manual-tokyo-asukayamaonsen",
+    "name": "飛鳥山温泉",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒114-0023 東京都北区滝野川２−４３−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-558",
+    "officialUrl": "http://asuka1010.main.jp/"
+  },
+  {
+    "id": "manual-tokyo-kuaparesuyuuyuu",
+    "name": "クアパレスゆうゆう",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒114-0023 東京都北区滝野川７−１１−８",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-561",
+    "officialUrl": "https://www.facebook.com/kitasento/"
+  },
+  {
+    "id": "manual-tokyo-kita-daikokuyu",
+    "name": "上中里 大黒湯",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒114-0016 東京都北区上中里２−３１−１２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-565",
+    "officialUrl": "https://daikokuyu-kaminakazato.com/"
+  },
+  {
+    "id": "manual-tokyo-toshimayu",
+    "name": "豊島湯",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒114-0003 東京都北区豊島３−１９−７",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-569",
+    "officialUrl": "https://www.facebook.com/kitasento/"
+  },
+  {
+    "id": "manual-tokyo-kita-housenyu",
+    "name": "豊島 宝泉湯",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒114-0003 東京都北区豊島８−２３−５",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-571",
+    "officialUrl": "https://www.facebook.com/kitasento/"
+  },
+  {
+    "id": "manual-tokyo-yanagiyu",
+    "name": "やなぎ湯",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒114-0001 東京都北区東十条３−５−１５",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-575",
+    "officialUrl": "https://twitter.com/yanagiyu_1010"
+  },
+  {
+    "id": "manual-tokyo-juujouyu",
+    "name": "十條湯",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒114-0031 東京都北区十条仲原１−１４−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-578",
+    "officialUrl": "https://x.com/jujoyu_1010"
+  },
+  {
+    "id": "manual-tokyo-otamayu",
+    "name": "お玉湯",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒115-0052 東京都北区赤羽北１−２５−１３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-580",
+    "officialUrl": "https://www.facebook.com/otamayu.akabane"
+  },
+  {
+    "id": "manual-tokyo-kita-fujinoyu",
+    "name": "神谷 藤の湯",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒115-0043 東京都北区神谷３−２３−１２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-582",
+    "officialUrl": "https://www.facebook.com/kitasento/"
+  },
+  {
+    "id": "manual-tokyo-kita-heiwayu",
+    "name": "神谷 平和湯",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒115-0043 東京都北区神谷３−４１−１３",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-583",
+    "officialUrl": "https://www.facebook.com/kitasento/"
+  },
+  {
+    "id": "manual-tokyo-hottorandomidoriyu",
+    "name": "ＨＯＴランドみどり湯",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒115-0042 東京都北区志茂３−２５−９",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-585",
+    "officialUrl": "http://midoriyu.main.jp/"
+  },
+  {
+    "id": "manual-tokyo-terumesuehiro",
+    "name": "テルメ末広",
+    "prefecture": "東京都",
+    "city": "北区",
+    "address": "〒115-0042 東京都北区志茂５−１６−１４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "北区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-586",
+    "officialUrl": "http://www.therme.co.jp/"
+  },
+  {
+    "id": "manual-tokyo-yuurando",
+    "name": "ゆーらんど",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒173-0004 東京都板橋区板橋１−４１−１３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-588",
+    "officialUrl": "https://1010itabashi.or.jp/facility/ゆーらんど/"
+  },
+  {
+    "id": "manual-tokyo-itabashi-sakurayu",
+    "name": "板橋 さくら湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒173-0004 東京都板橋区板橋３−３９−１２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-590",
+    "officialUrl": "https://1010itabashi.or.jp/facility/さくら湯/"
+  },
+  {
+    "id": "manual-tokyo-dainifujimiyu",
+    "name": "第二富士見湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒173-0034 東京都板橋区幸町２０−５",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-592",
+    "officialUrl": "https://1010itabashi.or.jp/facility/第二富士見湯/"
+  },
+  {
+    "id": "manual-tokyo-aizenyu",
+    "name": "愛染湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒173-0012 東京都板橋区大和町４６−７",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-595",
+    "officialUrl": "https://1010itabashi.or.jp/facility/愛染湯/"
+  },
+  {
+    "id": "manual-tokyo-akuasezon",
+    "name": "アクアセゾン",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒174-0071 東京都板橋区常盤台３−１４−６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-599",
+    "officialUrl": "http://aqua-saison.com/"
+  },
+  {
+    "id": "manual-tokyo-paburibahakkou",
+    "name": "パブリバ八光",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒174-0074 東京都板橋区東新町２−５６−１３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-601",
+    "officialUrl": "https://1010itabashi.or.jp/facility/パプリバ八光/"
+  },
+  {
+    "id": "manual-tokyo-itabashi-kotobukiyu",
+    "name": "上板橋 寿湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒174-0076 東京都板橋区上板橋１−２１−４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-602",
+    "officialUrl": "https://1010itabashi.or.jp/facility/寿湯/"
+  },
+  {
+    "id": "manual-tokyo-yuhausu",
+    "name": "湯～ハウス",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒174-0076 東京都板橋区上板橋３−１８−１２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-603",
+    "officialUrl": "https://1010itabashi.or.jp/facility/湯～-house/"
+  },
+  {
+    "id": "manual-tokyo-itabashi-daikokuyu",
+    "name": "大谷口 大黒湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒173-0035 東京都板橋区大谷口１−４７−５",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-605",
+    "officialUrl": "https://1010itabashi.or.jp/facility/大黒湯/"
+  },
+  {
+    "id": "manual-tokyo-kuaparesufuji",
+    "name": "クアパレス藤",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒173-0027 東京都板橋区南町３９−１０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-606",
+    "officialUrl": "https://1010itabashi.or.jp/facility/クアパレス藤/"
+  },
+  {
+    "id": "manual-tokyo-itabashi-miyakoyu",
+    "name": "みやこ湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒173-0025 東京都板橋区熊野町３４−１４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-607",
+    "officialUrl": "https://1010itabashi.or.jp/facility/みやこ湯/"
+  },
+  {
+    "id": "manual-tokyo-kumanoyu",
+    "name": "熊野湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒174-0056 東京都板橋区志村１−３２−２０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-610",
+    "officialUrl": "https://1010itabashi.or.jp/facility/熊野湯/"
+  },
+  {
+    "id": "manual-tokyo-itabashi-matsunoyu",
+    "name": "志村 松の湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒174-0056 東京都板橋区志村３−２８−６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-611",
+    "officialUrl": "https://1010itabashi.or.jp/facility/松の湯/"
+  },
+  {
+    "id": "manual-tokyo-kinokuniyu",
+    "name": "紀の国湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒174-0043 東京都板橋区坂下２−３３−４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-612",
+    "officialUrl": "https://1010itabashi.or.jp/facility/紀の国湯/"
+  },
+  {
+    "id": "manual-tokyo-hatsuneyu",
+    "name": "初音湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒175-0094 東京都板橋区成増３−４１−１６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-614",
+    "officialUrl": "https://1010itabashi.or.jp/facility/初音湯/"
+  },
+  {
+    "id": "manual-tokyo-iwanoyu",
+    "name": "岩の湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒175-0092 東京都板橋区赤塚６−１２−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-616",
+    "officialUrl": "https://1010itabashi.or.jp/facility/岩乃湯/"
+  },
+  {
+    "id": "manual-tokyo-tokiwakenkouonsen",
+    "name": "ときわ健康温泉",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒174-0064 東京都板橋区中台１−２５−５",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-617",
+    "officialUrl": "https://1010itabashi.or.jp/facility/ときわ健康温泉/"
+  },
+  {
+    "id": "manual-tokyo-kousenyu",
+    "name": "功泉湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒175-0045 東京都板橋区西台２−１７−２０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-619",
+    "officialUrl": "https://1010itabashi.or.jp/facility/功泉湯/"
+  },
+  {
+    "id": "manual-tokyo-koutokuyu",
+    "name": "光徳湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒175-0083 東京都板橋区徳丸３−１１−１６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-621",
+    "officialUrl": "https://1010itabashi.or.jp/facility/光徳湯/"
+  },
+  {
+    "id": "manual-tokyo-itabashi-koganeyu",
+    "name": "徳丸 黄金湯",
+    "prefecture": "東京都",
+    "city": "板橋区",
+    "address": "〒175-0083 東京都板橋区徳丸５−２−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "板橋区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-622",
+    "officialUrl": "https://1010itabashi.or.jp/facility/黄金湯/"
+  },
+  {
+    "id": "manual-tokyo-nerima-heiwayu",
+    "name": "中村南 平和湯",
+    "prefecture": "東京都",
+    "city": "練馬区",
+    "address": "〒176-0025 東京都練馬区中村南３−１１−２",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "練馬区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-630",
+    "officialUrl": "https://1010nerima.com/heiwayu"
+  },
+  {
+    "id": "manual-tokyo-nakamurayokujou",
+    "name": "中村浴場",
+    "prefecture": "東京都",
+    "city": "練馬区",
+    "address": "〒176-0023 東京都練馬区中村北３−３−１１",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "練馬区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-631",
+    "officialUrl": "https://1010nerima.com/nakamurayokujou"
+  },
+  {
+    "id": "manual-tokyo-nukuiyokujou",
+    "name": "貫井浴場",
+    "prefecture": "東京都",
+    "city": "練馬区",
+    "address": "〒176-0021 東京都練馬区貫井２−２０−１６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "練馬区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-633",
+    "officialUrl": "https://1010nerima.com/nukuiyokujou"
+  },
+  {
+    "id": "manual-tokyo-yupoppo",
+    "name": "ゆ～ポッポ",
+    "prefecture": "東京都",
+    "city": "練馬区",
+    "address": "〒179-0081 東京都練馬区北町６−４−１３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "練馬区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-636",
+    "officialUrl": "https://www.yu-pop.jp/"
+  },
+  {
+    "id": "manual-tokyo-ogawabasumanshon",
+    "name": "小川バスマンション",
+    "prefecture": "東京都",
+    "city": "練馬区",
+    "address": "〒179-0073 東京都練馬区田柄２−３２−２０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "練馬区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-638",
+    "officialUrl": "https://1010nerima.com/kikunoyu"
+  },
+  {
+    "id": "manual-tokyo-nerima-tatsumiyu",
+    "name": "桜台 辰巳湯",
+    "prefecture": "東京都",
+    "city": "練馬区",
+    "address": "〒176-0002 東京都練馬区桜台４−４２−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "練馬区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-640",
+    "officialUrl": "http://tatsumiyu-nerima.com/"
+  },
+  {
+    "id": "manual-tokyo-nerimayuuyuuteimatsunoyu",
+    "name": "練馬湯遊邸 松の湯",
+    "prefecture": "東京都",
+    "city": "練馬区",
+    "address": "〒177-0045 東京都練馬区石神井台７−１１−１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "練馬区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-642",
+    "officialUrl": "https://x.com/matsunoyu_1010"
+  },
+  {
+    "id": "manual-tokyo-misuzuyu",
+    "name": "美寿々湯",
+    "prefecture": "東京都",
+    "city": "練馬区",
+    "address": "〒178-0062 東京都練馬区大泉町６−１０−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "練馬区"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-649",
+    "officialUrl": "https://1010nerima.com/misuzuyu"
+  },
+  {
+    "id": "manual-tokyo-matsumiyu",
+    "name": "松見湯",
+    "prefecture": "東京都",
+    "city": "立川市",
+    "address": "〒190-0021 東京都立川市羽衣町１−８−１２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "立川市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-652"
+  },
+  {
+    "id": "manual-tokyo-tachikawayuyashikiumenoyu",
+    "name": "立川湯屋敷 梅の湯",
+    "prefecture": "東京都",
+    "city": "立川市",
+    "address": "〒190-0011 東京都立川市高松町３−１３−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "立川市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-653",
+    "officialUrl": "https://www.facebook.com/masato.saeki.33"
+  },
+  {
+    "id": "manual-tokyo-hatonoyu",
+    "name": "鳩の湯",
+    "prefecture": "東京都",
+    "city": "国立市",
+    "address": "〒186-0002 東京都国立市東２−８−１９",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "国立市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-654",
+    "officialUrl": "http://hatonoyu.jp/"
+  },
+  {
+    "id": "manual-tokyo-fujimiyukenkousentoo",
+    "name": "富士見湯健康セントー",
+    "prefecture": "東京都",
+    "city": "東大和市",
+    "address": "〒207-0014 東京都東大和市南街６−１−２５",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "東大和市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-655"
+  },
+  {
+    "id": "manual-tokyo-shinmeiyu",
+    "name": "神明湯",
+    "prefecture": "東京都",
+    "city": "東大和市",
+    "address": "〒207-0012 東京都東大和市新堀１−１４３２−５９",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "東大和市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-656",
+    "officialUrl": "https://shinmeiyu1126.com/"
+  },
+  {
+    "id": "manual-tokyo-akishima-fujimiyu",
+    "name": "中神町 富士見湯",
+    "prefecture": "東京都",
+    "city": "昭島市",
+    "address": "〒196-0022 東京都昭島市中神町１２６０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "昭島市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-660",
+    "officialUrl": "https://www.akishimafujimiyu.jp/"
+  },
+  {
+    "id": "manual-tokyo-fuchu-asahiyu",
+    "name": "宮西町 旭湯",
+    "prefecture": "東京都",
+    "city": "府中市",
+    "address": "〒183-0022 東京都府中市宮西町３−６−２",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "府中市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-664"
+  },
+  {
+    "id": "manual-tokyo-fuchuuyurakukansakurayu",
+    "name": "府中湯楽館 桜湯",
+    "prefecture": "東京都",
+    "city": "府中市",
+    "address": "〒183-0023 東京都府中市宮町１−２３−３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "府中市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-666",
+    "officialUrl": "https://twitter.com/UmenoyuSakurayu"
+  },
+  {
+    "id": "manual-tokyo-fuchu-matsunoyu",
+    "name": "新町 松の湯",
+    "prefecture": "東京都",
+    "city": "府中市",
+    "address": "〒183-0052 東京都府中市新町３−６−５",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "府中市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-667"
+  },
+  {
+    "id": "manual-tokyo-chofu-tsurunoyu",
+    "name": "調布鶴の湯",
+    "prefecture": "東京都",
+    "city": "調布市",
+    "address": "〒182-0034 東京都調布市下石原１−１０−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "調布市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-669",
+    "officialUrl": "https://tsurunoyu1010.com/"
+  },
+  {
+    "id": "manual-tokyo-jindaiyu",
+    "name": "神代湯",
+    "prefecture": "東京都",
+    "city": "調布市",
+    "address": "〒182-0007 東京都調布市菊野台１−１３−１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "調布市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-670",
+    "officialUrl": "http://www.jindaiyu.jp/"
+  },
+  {
+    "id": "manual-tokyo-chofu-umenoyu",
+    "name": "深大寺東町 梅の湯",
+    "prefecture": "東京都",
+    "city": "調布市",
+    "address": "〒182-0012 東京都調布市深大寺東町６−９−５",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "調布市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-671"
+  },
+  {
+    "id": "manual-tokyo-yunomorijindaiyu",
+    "name": "湯の森 深大湯",
+    "prefecture": "東京都",
+    "city": "調布市",
+    "address": "〒182-0011 東京都調布市深大寺北町６−１７−３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "調布市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-672",
+    "officialUrl": "http://jindaiyu.web.fc2.com"
+  },
+  {
+    "id": "manual-tokyo-tominoyu",
+    "name": "富の湯",
+    "prefecture": "東京都",
+    "city": "狛江市",
+    "address": "〒201-0001 東京都狛江市西野川４−５−１４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "狛江市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-673",
+    "officialUrl": "https://tominoyu.com/"
+  },
+  {
+    "id": "manual-tokyo-oyudokoronogawa",
+    "name": "お湯どころ野川",
+    "prefecture": "東京都",
+    "city": "狛江市",
+    "address": "〒201-0002 東京都狛江市東野川１−３０−１４",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "狛江市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-676",
+    "officialUrl": "https://twitter.com/oyudokoronogawa"
+  },
+  {
+    "id": "manual-tokyo-kyounanyokujou",
+    "name": "境南浴場",
+    "prefecture": "東京都",
+    "city": "武蔵野市",
+    "address": "〒180-0023 東京都武蔵野市境南町３−１１−８",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "武蔵野市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-681",
+    "officialUrl": "https://twitter.com/kyonan_sento"
+  },
+  {
+    "id": "manual-tokyo-harunoyu",
+    "name": "春の湯",
+    "prefecture": "東京都",
+    "city": "三鷹市",
+    "address": "〒181-0013 東京都三鷹市下連雀３−３７−１２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "三鷹市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-682"
+  },
+  {
+    "id": "manual-tokyo-mitaka-chiyonoyu",
+    "name": "千代乃湯",
+    "prefecture": "東京都",
+    "city": "三鷹市",
+    "address": "〒181-0011 東京都三鷹市井口２−４−３１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "三鷹市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-684",
+    "officialUrl": "http://www.chiyonoyu.co.jp"
+  },
+  {
+    "id": "manual-tokyo-higashimurayama-sakurayu",
+    "name": "萩山町 桜湯",
+    "prefecture": "東京都",
+    "city": "東村山市",
+    "address": "〒189-0012 東京都東村山市萩山町３−１５−１",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "東村山市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-689"
+  },
+  {
+    "id": "manual-tokyo-yupauzahibari",
+    "name": "ゆパウザひばり",
+    "prefecture": "東京都",
+    "city": "西東京市",
+    "address": "〒188-0001 東京都西東京市谷戸町３−１７−８",
+    "trait": "urban",
+    "tags": [
+      "銭湯",
+      "西東京市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-692",
+    "officialUrl": "http://www.yu-pauza.com/"
+  },
+  {
+    "id": "manual-tokyo-koushinyu",
+    "name": "庚申湯",
+    "prefecture": "東京都",
+    "city": "西東京市",
+    "address": "〒188-0014 東京都西東京市芝久保町１−１３−２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "西東京市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-693",
+    "officialUrl": "http://www.koushin-yu.com/"
+  },
+  {
+    "id": "manual-tokyo-gennoyu",
+    "name": "源の湯",
+    "prefecture": "東京都",
+    "city": "東久留米市",
+    "address": "〒203-0014 東京都東久留米市東本町７−６",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "東久留米市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-697"
+  },
+  {
+    "id": "manual-tokyo-dainikitanoyu",
+    "name": "第二喜多の湯",
+    "prefecture": "東京都",
+    "city": "東久留米市",
+    "address": "〒203-0052 東京都東久留米市幸町１−５−１０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "東久留米市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-698",
+    "officialUrl": "https://2kitanoyu.business.site/"
+  },
+  {
+    "id": "manual-tokyo-inariyu",
+    "name": "稲荷湯",
+    "prefecture": "東京都",
+    "city": "八王子市",
+    "address": "〒192-0904 東京都八王子市子安町１−２７−２０",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "八王子市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-699",
+    "officialUrl": "http://www.hachinan.com/"
+  },
+  {
+    "id": "manual-tokyo-hachioji-matsunoyu",
+    "name": "小門町 松の湯",
+    "prefecture": "東京都",
+    "city": "八王子市",
+    "address": "〒192-0054 東京都八王子市小門町１１９－３",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "八王子市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-700",
+    "officialUrl": "https://hachiouji-matsunoyu.com/"
+  },
+  {
+    "id": "manual-tokyo-ookurayu",
+    "name": "大蔵湯",
+    "prefecture": "東京都",
+    "city": "町田市",
+    "address": "〒194-0033 東京都町田市木曽町５２２",
+    "trait": "water",
+    "tags": [
+      "銭湯",
+      "町田市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-704",
+    "officialUrl": "http://www.ookurayu.com/"
   }
 ];
