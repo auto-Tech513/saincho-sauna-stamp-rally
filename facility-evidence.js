@@ -4536,12 +4536,12 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["manual-mie-sunpia-iga"], name: "ヒルホテル サンピア伊賀", officialUrl: "https://www.hh-sunpia-iga.co.jp/",
+    ids: ["manual-mie-sunpia-iga", "si-2976"], name: "ヒルホテル サンピア伊賀", officialUrl: "https://www.hh-sunpia-iga.co.jp/",
     features: ["温泉付き", "宿泊可"],
     facts: [
       factNov14("設備", "天然温泉「芭蕉の湯」", "https://www.hh-sunpia-iga.co.jp/"),
       factNov14("料金", "温泉イベント「メンズデー」では男性の温泉入浴料がお得な700円", "https://www.hh-sunpia-iga.co.jp/"),
-    ],
+     {"label":"設備","value":"天然温泉「芭蕉の湯」には和風ゆ処と洋風ゆ処（日替わりで男女入替）があり、どちらにもドライサウナと水風呂がある","sourceUrl":"https://hh-sunpia-iga.co.jp/onsen/bath","checkedAt":"2026-12-02"}, {"label":"営業時間","value":"温泉の営業時間は朝6:00～夜22:00（年中無休）。朝風呂（6:00～9:00）はサウナの運転がなく、宿泊者はサウナを23:00まで利用できる","sourceUrl":"https://hh-sunpia-iga.co.jp/onsen","checkedAt":"2026-12-02"}, {"label":"住所","value":"〒518-0809 三重県伊賀市西明寺2756-104","sourceUrl":"https://hh-sunpia-iga.co.jp/onsen/bath","checkedAt":"2026-12-02"}, {"label":"電話番号","value":"0595-24-7000","sourceUrl":"https://hh-sunpia-iga.co.jp/onsen/bath","checkedAt":"2026-12-02"}],
   },
   {
     ids: ["manual-mie-mitasunoyu"], name: "みたすの湯", officialUrl: "https://mts-ise.com/",
@@ -5688,11 +5688,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-kumamoto-4040"], name: "四季の森", officialUrl: "https://www.aso-shikinomori.com/index.html",
+    ids: ["st-kumamoto-4040", "si-4031"], name: "四季の森", officialUrl: "https://www.aso-shikinomori.com/index.html",
     features: ["温泉付き", "宿泊可"],
     facts: [
       factNov14("設備", "四季の森の温泉はpH8.1の弱アルカリ性で、とろっとした泉質が特徴の「美人の湯」。源泉かけ流し", "https://www.aso-shikinomori.com/index.html"),
-    ],
+     {"label":"設備","value":"大浴場に水風呂とサウナがある","sourceUrl":"https://www.aso-shikinomori.com/onsen.html","checkedAt":"2026-12-02"}, {"label":"営業時間","value":"大浴場の立ち寄り利用は6:30～21:00。宿泊者の利用は6:30～9:00／15:00～21:00","sourceUrl":"https://aso-shikinomori.com/information.html","checkedAt":"2026-12-02"}, {"label":"料金","value":"大浴場の立ち寄り料金は大人 村内500円・村外600円、小人または障がい者は400円","sourceUrl":"https://aso-shikinomori.com/information.html","checkedAt":"2026-12-02"}, {"label":"住所","value":"〒869-1412 熊本県阿蘇郡南阿蘇村久石3160","sourceUrl":"https://aso-shikinomori.com/information.html","checkedAt":"2026-12-02"}, {"label":"電話番号","value":"0967-67-2212（宿泊）／0967-67-1390（温泉）","sourceUrl":"https://aso-shikinomori.com/information.html","checkedAt":"2026-12-02"}],
   },
   {
     ids: ["st-kumamoto-4018"], name: "城南天然温泉かたるの森", officialUrl: "https://katarunomori.jp/",
@@ -117797,6 +117797,386 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "料金",
         "value": "大人（中学生以上）380円・小学生150円・幼児80円・3歳以下無料",
         "sourceUrl": "https://aomori-tourism.com/spot/detail_2866.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-8410"
+    ],
+    "name": "ANAインターコンチネンタル別府リゾート&スパ",
+    "officialUrl": "https://www.anaintercontinental-beppu.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "温泉は男女入替制で、日替わりの温泉にスチームサウナとドライサウナを完備。ドライサウナはロウリュ機能つきで、水風呂もある",
+        "sourceUrl": "https://www.anaintercontinental-beppu.jp/sauna",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "温泉の日帰り利用は平日2,600円、土日祝3,600円。宿泊者は無料",
+        "sourceUrl": "https://www.anaintercontinental-beppu.jp/spa-onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒874-0000 大分県別府市大字鉄輪499番地18",
+        "sourceUrl": "https://www.anaintercontinental-beppu.jp/spa-onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0977-66-1000",
+        "sourceUrl": "https://www.anaintercontinental-beppu.jp/spa-onsen",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3890"
+    ],
+    "name": "ゆふいん山水館",
+    "officialUrl": "https://www.sansuikan.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場「ゆふの湯」にサウナ「杜のサウナ」を設置し、水風呂には由布院の天然湧水を使用。サウナは1F「ゆふの湯」のみの設置で、利用可能時間は13:00～23:30／6:00～8:30",
+        "sourceUrl": "https://www.sansuikan.co.jp/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "ゆふの湯は宿泊の場合13:00～25:00・翌朝5:00～9:30、あさぎりの湯は宿泊の場合13:00～25:00・翌朝5:00～9:30（いずれも時間帯で男女入替）。立ち寄り湯は13:00～15:00",
+        "sourceUrl": "https://www.sansuikan.co.jp/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "立ち寄り湯は一般1,000円（税込）、4～12歳500円（税込）でフェイスタオル付き（2024年11月1日からの料金）",
+        "sourceUrl": "https://www.sansuikan.co.jp/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒879-5196 大分県由布市湯布院町川南108-1",
+        "sourceUrl": "https://www.sansuikan.co.jp/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0977-84-2101",
+        "sourceUrl": "https://www.sansuikan.co.jp/spa",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-45425"
+    ],
+    "name": "ホテル津センターパレス",
+    "officialUrl": "https://www.rio-hotels.co.jp/tcp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "6Fに宿泊者専用の人工温泉大浴場（露天風呂付き）があり、室内にサウナと水風呂を完備。外気浴スペースも設置している",
+        "sourceUrl": "https://www.rio-hotels.co.jp/tcp/details.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場は6:00～9:00／15:00～24:00（6Fの宿泊者専用施設）",
+        "sourceUrl": "https://www.rio-hotels.co.jp/tcp/details.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒514-0027 三重県津市大門7-15",
+        "sourceUrl": "https://www.rio-hotels.co.jp/tcp/details.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "059-269-6990",
+        "sourceUrl": "https://www.rio-hotels.co.jp/tcp/details.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5866"
+    ],
+    "name": "ホテルイン酒田",
+    "officialUrl": "https://sakata.hotelinn.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴場は中浴場（男湯）と小浴場（女湯）で、男湯にサウナがある。女湯のサウナは休止中",
+        "sourceUrl": "https://sakata.hotelinn.jp/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "浴場は夕15:00～25:00／朝5:30～8:00。サウナは15:00～25:00のみの営業",
+        "sourceUrl": "https://sakata.hotelinn.jp/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒998-0828 山形県酒田市あきほ町650-4",
+        "sourceUrl": "https://sakata.hotelinn.jp/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0234-22-5000",
+        "sourceUrl": "https://sakata.hotelinn.jp/facility/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7163"
+    ],
+    "name": "グランパークホテルエクセル福島恵比寿",
+    "officialUrl": "https://www.grandpark-ex.jp/fukushima/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場・小浴場がありサウナを併設。朝のサウナ営業は土日祝のみ",
+        "sourceUrl": "https://www.grandpark-ex.jp/fukushima/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場・小浴場は16:00～25:00／朝風呂6:00～9:00。男女入替制で、20:00～21:00は入替・清掃のため利用できない",
+        "sourceUrl": "https://www.grandpark-ex.jp/fukushima/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒960-8051 福島県福島市曽根田町10-6",
+        "sourceUrl": "https://www.grandpark-ex.jp/fukushima/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "024-533-4166",
+        "sourceUrl": "https://www.grandpark-ex.jp/fukushima/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5837"
+    ],
+    "name": "スポーツクラブ＆サウナスパ ルネサンス 山形24",
+    "officialUrl": "https://www.s-re.jp/yamagata/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "スパゾーンにドライサウナ、露天風呂、ジャグジーなどを備える",
+        "sourceUrl": "https://www.s-re.jp/yamagata/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "火曜～金曜10:00～23:00、土曜10:00～21:00、日曜・祝日10:00～20:00（ジムエリアは24時間営業）。休館日は月曜日・年末年始ほか",
+        "sourceUrl": "https://www.s-re.jp/yamagata/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒990-0038 山形県山形市幸町18-33",
+        "sourceUrl": "https://www.s-re.jp/yamagata/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "023-615-7123",
+        "sourceUrl": "https://www.s-re.jp/yamagata/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11511"
+    ],
+    "name": "Re play! TENDO",
+    "officialUrl": "https://replay-tendo.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ付きの大浴場がある。女子浴室の遠赤外線サウナは故障後に使用を再開している",
+        "sourceUrl": "https://replay-tendo.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日10:00～21:00、土日祝10:00～19:00",
+        "sourceUrl": "https://replay-tendo.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入館料は1回（プール使用あり）700円、1回（プール使用なし）500円",
+        "sourceUrl": "https://replay-tendo.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒994-0034 山形県天童市本町1-1-2 2F",
+        "sourceUrl": "https://replay-tendo.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "023-676-5580",
+        "sourceUrl": "https://replay-tendo.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1321"
+    ],
+    "name": "あわら温泉グランドホテル",
+    "officialUrl": "https://awaraonsengrandhotel.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "湯元館の大浴場「平安の湯」（女性専用）にサウナがある。東館には岩盤浴もある",
+        "sourceUrl": "https://awaraonsengrandhotel.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒910-4104 福井県あわら市温泉1-601",
+        "sourceUrl": "https://awaraonsengrandhotel.jp/spa/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0776-78-5500",
+        "sourceUrl": "https://awaraonsengrandhotel.jp/spa/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-13092"
+    ],
+    "name": "けんこうスポーツセンター",
+    "officialUrl": "https://kenmorifukui.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女浴室（サウナ付）がある",
+        "sourceUrl": "https://kenmorifukui.com/sportscenter/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "浴室の利用時間は火曜～土曜9:00～20:45、日曜・祝日9:00～17:45（7月21日～8月31日は月曜も利用でき9:00～20:45）",
+        "sourceUrl": "https://kenmorifukui.com/sportscenter/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒910-3616 福井県福井市真栗町47-47",
+        "sourceUrl": "https://kenmorifukui.com/sportscenter/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0776-98-8020",
+        "sourceUrl": "https://kenmorifukui.com/sportscenter/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-760"
+    ],
+    "name": "ふれあいランド高郷",
+    "officialUrl": "https://frtspa.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場、露天風呂、泡風呂、薬草風呂、水風呂、うたせ湯、サウナ（ミストサウナ）がある",
+        "sourceUrl": "https://frtspa.co.jp/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "温泉の利用料金は一日料金が大人500円・小学生300円、夜間料金（午後5時以降）が大人300円・小学生150円",
+        "sourceUrl": "https://frtspa.co.jp/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福島県喜多方市高郷町揚津字袖山甲3054-9",
+        "sourceUrl": "https://frtspa.co.jp/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0241-44-2888",
+        "sourceUrl": "https://frtspa.co.jp/spa",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-98111"
+    ],
+    "name": "AKIYATO Sei-Jima Retreat",
+    "officialUrl": "https://akiyato.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "一棟貸しの宿にプライベートサウナがある。サウナ利用時はハウスルールの注意事項を読む必要がある",
+        "sourceUrl": "https://akiyato.jp/villa/akiyato-sei-jima-retreat/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "チェックイン15:00～20:00、チェックアウト10:00。定員は1名～8名",
+        "sourceUrl": "https://akiyato.jp/villa/akiyato-sei-jima-retreat/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "香川県坂出市瀬居町682",
+        "sourceUrl": "https://akiyato.jp/villa/akiyato-sei-jima-retreat/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "050-8892-0040",
+        "sourceUrl": "https://akiyato.jp/villa/akiyato-sei-jima-retreat/",
         "checkedAt": "2026-12-02"
       }
     ]
