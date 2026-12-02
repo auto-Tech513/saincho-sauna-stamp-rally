@@ -1720,12 +1720,12 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-hokkaido-256"], name: "ひまわり温泉 森の郷", officialUrl: "http://himawari-morinosato.com/home/",
+    ids: ["st-hokkaido-256", "si-237"], name: "ひまわり温泉 森の郷", officialUrl: "http://himawari-morinosato.com/home/",
     features: ["温泉付き"],
     facts: [
       factNov14("料金", "回数券 1冊11枚綴り＋1枚 5,000円（公式トップページ掲載）", "http://himawari-morinosato.com/home/"),
       factNov14("設備", "天然モール温泉の日帰り温泉施設。サウナ・露天風呂あり（公式トップページ記載）", "http://himawari-morinosato.com/home/"),
-    ],
+     {"label":"住所","value":"帯広市西11条南32丁目7-2","sourceUrl":"https://himawari-morinosato.com/","checkedAt":"2026-12-02"}, {"label":"電話番号","value":"0155-48-4238","sourceUrl":"https://himawari-morinosato.com/","checkedAt":"2026-12-02"}, {"label":"営業時間","value":"11:00〜23:00まで（土日は23:30まで）","sourceUrl":"https://himawari-morinosato.com/","checkedAt":"2026-12-02"}],
   },
   {
     ids: ["st-hokkaido-1138"], name: "ほろしん温泉ほたる館", officialUrl: "https://horosin-onsen.com/",
@@ -3999,7 +3999,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["manual-shizuoka-kirakubo"], name: "気楽坊", officialUrl: "https://www.tokinosumika.com/spa/kirakubo/",
+    ids: ["manual-shizuoka-kirakubo", "si-2443"], name: "気楽坊", officialUrl: "https://www.tokinosumika.com/spa/kirakubo/",
     features: ["スチーム(ミスト)サウナ", "熱波師あり", "水風呂あり", "外気あり", "温泉付き", "タオルレンタルあり"],
     facts: [
       factNov14("料金", "1日券（10:30～24:00）大人 平日1,540円・土日祝日2,090円、小人 平日715円・土日祝日935円。夜間券（18:00～24:00）大人 平日1,320円・土日祝日1,540円。朝風呂（7:00～9:30）全日1,000円", "https://www.tokinosumika.com/spa/kirakubo/"),
@@ -4007,7 +4007,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "高温サウナ、低温サウナ（露天、定期的にスチームが発生）、大浴場、露天風呂、水風呂。泉質はアルカリ性単純温泉。サウナ熱波イベントを開催", "https://www.tokinosumika.com/spa/kirakubo/"),
       factNov14("水風呂", "富士山の伏流水を使用した水風呂", "https://www.tokinosumika.com/spa/kirakubo/"),
       factNov14("利用条件", "刺青（いれずみ）・タトゥーのある方は入浴不可。レンタルタオルセット250円。お子様の混浴は6歳まで", "https://www.tokinosumika.com/spa/kirakubo/"),
-     {"label":"設備","value":"高温サウナ（ドライ）と低温サウナ（スチーム）の2種類を完備し、水風呂がある","sourceUrl":"http://www.tokinosumika.com/sp/spa/kirakubo/","checkedAt":"2026-11-29"}, {"label":"営業時間","value":"温泉は7:00～9:30（最終受付9:00）・10:30～24:00（最終受付23:00）","sourceUrl":"http://www.tokinosumika.com/sp/spa/kirakubo/","checkedAt":"2026-11-29"}, {"label":"住所","value":"静岡県御殿場市神山719","sourceUrl":"http://www.tokinosumika.com/sp/spa/kirakubo/","checkedAt":"2026-11-29"}, {"label":"電話","value":"0550-87-5126（天然温泉 気楽坊）","sourceUrl":"http://www.tokinosumika.com/sp/spa/kirakubo/","checkedAt":"2026-11-29"}],
+     {"label":"設備","value":"高温サウナ（ドライ）と低温サウナ（スチーム）の2種類を完備し、水風呂がある","sourceUrl":"http://www.tokinosumika.com/sp/spa/kirakubo/","checkedAt":"2026-11-29"}, {"label":"営業時間","value":"温泉は7:00～9:30（最終受付9:00）・10:30～24:00（最終受付23:00）","sourceUrl":"http://www.tokinosumika.com/sp/spa/kirakubo/","checkedAt":"2026-11-29"}, {"label":"住所","value":"静岡県御殿場市神山719","sourceUrl":"http://www.tokinosumika.com/sp/spa/kirakubo/","checkedAt":"2026-11-29"}, {"label":"電話","value":"0550-87-5126（天然温泉 気楽坊）","sourceUrl":"http://www.tokinosumika.com/sp/spa/kirakubo/","checkedAt":"2026-11-29"}, ],
   },
   {
     ids: ["manual-shizuoka-suruga-kenko-land"], name: "駿河健康ランド", officialUrl: "https://www.kur-hotel.co.jp/suruga/",
@@ -84246,7 +84246,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "st-kagawa-3713"
+      "st-kagawa-3713",
+      "si-3554"
     ],
     "name": "天然いやだに温泉大師の湯",
     "officialUrl": "https://www.park-mino.info/recommended/healing.php",
@@ -84276,7 +84277,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.park-mino.info/recommended/healing.php",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , ]
   },
   {
     "ids": [
@@ -117311,6 +117312,205 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話",
         "value": "058-262-3111",
         "sourceUrl": "http://nohara-spa.com/sento/steam/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6623"
+    ],
+    "name": "ホテル リビエラししくい",
+    "officialUrl": "https://hotel-riviera.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女入れ替え制で、高温サウナ側とミストサウナ側が日替わりで入れ替わる（奇数日は女性：ミストサウナ側、男性：高温サウナ側）",
+        "sourceUrl": "https://hotel-riviera.co.jp/day-trip/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人1,000円、小学生以下500円（3歳以下のお子様は無料）",
+        "sourceUrl": "https://hotel-riviera.co.jp/day-trip/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 6:30～8:00／12:00～20:00、年中無休（週1回程度、温泉入れ替えや清掃・消毒のため12:00〜16:00に休業する場合あり）",
+        "sourceUrl": "https://hotel-riviera.co.jp/day-trip/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒775-0501 徳島県海部郡海陽町宍喰浦字松原226番地1",
+        "sourceUrl": "https://hotel-riviera.co.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0884-76-3300",
+        "sourceUrl": "https://hotel-riviera.co.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-39814"
+    ],
+    "name": "Outdoor style AMIDA 阿弥陀乃湯",
+    "officialUrl": "https://www.outdoor-style-amida.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "テントサウナ（120度まで温度を上昇させることができ、溶岩石を使用したロウリュウが可能）、天然水の水風呂（標高662mの山の上で地下44mより汲み上げる天然水、夏18℃・冬15℃）、薪風呂での温冷浴。外湯（薪風呂）・サウナは水着で利用",
+        "sourceUrl": "https://www.outdoor-style-amida.com/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "時間貸しコース（土日祝限定・利用時間90分）お1人様3,800円。貸切コース（利用時間90分・1グループ最大12名様）平日28,000円、土日祝35,000円",
+        "sourceUrl": "https://www.outdoor-style-amida.com/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "サウナの利用時間は①10:00-11:30 ②12:00-13:30 ③14:00-15:30の3枠。平日の予約は貸切プランのみ",
+        "sourceUrl": "https://www.outdoor-style-amida.com/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "岐阜県郡上市白鳥町前谷1080-1",
+        "sourceUrl": "https://www.outdoor-style-amida.com/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0575-85-2001",
+        "sourceUrl": "https://www.outdoor-style-amida.com/sauna/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-74794"
+    ],
+    "name": "個室サウナ此処野 静岡",
+    "officialUrl": "https://mameya.net/kokoya/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "静岡市葵区にある完全貸切型のプライベートサウナ。最大6名まで利用可能で、MAX100℃の完全貸切個室サウナと緑に囲まれた外気浴スペースがある",
+        "sourceUrl": "https://mameya.net/kokoya/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "個室サウナ（120分）1名様利用は休日・祝日8,000円、2名様以上での利用は1名 平日4,500円・休日5,000円。レンタル：タオルセット300円、サウナポンチョ500円、水着500円、サウナハット300円",
+        "sourceUrl": "https://mameya.net/kokoya/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "全日10:30〜25:00、定休日は不定休",
+        "sourceUrl": "https://mameya.net/kokoya/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒421-1201 静岡市葵区新間2082",
+        "sourceUrl": "https://mameya.net/kokoya/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-549"
+    ],
+    "name": "ゆとりおん大雄",
+    "officialUrl": "https://www.city.yokote.lg.jp/shisetsu/1001528/1002633.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大風呂（源泉かけ流しの高温泉）、バイブラバス、スチームサウナ、高温サウナ、水風呂、遠赤外線温浴（横手市の施設案内ページの施設概要）",
+        "sourceUrl": "https://www.city.yokote.lg.jp/shisetsu/1001528/1002633.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金（令和8年7月から）大人（中学生以上）1日700円、小人（小学生）350円",
+        "sourceUrl": "https://www.city.yokote.lg.jp/shisetsu/1001528/1002633.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉営業時間 午前9時～午後9時。休館日は毎月第1・3木曜日（1月・5月は第2・第4木曜日）",
+        "sourceUrl": "https://www.city.yokote.lg.jp/shisetsu/1001528/1002633.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒013-0461 秋田県横手市大雄字三村東21-4",
+        "sourceUrl": "https://www.city.yokote.lg.jp/shisetsu/1001528/1002633.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0182-52-2188",
+        "sourceUrl": "https://www.city.yokote.lg.jp/shisetsu/1001528/1002633.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-fukui-81965"
+    ],
+    "name": "つるが湯",
+    "officialUrl": "https://fukui-sento.com/turugaonsen",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "こだわりのロウリュサウナや水風呂（福井県公衆浴場業生活衛生同業組合の施設ページの店主紹介）",
+        "sourceUrl": "https://fukui-sento.com/turugaonsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "営業を休止していた「敦賀温泉」より事業を継承し、令和6年8月に「つるが湯」として営業を開始（福井県公衆浴場業生活衛生同業組合の施設ページ）",
+        "sourceUrl": "https://fukui-sento.com/turugaonsen",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80897"
+    ],
+    "name": "アウトドアサウナ KULTA",
+    "officialUrl": "https://tokinosumika.com/kulta/",
+    "status": "closed",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "「修善寺時之栖」は、施設内の「アウトドアサウナ KULTA」とともに、令和8年5月31日を以って閉館（2026年3月30日付の公式お知らせ）",
+        "sourceUrl": "https://tokinosumika.com/kulta/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒410-2412 静岡県伊豆市瓜生野410-1",
+        "sourceUrl": "https://tokinosumika.com/kulta/",
         "checkedAt": "2026-12-02"
       }
     ]
