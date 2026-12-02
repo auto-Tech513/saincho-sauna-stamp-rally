@@ -127210,6 +127210,222 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-446"
+    ],
+    "name": "ホテルゆとりあ藤里",
+    "officialUrl": "https://hotel-yutoria.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場・温泉の紹介文に「露天風呂・サウナ・圧注浴・打たせ湯などバラエティに富んだ施設」と明記されている",
+        "sourceUrl": "https://hotel-yutoria.com/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴は9:00～21:00（日帰り入浴の定休日は火曜日）。宿泊者の入浴は朝5:00～8:00と9:00～24:00（曜日により変動あり）",
+        "sourceUrl": "https://hotel-yutoria.com/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "入館料",
+        "value": "日帰り入館料は大人（中学生以上）600円、子供（3才以上）300円",
+        "sourceUrl": "https://hotel-yutoria.com/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒018-3201 秋田県山本郡藤里町藤琴字上湯の沢1-2",
+        "sourceUrl": "https://hotel-yutoria.com/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0120-535-362",
+        "sourceUrl": "https://hotel-yutoria.com/facilities/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9581"
+    ],
+    "name": "ひかりの郷",
+    "officialUrl": "https://hikarinosato-genkou.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "温泉は「サウナ付き」で、設備案内に「しっかりと汗を流せる本格的なサウナをご用意しております」と明記されている",
+        "sourceUrl": "https://hikarinosato-genkou.com/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:45（最終受付は21:00頃）",
+        "sourceUrl": "https://hikarinosato-genkou.com/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人460円、小学生150円、幼児（3歳～）80円",
+        "sourceUrl": "https://hikarinosato-genkou.com/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒899-0401 鹿児島県出水市高尾野町大久保5589-3",
+        "sourceUrl": "https://hikarinosato-genkou.com/onsen",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0996-79-3401",
+        "sourceUrl": "https://hikarinosato-genkou.com/onsen",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-8334"
+    ],
+    "name": "ラビスタ霧島ヒルズ",
+    "officialUrl": "https://dormy-hotels.com/resort/hotels/la_kirishima/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にドライサウナとミストサウナの2種類がある。温泉概要の湯処にも「ドライサウナ、ミストサウナ、岩盤浴、水風呂」と明記されている",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/la_kirishima/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場は15:00～25:00と翌朝5:00～10:00",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/la_kirishima/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒899-6603 鹿児島県霧島市牧園町高千穂3812-6",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/la_kirishima/hotspring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0995-64-4888（代表）",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/la_kirishima/hotspring",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-91657"
+    ],
+    "name": "THE WATERS -Retreat Terrace Enbara-",
+    "officialUrl": "https://thewaters.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "円原川沿いの貸切リトリートサウナ。「サウナ・水風呂・外気浴がすべて円原川の自然と一体となったTHE WATERS サウナ体験。1日2組限定の贅沢な貸切ツリーテラス」と明記され、季節のハーブを用いるハーブ蒸しサウナがある",
+        "sourceUrl": "https://thewaters.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "1枠3時間・完全貸切。1～2名は平日22,000円／土日祝27,000円、3～5名は平日33,000円／土日祝38,000円、6～8名は平日44,000円／土日祝49,000円（ハイシーズン期間は+5,000円）",
+        "sourceUrl": "https://thewaters.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:30～16:30。1日2枠（午前の部9:30～／午後の部13:30～、各3時間）の完全予約制",
+        "sourceUrl": "https://thewaters.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "火・水（祝日を除く）",
+        "sourceUrl": "https://thewaters.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-88951"
+    ],
+    "name": "にかほのほかに",
+    "officialUrl": "https://99glam.com/nikahonohokani/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "貸切プライベートサウナがある。公式ページのコンセプト文に「新たに2025年4月下旬より日本語学校、マルシェ、貸切プライベートサウナが開校・開業」と明記されている（旧上郷小学校を活用した複合施設）",
+        "sourceUrl": "https://99glam.com/nikahonohokani/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "金・土・日 10:00～16:00（施設の営業時間として公式ページのアクセス欄に記載）",
+        "sourceUrl": "https://99glam.com/nikahonohokani/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒018-0153 秋田県にかほ市象潟町小滝舞台64",
+        "sourceUrl": "https://99glam.com/nikahonohokani/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0184-74-5633（カフェ99terrace直通）",
+        "sourceUrl": "https://99glam.com/nikahonohokani/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-13845"
+    ],
+    "name": "JURIN",
+    "officialUrl": "https://zao-jurin.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "ゲレンデを望む屋外プライベートサウナがある（貸切・事前予約制、水着着用）",
+        "sourceUrl": "https://zao-jurin.com/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "プライベートサウナは90分12,000円（宿泊者のみ）。時間はチェックイン当日の15:00-16:30／16:30-18:00／19:30-21:00から選択",
+        "sourceUrl": "https://zao-jurin.com/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒990-2301 山形県山形市蔵王温泉上ノ代94-1",
+        "sourceUrl": "https://zao-jurin.com/facilities/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "023-694-9511",
+        "sourceUrl": "https://zao-jurin.com/facilities/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
