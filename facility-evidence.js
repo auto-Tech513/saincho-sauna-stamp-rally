@@ -2742,7 +2742,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-niigata-2109"], name: "うみてらす名立ホテル光鱗", officialUrl: "http://www.umiterasu.co.jp/relax/",
+    ids: ["st-niigata-2109", "si-838"], name: "うみてらす名立ホテル光鱗", officialUrl: "http://www.umiterasu.co.jp/relax/",
     features: ["水風呂あり", "個室", "貸切可", "宿泊可"],
     facts: [
       factNov14("料金", "入浴料 大人800円（土・日・祝日900円）・小人300円・幼児200円（税込）。全館（風呂+プール）大人1,700円", "http://www.umiterasu.co.jp/relax/"),
@@ -2752,7 +2752,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("利用条件", "日帰り入浴可。お子様のみの入館は中学生以上（大人＝中学生以上）", "http://www.umiterasu.co.jp/relax/"),
           {"label":"住所","value":"〒949-1602 新潟県上越市名立区名立大町4280-1","sourceUrl":"http://www.umiterasu.co.jp","checkedAt":"2026-11-29"},
       {"label":"電話","value":"025-531-6300","sourceUrl":"http://www.umiterasu.co.jp","checkedAt":"2026-11-29"},
-],
+ ],
   },
   {
     ids: ["st-niigata-2126"], name: "えちご川口温泉", officialUrl: "https://www.kawaguchi-onsen.com/",
@@ -5101,13 +5101,13 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-yamaguchi-4262"], name: "ゆーぱーく光", officialUrl: "http://ppp.seika-spc.co.jp/upark-hikari/",
+    ids: ["st-yamaguchi-4262", "si-3632"], name: "ゆーぱーく光", officialUrl: "http://ppp.seika-spc.co.jp/upark-hikari/",
     features: ["温泉付き"],
     facts: [
       factNov14("営業時間", "10:00～21:00（20時30分 受付終了）", "http://ppp.seika-spc.co.jp/upark-hikari/"),
       factNov14("定休日", "月曜日（月曜が祝日の場合は翌日）", "http://ppp.seika-spc.co.jp/upark-hikari/"),
       factNov14("設備", "大浴場（岩風呂、洋風呂）・家族風呂・サウナ・休憩室を備えた温泉施設。泉質はナトリウム・カルシウム－塩化物冷鉱泉", "http://ppp.seika-spc.co.jp/upark-hikari/"),
-    ],
+     {"label":"電話番号","value":"0833-76-0666","sourceUrl":"http://ppp.seika-spc.co.jp/upark-hikari/","checkedAt":"2026-12-02"}],
   },
   {
     ids: ["st-yamaguchi-4623"], name: "リゾートホテル美萩", officialUrl: "http://resorthotel-mihagi.com/",
@@ -126341,6 +126341,96 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話",
         "value": "0885-38-6556",
         "sourceUrl": "https://komatsushima-resort.com/spend/relax-in-the-room",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6345"
+    ],
+    "name": "峠の湯",
+    "officialUrl": "https://usui-pass.com/facilityinformation/touge/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "温泉内にサウナを併設（天然温泉・露天風呂・壺風呂・予約制の個室風呂あり）",
+        "sourceUrl": "https://usui-pass.com/facilityinformation/touge/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:00（最終入館受付20:30）",
+        "sourceUrl": "https://usui-pass.com/price/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第2・第4火曜日",
+        "sourceUrl": "https://usui-pass.com/price/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒379-0307 群馬県安中市松井田町坂本1222",
+        "sourceUrl": "https://usui-pass.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "027-380-4000",
+        "sourceUrl": "https://usui-pass.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "2026年12月7日〜12月17日は大浴場内の空調設備交換工事のため臨時休館し、12月18日より営業を再開する（公式お知らせ、2026年9月16日付）",
+        "sourceUrl": "https://usui-pass.com/news/20260916/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7516"
+    ],
+    "name": "ザ・シロヤマテラス津山別邸",
+    "officialUrl": "https://tsuyama-bettei.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "津山温泉 城見SPA（ホテル8階）にドライサウナ・水風呂・露天風呂・内風呂・寝湯・ジェットバスを備える",
+        "sourceUrl": "https://www.tsuyama-bettei.com/hotspring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "城見SPA入浴時間 13:30～24:00、6:00～10:00",
+        "sourceUrl": "https://www.tsuyama-bettei.com/hotspring/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9423"
+    ],
+    "name": "スマイルホテル阿南",
+    "officialUrl": "https://smile-hotels.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場を備え、男性用にはサウナルームを完備",
+        "sourceUrl": "https://hpg.hospitality-partners.co.jp/wp/wp-content/uploads/2024/04/7097086be1a413be86dd7b621c82e468.pdf",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒774-0030 徳島県阿南市富岡町滝ノ下42-4",
+        "sourceUrl": "https://hpg.hospitality-partners.co.jp/wp/wp-content/uploads/2024/04/7097086be1a413be86dd7b621c82e468.pdf",
         "checkedAt": "2026-12-02"
       }
     ]
