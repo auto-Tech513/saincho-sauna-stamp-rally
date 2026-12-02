@@ -88207,5 +88207,43 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://gachisauna.netlify.app/",
     "officialUrl": "https://gachisauna.netlify.app/"
-  }
+  },
+{
+ "id": "manual-tokyo-carappo-toranomon",
+ "name": "CARAPPO 虎ノ門ヒルズ",
+ "prefecture": "東京都",
+ "address": "東京都港区虎ノ門2-6-3 虎ノ門ヒルズステーションタワー5F",
+ "addressSource": "運営会社プレスリリース",
+ "addressCheckedAt": "2026-12-02",
+ "city": "港区",
+ "trait": "urban",
+ "tags": [
+  "リニューアル予定"
+ ],
+ "features": [
+  "水風呂あり"
+ ],
+ "source": "公式",
+ "sourceUrl": "https://www.carappo-official.com/",
+ "officialUrl": "https://www.carappo-official.com/"
+},
+{
+ "id": "manual-ishikawa-hotel-zen-wakura",
+ "name": "HOTEL ZEN SAUNA RESORT -和倉-",
+ "prefecture": "石川県",
+ "address": "〒926-0175 石川県七尾市和倉町6-6-5",
+ "addressSource": "運営会社プレスリリース",
+ "addressCheckedAt": "2026-12-02",
+ "city": "七尾市",
+ "trait": "onsen",
+ "tags": [
+  "開業予定"
+ ],
+ "features": [
+  "水風呂あり"
+ ],
+ "source": "公式",
+ "sourceUrl": "https://news.jp/i/1498821762428158263",
+ "officialUrl": "https://news.jp/i/1498821762428158263"
+}
 ];

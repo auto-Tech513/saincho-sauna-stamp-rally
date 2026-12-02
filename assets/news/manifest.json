@@ -580,5 +580,23 @@
     "og": "/assets/news/spa-eas-guest-aufguss-december-2026-og.png",
     "thumb": "/assets/news/spa-eas-guest-aufguss-december-2026-thumb.webp",
     "generatedAt": "2026-12-01"
+  },
+  "carappo-toranomon-bath-house-renewal-2026": {
+    "hero": "/assets/news/carappo-toranomon-bath-house-renewal-2026-hero.webp",
+    "og": "/assets/news/carappo-toranomon-bath-house-renewal-2026-og.png",
+    "thumb": "/assets/news/carappo-toranomon-bath-house-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-02"
+  },
+  "hotel-zen-wakura-spa-reveal-2027": {
+    "hero": "/assets/news/hotel-zen-wakura-spa-reveal-2027-hero.webp",
+    "og": "/assets/news/hotel-zen-wakura-spa-reveal-2027-og.png",
+    "thumb": "/assets/news/hotel-zen-wakura-spa-reveal-2027-thumb.webp",
+    "generatedAt": "2026-12-02"
+  },
+  "okinawa-marriott-rizzan-opening-2026": {
+    "hero": "/assets/news/okinawa-marriott-rizzan-opening-2026-hero.webp",
+    "og": "/assets/news/okinawa-marriott-rizzan-opening-2026-og.png",
+    "thumb": "/assets/news/okinawa-marriott-rizzan-opening-2026-thumb.webp",
+    "generatedAt": "2026-12-02"
   }
 }
