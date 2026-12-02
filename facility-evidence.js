@@ -7218,7 +7218,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
      {"label":"住所","value":"山形県寒河江市大字寒河江字久保15番地","sourceUrl":"https://www.yu-cherry.com","checkedAt":"2026-11-30"}],
   },
   {
-    ids: ["st-yamagata-1391"], name: "添川温泉しらさぎ荘", officialUrl: "https://www.iide-shirasagi.com/",
+    ids: ["st-yamagata-1391", "si-694"], name: "添川温泉しらさぎ荘", officialUrl: "https://www.iide-shirasagi.com/",
     features: [],
     facts: [
       factNov14("営業時間", "9:00〜21:00（最終受付20:30）。公式Instagramの年末年始案内に記載の通常営業時間", "https://www.instagram.com/p/DS5uZj-k7Cp/"),
@@ -7226,7 +7226,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
           {"label":"住所","value":"〒999-0605 山形県西置賜郡飯豊町大字添川3020-5","sourceUrl":"http://www.iide-shirasagi.com","checkedAt":"2026-11-29"},
       {"label":"定休日","value":"毎月第4水曜日","sourceUrl":"http://www.iide-shirasagi.com","checkedAt":"2026-11-29"},
       {"label":"設備","value":"露天風呂・サウナがあり、宿泊のほか日帰り利用も可能","sourceUrl":"http://www.iide-shirasagi.com","checkedAt":"2026-11-29"},
-],
+ {"label":"電話","value":"0238-74-2161","sourceUrl":"https://www.iide-shirasagi.com/higaeri","checkedAt":"2026-12-02"}, {"label":"料金","value":"日帰り入浴 大人（中学生以上）450円、子ども（小学生）150円","sourceUrl":"https://www.iide-shirasagi.com/higaeri","checkedAt":"2026-12-02"}, {"label":"営業時間","value":"サウナの利用時間は11時〜20時（日帰り入浴は9時〜21時、受付終了20時30分）","sourceUrl":"https://www.iide-shirasagi.com/higaeri","checkedAt":"2026-12-02"}],
   },
   {
     ids: ["st-fukushima-3382"], name: "スパリゾートハワイアンズ　モノリスタワー", officialUrl: "https://www.hawaiians.co.jp/",
@@ -127077,6 +127077,136 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話",
         "value": "080-3900-8981（受付時間 9:00〜17:00）",
         "sourceUrl": "https://yufuinbase.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-84530"
+    ],
+    "name": "さんふらわあ かむい",
+    "officialUrl": "https://www.sunflower.co.jp/route/facilities/midnight/public/kp.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "展望浴場に、無料で利用できるサウナを併設している（大洗～苫小牧航路の深夜便新造船）",
+        "sourceUrl": "https://www.sunflower.co.jp/route/facilities/midnight/public/kp.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "展望浴場・サウナは乗船時～02:00、08:00～下船時",
+        "sourceUrl": "https://www.sunflower.co.jp/route/facilities/midnight/public/kp.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6220"
+    ],
+    "name": "さんふらわあ さっぽろ",
+    "officialUrl": "https://www.sunflower.co.jp/route/facilities/twilight/public",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "展望浴場に、無料で利用できるサウナを併設している（大洗～苫小牧航路の夕方便）",
+        "sourceUrl": "https://www.sunflower.co.jp/route/facilities/twilight/public",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "展望浴場・サウナは、大洗発で1日目 乗船時～23:00・2日目 6:30～下船時、苫小牧発で1日目 乗船時～22:00・2日目 6:30～下船時",
+        "sourceUrl": "https://www.sunflower.co.jp/route/facilities/twilight/public",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-746"
+    ],
+    "name": "EN RESORT Grandeco Hotel",
+    "officialUrl": "https://grandecoresort.co.jp/hotel/facility/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "デコ平温泉「ぶなの湯」にドライサウナと水風呂（水温10〜15度程度）を併設し、露天風呂もある",
+        "sourceUrl": "https://grandecoresort.co.jp/hotel/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉・サウナは6:00〜24:00（清掃のため11:00〜12:00、水・木曜9:30〜12:00は利用不可）。日帰り利用は12:00〜16:00（最終受付）",
+        "sourceUrl": "https://grandecoresort.co.jp/hotel/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴は中学生以上1,100円、小学生800円、4歳以上500円（税込）",
+        "sourceUrl": "https://grandecoresort.co.jp/hotel/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒969-2701 福島県耶麻郡北塩原村桧原荒砂沢山1082",
+        "sourceUrl": "https://grandecoresort.co.jp/hotel/access/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0241-32-3200",
+        "sourceUrl": "https://grandecoresort.co.jp/hotel/access/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1004"
+    ],
+    "name": "中郷温泉通りゃんせ",
+    "officialUrl": "https://www.kitaibarakishi-kankokyokai.gr.jp/page/page000064.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女別の大浴場にサウナと水風呂があり、圧注浴・気泡浴と石造りの露天風呂を備える（大浴場は2週間ごとに男女交替）",
+        "sourceUrl": "https://www.ibarakiguide.jp/spot.php?code=143&mode=detail",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜20:00",
+        "sourceUrl": "https://www.kitaibarakishi-kankokyokai.gr.jp/page/page000064.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "大人 平日700円・土日祝日800円・16時以降600円、小人 平日350円・土日祝日400円・16時以降300円（令和6年1月1日改定）",
+        "sourceUrl": "https://www.kitaibarakishi-kankokyokai.gr.jp/page/page000064.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "第1・第3水曜日、12月31日、1月1日、1月2日",
+        "sourceUrl": "https://www.kitaibarakishi-kankokyokai.gr.jp/page/page000064.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "茨城県北茨城市中郷町日棚1748",
+        "sourceUrl": "https://www.kitaibarakishi-kankokyokai.gr.jp/page/page000064.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0293-44-0026",
+        "sourceUrl": "https://www.kitaibarakishi-kankokyokai.gr.jp/page/page000064.html",
         "checkedAt": "2026-12-02"
       }
     ]
