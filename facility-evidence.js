@@ -45919,7 +45919,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-85857"
+      "si-85857",
+      "si-chiba-23677"
     ],
     "name": "Beach Sauna（ゆうみ Sauna Cafe）",
     "officialUrl": "https://www.umi-saunacafe.com/",
@@ -45937,7 +45938,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.umi-saunacafe.com/",
         "checkedAt": "2026-11-28"
       }
-    ]
+    , {"label":"電話","value":"0470-55-1333（受付時間9:00〜19:00）","sourceUrl":"https://umi-saunacafe.com/","checkedAt":"2026-12-02"}, {"label":"料金","value":"プライベートサウナ2時間コース 平日10,800円〜・土日祝13,800円〜、3時間コース 平日15,700円〜・土日祝20,200円〜、ビーチサウナ（2時間＋着替え30分）平日17,800円〜・土日祝20,800円〜（2名利用時の1部屋あたり料金）","sourceUrl":"https://umi-saunacafe.com/","checkedAt":"2026-12-02"}]
   },
   {
     "ids": [
@@ -57952,7 +57953,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "st-shimane-757"
+      "st-shimane-757",
+      "si-2344"
     ],
     "name": "サウナ・オアシス",
     "officialUrl": "http://www.richgarden.com/index.html",
@@ -57982,7 +57984,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.richgarden.com/index.html",
         "checkedAt": "2026-11-29"
       }
-    ],
+    , ],
     "status": "suspended"
   },
   {
@@ -119646,6 +119648,278 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "営業状況",
         "value": "公式お知らせ（2026年5月11日）で「Nature Saunaおよび鳴り石の浜サウナは運営会社の事情により営業を休止／当面閉鎖となり、ご利用いただくことができません」と告知されている",
         "sourceUrl": "https://nature-sauna.jp/archives/430",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-ibaraki-2480"
+    ],
+    "name": "あずま健康センター",
+    "officialUrl": "https://hachifuku829.xrea.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒300-0616 茨城県稲敷市東大沼713-1",
+        "sourceUrl": "https://hachifuku829.xrea.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0299-79-2611",
+        "sourceUrl": "https://hachifuku829.xrea.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～24:00（最終受付22:30）。定休日前日は10:00～22:30（最終受付21:30）",
+        "sourceUrl": "https://hachifuku829.xrea.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日（年末年始・ゴールデンウィーク・お盆・祝日等は休まず営業）",
+        "sourceUrl": "https://hachifuku829.xrea.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入館料 大人1,300円・小人970円",
+        "sourceUrl": "https://hachifuku829.xrea.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "大浴槽、水風呂、サウナ、スチームサウナ、露天風呂、プール（夏季限定）",
+        "sourceUrl": "https://hachifuku829.xrea.jp/azumafacilities.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-gunma-81337"
+    ],
+    "name": "【整処】サウナ薪",
+    "officialUrl": "https://saunamaki.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒376-0101 群馬県みどり市大間々町大間々2413-1",
+        "sourceUrl": "https://saunamaki.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0277-66-9046",
+        "sourceUrl": "https://saunamaki.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "年中無休 15:00～24:00（最終入館23:00）",
+        "sourceUrl": "https://saunamaki.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "60分1,100円、90分1,400円、120分1,700円、延長30分ごと+400円",
+        "sourceUrl": "https://saunamaki.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "二つの異なるサウナ室「焔」と「熾」（薪ストーブ）、水風呂・変わり湯・内気浴・休憩スペースがある",
+        "sourceUrl": "https://saunamaki.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-kagoshima-79622"
+    ],
+    "name": "プライベートサウナ&スパ BAYBERRY(ベイベリー)",
+    "officialUrl": "https://bayberry-sauna.my.canva.site/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "鹿児島県出水市野田町下名2664番地2",
+        "sourceUrl": "https://bayberry-sauna.my.canva.site/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "090-2902-1884",
+        "sourceUrl": "https://bayberry-sauna.my.canva.site/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "天然温泉付きの完全予約制プライベートサウナ。天然温泉と天然温泉水を使用した水風呂の3つの浴槽がある",
+        "sourceUrl": "https://bayberry-sauna.my.canva.site/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り料金（平日8:30～17:30）1名3,800円/105分、2名5,000円/105分、3名以降は1名追加につき+1,200円（公式ページの料金表）",
+        "sourceUrl": "https://bayberry-sauna.my.canva.site/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-19684"
+    ],
+    "name": "KEIRIN HOTEL 10",
+    "officialUrl": "https://keirin.by-onko-chishin.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒706-0002 岡山県玉野市築港5丁目18-3",
+        "sourceUrl": "https://keirin.by-onko-chishin.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0863-31-0555",
+        "sourceUrl": "https://keirin.by-onko-chishin.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ完備の大・小浴場がある（公式サイトの館内施設紹介）",
+        "sourceUrl": "https://keirin.by-onko-chishin.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11009"
+    ],
+    "name": "トリフィート ホテル&ポッド 金沢百万石通",
+    "officialUrl": "https://torifito.jp/hyakumangokudori/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒920-0869 石川県金沢市上堤町2-33",
+        "sourceUrl": "https://torifito.jp/hyakumangokudori/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "076-224-9560",
+        "sourceUrl": "https://torifito.jp/hyakumangokudori/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "地下1階に大浴場とサウナルームがある",
+        "sourceUrl": "https://torifito.jp/hyakumangokudori/facilities",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場 15:00～翌10:00。サウナは日～木・祝日が15:00～翌2:00、金・土・祝前日が15:00～翌10:00",
+        "sourceUrl": "https://torifito.jp/hyakumangokudori/facilities",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79150"
+    ],
+    "name": "dots by Dot Glamping Suite 001",
+    "officialUrl": "https://dots.dot-glamping.com/place/001/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒401-0332 山梨県南都留郡富士河口湖町西湖字根場2797",
+        "sourceUrl": "https://dots.dot-glamping.com/place/001/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "敷地内設備としてサウナ・水風呂・露天風呂がある（定員4名・2室の完全プライベートグランピング）",
+        "sourceUrl": "https://dots.dot-glamping.com/place/001/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78787"
+    ],
+    "name": "プライベートサウナDann",
+    "officialUrl": "https://private-sauna-dann.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒697-0024 島根県浜田市黒川町4191 末広ビル3F",
+        "sourceUrl": "https://private-sauna-dann.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0855-25-6033",
+        "sourceUrl": "https://private-sauna-dann.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～22:00",
+        "sourceUrl": "https://private-sauna-dann.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "温度・湿度・アロマの設定を調整できるプライベートサウナ（公式ページのコンセプト紹介）",
+        "sourceUrl": "https://private-sauna-dann.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82081"
+    ],
+    "name": "COCO VILLA 香川瀬戸内",
+    "officialUrl": "https://sekisyukan.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒769-1105 香川県三豊市詫間町積1802-1",
+        "sourceUrl": "https://sekisyukan.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "080-2976-4641（管理会社 泊Rutto直通）",
+        "sourceUrl": "https://sekisyukan.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "瀬戸内海が一望できる絶景サウナ（ハルビア社のサウナストーブ）、水風呂、外気浴、石風呂がある一棟貸しプライベートヴィラ",
+        "sourceUrl": "https://sekisyukan.com/stay/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "2026年7月末に事業譲渡が完了し、「COCO VILLA 香川瀬戸内」としてリニューアルする（公式サイトの事業継承及びブランドリニューアルのお知らせ、2026年8月3日）",
+        "sourceUrl": "https://sekisyukan.com/",
         "checkedAt": "2026-12-02"
       }
     ]
