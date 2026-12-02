@@ -116978,6 +116978,342 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-gumma-1634"
+    ],
+    "name": "つつじ亭",
+    "officialUrl": "https://tsutsujitei.co.jp/hot-spring/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場「うららの湯」は男女ともに御影石の内湯と檜の露天風呂、サウナを備える",
+        "sourceUrl": "https://tsutsujitei.co.jp/hot-spring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場のご入浴時間は13:00～10:00",
+        "sourceUrl": "https://tsutsujitei.co.jp/hot-spring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "群馬県吾妻郡草津町639-1",
+        "sourceUrl": "https://tsutsujitei.co.jp/hot-spring/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0279-88-9321",
+        "sourceUrl": "https://tsutsujitei.co.jp/hot-spring/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-fukui-1397"
+    ],
+    "name": "お風呂のデパート たきのゆ",
+    "officialUrl": "https://huroya.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "薬風呂、寝風呂、電気風呂、露天風呂、水風呂、超音波風呂、ジャグジー風呂、サウナ、子ども用プールなど多種の浴槽がある",
+        "sourceUrl": "https://huroya.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日13:00〜24:00、土日7:00〜24:00",
+        "sourceUrl": "https://huroya.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://huroya.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福井県福井市足羽2丁目17-4",
+        "sourceUrl": "https://huroya.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0776-35-6159",
+        "sourceUrl": "https://huroya.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-ishikawa-1107"
+    ],
+    "name": "和おんの湯",
+    "officialUrl": "https://waonnoyu.com/public.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女別浴場に内湯、壺湯、露天風呂、日替わり湯、冷水風呂、タワーサウナ（遠赤外線）、漢方薬草サウナ（蒸気低温スチームサウナ）がある",
+        "sourceUrl": "https://waonnoyu.com/public.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "5:00～24:00（毎週月曜日は10:00開店。祝日の場合は翌日火曜日が10:00開店）",
+        "sourceUrl": "https://waonnoyu.com/public.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "無休（早朝風呂は毎週月曜日定休。祝日の場合は翌日）",
+        "sourceUrl": "https://waonnoyu.com/public.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "通常入浴は大人780円（あさ5時～）・880円（あさ9時～）、小人300円、幼児100円（いずれも税込）",
+        "sourceUrl": "https://waonnoyu.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "石川県金沢市神宮寺2-30-1",
+        "sourceUrl": "https://waonnoyu.com/public.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "076-251-8889",
+        "sourceUrl": "https://waonnoyu.com/public.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7517"
+    ],
+    "name": "もみじ川温泉",
+    "officialUrl": "https://momijigawa-spa.com/spa",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴場（温泉）、サウナ風呂、露天風呂、泡風呂がある",
+        "sourceUrl": "https://momijigawa-spa.com/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人700円、子ども350円（3歳未満無料）",
+        "sourceUrl": "https://momijigawa-spa.com/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴時間は10:00～22:00（毎週火曜日は換水のため16:00～22:00）",
+        "sourceUrl": "https://momijigawa-spa.com/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "毎月第3火曜日",
+        "sourceUrl": "https://momijigawa-spa.com/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "徳島県那賀郡那賀町大久保字西納野4-7",
+        "sourceUrl": "https://momijigawa-spa.com/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0884-62-1171",
+        "sourceUrl": "https://momijigawa-spa.com/spa",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5158"
+    ],
+    "name": "SPA&HOTEL水春 松井山手",
+    "officialUrl": "https://suisyun.jp/matsuiyamate/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場ではロウリュウサウナと漢方薬草塩サウナの2種類のサウナを利用でき、ロウリュウサウナではオートロウリュウサービスを実施している",
+        "sourceUrl": "https://suisyun.jp/matsuiyamate/sauna/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "完全個室のプライベートサウナも完備しており、利用には事前予約が必要",
+        "sourceUrl": "https://suisyun.jp/matsuiyamate/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "京都府京田辺市山手中央5-1",
+        "sourceUrl": "https://suisyun.jp/matsuiyamate/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0774-62-1126",
+        "sourceUrl": "https://suisyun.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-468"
+    ],
+    "name": "三種町山本健康保養センター森岳温泉ゆうぱる",
+    "officialUrl": "http://yuuparu.com/spa",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "設備は大浴場、泡風呂、水風呂、ぬる湯、サウナ等（公式ページの仕様表）",
+        "sourceUrl": "http://yuuparu.com/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:30～22:00",
+        "sourceUrl": "http://yuuparu.com/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入館料は大人500円、小学生250円、幼児無料",
+        "sourceUrl": "http://yuuparu.com/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "毎月第4火曜日（祝日等により変更になる場合がある）",
+        "sourceUrl": "http://yuuparu.com/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "秋田県山本郡三種町森岳字木戸沢48-4",
+        "sourceUrl": "http://yuuparu.com/spa",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79960"
+    ],
+    "name": "グランドーム下関",
+    "officialUrl": "https://restglamping-shimonoseki.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "オーシャンスイート、オーシャンガーデンスイート、ダブルオーシャンの各棟にバレルサウナ（定員2名）が付帯する",
+        "sourceUrl": "https://restglamping-shimonoseki.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "サウナは客室付帯のプライベートサウナ（宿泊者向け）。チェックイン15:00～18:00、チェックアウトは翌日10:00まで",
+        "sourceUrl": "https://restglamping-shimonoseki.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11635"
+    ],
+    "name": "午ノ浜温泉",
+    "officialUrl": "https://www.city.nikaho.akita.jp/gyosei/iryo_kenko_fukushi/6743.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナや水風呂、休憩室も完備している（にかほ市公式ページ）",
+        "sourceUrl": "https://www.city.nikaho.akita.jp/gyosei/iryo_kenko_fukushi/6743.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～19:00",
+        "sourceUrl": "https://www.city.nikaho.akita.jp/gyosei/iryo_kenko_fukushi/6743.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火・水曜日、年末年始（12月29日～1月4日）",
+        "sourceUrl": "https://www.city.nikaho.akita.jp/gyosei/iryo_kenko_fukushi/6743.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人（中学生以上）400円、小人（小学生）200円、小学生未満無料",
+        "sourceUrl": "https://www.city.nikaho.akita.jp/gyosei/iryo_kenko_fukushi/6743.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "秋田県にかほ市三森字午ノ浜144番地1",
+        "sourceUrl": "https://www.city.nikaho.akita.jp/gyosei/iryo_kenko_fukushi/6743.html",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0184-36-2910",
+        "sourceUrl": "https://www.city.nikaho.akita.jp/gyosei/iryo_kenko_fukushi/6743.html",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4891"
+    ],
+    "name": "のはら湯",
+    "officialUrl": "http://nohara-spa.com/sento/steam/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女湯ともにスチームサウナ（蒸し風呂）と水風呂がある",
+        "sourceUrl": "http://nohara-spa.com/sento/steam/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "岐阜県岐阜市三番町13番地",
+        "sourceUrl": "http://nohara-spa.com/sento/steam/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "058-262-3111",
+        "sourceUrl": "http://nohara-spa.com/sento/steam/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
