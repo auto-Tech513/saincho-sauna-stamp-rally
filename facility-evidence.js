@@ -118857,6 +118857,74 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-nara-10046"
+    ],
+    "name": "JWマリオット・ホテル奈良",
+    "officialUrl": "https://www.marriott.com/ja/hotels/osajw-jw-marriott-hotel-nara/overview/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "スパ「SPA by JW」にはスチームルームとサウナがある。すべての宿泊客が利用できる屋内プールとジェットバス、24時間オープンのフィットネスセンターも完備",
+        "sourceUrl": "https://www.marriott.com/ja/hotels/osajw-jw-marriott-hotel-nara/overview/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒630-8013 奈良県奈良市三条大路1-1-1",
+        "sourceUrl": "https://www.marriott.com/ja/hotels/osajw-jw-marriott-hotel-nara/overview/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "0742-36-6000",
+        "sourceUrl": "https://www.marriott.com/ja/hotels/osajw-jw-marriott-hotel-nara/overview/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1968"
+    ],
+    "name": "ホテル昭和",
+    "officialUrl": "https://hpdsp.jp/hotelshowa1521/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場内にドライサウナ（約98度、テレビ付き、10名以上利用可）と水風呂、冷凍室がある。温泉は源泉100%掛け流し",
+        "sourceUrl": "https://hpdsp.jp/hotelshowa1521/hot_spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場・サウナは男女時間入れ替え制。月〜木は男性15:00～20:25・22:00～24:00・6:00～7:55、女性20:30～21:55・8:00～9:00（金・土・日は時間帯が異なる）",
+        "sourceUrl": "https://hpdsp.jp/hotelshowa1521/hot_spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "温泉・大浴場は宿泊者専用",
+        "sourceUrl": "https://hpdsp.jp/hotelshowa1521/hot_spring",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒409-3866 山梨県中巨摩郡昭和町西条3682-1",
+        "sourceUrl": "https://hpdsp.jp/hotelshowa1521/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話番号",
+        "value": "055-226-1521",
+        "sourceUrl": "https://hpdsp.jp/hotelshowa1521/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
   }
 ];
 
