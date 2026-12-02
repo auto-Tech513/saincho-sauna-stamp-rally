@@ -4291,7 +4291,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["manual-aichi-sauna-moya"], name: "サウナ 靄", officialUrl: "https://sauna-moya.jp/",
+    ids: ["manual-aichi-sauna-moya", "si-78891"], name: "サウナ 靄", officialUrl: "https://sauna-moya.jp/",
     features: ["個室", "水風呂あり", "外気あり"],
     facts: [
       factNov14("料金", "会員制プラン：90分 月2回8,800円・月4回15,400円・月8回26,400円（税込）、120分 月2回11,000円・月4回19,800円・月8回33,000円（税込）。同伴者は90分4,400円・120分5,500円", "https://sauna-moya.jp/"),
@@ -4305,7 +4305,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label":"定休日","value":"不定休","sourceUrl":"https://sauna-moya.jp","checkedAt":"2026-11-29"},
       {"label":"設備","value":"テーマの異なる4室の完全個室プライベートサウナで、水風呂・外気浴もある","sourceUrl":"https://sauna-moya.jp","checkedAt":"2026-11-29"},
       {"label":"利用条件","value":"会員制および事前予約が必要","sourceUrl":"https://sauna-moya.jp","checkedAt":"2026-11-29"},
-],
+ {"label":"電話","value":"052-433-7366","sourceUrl":"https://sauna-moya.jp/","checkedAt":"2026-12-02"}],
   },
   {
     ids: ["manual-aichi-sauna-fuji-sakae", "si-2501"], name: "サウナ＆カプセル フジ栄", officialUrl: "https://fto.co.jp/",
@@ -7493,14 +7493,14 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["manual-aichi-sauna-bug"], name: "SAUNA BUG", officialUrl: "https://sauna-bug.com/",
+    ids: ["manual-aichi-sauna-bug", "si-110518"], name: "SAUNA BUG", officialUrl: "https://sauna-bug.com/",
     features: ["薪サウナ", "水風呂あり"],
     facts: [
-      { "label": "料金", "value": "平日60分 1,400円〜（税込）", "sourceUrl": "https://sauna-bug.com/", "checkedAt": "2026-11-28" },
-      factNov14("営業時間", "平日12:00～24:00、土日10:00～24:00（開業前の発表値）", "https://medical.jiji.com/prtimes/405622"),
-      factNov14("設備", "特注薪ストーブとスチームジェネレーターを備え、水風呂エリアと、サウナ室内で氷水を浴びる「BUGクナイプ」がある", "https://medical.jiji.com/prtimes/405622"),
-    
-        {"label": "利用条件", "value": "通常利用は男性専用・予約不要", "sourceUrl": "https://sauna-bug.com/", "checkedAt": "2026-11-28"}
+        {"checkedAt": "2026-12-02", "label": "料金", "sourceUrl": "https://sauna-bug.com/plan-access", "value": "入場料は平日60分1,400円・土日祝60分1,600円（税込）。以降30分ごとに平日300円・土日祝400円が加算される"},
+        {"checkedAt": "2026-12-02", "label": "営業時間", "sourceUrl": "https://sauna-bug.com/plan-access", "value": "月曜〜木曜12:00〜24:00、金曜12:00〜26:00、土曜10:00〜26:00、日曜・祝日10:00〜24:00"},
+        {"checkedAt": "2026-12-02", "label": "住所", "sourceUrl": "https://sauna-bug.com/plan-access", "value": "〒471-0079 愛知県豊田市陣中町2丁目4番地7"},
+        {"checkedAt": "2026-12-02", "label": "設備", "sourceUrl": "https://sauna-bug.com/", "value": "ケンズメタルワーク製の日本最大級の薪ストーブと大型スチームジェネレーターを備えたサウナ室があり、サウナ室内で氷水を浴びる「BUGクナイプ」、水風呂、外気浴スペースがある"},
+        {"checkedAt": "2026-12-02", "label": "利用条件", "sourceUrl": "https://sauna-bug.com/plan-access", "value": "通常利用は男性専用・予約不要。支払いはキャッシュレス決済のみ（現金使用不可）。無料駐車場26台"}
       ],
   },
   {
@@ -127769,6 +127769,296 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話",
         "value": "076-221-2611",
         "sourceUrl": "https://www.the-squarehotel.com/skz/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "shiga-user-1ag3xyd"
+    ],
+    "name": "BIWAKO SAUNA",
+    "officialUrl": "https://biwako-sauna.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒529-1628 滋賀県蒲生郡日野町西大路2168",
+        "sourceUrl": "https://biwako-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "070-9179-4137",
+        "sourceUrl": "https://biwako-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜22:00（最終受付19:00）",
+        "sourceUrl": "https://biwako-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "パブリック（相席）プランは2時間30分で平日3,000円・土日祝3,500円。貸切プランもある",
+        "sourceUrl": "https://biwako-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "HUUM製ストーブのマイルドサウナ（約75℃）と天然地下水掛け流しの超軟水水風呂（水温約10〜19℃）があり、ロウリュができる",
+        "sourceUrl": "https://biwako-sauna.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "完全予約制。水着着用必須で、男女一緒に利用できる",
+        "sourceUrl": "https://biwako-sauna.com/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-shimane-3614"
+    ],
+    "name": "出雲ゆうプラザ",
+    "officialUrl": "https://y-plaza.sakura.ne.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "2階にハーブサウナがある",
+        "sourceUrl": "https://y-plaza.sakura.ne.jp/facility",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "島根県出雲市西新町1丁目2547-2",
+        "sourceUrl": "https://y-plaza.sakura.ne.jp/facility",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0853-30-0707",
+        "sourceUrl": "https://y-plaza.sakura.ne.jp/facility",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜21:00（最終受付20:30）。夏休み期間中は9:00〜21:00",
+        "sourceUrl": "https://y-plaza.sakura.ne.jp/facility",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日（祝日は除く）。年末年始・メンテナンス休館（2月）あり",
+        "sourceUrl": "https://y-plaza.sakura.ne.jp/facility",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "一般1,200円（7〜8月は1,500円、午後5時以降は900円）",
+        "sourceUrl": "https://y-plaza.sakura.ne.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-fukushima-78187"
+    ],
+    "name": "private sauna さはこ前",
+    "officialUrl": "https://hace.jp/private-sauna-sahakomae/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "福島県いわき市常磐湯本町三函183-4 コーポさはこのゆ201",
+        "sourceUrl": "https://hace.jp/private-sauna-sahakomae/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:00〜22:00（不定休）。開始時間は12:00・14:00・16:00・18:00・20:00",
+        "sourceUrl": "https://hace.jp/private-sauna-sahakomae/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "1コマ90分4,800円（税込）、4名まで。2コマ連続210分9,600円（税込）",
+        "sourceUrl": "https://hace.jp/private-sauna-sahakomae/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "約90℃のフィンランド式サウナ（HARVIA製ストーブ、セルフロウリュ可）と、チラーで約15〜17℃に保つ水風呂、室内の休憩スペースがある（外気浴スペースなし）",
+        "sourceUrl": "https://hace.jp/private-sauna-sahakomae/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "完全個室・1コマ1組の貸切（4名まで）。予約はLINEから前日22時まで。水着持参。男女一緒の利用可",
+        "sourceUrl": "https://hace.jp/private-sauna-sahakomae/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tottori-82459"
+    ],
+    "name": "FURAHA",
+    "officialUrl": "https://furaha-coccara.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "宿泊者専用の貸し切りサウナルームがあり、海を眺めながらロウリュが楽しめる",
+        "sourceUrl": "https://furaha-coccara.com/experience/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "〒681-0073 鳥取県岩美郡岩美町大谷903",
+        "sourceUrl": "https://furaha-coccara.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "070-8455-9924",
+        "sourceUrl": "https://furaha-coccara.com/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "一日一組限定の宿の宿泊者専用",
+        "sourceUrl": "https://furaha-coccara.com/experience/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-kochi-8903"
+    ],
+    "name": "土佐和紙工芸村QRAUD(くらうど)",
+    "officialUrl": "https://www.qraud-kochi.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "薬湯・露天風呂・サウナ・水風呂がある温浴施設（Spa）がある",
+        "sourceUrl": "https://www.qraud-kochi.jp/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "温浴（Spa）の入浴時間は12:00〜20:00（最終受付19:30）",
+        "sourceUrl": "https://www.qraud-kochi.jp/spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "高知県吾川郡いの町鹿敷1226",
+        "sourceUrl": "https://www.qraud-kochi.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-105760"
+    ],
+    "name": "Edge sauna 9 Shirakawa Fukushima",
+    "officialUrl": "https://www.sauna9.com/edge-sauna-9-shirakawa-fukushima",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "江戸時代の蔵を改装した蔵サウナ室（HARVIA製ストーブ、サウナストーン積載量200kg超、ロウリュ可。日帰り・宿泊者とも利用可）と、古民家内のサウナ室（Helo製ストーブ、宿泊者専用）の2種類がある。水風呂は阿武隈の伏流水を利用（約14〜17℃）",
+        "sourceUrl": "https://www.sauna9.com/edge-sauna-9-shirakawa-fukushima",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "日帰りサウナは2時間制で平日3,000円・土日祝3,200円〜（午前の部10:30〜12:30、午後の部13:00〜15:00）",
+        "sourceUrl": "https://www.sauna9.com/edge-sauna-9-shirakawa-fukushima",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "福島県白河市大久保44",
+        "sourceUrl": "https://www.sauna9.com/edge-sauna-9-shirakawa-fukushima",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "日帰り利用は完全予約制（公式予約サイトから事前予約が必要）で最大6名。貸切ではなく他の利用者と共用",
+        "sourceUrl": "https://www.sauna9.com/edge-sauna-9-shirakawa-fukushima",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "公式ページに「母屋サウナ故障・利用停止中」との案内がある（日帰り利用は蔵サウナで受け付けている）",
+        "sourceUrl": "https://www.sauna9.com/edge-sauna-9-shirakawa-fukushima",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82250"
+    ],
+    "name": "FLOBA(フローバ)",
+    "officialUrl": "https://floba-mitaka.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒181-0013 東京都三鷹市下連雀3丁目45-2",
+        "sourceUrl": "https://floba-mitaka.jp/sauna_spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "8:00〜24:00（最終受付23:00）",
+        "sourceUrl": "https://floba-mitaka.jp/sauna_spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "設備",
+        "value": "男性サウナ（収容約30名、定時のオート薬草ロウリュ）と女性サウナ（収容16名、薬草ロウリュ）、水風呂、高濃度炭酸泉・週替わり湯の浴槽、外気浴スペース（インフィニティチェア約30席）がある",
+        "sourceUrl": "https://floba-mitaka.jp/sauna_spa",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "会員登録必須・先払い。小学生以上（小中学生は保護者同伴）。駐車場はない",
+        "sourceUrl": "https://floba-mitaka.jp/sauna_spa-faq",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-okinawa-4735"
+    ],
+    "name": "PROSTYLE TERRACE NAHA",
+    "officialUrl": "https://www.prostyleryokan.com/okinawa/terracenaha/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "客室タイプ「Sauna Suite」（3階・50㎡・定員2名、限定1室）にプライベートサウナを完備し、専用のインフィニティチェアもある（客室付帯のプライベートサウナ）",
+        "sourceUrl": "https://www.prostyleryokan.com/okinawa/terracenaha/room/steam-suite",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "沖縄県那覇市久米2丁目3番地2号",
+        "sourceUrl": "https://www.prostyleryokan.com/okinawa/terracenaha/",
         "checkedAt": "2026-12-02"
       }
     ]
