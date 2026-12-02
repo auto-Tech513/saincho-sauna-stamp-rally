@@ -3593,7 +3593,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["manual-gifu-seiryu-totonou-sauna"], name: "ぎふ清流ととのうサウナ", officialUrl: "https://totonou.dolphin-group.co.jp/",
+    ids: ["manual-gifu-seiryu-totonou-sauna", "si-2245"], name: "ぎふ清流ととのうサウナ", officialUrl: "https://totonou.dolphin-group.co.jp/",
     features: ["ドライサウナ", "スチーム(ミスト)サウナ", "オートロウリュ", "ロウリュあり", "水風呂あり", "外気あり", "男女共用"],
     facts: [
       factNov14("設備", "4種類のサウナ（高温サウナ約95℃、屋外バレルサウナ約80℃、低温サウナ、ミストサウナ55℃）、冷気浴室、リラクゼーションプール、ジャグジー、露天風呂", "https://totonou.dolphin-group.co.jp/"),
@@ -3602,7 +3602,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
           {"label":"住所","value":"岐阜県岐阜市大蔵台10-28 安心スポーツクラブ ジェイ・スクエア内","sourceUrl":"https://totonou.dolphin-group.co.jp","checkedAt":"2026-11-29"},
       {"label":"営業時間","value":"平日・土曜・祝日は10時～22時、日曜は10時～17時半","sourceUrl":"https://totonou.dolphin-group.co.jp","checkedAt":"2026-11-29"},
       {"label":"定休日","value":"毎週木曜日・毎月最終日","sourceUrl":"https://totonou.dolphin-group.co.jp","checkedAt":"2026-11-29"},
-],
+ {"label":"電話","value":"058-241-0003","sourceUrl":"https://totonou-sauna.jp/","checkedAt":"2026-12-02"}],
   },
   {
     ids: ["manual-gifu-kur-resort-yubunesawa"], name: "クアリゾート湯舟沢", officialUrl: "https://nakatsugawaonsen.com/",
@@ -7777,7 +7777,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-okinawa-116"], name: "アートホテル石垣島 にぃふぁい湯", officialUrl: "https://www.art-ishigakijima.com/facilities/bath.php",
+    ids: ["st-okinawa-116", "si-4338"], name: "アートホテル石垣島 にぃふぁい湯", officialUrl: "https://www.art-ishigakijima.com/facilities/bath.php",
     features: ["ドライサウナ", "スチーム(ミスト)サウナ", "水風呂あり", "タオルレンタルあり", "宿泊可"],
     facts: [
       factNov14("料金", "宿泊者は無料。日帰りはレンタルタオルセット付で13歳以上2,000円、7〜12歳1,000円、6歳以下無料", "https://www.art-ishigakijima.com/facilities/bath.php"),
@@ -7785,10 +7785,10 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "男湯に高温サウナ・寝湯・水風呂、女湯にミストサウナ・打たせ湯を併設。超軟水の大浴場", "https://www.art-ishigakijima.com/facilities/bath.php"),
       factNov14("水風呂", "男湯に水風呂あり", "https://www.art-ishigakijima.com/facilities/bath.php"),
       factNov14("利用条件", "日帰り入浴可。タトゥーはシール等で隠せば利用可。7歳以上の男女は混浴不可", "https://www.art-ishigakijima.com/facilities/bath.php"),
-     {"label":"住所","value":"沖縄県石垣市大川559","sourceUrl":"https://www.art-ishigakijima.com/facilities/bath.php","checkedAt":"2026-11-29"}, {"label":"電話","value":"0980-83-3311","sourceUrl":"https://www.art-ishigakijima.com/facilities/bath.php","checkedAt":"2026-11-29"}],
+     {"label":"住所","value":"沖縄県石垣市大川559","sourceUrl":"https://www.art-ishigakijima.com/facilities/bath.php","checkedAt":"2026-11-29"}, {"label":"電話","value":"0980-83-3311","sourceUrl":"https://www.art-ishigakijima.com/facilities/bath.php","checkedAt":"2026-11-29"}, ],
   },
   {
-    ids: ["st-okinawa-934"], name: "テルメヴィラちゅらーゆ", officialUrl: "https://www.hotespa.net/spa/chula-u/",
+    ids: ["st-okinawa-934", "si-4319"], name: "テルメヴィラちゅらーゆ", officialUrl: "https://www.hotespa.net/spa/chula-u/",
     features: [],
     facts: [
       factNov14("料金", "令和8年6月1日改定の公式料金表：一般・大人（12歳以上）平日の正規料金1,800円、朝風呂（7:00〜9:00）は1,000円。料金にタオル代は含まれない", "https://dormy-hotels.com/spa/chula-u/files/images/top/pdf_price.pdf"),
@@ -7796,7 +7796,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("定休日", "基本は通年営業。2027年1月6日は12時より休館（最終受付11時）、1月7日は終日休館（施設点検）", "https://www.hotespa.net/spa/chula-u/"),
       factNov14("設備", "屋内お風呂、屋外プール（ヒーリングプール・多目的プール・浅瀬プール）、低温サウナ、クールダウンルーム", "https://www.hotespa.net/spa/chula-u/"),
       factNov14("利用条件", "多目的プール・浅瀬プール・クールダウンルームは2026年12月1日〜2027年3月中旬まで冬季休業", "https://www.hotespa.net/spa/chula-u/"),
-    ],
+     ],
   },
   {
     ids: ["st-okinawa-118"], name: "琉球温泉 龍神の湯", officialUrl: "https://www.resorts.co.jp/senaga/ryujinhotspring",
@@ -8850,14 +8850,14 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["kyoto-user-be4qvn"], name: "Private City Sauna RE:ZONE", officialUrl: "https://sauna-rezone.com/",
+    ids: ["kyoto-user-be4qvn", "si-78133"], name: "Private City Sauna RE:ZONE", officialUrl: "https://sauna-rezone.com/",
     features: ["個室", "セルフロウリュ", "ロウリュあり", "タオルレンタルあり"],
     facts: [
       factNov14("料金", "シングルルーム（1名）60分3,680円・80分4,680円・100分5,680円（税込）。グループルーム（1-3名）80分11,040円（税込）", "https://sauna-rezone.com/room"),
       factNov14("営業時間", "8:00-22:00（最終受付）。不定休", "https://sauna-rezone.com/about"),
       factNov14("設備", "フィンランド式サウナルーム（helo製ストーブ）。お好きなタイミングでロウリュウ可。全室に冷水オーバーヘッドシャワーとハンドシャワー、タオル（大・小）・アメニティ・飲み物2本を用意", "https://sauna-rezone.com/room"),
       factNov14("利用条件", "完全個室。グループルームは1-3名で利用する", "https://sauna-rezone.com/room"),
-    ],
+     ],
   },
   {
     ids: ["kyoto-user-1g20k0a"], name: "sayoka", officialUrl: "https://sayoka-kyoto.com/",
@@ -19982,7 +19982,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
 },
 {
   "ids": [
-    "st-tochigi-1536"
+    "st-tochigi-1536",
+    "si-907"
   ],
   "name": "みかえりの郷・みかえり温泉彩花の湯",
   "officialUrl": "http://www.mikaerinosato.jp/",
@@ -20006,7 +20007,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.mikaerinosato.jp/",
       "checkedAt": "2026-11-26"
     }
-  , {"label":"電話","value":"0287-34-1126","sourceUrl":"http://www.mikaerinosato.jp","checkedAt":"2026-11-29"}]
+  , {"label":"電話","value":"0287-34-1126","sourceUrl":"http://www.mikaerinosato.jp","checkedAt":"2026-11-29"}, ]
 },
 {
   "ids": [
@@ -118922,6 +118923,320 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話番号",
         "value": "055-226-1521",
         "sourceUrl": "https://hpdsp.jp/hotelshowa1521/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-81214"
+    ],
+    "name": "デトサウナ",
+    "officialUrl": "https://de-to-sauna.studio.site/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "出戸浜海水浴場にある貸切バレルサウナ。完全予約制で、サウナ・水風呂・外気浴スペース・シャワー・トイレ・更衣室・休憩スペースを備える",
+        "sourceUrl": "https://de-to-sauna.studio.site/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "利用料金は6名まで16,500円（7名以上の場合は1名追加ごとに2,200円）。延長は30分ごとに3,300円",
+        "sourceUrl": "https://de-to-sauna.studio.site/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "秋田県潟上市天王字下浜山156-2（出戸浜海水浴場）",
+        "sourceUrl": "https://de-to-sauna.studio.site/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "018-838-1636",
+        "sourceUrl": "https://de-to-sauna.studio.site/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "利用条件",
+        "value": "完全予約制。前日までに公式サイトの予約フォームから予約する",
+        "sourceUrl": "https://de-to-sauna.studio.site/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4216"
+    ],
+    "name": "スパランド裸楽良 ら・ら・ら",
+    "officialUrl": "https://www.spaland.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場にクラフスサウナ（本場フィンランド式サウナ）がある",
+        "sourceUrl": "https://www.spaland.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場の入浴時間は10:00～21:30（宿泊者は朝風呂6:00～8:00も利用可）",
+        "sourceUrl": "https://www.spaland.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入館料（一般使用）は大人790円・小人300円・幼児無料。部分使用は大人590円・小人150円",
+        "sourceUrl": "https://www.spaland.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "鹿児島県鹿児島市東俣町1450番地",
+        "sourceUrl": "https://www.spaland.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "099-245-7070",
+        "sourceUrl": "https://www.spaland.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2745"
+    ],
+    "name": "洛陽湯",
+    "officialUrl": "https://peraichi.com/landing_pages/view/rakuyouyu",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男風呂には露天風呂、6m水風呂、サウナ、電気風呂、ジェットバスがあり、女風呂にはサウナ、水風呂、電気風呂、ジェットバス、露天風呂がある",
+        "sourceUrl": "https://peraichi.com/landing_pages/view/rakuyouyu",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00～24:00（年中無休）",
+        "sourceUrl": "https://peraichi.com/landing_pages/view/rakuyouyu",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人550円・中学生400円・小学生200円・乳幼児100円",
+        "sourceUrl": "https://peraichi.com/landing_pages/view/rakuyouyu",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "京都府京都市南区唐橋平垣町68-6",
+        "sourceUrl": "https://peraichi.com/landing_pages/view/rakuyouyu",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "075-682-0039",
+        "sourceUrl": "https://peraichi.com/landing_pages/view/rakuyouyu",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4262"
+    ],
+    "name": "串間温泉 いこいの里",
+    "officialUrl": "https://www.kushima-onsen.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "めだか湯に赤外線サウナ、ホタル湯にミストサウナがある",
+        "sourceUrl": "https://www.kushima-onsen.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "公式お知らせにより、めだか湯の赤外線サウナとホタル湯のミストサウナは機械故障のため当面の間利用を休止している",
+        "sourceUrl": "https://www.kushima-onsen.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "宮崎県串間市大字本城987番地",
+        "sourceUrl": "https://www.kushima-onsen.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0987-75-2000",
+        "sourceUrl": "https://www.kushima-onsen.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第3水曜日",
+        "sourceUrl": "https://www.kushima-onsen.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1188"
+    ],
+    "name": "びんぐし湯さん館",
+    "officialUrl": "https://bingushi.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "湯ったりゾーンに源泉・大浴場・イベント風呂・露天風呂・寝湯・石風呂・五右衛門風呂・サウナがある",
+        "sourceUrl": "https://bingushi.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:00（最終入館20:30）",
+        "sourceUrl": "https://bingushi.jp/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入館料は大人650円・小学生330円（2025年10月1日改訂）。午後8時以降は大人400円・小学生220円",
+        "sourceUrl": "https://bingushi.jp/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "休館日",
+        "value": "毎月第4水曜日（祝日の場合は翌日）",
+        "sourceUrl": "https://bingushi.jp/facility/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "長野県埴科郡坂城町大字網掛2002番地4",
+        "sourceUrl": "https://bingushi.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0268-81-7000",
+        "sourceUrl": "https://bingushi.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1473"
+    ],
+    "name": "巌立峡 ひめしゃがの湯",
+    "officialUrl": "https://hime-spa.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "木質ペレット燃料のサウナストーブを導入したフィンランド式サウナがあり、ロウリュを楽しめる。大浴場・露天風呂・泡風呂・冷泉風呂もある",
+        "sourceUrl": "https://hime-spa.jp/to-enjoy/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴は午前10時30分～午後9時（午後8時30分受付終了）",
+        "sourceUrl": "https://hime-spa.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "営業日は金・土・日・祝日（令和8年3月20日より）",
+        "sourceUrl": "https://hime-spa.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人（中学生以上）950円・小学生500円・小学生未満無料",
+        "sourceUrl": "https://hime-spa.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "岐阜県下呂市小坂町落合1656",
+        "sourceUrl": "https://hime-spa.jp/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "0576-62-3434",
+        "sourceUrl": "https://hime-spa.jp/",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3312"
+    ],
+    "name": "末広温泉",
+    "officialUrl": "https://suehiro-onsen.net/facility",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "「美人サウナ」はゆったりとした乾式本格サウナで、天然ヒノキオイルでメンテナンスされている。地下150mから汲み上げた天然地下水の水風呂が男湯・女湯ともに2層ずつある",
+        "sourceUrl": "https://suehiro-onsen.net/facility",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料は大人600円・中学生400円・小学生200円・幼児100円（2025年4月1日改定）。サウナは100円（サウナ用バスタオル付き）",
+        "sourceUrl": "https://suehiro-onsen.net/info",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "大阪府大阪市平野区背戸口2丁目1番19号",
+        "sourceUrl": "https://suehiro-onsen.net/facility",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "電話",
+        "value": "06-6703-5356",
+        "sourceUrl": "https://suehiro-onsen.net/facility",
+        "checkedAt": "2026-12-02"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-50242"
+    ],
+    "name": "森の楽園ドラゴンサウナ",
+    "officialUrl": "https://dragonsauna.net/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "新栄清里キャンプ場内にあるテントサウナ（ドラゴンサウナの常設拠点）。テントサウナは4人用と8人用があり、水風呂は天然水を利用した大型プール",
+        "sourceUrl": "https://dragonsauna.net/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "営業状況",
+        "value": "2025年8月より一時休業中（公式サイトのアクセス欄の明記）",
+        "sourceUrl": "https://dragonsauna.net/",
+        "checkedAt": "2026-12-02"
+      },
+      {
+        "label": "住所",
+        "value": "山梨県北杜市高根町清里3545-238（新栄清里キャンプ場内）",
+        "sourceUrl": "https://dragonsauna.net/",
         "checkedAt": "2026-12-02"
       }
     ]
