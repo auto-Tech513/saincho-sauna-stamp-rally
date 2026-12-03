@@ -153033,6 +153033,148 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-2603"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴場設備：高温サウナルーム・塩サウナ・冷水風呂・露天風呂・ジャグジーバス×2・電気風呂",
+        "sourceUrl": "https://tsuyamasentou.wixsite.com/ebisunoyu/blank",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "津山市院庄950",
+        "sourceUrl": "https://tsuyamasentou.wixsite.com/ebisunoyu",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0868-28-6432",
+        "sourceUrl": "https://tsuyamasentou.wixsite.com/ebisunoyu",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～24:00",
+        "sourceUrl": "https://tsuyamasentou.wixsite.com/ebisunoyu",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78347"
+    ],
+    "features": [
+      "テントサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "山々に囲まれたサウナテント。渓流や滝に飛び込むことができます。ロウリュウしながらテント内で体をしっかりあたため、その後、目の前を流れる小川でクールダウンできます。",
+        "sourceUrl": "https://glampicks.jp/glamping/g21263/official",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "岡山県津山市阿波3108-4",
+        "sourceUrl": "https://glampicks.jp/glamping/g21263/official/information",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "サウナテント：昼の部 1,650円/組、ナイトサウナ 2,200円/組",
+        "sourceUrl": "https://glampicks.jp/glamping/g21263/official",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-38428"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "無創庵は森林ロケーション、薪ロウリュウサウナ、温泉は国内トップレベルのpHの高さ 水風呂は天然水で2%の鉄分を含む、サウナでのウィスキングでさらに血行が良くなります",
+        "sourceUrl": "https://yamato-ryokan.jp/hotspring/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒861-0556 熊本県山鹿市平山211",
+        "sourceUrl": "https://yamato-ryokan.jp/hotspring/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0968-43-8255",
+        "sourceUrl": "https://yamato-ryokan.jp/hotspring/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-81624"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "ドライサウナ（オートロウリュ）、スチームサウナ、プライベートサウナ（専用の水風呂や外気浴スペースを備えたプライベートなサウナ空間。セルフロウリュ。女性専用）",
+        "sourceUrl": "https://lisolathebird.com/wellness",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒869-3602 熊本県上天草市大矢野町上5252-44",
+        "sourceUrl": "https://lisolathebird.com/wellness",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0964-27-5757",
+        "sourceUrl": "https://lisolathebird.com/wellness",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "WELLNESS 7:00～21:00（最終入場20:00）／日帰り利用 11:00～19:00（最終入場17:30）",
+        "sourceUrl": "https://lisolathebird.com/wellness",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-30211"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場の施設項目に「内風呂・サウナ」。サウナは状況により使用できない場合がございます。使用の可否はフロントにお尋ねください。",
+        "sourceUrl": "https://aso-canyonterracelodge.com/facility/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場 6:00〜8:30／12:00〜23:00",
+        "sourceUrl": "https://aso-canyonterracelodge.com/facility/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
