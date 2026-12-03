@@ -151739,6 +151739,200 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-03"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-3599"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "塩サウナ、遠赤外線サウナ、露天風呂、ボディシャワー、電気風呂、水風呂、ジェット湯、薬湯",
+        "sourceUrl": "https://www.city.kanonji.kagawa.jp/soshiki/12/4084.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "開館時間 午前11時から午後9時まで",
+        "sourceUrl": "https://www.city.kanonji.kagawa.jp/soshiki/12/4084.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日、1月1日 ※大野原八幡神社秋季例大祭（大野原まつり）[10月第3日曜日]も休館",
+        "sourceUrl": "https://www.city.kanonji.kagawa.jp/soshiki/12/4084.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6567"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "高松市庵治町978番地",
+        "sourceUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/kenkou/kenkonotameni/aji_hottopian.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "087-871-2534",
+        "sourceUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/kenkou/kenkonotameni/aji_hottopian.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "設備",
+        "value": "露天風呂（薬湯）やサウナ、湯上り休憩室、カラオケ（浴室・娯楽室）",
+        "sourceUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/kenkou/kenkonotameni/aji_hottopian.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "浴室・娯楽室：午後1時から午後9時まで",
+        "sourceUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/kenkou/kenkonotameni/aji_hottopian.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "浴室利用料：大人 一般（高齢者を除く12歳以上）590円／高齢者（市内在住の60歳以上）450円／小人（6歳以上12歳未満）300円／幼児（6歳未満）無料",
+        "sourceUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/kenkou/kenkonotameni/aji_hottopian.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日（休日の場合は翌日）、年末年始（12月29日から翌年1月3日まで）",
+        "sourceUrl": "https://www.city.takamatsu.kagawa.jp/kurashi/kenkou/kenkonotameni/aji_hottopian.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11622"
+    ],
+    "features": [
+      "テントサウナ"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "香川県小豆郡土庄町小部303-3",
+        "sourceUrl": "https://shimaasobi.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "設備",
+        "value": "テントサウナ2基（4〜5人用のモルジュ、8名ほど入れるモルジュマックス）。キャンプ場のテントサウナで、水風呂は目の前の海",
+        "sourceUrl": "https://shimaasobi.jp/diary/344/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tokushima-8750"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "徳島県美馬市穴吹町口山字丸山1",
+        "sourceUrl": "https://www.city.mima.lg.jp/kanko/map/list/3997.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0883-55-3777",
+        "sourceUrl": "https://www.city.mima.lg.jp/kanko/map/list/3997.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "設備",
+        "value": "大浴場（バイブラバス、ジェットバス）、薬湯、打たせ湯、露天風呂、サウナ、水風呂",
+        "sourceUrl": "https://www.city.mima.lg.jp/kanko/map/list/3997.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴時間 一般：9:00～22:30（受付終了22:00）／宿泊者：6:00～8:00、9:00～10:00、15:00～22:30",
+        "sourceUrl": "https://bv-anabuki.jp/bath",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tokushima-3657"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "「きららの湯」と「うららの湯」の2種類のお風呂場（毎日男女日替わり）があり、4つのサウナを含め20種類のお風呂を楽しめる",
+        "sourceUrl": "http://www.a-rgh.co.jp/hot_spring",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金 大人 ¥700 中人 ¥350 幼児 ¥100／手ぶらセット ¥970",
+        "sourceUrl": "http://www.a-rgh.co.jp/hot_spring",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:00〜22:00（最終受付 21:30）",
+        "sourceUrl": "http://www.a-rgh.co.jp/hot_spring",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "定休日",
+        "value": "第三水曜日（祝日の場合変更有）",
+        "sourceUrl": "http://www.a-rgh.co.jp/hot_spring",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0884-22-2644",
+        "sourceUrl": "http://www.a-rgh.co.jp/hot_spring",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-49186"
+    ],
+    "features": [
+      "テントサウナ"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "桜井市高家2220-1",
+        "sourceUrl": "https://www.pref.nara.lg.jp/site/cycling/omotenashi/stay/1496.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0744-48-0620",
+        "sourceUrl": "https://www.pref.nara.lg.jp/site/cycling/omotenashi/stay/1496.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "設備",
+        "value": "屋上のテントサウナ",
+        "sourceUrl": "https://www.pref.nara.lg.jp/site/cycling/omotenashi/stay/1496.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
