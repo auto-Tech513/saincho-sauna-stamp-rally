@@ -152063,6 +152063,142 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-367"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナと湯船には下北のヒバを使用しています。",
+        "sourceUrl": "https://www.atca.info/spot/spot-2042",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "青森市横内字神田95-1",
+        "sourceUrl": "https://www.atca.info/spot/spot-2042",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "017-728-5001",
+        "sourceUrl": "https://www.atca.info/spot/spot-2042",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "05:00～23:00 年中無休",
+        "sourceUrl": "https://www.atca.info/spot/spot-2042",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6752"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場をはじめ、サウナ、露天風呂など揃える「つがる地球村温泉」もあり、快適に過ごすことができます。",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_554.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "青森県つがる市森田町床舞藤山244",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_554.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0173-26-2855",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_554.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00～21:00",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_554.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6113"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "一番のおススメは電気風呂。ジャグジー風呂、打たせ湯、ミストサウナ、ドライサウナはリラックスしたい時にどうぞ。",
+        "sourceUrl": "https://www.town.tohoku.lg.jp/kankou/onsen.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒039-2405 青森県東北町上北北一丁目32-49",
+        "sourceUrl": "https://www.town.tohoku.lg.jp/kankou/onsen.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0176-56-5953",
+        "sourceUrl": "https://www.town.tohoku.lg.jp/kankou/onsen.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "大人：330円、中学生：220円、小学生：110円、幼児：50円",
+        "sourceUrl": "https://www.town.tohoku.lg.jp/kankou/onsen.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "5:00～22:00 定休日なし",
+        "sourceUrl": "https://www.town.tohoku.lg.jp/kankou/onsen.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-71857"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴室は大浴場、電気風呂、リラックス寝風呂、サウナ、水風呂、くすり湯があります。",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_3222.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "青森県三戸郡五戸町字筒口川原8-2",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_3222.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0178-62-2271",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_3222.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:00～21:00",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_3222.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
