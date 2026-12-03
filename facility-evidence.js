@@ -152476,6 +152476,236 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-gumma-335"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "旅の疲れを癒し、リフレッシュできるサウナも完備。大浴場やサウナは、お泊まりのお客さまはすべて無料でご利用になれます。",
+        "sourceUrl": "https://www.pearlhotels.jp/sp/ohta/facilities/spa.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒373-0851 群馬県太田市飯田町1398-1",
+        "sourceUrl": "https://www.pearlhotels.jp/sp/ohta/facilities/spa.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0276-48-8080",
+        "sourceUrl": "https://www.pearlhotels.jp/sp/ohta/facilities/spa.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-gumma-1591"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "源泉掛け流しの大浴場や自然を感じる露天風呂をはじめ、サウナやご家族やカップルでゆったり過ごせる「貸切風呂」も完備！（2026年7月25日リニューアルの公式お知らせ）",
+        "sourceUrl": "https://www.itoenhotel.com/sarugakyo/event/detail/7308",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒379-1403 群馬県利根郡みなかみ町猿ヶ京温泉1171",
+        "sourceUrl": "https://www.itoenhotel.com/sarugakyo/event/detail/7308",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0570-069-780",
+        "sourceUrl": "https://www.itoenhotel.com/sarugakyo/event/detail/7308",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78534"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男湯には約90〜100°Cの高温サウナを完備しています。水風呂もあります。",
+        "sourceUrl": "https://maebashi-akagi.jp/enjoy/relax",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒371-0048 群馬県前橋市田口町36番地",
+        "sourceUrl": "https://maebashi-akagi.jp/enjoy/relax",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "027-233-0075",
+        "sourceUrl": "https://maebashi-akagi.jp/enjoy/relax",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "9時〜22時（最終入館 21時30分）",
+        "sourceUrl": "https://maebashi-akagi.jp/enjoy/relax",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "大人 平日600円・休日700円／子供（小学生以下）平日300円・休日350円",
+        "sourceUrl": "https://maebashi-akagi.jp/enjoy/relax",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5223"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "風の湯・香の湯のどちらにもサウナ・水風呂がございます。サウナで温まり、片品の綺麗な水でシャキッとクールダウン。",
+        "sourceUrl": "https://oze-katashina.info/hanasakunoyu/about",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒378-0408 群馬県利根郡片品村花咲1113",
+        "sourceUrl": "https://oze-katashina.info/hanasakunoyu/about",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0278-20-7111",
+        "sourceUrl": "https://oze-katashina.info/hanasakunoyu/about",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～20:00",
+        "sourceUrl": "https://oze-katashina.info/hanasakunoyu/about",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11685"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "離れのプライベートサウナコタ：1階に着替え室とサウナルーム、2階のデッキに特注のヒノキの露天風呂。サウナ室は木曽ヒノキに包まれ、セルフロウリュできるHarvia製のヒーターをフィンランドから直輸入。",
+        "sourceUrl": "https://www.chillnn.com/1797d033d2b380",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "所在地",
+        "value": "群馬県吾妻郡長野原町",
+        "sourceUrl": "https://www.chillnn.com/1797d033d2b380",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-wakayama-6672"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "SAUNA HOUSE on（館内の貸切サウナハウス）：1日数組限定の個室プライベートサウナ。セルフロウリュウ付き。",
+        "sourceUrl": "https://www.keyterrace.co.jp/saunahouseon",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "和歌山県西牟婁郡白浜町1821",
+        "sourceUrl": "https://www.keyterrace.co.jp/saunahouseon",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0739-43-1000",
+        "sourceUrl": "https://www.keyterrace.co.jp/saunahouseon",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "サウナハウス2時間利用：日帰り（2名利用）33,000円／宿泊（2名利用）22,000円（1名追加毎に3,700円追加）",
+        "sourceUrl": "https://www.keyterrace.co.jp/saunahouseon",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-nagasaki-3956"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "眺めの良い展望浴場、露天風呂、家族風呂、サウナもあります。（サウナは15:00～22:00）",
+        "sourceUrl": "https://kujakusou.kankou-kawatana.jp/spend",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒859-3618 長崎県東彼杵郡川棚町小串郷272",
+        "sourceUrl": "https://kujakusou.kankou-kawatana.jp/spend",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0956-82-2661",
+        "sourceUrl": "https://kujakusou.kankou-kawatana.jp/spend",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-nagasaki-43444"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "気分や体調に合わせて独自配合した薬草風呂と、フィンランド式のロウリュが楽しめるサウナを貸し切りで提供しているお風呂屋さんです。",
+        "sourceUrl": "https://ojikajima.jp/travel/experience/16713.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "長崎県北松浦郡小値賀町笛吹郷1458番地",
+        "sourceUrl": "https://ofuroba.my.canva.site/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:30～21:00（完全予約制・ご利用時間は90分）",
+        "sourceUrl": "https://ofuroba.my.canva.site/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
