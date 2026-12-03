@@ -96990,5 +96990,22 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/yoshino-yoshida/post-18.php"
+  },
+  {
+    "id": "manual-kagoshima-kirishimaonsen",
+    "name": "霧島温泉",
+    "prefecture": "鹿児島県",
+    "address": "鹿児島県鹿児島市西千石町6-20",
+    "addressSource": "公式",
+    "addressCheckedAt": "2026-12-03",
+    "city": "鹿児島市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "鹿児島市"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.kirishima-onsen.net/",
+    "officialUrl": "https://www.kirishima-onsen.net/"
   }
 ];

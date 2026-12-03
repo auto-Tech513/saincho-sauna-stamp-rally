@@ -89510,29 +89510,42 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-4236"
+      "si-4236",
+      "manual-kagoshima-kirishimaonsen"
     ],
     "name": "霧島温泉",
-    "officialUrl": "https://www.kagoshima-onsen1010.net/sento-map/dermatology/post-5.php",
+    "officialUrl": "https://www.kirishima-onsen.net/",
     "features": [],
     "facts": [
       {
-        "label": "設備",
-        "value": "サウナ・水風呂・ジェットバス・マッサージ機がある（鹿児島県公衆浴場業生活衛生同業組合の施設案内）。泉質は塩化物泉",
-        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/dermatology/post-5.php",
-        "checkedAt": "2026-11-30"
+        "label": "住所",
+        "value": "鹿児島県鹿児島市西千石町6-20",
+        "sourceUrl": "https://www.kirishima-onsen.net/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "電話",
+        "value": "099-222-4311",
+        "sourceUrl": "https://www.kirishima-onsen.net/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:30〜23:00（火曜11:00〜16:00はメンテ休）",
+        "sourceUrl": "https://www.kirishima-onsen.net/",
+        "checkedAt": "2026-12-03"
       },
       {
         "label": "定休日",
         "value": "不定休",
-        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/dermatology/post-5.php",
-        "checkedAt": "2026-11-30"
+        "sourceUrl": "https://www.kirishima-onsen.net/",
+        "checkedAt": "2026-12-03"
       },
       {
-        "label": "住所",
-        "value": "〒892-0847 鹿児島市西千石町6-20",
-        "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/dermatology/post-5.php",
-        "checkedAt": "2026-11-30"
+        "label": "設備",
+        "value": "サウナ・水風呂・超音波風呂・ジェットバス",
+        "sourceUrl": "https://www.kirishima-onsen.net/",
+        "checkedAt": "2026-12-03"
       }
     ]
   },
