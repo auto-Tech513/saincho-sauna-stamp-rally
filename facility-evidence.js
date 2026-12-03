@@ -151327,6 +151327,92 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-03"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-kochi-4257"
+    ],
+    "name": "清水湯",
+    "officialUrl": "https://peraichi.com/landing_pages/view/shimizuyu",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "高知県高知市桜馬場6番8号",
+        "sourceUrl": "https://peraichi.com/landing_pages/view/shimizuyu",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "電話",
+        "value": "088-873-0050",
+        "sourceUrl": "https://peraichi.com/landing_pages/view/shimizuyu",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:30〜22:00",
+        "sourceUrl": "https://peraichi.com/landing_pages/view/shimizuyu",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜・火曜",
+        "sourceUrl": "https://peraichi.com/landing_pages/view/shimizuyu",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）400円、小学生150円、幼児60円",
+        "sourceUrl": "https://peraichi.com/landing_pages/view/shimizuyu",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "設備",
+        "value": "おもゆ（主湯）・ヘルスパー湯（超音波温泉）・電気風呂・水風呂・電気サウナ（乾燥式）・ミストサウナ（湿式）",
+        "sourceUrl": "https://peraichi.com/landing_pages/view/shimizuyu",
+        "checkedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-ehime-4252"
+    ],
+    "name": "寿温泉",
+    "officialUrl": "https://sites.google.com/view/kotobukionsen/",
+    "features": [],
+    "facts": [
+      {
+        "label": "電話",
+        "value": "089-921-5961",
+        "sourceUrl": "https://sites.google.com/view/kotobukionsen/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "営業時間",
+        "value": "7:30〜23:00",
+        "sourceUrl": "https://sites.google.com/view/kotobukionsen/%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93%E6%96%99%E9%87%91",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "定休日",
+        "value": "不定休",
+        "sourceUrl": "https://sites.google.com/view/kotobukionsen/%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93%E6%96%99%E9%87%91",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "料金",
+        "value": "大人510円（中学生以上）、小学生200円、幼児100円",
+        "sourceUrl": "https://sites.google.com/view/kotobukionsen/%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93%E6%96%99%E9%87%91",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "設備",
+        "value": "主浴場・ジェットバス・薬湯・電気湯・ジャグジー・水風呂・ドライサウナ・スチームサウナ",
+        "sourceUrl": "https://sites.google.com/view/kotobukionsen/%E6%96%BD%E8%A8%AD%E6%A1%88%E5%86%85",
+        "checkedAt": "2026-12-03"
+      }
+    ]
   }
 ];
 
