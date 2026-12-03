@@ -153175,6 +153175,101 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-fukui-3340"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナはもちろん、地下水使用の柔らかく気持ちのいい水風呂があり、露天風呂エリアで外気よくが出来ます。",
+        "sourceUrl": "https://www.hanano-yu.com/sauna",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒918-8027 福井県福井市福1丁目2801",
+        "sourceUrl": "https://www.hanano-yu.com/about",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0776-35-8739",
+        "sourceUrl": "https://www.hanano-yu.com/about",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前9:00〜深夜24:30・年中無休",
+        "sourceUrl": "https://www.hanano-yu.com/about",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82786"
+    ],
+    "features": [
+      "テントサウナ",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "古民家の庭に佇む大型テントサウナ「モルジュMAX」と、酒樽に汲み上げた冷たい井戸水の水風呂。",
+        "sourceUrl": "https://cat.aozorasaunacamp.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒919-2134 福井県大飯郡おおい町川上77-1",
+        "sourceUrl": "https://cat.aozorasaunacamp.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜19:00（各枠120分・完全予約制）",
+        "sourceUrl": "https://cat.aozorasaunacamp.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "2名様 平日4,000円/人・土日祝4,500円/人、3〜10名様 平日3,000円/人・土日祝3,500円/人（各120分）",
+        "sourceUrl": "https://cat.aozorasaunacamp.com/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-101834"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "宮田町カフェサウナは事前予約制でご利用可能です。詳細はInstagramまたはお電話で。予約が入っていなかったら当日でもご利用できます。",
+        "sourceUrl": "https://miyatachocafe.com/official/gourmet/s/314891/topics/22926/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒522-0003 滋賀県彦根市宮田町702",
+        "sourceUrl": "https://miyatachocafe.com/official/gourmet/s/314891/topics/22926/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "080-3865-0038",
+        "sourceUrl": "https://miyatachocafe.com/official/gourmet/s/314891/topics/22926/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
