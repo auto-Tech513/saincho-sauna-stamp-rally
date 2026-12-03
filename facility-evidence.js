@@ -153718,6 +153718,266 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-yamaguchi-3636"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "メディテーションサウナ（男湯）は、サウナの静かな空間で瞑想を行うサウナで、常設のアロマストーンでセルフロウリュも楽しめます。ほかに遠赤外線サウナ（男湯/女湯）、低温塩サウナ（女湯）があります。",
+        "sourceUrl": "https://warakunoyu.jp/yudokoro.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "山口県下関市新椋野1丁目2-15",
+        "sourceUrl": "https://warakunoyu.jp/yudokoro.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "083-229-4126",
+        "sourceUrl": "https://warakunoyu.jp/yudokoro.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6435"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "石室の中で小枝を燃やして石を焼き、火をかき出した後、ぬれたむしろを敷いて熱気浴をするサウナであり、同様の形式は佐波川流域に多く分布しています（伝統的な石風呂）。",
+        "sourceUrl": "https://yamaguchi-tourism.jp/spot/detail_12131.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒747-0233 山口県山口市徳地岸見",
+        "sourceUrl": "https://yamaguchi-tourism.jp/spot/detail_12131.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3481"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "湯免ふれあいセンターは、大浴場・露天風呂・打たせ湯・気泡風呂・サウナ・カラオケ等を完備した多目的スペースで、老若男女が楽しめます。",
+        "sourceUrl": "https://www.city.nagato.yamaguchi.jp/site/kanko/2208.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0837-43-1000",
+        "sourceUrl": "https://www.city.nagato.yamaguchi.jp/site/kanko/2208.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-gifu-minori-seki"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "高温サウナは高温多湿設定の5段式サウナ。フィンランドサウナプラス（男性）はセルフロウリュウと檜の香りを楽しめるフィンランド式サウナ。足湯スチームサウナ（女性）もあります。",
+        "sourceUrl": "https://yudocoro-minori.com/sauna",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒501-6018 岐阜県羽島郡岐南町下印食2-60-1",
+        "sourceUrl": "https://yudocoro-minori.com/sauna",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "058-275-2614",
+        "sourceUrl": "https://yudocoro-minori.com/sauna",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00〜24:00（最終受付23:00）・休館日 偶数月の第2火曜日",
+        "sourceUrl": "https://yudocoro-minori.com/sauna",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "入館料金 大人（中学生以上）平日800円・土日祝900円",
+        "sourceUrl": "https://yudocoro-minori.com/price/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1543"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "やまと温泉は「湯あそび」をテーマとした、ジェットバスや塩サウナ・うきうき風呂といったバラエティーに富んだ温泉です。サウナ（高温サウナ）は95℃設定、塩サウナ（低温サウナ）は75℃設定です。",
+        "sourceUrl": "https://gujo-yamato.jp/facility/index.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒501-4612 岐阜県郡上市大和町剣164",
+        "sourceUrl": "https://gujo-yamato.jp/facility/index.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0575-88-9126",
+        "sourceUrl": "https://gujo-yamato.jp/facility/index.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:30（最終受付21:00）",
+        "sourceUrl": "https://gujo-yamato.jp/facility/index.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）850円・小人（小学生）400円・幼児 無料",
+        "sourceUrl": "https://gujo-yamato.jp/facility/index.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7766"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "「伊吹の湯」や本格的岩風呂「八千代の湯」の2つの風呂（定期的に男湯と女湯を入れ替えます）があり、サウナも併設しています。今人気のサウナも完備しています。",
+        "sourceUrl": "https://morimorimura.com/yakusou-furo",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒503-2502 岐阜県揖斐郡揖斐川町春日六合3429",
+        "sourceUrl": "https://morimorimura.com/yakusou-furo",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0585-58-0001",
+        "sourceUrl": "https://morimorimura.com/yakusou-furo",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～20:00（最終受付19:30）・休館日 毎週水曜日（水曜日が祝日の際は翌日）",
+        "sourceUrl": "https://morimorimura.com/yakusou-furo",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料 大人600円（12才以上）・小人300円（3才以上12才未満）・幼児 無料",
+        "sourceUrl": "https://morimorimura.com/yakusou-furo",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1557"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場（畳風呂）の設備はドライサウナ・水風呂。もう一方の大浴場の設備はヒノキ風呂・ドライサウナ・水風呂。いずれも日帰り利用可。",
+        "sourceUrl": "https://www.gero-ogawaya.net/hotspring/public_bath",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒509-2207 岐阜県下呂市湯之島570",
+        "sourceUrl": "https://www.gero-ogawaya.net/hotspring/public_bath",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0576-25-2118",
+        "sourceUrl": "https://www.gero-ogawaya.net/hotspring/public_bath",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78707"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナで使用する薪は板取産。サウナストーンへ水をかけて、体感温度をあげて発汗を促すロウリュ。豊かな自然が生み出した薬草やお茶は自然な香りで心を解きほぐします。",
+        "sourceUrl": "https://terakoya-sauna.com/about",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒501-2901 岐阜県関市板取6809",
+        "sourceUrl": "https://terakoya-sauna.com/about",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:30～16:00・定休日 水曜、祝日、お寺の行事日",
+        "sourceUrl": "https://terakoya-sauna.com/about",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5542"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "館内設備 お食事処、ラウンジ、大浴場、サウナ、露天風呂、湯上がりサロン、喫煙所、電子レンジ、自動販売機。",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/takayama/facilities",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒506-0026 岐阜県高山市花里町4-313",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/takayama/facilities",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0577-37-2244",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/takayama/facilities",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
