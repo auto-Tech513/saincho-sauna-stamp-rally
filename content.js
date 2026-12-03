@@ -47,8 +47,9 @@ export const GEAR_PRODUCTS = [
   {
     "category": "サウナハット",
     "title": "ウールフェルトサウナハット",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0BWXWFJFV",
     "reason": "高温サウナが好きな人向け。断熱性重視で、長めに入る日ほど違いを感じやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "Amazonはウールフェルト100%サウナハットへの直接リンク、楽天はレビュー評価順で比較",
     "amazonQuery": "ウールフェルト サウナハット",
     "rakutenQuery": "ウールフェルト サウナハット"
   },
@@ -64,8 +65,9 @@ export const GEAR_PRODUCTS = [
   {
     "category": "タオル",
     "title": "MOKU系 薄手ロングタオル",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B09TKJ6SN5",
     "reason": "絞りやすく乾きやすい。頭に巻く、体を拭く、外気浴で肩に掛けるまで万能。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "Amazonはコンテックス サウナMOKU フェイスタオルMへの直接リンク、楽天はレビュー評価順で比較",
     "amazonQuery": "MOKU タオル サウナ",
     "rakutenQuery": "MOKU タオル サウナ"
   },
@@ -108,16 +110,18 @@ export const GEAR_PRODUCTS = [
   {
     "category": "バッグ",
     "title": "防水サウナポーチ",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0D57XLWL1",
     "reason": "小銭、鍵、スマートキー、薬などを分けて守れる。遠征サウナでも安心。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "Amazonはクリア防水ポーチ（小物入れ）への直接リンク、楽天はレビュー評価順で比較",
     "amazonQuery": "防水ポーチ サウナ",
     "rakutenQuery": "防水ポーチ サウナ"
   },
   {
     "category": "水分補給",
     "title": "イオンウォーター ケース",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B01C46KK0W",
     "reason": "甘さ控えめが好きな人向け。サウナ前に少し飲んでおきたい日に使いやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "Amazonは大塚製薬 ポカリスエット イオンウォーター 500ml×24本への直接リンク、楽天はレビュー評価順で比較",
     "amazonQuery": "ポカリスエット イオンウォーター 500ml",
     "rakutenQuery": "ポカリスエット イオンウォーター 500ml"
   },
@@ -160,8 +164,9 @@ export const GEAR_PRODUCTS = [
   {
     "category": "ボトル",
     "title": "真空断熱スポーツボトル",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0GZ34MLNB",
     "reason": "冷たい飲み物を長く保てる。車移動やアウトドアサウナで強い。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "AmazonはLOGOS ThermoWall ワンタッチボトル 500mlへの直接リンク、楽天はレビュー評価順で比較",
     "amazonQuery": "真空断熱 スポーツボトル 500ml",
     "rakutenQuery": "真空断熱 スポーツボトル 500ml"
   },
@@ -195,8 +200,9 @@ export const GEAR_PRODUCTS = [
   {
     "category": "リラックス",
     "title": "サウナ用耳栓",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B08N6SJQS6",
     "reason": "混雑施設やテレビ音が苦手な人に。休憩の没入感を上げやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "AmazonはEarPeace 耳栓（防水サウナでも使える）への直接リンク、楽天はレビュー評価順で比較",
     "amazonQuery": "耳栓 防水 サウナ",
     "rakutenQuery": "耳栓 防水 サウナ"
   },
@@ -212,8 +218,9 @@ export const GEAR_PRODUCTS = [
   {
     "category": "ウェア",
     "title": "速乾ハーフパンツ",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0C568GB6N",
     "reason": "水着必須施設やアウトドアサウナ用。乾きやすさと動きやすさを優先。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "Amazonは水陸両用・速乾サーフパンツへの直接リンク、楽天はレビュー評価順で比較",
     "amazonQuery": "速乾 ハーフパンツ 水陸両用",
     "rakutenQuery": "速乾 ハーフパンツ 水陸両用"
   },
@@ -247,8 +254,9 @@ export const GEAR_PRODUCTS = [
   {
     "category": "視界",
     "title": "サウナ用メガネ・耐熱メガネ",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0BWBX5FB3",
     "reason": "時計や注意書き、段差が見えない不安を減らせる。普段メガネ派の満足度に直結しやすい。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "Amazonは藤田光学 EYE LOVE ES-003（度なし）への直接リンク、楽天はレビュー評価順で比較",
     "amazonQuery": "サウナ用メガネ 耐熱",
     "rakutenQuery": "サウナ用メガネ 耐熱"
   },
@@ -264,8 +272,9 @@ export const GEAR_PRODUCTS = [
   {
     "category": "香り",
     "title": "ロウリュ用アロマ",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B09MCVY7WJ",
     "reason": "自宅・貸切・テントサウナ向け。施設の持ち込みルールを確認して使う。",
-    "proof": "レビュー評価順のリンクで現時点の高評価品を比較",
+    "proof": "AmazonはEMENDO ロウリュフレグランス Forest 500mlへの直接リンク、楽天はレビュー評価順で比較",
     "amazonQuery": "ロウリュ アロマ",
     "rakutenQuery": "ロウリュ アロマ"
   },
