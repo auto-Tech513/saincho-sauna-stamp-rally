@@ -152023,6 +152023,46 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-3595"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "ジャグジー風呂、サウナ、水風呂があります。",
+        "sourceUrl": "https://e-mikado.jp/pages/8",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前9時～午後8時（入浴最終受付・午後7時30分）",
+        "sourceUrl": "https://e-mikado.jp/pages/8",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日",
+        "sourceUrl": "https://e-mikado.jp/pages/8",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒766-0203 香川県仲多度郡まんのう町川東2355-1",
+        "sourceUrl": "https://e-mikado.jp/pages/8",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0877-56-0015",
+        "sourceUrl": "https://e-mikado.jp/pages/8",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
