@@ -41028,7 +41028,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["si-iwate-505"], name: "SPA銭湯ゆっこ盛岡", officialUrl: "https://yukko-morioka.jp",
+    ids: ["si-iwate-505", "st-iwate-1350"], name: "SPA銭湯ゆっこ盛岡", officialUrl: "https://yukko-morioka.jp",
     facts: [
       {"label": "電話", "value": "019-647-7500", "sourceUrl": "https://yukko-morioka.jp", "checkedAt": "2026-11-26"},
       {"label": "営業時間", "value": "5時00分〜1時00分", "sourceUrl": "https://yukko-morioka.jp", "checkedAt": "2026-11-26"},
@@ -151930,6 +151930,96 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "設備",
         "value": "屋上のテントサウナ",
         "sourceUrl": "https://www.pref.nara.lg.jp/site/cycling/omotenashi/stay/1496.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-494"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴室（シャンプー、ボディーソープ備付）、サウナ、露天風呂、無料休憩室（30畳）、トイレ、駐車場（約50台）",
+        "sourceUrl": "https://www.town.shizukuishi.iwate.jp/docs/2014112600087/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "岩手県雫石町長山小松倉13-7",
+        "sourceUrl": "https://www.town.shizukuishi.iwate.jp/docs/2014112600087/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "019-693-3232",
+        "sourceUrl": "https://www.town.shizukuishi.iwate.jp/docs/2014112600087/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "4月～11月 午前9時～午後8時まで（受付：午後7時まで）／12月～3月 午前10時～午後6時まで（受付：午後5時まで）",
+        "sourceUrl": "https://www.town.shizukuishi.iwate.jp/docs/2014112600087/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80248"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "プライベートサウナ体験（宿泊者向け）：平泉倶楽部に今話題のサウナが登場！ご滞在中、お好きな時間にお好きな温度でととのうことができ、セルフロウリュも楽しめます。対応可能人数 2名様～6名様",
+        "sourceUrl": "https://hiraizumi-club.jp/experience/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "体験料金 11,000円／1回 ※薪代は含まず（5kg1,320円で販売）",
+        "sourceUrl": "https://hiraizumi-club.jp/experience/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒029-4101 岩手県西磐井郡平泉町長島字前林78-1",
+        "sourceUrl": "https://hiraizumi-club.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0191-26-0015",
+        "sourceUrl": "https://hiraizumi-club.jp/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-8111"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "展望大浴場・サウナ（ご利用料金にはコーヒー（2杯まで無料）、展望大浴場・サウナのご利用料金が含まれます）",
+        "sourceUrl": "https://kurosakisou.jp/438/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒028-8351 岩手県下閉伊郡普代村第2地割字下村84番地4",
+        "sourceUrl": "https://kurosakisou.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0194-35-2611",
+        "sourceUrl": "https://kurosakisou.jp/",
         "checkedAt": "2026-12-04"
       }
     ]
