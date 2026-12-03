@@ -153978,6 +153978,78 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-saga-3583"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴種はサウナ（男女）・塩サウナ（女湯のみ）のほか、湧水かけ流しの水風呂などがあります。",
+        "sourceUrl": "http://sazanka-yu.com/wp/?page_id=7",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "佐賀県神埼郡吉野ヶ里町石動76番4",
+        "sourceUrl": "http://sazanka-yu.com/wp/?page_id=9",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0952-53-2619",
+        "sourceUrl": "http://sazanka-yu.com/wp/?page_id=9",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～23:00（最終受付22:00）・年中無休（メンテナンス休館あり）",
+        "sourceUrl": "http://sazanka-yu.com/wp/?page_id=9",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料（町外）大人（中学生以上）830円・お子様（4歳～小学生）400円・0～3歳児 無料／入浴料（町内）大人630円・お子様300円",
+        "sourceUrl": "http://sazanka-yu.com/wp/?page_id=9",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-12548"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "宝乃湯サウナは霧島市中心街のサウナ・入浴施設です。休憩室完備・泊まることもできます。入浴・サウナの後は2階の休憩室をご利用ください。",
+        "sourceUrl": "https://www.big-advance.site/c/196/1286/service",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒899-4332 鹿児島県霧島市国分中央3-34-5-2号",
+        "sourceUrl": "https://www.big-advance.site/c/196/1286/service",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0995-55-6161",
+        "sourceUrl": "https://www.big-advance.site/c/196/1286/service",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "定休日 日曜日・月曜日",
+        "sourceUrl": "https://www.big-advance.site/c/196/1286/service",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
