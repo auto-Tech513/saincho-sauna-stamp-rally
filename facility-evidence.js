@@ -152706,6 +152706,333 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-5773"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "温泉はストーブ式サウナと水風呂付の絶景露天「弘法の湯」（露天風呂は男女日替り）",
+        "sourceUrl": "https://www.city.suzu.lg.jp/site/kankou/1107.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒927-1222 珠洲市宝立町鵜飼1-30-1",
+        "sourceUrl": "https://www.city.suzu.lg.jp/site/kankou/1107.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0768-84-1621",
+        "sourceUrl": "https://www.city.suzu.lg.jp/site/kankou/1107.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴（12時00分～15時00分）大人600円・小人300円・幼児200円",
+        "sourceUrl": "https://www.city.suzu.lg.jp/site/kankou/1107.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5679"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ（湿）",
+        "sourceUrl": "https://ishikawa1010.com/bath/8/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "金沢市中村町3番1号",
+        "sourceUrl": "https://ishikawa1010.com/bath/8/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:00～20:20（21時完全閉店）",
+        "sourceUrl": "https://ishikawa1010.com/bath/8/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月・木曜日",
+        "sourceUrl": "https://ishikawa1010.com/bath/8/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1137"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ（乾）",
+        "sourceUrl": "https://ishikawa1010.com/bath/6/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "金沢市新保本5丁目115番地",
+        "sourceUrl": "https://ishikawa1010.com/bath/6/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:00～24:00",
+        "sourceUrl": "https://ishikawa1010.com/bath/6/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日（祝日営業）",
+        "sourceUrl": "https://ishikawa1010.com/bath/6/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-894"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナは発汗を促し、疲労回復やストレス解消、神経痛、肥満などにも効果があります。",
+        "sourceUrl": "http://www.shi-on.jp/company",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒925-0154 石川県羽咋郡志賀町末吉新保向22-1",
+        "sourceUrl": "http://www.shi-on.jp/company",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0767-32-8555",
+        "sourceUrl": "http://www.shi-on.jp/company",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00～21:00（最終受付20:20）",
+        "sourceUrl": "http://www.shi-on.jp/company",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9572"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "薬風呂で身体の心まで温まって、サウナで沢山の汗を流して、1日の疲れを癒してください。※サウナ200円（専用タオルあり）／設備リストにサウナ（乾）",
+        "sourceUrl": "https://ishikawa1010.com/bath/30/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "能美市寺井町タ227番地",
+        "sourceUrl": "https://ishikawa1010.com/bath/30/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0761-48-8086",
+        "sourceUrl": "https://ishikawa1010.com/bath/30/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00～22:00",
+        "sourceUrl": "https://ishikawa1010.com/bath/30/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-876"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "※サウナ100円（専用バスタオル有）／設備リストにサウナ（乾）",
+        "sourceUrl": "https://ishikawa1010.com/bath/38/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "七尾市木町28番地",
+        "sourceUrl": "https://ishikawa1010.com/bath/38/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0767-52-2052",
+        "sourceUrl": "https://ishikawa1010.com/bath/38/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:00～20:00",
+        "sourceUrl": "https://ishikawa1010.com/bath/38/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-ibaraki-1664",
+      "si-1123"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "四季彩館は、8種類の浴槽が楽しめる日帰り温泉施設です。大浴場・露天風呂・うたせ湯・源泉湯・サウナ・低温風呂・薬湯・かぶり湯",
+        "sourceUrl": "https://www.hitachioomiyacity-spa.com/shikisaikan/contents/facility.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒311-4613 茨城県常陸大宮市長倉407-2",
+        "sourceUrl": "https://www.hitachioomiyacity-spa.com/shikisaikan/contents/facility.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0295-55-2626",
+        "sourceUrl": "https://www.hitachioomiyacity-spa.com/shikisaikan/contents/facility.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日 10:00～20:30（最終受付20:00）／土日祝 10:00～21:00（最終受付20:30）",
+        "sourceUrl": "https://www.hitachioomiyacity-spa.com/shikisaikan/contents/facility.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-ibaraki-1665"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "高温サウナ（男性のみ）：遠赤外線による温熱効果と発汗作用で体内の老廃物を洗い流し、新陳代謝がよくなります。低温サウナ、塩サウナ、水風呂もあります。",
+        "sourceUrl": "https://5650-sakai.jp/?page_id=879",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "茨城県猿島郡境町1327-1",
+        "sourceUrl": "https://5650-sakai.jp/?page_id=88",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0280-33-4126",
+        "sourceUrl": "https://5650-sakai.jp/?page_id=88",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00～翌朝10:00",
+        "sourceUrl": "https://5650-sakai.jp/?page_id=879",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-ibaraki-1141"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "展望ロウリュウサウナ：「ロウリュウ」とはフィンランド語で、熱せられたサウナストーンにアロマ水をかけることで瞬時に立ち昇る蒸気の熱波を送るサウナ・プログラムです。オートロウリュウは毎時30分に開催。",
+        "sourceUrl": "https://www.yurakirari.com/yura/hitachi/indoor_bath.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒316-0005 茨城県日立市河原子町1-1-6",
+        "sourceUrl": "https://www.yurakirari.com/yura/hitachi/indoor_bath.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0294-25-4126",
+        "sourceUrl": "https://www.yurakirari.com/yura/hitachi/indoor_bath.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "朝9時～深夜1時（受付終了24時）",
+        "sourceUrl": "https://www.yurakirari.com/yura/hitachi/indoor_bath.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-ibaraki-1350"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "いちの湯には スタジアム・サウナ と 塩サウナ の2種類がございます。",
+        "sourceUrl": "https://www.itinoyu.com/koga/sauna.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "茨城県古河市坂間185-1",
+        "sourceUrl": "https://www.itinoyu.com/koga/sauna.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "おとな 平日1,000円／土日祝日1,100円、こども 平日500円／土日祝日550円",
+        "sourceUrl": "https://www.itinoyu.com/koga/price.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
