@@ -153631,6 +153631,93 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-okinawa-78457"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "喜如嘉翔学校の中にあるハーバルサウナ。完全予約制。",
+        "sourceUrl": "https://www.ogimi-okinawa.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜・完全予約制",
+        "sourceUrl": "https://www.ogimi-okinawa.jp/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-66445"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "50㎡ある客室に贅沢にプライベートサウナを完備。限定1室の「泊まれるサウナ」体験をご提供致します（フロア 3階・定員2名）。",
+        "sourceUrl": "https://prostyleryokan.com/okinawa/terracenaha/room/steam-suite",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒900-0033 沖縄県那覇市久米2丁目3番地2号",
+        "sourceUrl": "https://prostyleryokan.com/okinawa/terracenaha",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "098-988-4860",
+        "sourceUrl": "https://prostyleryokan.com/okinawa/terracenaha",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-62452"
+    ],
+    "features": [
+      "テントサウナ",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "100℃のサウナと15℃以下の水風呂で、宮古島に最高の癒しを！冷水システムを導入した水風呂があります。",
+        "sourceUrl": "https://miyakojima-sauna.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒906-0301 沖縄県宮古島市下地川満211-1",
+        "sourceUrl": "https://miyakojima-sauna.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0120-15-8282",
+        "sourceUrl": "https://miyakojima-sauna.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "8:00〜20:00（電話受付時間 9:00〜20:00）",
+        "sourceUrl": "https://miyakojima-sauna.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "Basic 1名様 5,000円・2名様 8,000円・3〜5名様 12,000円",
+        "sourceUrl": "https://miyakojima-sauna.com/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
