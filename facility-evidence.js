@@ -87000,7 +87000,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "st-yamagata-3059"
+      "st-yamagata-3059",
+      "si-616"
     ],
     "name": "徳良湖温泉花笠の湯",
     "officialUrl": "https://goshozan.net/hanagasanoyu/",
@@ -152340,6 +152341,138 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話",
         "value": "088-685-2277",
         "sourceUrl": "https://hpdsp.jp/nexel-alpha-naruto/facility",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7131"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴場／男子大浴場・女子大浴場（サウナ、露天風呂付）",
+        "sourceUrl": "https://anrakuonsen.com/contact",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒015-0868 秋田県由利本荘市大堤下4",
+        "sourceUrl": "https://anrakuonsen.com/contact",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0184-22-0637",
+        "sourceUrl": "https://anrakuonsen.com/contact",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 12:00～20:00（最終受付）",
+        "sourceUrl": "https://anrakuonsen.com/onsen",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-90867"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "客室付帯（サウナ+露天風呂+ルーフトップテラス｜和洋室）：ルーフトップテラス・プライベートサウナ・水風呂・露天風呂",
+        "sourceUrl": "https://www.takinoyu.com/rooms/rooms-1823",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒994-0025 山形県天童市鎌田本町1-1-30",
+        "sourceUrl": "https://www.takinoyu.com/rooms/rooms-1823",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "023-654-2211",
+        "sourceUrl": "https://www.takinoyu.com/rooms/rooms-1823",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82050"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "一棟まるごと貸切できる宿泊型プライベートサウナ。木の香りがふんわり広がるバレルサウナは、約80℃前後のやさしい温度帯。",
+        "sourceUrl": "https://totonoibiyori.pref.miyagi.jp/?facility_information=サウナコテージ秋保",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "仙台市太白区秋保町長袋西台24-12",
+        "sourceUrl": "https://totonoibiyori.pref.miyagi.jp/?facility_information=サウナコテージ秋保",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "022-368-2191",
+        "sourceUrl": "https://totonoibiyori.pref.miyagi.jp/?facility_information=サウナコテージ秋保",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5209"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "限定設備：サウナ（設置客室 202・206・207・301・302・306・307・401・403・407・408・410・501・502・506・507・508・601・605・606・701・705・706・801・805・806）",
+        "sourceUrl": "https://www.hotenavi.com/vista/service",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒981-1222 宮城県名取市上余田字千刈田724",
+        "sourceUrl": "https://www.hotenavi.com/vista/service",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5247"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "限定設備：サウナ（設置客室 501・505）",
+        "sourceUrl": "https://www.hotenavi.com/h-gull/service",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒983-0002 宮城県仙台市宮城野区蒲生5-1-4",
+        "sourceUrl": "https://www.hotenavi.com/h-gull/service",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "022-369-3450",
+        "sourceUrl": "https://www.hotenavi.com/h-gull/service",
         "checkedAt": "2026-12-04"
       }
     ]
