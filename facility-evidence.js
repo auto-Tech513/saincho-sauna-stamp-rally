@@ -151413,6 +151413,55 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-03"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-oita-3902"
+    ],
+    "name": "まるた屋温泉 西方の湯",
+    "officialUrl": "https://www.saihonoyu.com/",
+    "features": [
+      "温泉付き",
+      "サウナ"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "大分県大分市南生石5組",
+        "sourceUrl": "https://www.saihonoyu.com/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "電話",
+        "value": "097-514-0268",
+        "sourceUrl": "https://www.saihonoyu.com/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00〜0:00",
+        "sourceUrl": "https://www.saihonoyu.com/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "定休日",
+        "value": "年中無休",
+        "sourceUrl": "https://www.saihonoyu.com/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "料金",
+        "value": "平日 大人700円・小人400円、土日祝 大人800円・小人500円",
+        "sourceUrl": "https://www.saihonoyu.com/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "設備",
+        "value": "ストロングサウナ（90度以上、源泉冷却水）・家族風呂・休憩スペース",
+        "sourceUrl": "https://www.saihonoyu.com/",
+        "checkedAt": "2026-12-03"
+      }
+    ]
   }
 ];
 
