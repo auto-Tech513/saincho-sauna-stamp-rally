@@ -151567,6 +151567,178 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-03"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-toyama-40113"
+    ],
+    "name": "SAUNA da SAUNA",
+    "officialUrl": "https://otayatomos.jp/sauna-da-sauna",
+    "features": [
+      "貸切サウナ",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "利用条件",
+        "value": "完全予約制の貸し切りサウナ",
+        "sourceUrl": "https://otayatomos.jp/sauna-da-sauna",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "設備",
+        "value": "サウナルーム（檜を使用）、水風呂（Cold 14℃〜19℃／Warm 25℃〜35℃）",
+        "sourceUrl": "https://otayatomos.jp/sauna-da-sauna",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "電話",
+        "value": "0766-24-9229（お問合せ先 Da Friends）",
+        "sourceUrl": "https://otayatomos.jp/sauna-da-sauna",
+        "checkedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-miyagi-654"
+    ],
+    "name": "サウナ&カプセル キュア国分町",
+    "officialUrl": "https://www.cure-kokubuncho.jp/",
+    "features": [
+      "水風呂あり",
+      "宿泊可"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "宮城県仙台市青葉区国分町2丁目8-33",
+        "sourceUrl": "https://www.cure-kokubuncho.jp/faq",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "電話",
+        "value": "022-713-8526",
+        "sourceUrl": "https://www.cure-kokubuncho.jp/faq",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "営業時間",
+        "value": "24時間営業",
+        "sourceUrl": "https://www.cure-kokubuncho.jp/faq",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "設備",
+        "value": "高温サウナ（遠赤外線・90℃のドライサウナ）、韓国式サウナ（70℃〜80℃）、水風呂、露天風呂",
+        "sourceUrl": "https://cure-kokubuncho.jp/pc/heal.html",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "料金",
+        "value": "3時間パック メンバー料金1,400円／ビジター料金1,700円、5時間パック メンバー料金1,900円／ビジター料金2,200円",
+        "sourceUrl": "https://cure-kokubuncho.jp/pc/heal.html",
+        "checkedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-miyagi-80506"
+    ],
+    "name": "ラストサウナ LAST SAUNA",
+    "officialUrl": "https://www.lastsauna.com/",
+    "features": [
+      "貸切サウナ",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "宮城県仙台市青葉区国分町3丁目4-5クライスビル B1",
+        "sourceUrl": "https://www.lastsauna.com/about",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "電話",
+        "value": "022-263-2220",
+        "sourceUrl": "https://www.lastsauna.com/about",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "営業時間",
+        "value": "月火水木11:30〜23:00、金11:30〜24:00、土日祝日10:00〜24:00",
+        "sourceUrl": "https://www.lastsauna.com/about",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ室（室温95℃〜110℃、セルフロウリュウ）など複数の個室サウナ、コースは90分／120分／180分／300分",
+        "sourceUrl": "https://www.lastsauna.com/blog/2024/03/24/143035",
+        "checkedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79149"
+    ],
+    "name": "HOTEL Tateshita Sauna&Living",
+    "officialUrl": "https://l-p-design.com/stay/tateshita",
+    "features": [
+      "貸切サウナ",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "宮城県岩沼市館下3丁目1-23",
+        "sourceUrl": "https://l-p-design.com/stay/tateshita",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "設備",
+        "value": "庭に専用の貸切サウナ小屋（室温80〜90℃、セルフローリュウ）、水風呂（15〜17℃）、外気浴テラス",
+        "sourceUrl": "https://l-p-design.com/stay/tateshita/sauna",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "営業時間",
+        "value": "チェックイン15:00〜／チェックアウト11:00、サウナ利用可能時間 1部15:30〜22:00・2部7:30〜9:30（3号室は定員5名）",
+        "sourceUrl": "https://l-p-design.com/stay/tateshita/sauna",
+        "checkedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11314"
+    ],
+    "name": "SELEVA",
+    "officialUrl": "https://www.hotenavi.com/seleva/",
+    "features": [
+      "サウナ"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "宮城県多賀城市町前1-2-3",
+        "sourceUrl": "https://www.hotenavi.com/seleva/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "電話",
+        "value": "022-367-1272",
+        "sourceUrl": "https://www.hotenavi.com/seleva/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "設備",
+        "value": "一部客室にサウナ（102・206・301・401・501号室）",
+        "sourceUrl": "https://www.hotenavi.com/seleva/service",
+        "checkedAt": "2026-12-03"
+      }
+    ]
   }
 ];
 
