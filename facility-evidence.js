@@ -153426,6 +153426,211 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-tottori-3599"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "露天風呂・大浴場にサウナなどの充実したお風呂と湯上り処、宴会場や会議室、売店など。お風呂の種類は大浴場・露天風呂・サウナ・寝湯・かぶり湯・水風呂。",
+        "sourceUrl": "https://hmihotelgroup.com/hotelwellness-houkiji/facilities/index.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒683-0002 鳥取県米子市皆生新田3-22-12",
+        "sourceUrl": "https://hmihotelgroup.com/hotelwellness-houkiji/facilities/index.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0859-23-2880",
+        "sourceUrl": "https://hmihotelgroup.com/hotelwellness-houkiji/facilities/index.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "ご宿泊のお客様 6:00～8:00／15:00～24:00（日帰り入浴の案内あり）",
+        "sourceUrl": "https://hmihotelgroup.com/hotelwellness-houkiji/facilities/index.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80708"
+    ],
+    "features": [
+      "テントサウナ",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "テントサウナが2台用意されていて、フィンランド式のロウリュという方法で汗をかくことができます。熱いサウナストーンに水をかけると、水蒸気が発生して体がポカポカと温まります。その後は、檜風呂の水風呂でクールダウン。",
+        "sourceUrl": "https://masumizu.net/tenkucamp/sauna.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業状況",
+        "value": "テントサウナは現在休業中です（公式サイトのサウナページに「現在休業中。」と表示されています）。",
+        "sourceUrl": "https://masumizu.net/tenkucamp/sauna.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "070-3245-2152",
+        "sourceUrl": "https://masumizu.net/tenkucamp/sauna.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "利用時間 10:00〜17:00（受付時間 9:00〜16:30）",
+        "sourceUrl": "https://masumizu.net/tenkucamp/sauna.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "おひとり様1時間3,000円",
+        "sourceUrl": "https://masumizu.net/tenkucamp/sauna.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-109094"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "客室に付帯する専用プライベートサウナ。本格的フィンランドサウナ「Nature Sauna」。",
+        "sourceUrl": "https://www.kaigyokutei.com/megumi/rooms",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒684-0004 鳥取県境港市大正町53",
+        "sourceUrl": "https://www.kaigyokutei.com/megumi/rooms",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0859-21-5575",
+        "sourceUrl": "https://www.kaigyokutei.com/megumi/rooms",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-53872"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ（二人用）。日本庭園を眺めながら入浴できる半露天家族風呂もあります。",
+        "sourceUrl": "https://wasomukuge.com/shisetsu.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒684-0076 鳥取県境港市夕日ケ丘1-74",
+        "sourceUrl": "https://wasomukuge.com/access.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0859-45-6178",
+        "sourceUrl": "https://wasomukuge.com/access.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "要相談（定休日 不定休・1日1組完全予約制）",
+        "sourceUrl": "https://wasomukuge.com/access.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-84470"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "広島・江田島 フィンランド式 低温コミュニティサウナ「NOT BUSY sauna & cafe」。男女混合でご利用いただける屋外サウナです。セルフロウリュをお楽しみいただけます。",
+        "sourceUrl": "https://notdusy.com/reserve/notbusy",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00-18:00（ナイトサウナがあるときは20:00まで営業）・定休日 火・水",
+        "sourceUrl": "https://notdusy.com/reserve/notbusy",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "貸切の場合 21,000円/枠（2h）・最大6名",
+        "sourceUrl": "https://notdusy.com/reserve/notbusy",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9660"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "天然温泉「日本三景 みやじまの湯」は男女別天然温泉の大浴場。露天風呂・サウナもございますので、心ゆくまでゆったりとした時間をお過ごしください。",
+        "sourceUrl": "https://www.grandvrio-hotelresort.com/miyajima/hotspring/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "050-5576-8002",
+        "sourceUrl": "https://www.grandvrio-hotelresort.com/miyajima/hotspring/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6298"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "風呂の種類 大浴場／露天風呂／サウナ（10F）。",
+        "sourceUrl": "https://www.hotel-livemax.com/hiroshima/hiroshima/bath",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "082-567-2250",
+        "sourceUrl": "https://www.hotel-livemax.com/hiroshima/hiroshima/bath",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～25:00／6:00～10:00",
+        "sourceUrl": "https://www.hotel-livemax.com/hiroshima/hiroshima/bath",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
