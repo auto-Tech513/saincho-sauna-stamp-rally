@@ -152199,6 +152199,150 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-6618"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "室内プール（温泉プール）2F：ロッカー・サウナ",
+        "sourceUrl": "https://sangotown-sports.island-sc.com/sangouwaterpark1.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒636-0812 奈良県生駒郡三郷町勢野西1丁目2番4号",
+        "sourceUrl": "https://www.town.sango.nara.jp/soshiki/27/1741.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0745-34-2355",
+        "sourceUrl": "https://www.town.sango.nara.jp/soshiki/27/1741.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "屋内プール 9時30分～20時30分（月・水・木・日曜日は16時30分まで）",
+        "sourceUrl": "https://www.town.sango.nara.jp/soshiki/27/1741.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9257"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "別棟にサウナ付きの大浴場もございます。",
+        "sourceUrl": "https://yamatoji.nara-kankou.or.jp/07yado/01hotel/04south_area/yunotanisenkei",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業状況",
+        "value": "2026年1月3日をもちまして休業となります。現在は、再開の目処は立っておりません。",
+        "sourceUrl": "https://yamatoji.nara-kankou.or.jp/07yado/01hotel/04south_area/yunotanisenkei",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "奈良県吉野郡十津川村武蔵714-2",
+        "sourceUrl": "https://yamatoji.nara-kankou.or.jp/07yado/01hotel/04south_area/yunotanisenkei",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0746-62-0888",
+        "sourceUrl": "https://yamatoji.nara-kankou.or.jp/07yado/01hotel/04south_area/yunotanisenkei",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78404"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "TheMana Suite（客室付帯）：展望風呂とプライベートサウナを備える広々とした最上級スイートルーム。サウナや水風呂、蒸気浴でリラックス。",
+        "sourceUrl": "https://themanavillage.com/room",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒787-0315 高知県土佐清水市足摺岬783",
+        "sourceUrl": "https://themanavillage.com/room",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0880-88-1111",
+        "sourceUrl": "https://themanavillage.com/room",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-29948"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "客室設備（TYPE S・TYPE SS）：個室SOLOサウナ",
+        "sourceUrl": "https://www.hotel-ellle.com/types.php",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒930-0885 富山県富山市鵯島2116-10",
+        "sourceUrl": "https://www.hotel-ellle.com/types.php",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "076-432-9778",
+        "sourceUrl": "https://www.hotel-ellle.com/types.php",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7817"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男性専用の大浴場＆サウナ（仕様表：サウナ 男1）",
+        "sourceUrl": "https://hpdsp.jp/nexel-alpha-naruto/facility",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "徳島県鳴門市撫養町小桑島字前浜65",
+        "sourceUrl": "https://hpdsp.jp/nexel-alpha-naruto/facility",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "088-685-2277",
+        "sourceUrl": "https://hpdsp.jp/nexel-alpha-naruto/facility",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
