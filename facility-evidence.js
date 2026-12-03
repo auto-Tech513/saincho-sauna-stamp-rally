@@ -153270,6 +153270,162 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-ehime-3750"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "壁や床に竹炭などを使用したサウナが完備されており、ゆっくりと汗を流しながら日頃の疲れを癒すことができる。サウナでは、壁に珪藻土やトルマリン、竹炭を埋め込むことによりマイナスイオンを発生させている。",
+        "sourceUrl": "https://www.iyokannet.jp/spot/4215",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "愛媛県松山市久万ノ台1218",
+        "sourceUrl": "https://www.iyokannet.jp/spot/4215",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "089-926-2641",
+        "sourceUrl": "https://www.iyokannet.jp/spot/4215",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "7:00～24:00（札止め23:00）",
+        "sourceUrl": "https://www.iyokannet.jp/spot/4215",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金 大人600円・子供300円",
+        "sourceUrl": "https://www.iyokannet.jp/spot/4215",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-ehime-80886"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ専門店 SAUNA ALKU。MEDI SAUNA / COMMU SAUNA / 13℃の水風呂 / 椅子と畳の休憩エリア。湿度を大切にした、毎日でも入りたくなるサウナです。",
+        "sourceUrl": "https://www.sauna-alku.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "愛媛県松山市一番町1丁目11番6 チャイクロビル2階",
+        "sourceUrl": "https://www.sauna-alku.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "火〜金 16:00〜24:00・土日祝 10:00〜24:00・月曜定休",
+        "sourceUrl": "https://www.sauna-alku.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "通常利用120分 会員2,000円・ゲスト2,800円",
+        "sourceUrl": "https://www.sauna-alku.jp/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-ehime-3821"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "内湯に大浴場、水風呂、サウナ、また、露天風呂も整備され、露天風呂には檜風呂と岩風呂の2つがあり、定期的に入れ替わるシステムになっています。",
+        "sourceUrl": "https://www.city.yawatahama.ehime.jp/doc/2022062700023",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒796-0048 愛媛県八幡浜市北浜一丁目7番39号",
+        "sourceUrl": "http://yawa-minatoyu.jp/daiyokujo.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0894-24-0112",
+        "sourceUrl": "http://yawa-minatoyu.jp/daiyokujo.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00～23:00（札止め22:30）",
+        "sourceUrl": "http://yawa-minatoyu.jp/daiyokujo.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-70999"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "木のぬくもりを感じられるサウナ室内には、サウナストーンが設置されており、ロウリュも可能です。絶景の中のサウナ、天然水の水風呂、開放感のある外気浴を行うことで「ととのう」最高の感覚をお楽しみください。完全予約制のプライベートサウナです。",
+        "sourceUrl": "https://i-lakeland.jp/joy/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0982-68-2222",
+        "sourceUrl": "https://i-lakeland.jp/joy/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "3時間コース（午前10:00～13:00・午後14:00～17:00）10,000円（税込）／1日貸切（6時間）18,000円（税込）",
+        "sourceUrl": "https://i-lakeland.jp/joy/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-13086"
+    ],
+    "features": [
+      "テントサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "HOSTEL ALA では「貸し切りテントサウナ」を体験いただけます。完全予約制のアウトドアサウナです。",
+        "sourceUrl": "https://ala-tsuno.com/hostel",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "1名 3,000円 / 2時間（4名まで同時利用可能）",
+        "sourceUrl": "https://ala-tsuno.com/hostel",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
