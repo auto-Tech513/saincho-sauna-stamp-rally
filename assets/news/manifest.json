@@ -598,5 +598,23 @@
     "og": "/assets/news/okinawa-marriott-rizzan-opening-2026-og.png",
     "thumb": "/assets/news/okinawa-marriott-rizzan-opening-2026-thumb.webp",
     "generatedAt": "2026-12-02"
+  },
+  "saden-sauna-train-shimoyoshida-opening-2026": {
+    "hero": "/assets/news/saden-sauna-train-shimoyoshida-opening-2026-hero.webp",
+    "og": "/assets/news/saden-sauna-train-shimoyoshida-opening-2026-og.png",
+    "thumb": "/assets/news/saden-sauna-train-shimoyoshida-opening-2026-thumb.webp",
+    "generatedAt": "2026-12-03"
+  },
+  "centurion-sauna-edo-tokyo-renewal-2026": {
+    "hero": "/assets/news/centurion-sauna-edo-tokyo-renewal-2026-hero.webp",
+    "og": "/assets/news/centurion-sauna-edo-tokyo-renewal-2026-og.png",
+    "thumb": "/assets/news/centurion-sauna-edo-tokyo-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-03"
+  },
+  "totonoi-osama-2026-facility-battle": {
+    "hero": "/assets/news/totonoi-osama-2026-facility-battle-hero.webp",
+    "og": "/assets/news/totonoi-osama-2026-facility-battle-og.png",
+    "thumb": "/assets/news/totonoi-osama-2026-facility-battle-thumb.webp",
+    "generatedAt": "2026-12-03"
   }
 }
