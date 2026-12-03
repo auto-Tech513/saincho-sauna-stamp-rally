@@ -97007,5 +97007,22 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://www.kirishima-onsen.net/",
     "officialUrl": "https://www.kirishima-onsen.net/"
+  },
+  {
+    "id": "manual-aichi-sunvillage",
+    "name": "サン・ビレッジ衣浦",
+    "prefecture": "愛知県",
+    "address": "愛知県碧南市広見町1-19-1",
+    "addressSource": "公式",
+    "addressCheckedAt": "2026-12-03",
+    "city": "碧南市",
+    "trait": "onsen",
+    "tags": [
+      "銭湯",
+      "碧南市"
+    ],
+    "source": "公式",
+    "sourceUrl": "http://www.katch.ne.jp/~kinu-ei/sunvillage/index.html",
+    "officialUrl": "http://www.katch.ne.jp/~kinu-ei/sunvillage/index.html"
   }
 ];

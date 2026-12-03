@@ -151281,6 +151281,52 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-02"
       }
     ]
+  },
+  {
+    "ids": [
+      "manual-aichi-sunvillage"
+    ],
+    "name": "サン・ビレッジ衣浦",
+    "officialUrl": "http://www.katch.ne.jp/~kinu-ei/sunvillage/index.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県碧南市広見町1-19-1",
+        "sourceUrl": "http://www.katch.ne.jp/~kinu-ei/sunvillage/access/index.html",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "電話",
+        "value": "0566-41-2655",
+        "sourceUrl": "http://www.katch.ne.jp/~kinu-ei/sunvillage/access/index.html",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "営業時間",
+        "value": "火〜金曜 11:00〜21:00、土・日・祝日 10:00〜21:00",
+        "sourceUrl": "http://www.katch.ne.jp/~kinu-ei/sunvillage/spa/index.html",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜（祝日の場合は直後の平日）、年末年始（12月29日〜1月4日）",
+        "sourceUrl": "http://www.katch.ne.jp/~kinu-ei/sunvillage/riyou/index.html",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "料金",
+        "value": "一般440円、小・中学生220円",
+        "sourceUrl": "http://www.katch.ne.jp/~kinu-ei/sunvillage/riyou/index.html",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ（和風・洋風、収容人員各12人）・カルシウム人工温泉・白湯・寝湯・深湯・露天風呂",
+        "sourceUrl": "http://www.katch.ne.jp/~kinu-ei/sunvillage/spa/index.html",
+        "checkedAt": "2026-12-03"
+      }
+    ]
   }
 ];
 
