@@ -63647,34 +63647,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-kagawa-3414"
-    ],
-    "name": "オリーブ温泉満天の湯",
-    "officialUrl": "https://www.manten-shodoshima.com/onyoku",
-    "features": [],
-    "facts": [
-      {
-        "label": "設備",
-        "value": "サウナと水風呂がある",
-        "sourceUrl": "https://www.manten-shodoshima.com/onyoku",
-        "checkedAt": "2026-11-29"
-      },
-      {
-        "label": "営業時間",
-        "value": "月曜～木曜・日曜・祝日11:00～20:30（最終受付20:00）、金曜・土曜11:00～21:00（最終受付20:30）",
-        "sourceUrl": "https://www.manten-shodoshima.com/onyoku",
-        "checkedAt": "2026-11-29"
-      },
-      {
-        "label": "定休日",
-        "value": "通常毎週火曜日",
-        "sourceUrl": "https://www.manten-shodoshima.com/onyoku",
-        "checkedAt": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "ids": [
       "si-6261"
     ],
     "name": "依山楼岩崎",
@@ -76284,40 +76256,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "住所",
         "value": "静岡県駿東郡長泉町元長窪895-108",
         "sourceUrl": "https://www.momozawa.fun/",
-        "checkedAt": "2026-11-29"
-      }
-    ]
-  },
-  {
-    "ids": [
-      "si-3580"
-    ],
-    "name": "リブマックスリゾート讃岐塩江温泉",
-    "officialUrl": "https://www.livemax-resort.com/kagawa/sanukionsen/",
-    "features": [],
-    "facts": [
-      {
-        "label": "設備",
-        "value": "日帰り温泉とサウナがある（リブマックスリゾート讃岐塩江温泉）",
-        "sourceUrl": "https://www.livemax-resort.com/kagawa/sanukionsen/",
-        "checkedAt": "2026-11-29"
-      },
-      {
-        "label": "営業状況",
-        "value": "旧「さぬき温泉」が『リブマックスリゾート讃岐塩江温泉』としてリブランドオープンした",
-        "sourceUrl": "https://www.livemax-resort.com/kagawa/sanukionsen/",
-        "checkedAt": "2026-11-29"
-      },
-      {
-        "label": "住所",
-        "value": "香川県高松市塩江町安原上東2065-1",
-        "sourceUrl": "https://www.livemax-resort.com/kagawa/sanukionsen/",
-        "checkedAt": "2026-11-29"
-      },
-      {
-        "label": "電話",
-        "value": "087-893-0300",
-        "sourceUrl": "https://www.livemax-resort.com/kagawa/sanukionsen/",
         "checkedAt": "2026-11-29"
       }
     ]
@@ -151459,6 +151397,173 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "設備",
         "value": "ストロングサウナ（90度以上、源泉冷却水）・家族風呂・休憩スペース",
         "sourceUrl": "https://www.saihonoyu.com/",
+        "checkedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-kagawa-3712",
+      "si-3580"
+    ],
+    "name": "リブマックスリゾート讃岐塩江温泉",
+    "officialUrl": "https://www.livemax-resort.com/kagawa/sanukionsen/",
+    "features": [
+      "温泉付き",
+      "サウナ",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "香川県高松市塩江町安原上東2065-1",
+        "sourceUrl": "https://www.livemax-resort.com/kagawa/sanukionsen/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "電話",
+        "value": "087-893-0300",
+        "sourceUrl": "https://www.livemax-resort.com/kagawa/sanukionsen/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴時間 午前6:00〜11:00・午後15:00〜24:00（日帰り温泉は午前6:00〜11:00・午後15:00〜22:00）",
+        "sourceUrl": "https://www.livemax-resort.com/kagawa/sanukionsen/hotspring/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り温泉 大人（中学生以上）700円、シニア（65歳以上）600円、小人（小学生）300円、幼児（2歳から）200円",
+        "sourceUrl": "https://www.livemax-resort.com/kagawa/sanukionsen/hotspring/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "設備",
+        "value": "大浴場（サウナ室あり）、露天風呂、水風呂、湯上り処",
+        "sourceUrl": "https://www.livemax-resort.com/kagawa/sanukionsen/hotspring/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "営業状況",
+        "value": "旧「さぬき温泉」が『リブマックスリゾート讃岐塩江温泉』としてリブランドオープンした",
+        "sourceUrl": "https://www.livemax-resort.com/kagawa/sanukionsen/",
+        "checkedAt": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-kagawa-3729"
+    ],
+    "name": "はくちょう温泉",
+    "officialUrl": "http://www.taka-spo.or.jp/hak1.html",
+    "features": [
+      "温泉付き",
+      "サウナ",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "営業時間",
+        "value": "10:00〜20:00（足湯は10:00〜日没まで）",
+        "sourceUrl": "http://www.taka-spo.or.jp/hak1.html",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日（その日が休日に当たるときは開館し、その週の休館日は水曜日以降に振替）、12月29日〜1月3日",
+        "sourceUrl": "http://www.taka-spo.or.jp/hak1.html",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "料金",
+        "value": "大人（12歳以上）650円、60歳以上500円、小人（6歳以上12歳未満）330円、6歳未満無料（サウナ利用料は浴室料金に含まれています）",
+        "sourceUrl": "http://www.taka-spo.or.jp/hak1.html",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "設備",
+        "value": "原泉湯、サウナ、休憩室、足湯",
+        "sourceUrl": "http://www.taka-spo.or.jp/hak1.html",
+        "checkedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-nara-81267"
+    ],
+    "name": "今昔荘 奈良 ならまち 蒸風呂邸",
+    "officialUrl": "https://konjakuso.jp/faq",
+    "features": [
+      "サウナ",
+      "水風呂あり",
+      "貸切可",
+      "宿泊可"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "貸切サウナ（和風サウナ、背の低い引き戸）、水風呂、半露天風呂",
+        "sourceUrl": "https://konjakuso.jp/faq",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "利用条件",
+        "value": "一棟貸し（200㎡・2階建て、最大16名、寝室4室）の宿泊者専用",
+        "sourceUrl": "https://konjakuso.jp/faq",
+        "checkedAt": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-kagawa-3710",
+      "si-kagawa-3414"
+    ],
+    "name": "オリーブ温泉満天の湯",
+    "officialUrl": "https://www.manten-shodoshima.com/",
+    "features": [
+      "温泉付き",
+      "サウナ",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "香川県小豆郡土庄町字半の池甲1360-10 マルナカ新土庄店内",
+        "sourceUrl": "https://www.manten-shodoshima.com/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "電話",
+        "value": "0879-61-1136",
+        "sourceUrl": "https://www.manten-shodoshima.com/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "営業時間",
+        "value": "月曜～木曜・日曜・祝日 11:00〜20:30（最終受付20:00）、金曜・土曜 11:00〜21:00（最終受付20:30）",
+        "sourceUrl": "https://www.manten-shodoshima.com/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "定休日",
+        "value": "通常毎週火曜日（火曜日が祝・祭日の場合は営業）",
+        "sourceUrl": "https://www.manten-shodoshima.com/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "設備",
+        "value": "サウナ、水風呂、露天風呂、大浴場、ジェットバス、ミストバスなど14種類のお風呂",
+        "sourceUrl": "https://www.manten-shodoshima.com/onyoku/",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "泉質",
+        "value": "カルシウム・ナトリウム・塩化物強塩温泉",
+        "sourceUrl": "https://www.manten-shodoshima.com/onyoku/",
         "checkedAt": "2026-12-03"
       }
     ]
