@@ -154050,6 +154050,84 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-tochigi-1561"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナはご利用可能時間 6:00～10:00 / 14:00～22:00 で、露天風呂・大浴場・貸切風呂・足湯と並んで温泉ページに案内されています。",
+        "sourceUrl": "https://www.kashiwaya-kawaji.jp/hot_spring",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒321-2612 栃木県日光市川治温泉高原62",
+        "sourceUrl": "https://www.kashiwaya-kawaji.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0288-78-0002",
+        "sourceUrl": "https://www.kashiwaya-kawaji.jp/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-81219"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ付き客室があり、専用サウナはご滞在中いつでも利用可能と公式ページに案内されています（無印良品陽の家 with SAUNA、THE HIRAYA SAUNA、檜のSAUNA、バレルサウナのリゾートハウスあけぼの平A178-1 など）。",
+        "sourceUrl": "https://www.pure-cottages.jp/concept/sauna",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-935"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "施設内容は露天風呂・黒羽温泉五峰の湯・サウナ・研修室・農村レストラン・ギャラリー・特産物展示直売所などです。",
+        "sourceUrl": "https://www.city.ohtawara.tochigi.jp/docs/2013082772008/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "大田原市堀之内674番地",
+        "sourceUrl": "https://www.city.ohtawara.tochigi.jp/docs/2013082772008/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0287-59-7010",
+        "sourceUrl": "https://www.city.ohtawara.tochigi.jp/docs/2013082772008/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前10時から午後9時まで（入館受付は全て1時間前にて終了）・休館日 毎週月曜日と第4火曜日（ただし、祝祭日の場合は翌日）・年末年始（12月31日から1月1日）",
+        "sourceUrl": "https://www.city.ohtawara.tochigi.jp/docs/2013082772008/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "大人 500円・シニア 250円（市内65歳以上）・小中学生 250円・乳幼児 無料",
+        "sourceUrl": "https://www.city.ohtawara.tochigi.jp/docs/2013082772008/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
