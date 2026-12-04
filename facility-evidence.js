@@ -154128,6 +154128,287 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-79844"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "1日1組様限定のホスト在宅型のガーデンサウナ付きヴィラです。プライベートガーデンの一角にはバレルサウナを備えています。",
+        "sourceUrl": "https://www.chillnn.com/ja/18b1d7713d519",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "長崎県佐世保市小佐々町小坂49-1",
+        "sourceUrl": "https://www.chillnn.com/ja/18b1d7713d519",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3949"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場 美人の湯内に男性用は高温サウナ、女性用はミストサウナがあり、無料でご自由にご利用いただけます。女性用ミストサウナは温度が低めになっております。",
+        "sourceUrl": "https://www.paradise-g.jp/spa.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒859-3226 長崎県佐世保市崎岡町853-12",
+        "sourceUrl": "https://www.paradise-g.jp/spa.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0956-39-4800",
+        "sourceUrl": "https://www.paradise-g.jp/spa.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴料：大人900円・子供500円（6歳～11歳）・幼児250円（3歳～5歳）",
+        "sourceUrl": "https://www.paradise-g.jp/spa.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-24370"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "客室タイプにサウナ付きジュニアスイートがあり、客室仕様はトイレ・シャワールーム・サウナ付（ロウリュウセット有）です。",
+        "sourceUrl": "https://hotel-nagasaki.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒850-0007 長崎県長崎市立山2丁目16番1号",
+        "sourceUrl": "https://hotel-nagasaki.jp/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4083"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "目の前に富江湾が広がる、ゆったりとした大浴場、露天風呂（※故障中）、サウナなどを備えた温泉施設です。",
+        "sourceUrl": "https://goto.nagasaki-tabinet.com/spot/668",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒853-0202 長崎県五島市富江町松尾662-2",
+        "sourceUrl": "https://goto.nagasaki-tabinet.com/spot/668",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0959-86-3939",
+        "sourceUrl": "https://goto.nagasaki-tabinet.com/spot/668",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜20:00・休日 水曜、1月1日（夏休み期間は無休）",
+        "sourceUrl": "https://goto.nagasaki-tabinet.com/spot/668",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "大人 520円（65才以上 310円）・高校生 310円・小・中学生 210円・3才以上6才未満 100円",
+        "sourceUrl": "https://goto.nagasaki-tabinet.com/spot/668",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80087"
+    ],
+    "features": [
+      "テントサウナ",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "フィンランド式のテントサウナをご用意しております。自家製のハーブと、天然の湧き水を使用したロウリュが体験できます。サウナ後の水風呂は眼前のビーチや、半泊集落の清らかな湧き水でリフレッシュ。",
+        "sourceUrl": "https://megurimegurasu.jp/gotoislands-1",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒853-0054 長崎県五島市戸岐町1180",
+        "sourceUrl": "https://megurimegurasu.jp/gotoislands-1",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0959-73-0220",
+        "sourceUrl": "https://megurimegurasu.jp/gotoislands-1",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-wakayama-3534"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "浴室は男女日替わりの入れ替え制で、露天風呂より和泉山脈が見える方には炭酸風呂や歩行浴、対するお風呂はチムジルバンや天然の赤穂塩を使用した塩サウナなどがあります。",
+        "sourceUrl": "http://www.yasuda-kousan.com/kawanobe-an.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒649-6245 和歌山県岩出市中島1283-144",
+        "sourceUrl": "http://www.yasuda-kousan.com/kawanobe-an.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0736-62-2611",
+        "sourceUrl": "http://www.yasuda-kousan.com/kawanobe-an.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00～翌2:00 最終受付1:00",
+        "sourceUrl": "http://www.yasuda-kousan.com/kawanobe-an.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）平日800円・土日祝日900円 等",
+        "sourceUrl": "http://www.yasuda-kousan.com/kawanobe-an.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-56314"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "本施設はサウナ小屋併設のユニークな貸別荘です。完全プライベート空間、ヒノキ香るサウナ小屋を是非ご堪能ください。",
+        "sourceUrl": "https://villa235sauna.wixsite.com/pages",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9184"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男性専用大浴場・サウナがあり、併設の低温サウナは70℃前後の温度で無理なくゆっくりと楽しめます。ご利用時間：13:00～翌朝9:00（サウナのみ23:00まで）",
+        "sourceUrl": "https://cityinn.co.jp/facility",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒640-8343 和歌山県和歌山市吉田 432",
+        "sourceUrl": "https://cityinn.co.jp/facility",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "073-423-2366",
+        "sourceUrl": "https://cityinn.co.jp/facility",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-62321"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "オートロウリュサウナは、フィンランドに伝わるサウナの入浴法のひとつです。湿度が上がって発汗を促し、体を芯から温めます。",
+        "sourceUrl": "https://aratashi.jp/hotspring/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒379-1617 群馬県利根郡みなかみ町湯原740-3",
+        "sourceUrl": "https://aratashi.jp/hotspring/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0278-25-9100",
+        "sourceUrl": "https://aratashi.jp/hotspring/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1288"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "檜のかおるサウナで、ロウリュウをお楽しみください。女乃湯のサウナでは自動でアロマの香りと水蒸気を発生させる構造になっております。",
+        "sourceUrl": "http://noma-ss.jp/yunoan/plan2.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒373-0821 群馬県太田市下浜田町474-8",
+        "sourceUrl": "http://noma-ss.jp/yunoan/plan2.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0276-49-2211（代）",
+        "sourceUrl": "http://noma-ss.jp/yunoan/plan2.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "火･水･木･金曜 10時～22時30分／土日祝日･月曜 10時～21時30分（いずれも最終入館は1時間前）",
+        "sourceUrl": "http://noma-ss.jp/yunoan/plan2.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "入泉料金：大人（平日）500円（土日祝）650円・小人（終日）400円",
+        "sourceUrl": "http://noma-ss.jp/yunoan/plan2.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
