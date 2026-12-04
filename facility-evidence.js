@@ -335,7 +335,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     facts: [
       factNov8("営業時間", "9:00～24:00（最終受付23:00）", "https://www.ousama2603.com/shop/kounandai/"),
       factNov8("料金", "入館料金：平日 大人（中学生以上）会員850円 / 一般1,000円、小人（小学生）350円。土・日・祝日 大人 会員980円 / 一般1,100円、小人350円。入浴回数券（10枚綴り）7,700円。小学生未満は無料", "https://www.ousama2603.com/shop/kounandai/"),
-    ],
+     {"label":"住所","value":"〒234-0053 神奈川県横浜市港南区日野中央2-45-7","sourceUrl":"https://www.ousama2603.com/shop/kounandai/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0570-03-2603","sourceUrl":"https://www.ousama2603.com/shop/kounandai/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-toyama-283"], name: "満天の湯 富山店",
@@ -343,7 +343,7 @@ export const CURATED_FACILITY_EVIDENCE = [
       // Hours are NOT curated: the official access page itself shows both 8:00 and 7:00 openings.
       factNov8("料金", "入浴料：大人（中学生以上）朝風呂（10時まで）700円、10時以降は一般850円 / 会員780円、回数券は1回あたり730円。中人（小学生）：朝風呂300円、10時以降は一般380円 / 会員350円、回数券300円。小人（5才以下）：朝風呂・一般100円、10時以降の会員は無料", "http://www.manten-yu.co.jp/toyama/access/"),
       factNov8("休館日", "年中無休", "http://www.manten-yu.co.jp/toyama/access/"),
-    ],
+     {"label":"住所","value":"〒930-0966 富山県富山市石金2丁目1-8","sourceUrl":"http://www.manten-yu.co.jp/toyama/","checkedAt":"2026-12-05"}, {"label":"電話","value":"076-422-5526","sourceUrl":"http://www.manten-yu.co.jp/toyama/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-tokushima-3696", "si-tokushima-3598"], name: "あらたえの湯",
@@ -383,7 +383,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     facts: [
       factNov8("営業時間", "8:00～22:30（最終入館受付21:45）", "https://www.takaosan-onsen.jp/"),
       factNov8("定休日", "年中無休", "https://www.takaosan-onsen.jp/"),
-    ],
+     {"label":"住所","value":"〒193-0844 東京都八王子市高尾町2229番7","sourceUrl":"https://www.takaosan-onsen.jp/","checkedAt":"2026-12-05"}, {"label":"電話","value":"042-663-4126","sourceUrl":"https://www.takaosan-onsen.jp/","checkedAt":"2026-12-05"}, {"label":"料金","value":"ご入館料：大人（中学生以上）平日1,100円（税込）・土日祝日／繁忙期1,300円（税込）、子供（4歳～小学生）平日550円（税込）・土日祝日／繁忙期650円（税込）。3歳以下は無料","sourceUrl":"https://www.takaosan-onsen.jp/info/index.html","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["manual-tokyo-gokurakuyu-tama"], name: "極楽湯 多摩センター店", officialUrl: "https://www.rakuspa.com/",
@@ -1998,9 +1998,9 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ids: ["st-akita-1277"], name: "岩城温泉 港の湯", officialUrl: "https://akita-umiyoko.com/facility/",
     features: ["温泉付き"],
     facts: [
-      factNov14("営業時間", "港の湯 10:00〜19:00（受付18:30）", "http://michinoeki-iwaki.com/onsen.html"),
+      {"label":"営業時間","value":"冬季営業時間：平日 11:00〜19:00、土日祝 10:00〜19:00（いずれも最終受付18:30）。休館日：毎週水曜日、元旦。露天風呂は3月末まで休止","sourceUrl":"https://akita-umiyoko.com/news_category01/2026/11/22/696/","checkedAt":"2026-12-05"},
       factNov14("設備", "ナトリウムー塩化物強塩泉の温泉（日本海を臨む露天風呂あり）で、サウナ付き", "https://akita-umiyoko.com/facility/"),
-    ],
+     {"label":"住所","value":"〒018-1301 秋田県由利本荘市岩城内道川字新鶴潟192-43","sourceUrl":"https://akita-umiyoko.com/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-akita-1242"], name: "秋田温泉プラザ", officialUrl: "https://www.akitaonsen.co.jp/",
@@ -2385,7 +2385,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("料金", "入館料金 大人（中学生以上）平日1,050円／土・日・祝日1,200円。小人（4歳〜小学生）平日400円／土・日・祝日550円。4歳未満は無料。タオル等は含まれない", "https://www.ousama2603.com/wako/"),
       factNov14("営業時間", "9:00〜24:00（最終受付23:00）", "https://www.ousama2603.com/wako/"),
-    ],
+     {"label":"住所","value":"〒351-0106 埼玉県和光市広沢1番5号-55","sourceUrl":"https://www.ousama2603.com/wako/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0570-01-2603","sourceUrl":"https://www.ousama2603.com/wako/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-saitama-374"], name: "ふく乃湯", officialUrl: "http://www.art-kouba.com/kinrin/fukunoyu.html",
@@ -3904,7 +3904,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("料金", "2時間 2,500円／フリータイム 3,800円", "https://sauna-mysa.jp/"),
       factNov14("利用条件", "水着着用の男女共用サウナ。18歳以下の方は利用不可。アメニティはロッカーに揃っており、水着のみ持参", "https://sauna-mysa.jp/"),
-    ],
+     {"label":"住所","value":"〒421-2124 静岡県静岡市葵区足久保口組舟沢16201","sourceUrl":"https://sauna-mysa.jp/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"月・水・木・金曜日 14:00〜22:00、土・日・祝日 10:00〜22:00（最終受付21:00）。定休日：火曜日","sourceUrl":"https://sauna-mysa.jp/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-shizuoka-4836"], name: "SAUNA煌-KOU-", officialUrl: "https://sauna-kou.com/",
@@ -4600,7 +4600,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("営業時間", "平日 朝9:00〜深夜23:00（最終入館 深夜22:00）、土日祝 朝7:00〜深夜24:00（最終受付 深夜23:00）", "https://shinmenoyu.jp/"),
       factNov14("設備", "天然温泉、展望露天風呂、岩盤浴あり", "https://shinmenoyu.jp/"),
-    ],
+     {"label":"住所","value":"〒511-0105 三重県桑名市多度町小山字西天王平2160","sourceUrl":"https://shinmenoyu.jp/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0594-82-5450","sourceUrl":"https://shinmenoyu.jp/","checkedAt":"2026-12-05"}, {"label":"料金","value":"入館料（税込）：大人（中学生以上）平日980円・土日祝1,300円、小人（4歳以上）平日410円・土日祝470円、3歳以下は無料","sourceUrl":"https://shinmenoyu.jp/facilities/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["manual-mie-yuami-no-shima"], name: "長島温泉 湯あみの島", officialUrl: "https://www.nagashima-onsen.co.jp/yuami/",
@@ -4885,7 +4885,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("設備", "大浴場「なごみの湯」は半露天やサウナなど多数のお風呂を備え、駅前エリア随一の広さ。7Fにフィットネスジム", "https://www.hotelabest-okayama.com/"),
       factNov14("利用条件", "日帰りでも大浴場を利用可能。日帰り（デイユース）プランは最大6時間滞在、6:00～12:00または12:00～18:00の販売で電話予約制", "https://www.hotelabest-okayama.com/"),
-    ],
+     {"label":"住所","value":"〒700-0023 岡山県岡山市北区駅前町1-8-5","sourceUrl":"https://www.hotelabest-okayama.com/access.html","checkedAt":"2026-12-05"}, {"label":"電話","value":"086-226-3311","sourceUrl":"https://www.hotelabest-okayama.com/access.html","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"大浴場「なごみの湯」：夜 15:00～25:00、朝 6:00～9:30（宿泊者は無料）","sourceUrl":"https://www.hotelabest-okayama.com/bath.html","checkedAt":"2026-12-05"}, {"label":"料金","value":"日帰り入浴：1名1,500円（税込）。ご利用時間は朝6:00～9:30・夜15:00～20:00","sourceUrl":"https://www.hotelabest-okayama.com/bath.html","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-okayama-4591"], name: "後楽温泉 ほのかの湯", officialUrl: "https://www.honokanoyu.jp/",
@@ -7920,7 +7920,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("料金", "大人740円、子供・障がい者310円。17:00以降は大人530円、子供・障がい者210円。入湯税150円別。レンタルタオル・レンタル作衣は有料", "https://shirahonoyu.com/"),
       factNov14("設備", "お風呂はすべて最上階。展望露天風呂、内湯、薬湯、ジェットバス、サウナ（湿度が高く体への負担が少ない）", "https://shirahonoyu.com/"),
-    ],
+     {"label":"住所","value":"〒311-3832 茨城県行方市麻生421-3","sourceUrl":"https://shirahonoyu.com/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0299-80-6622","sourceUrl":"https://shirahonoyu.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"10:00～21:00（最終受付20:00）、定休日：水曜","sourceUrl":"https://shirahonoyu.com/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-ibaraki-4410", "si-9570"], name: "つくばウェルネスパーク", officialUrl: "https://tsukuba-wp.com/",
@@ -8041,7 +8041,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("料金", "入浴のみ平日：大人（中学生以上）880円・65歳以上650円・小人（小学生以下）300円、土日祝：980円・750円・350円（2歳まで無料）。入浴+岩盤浴は平日1,580円・土日祝1,730円（いずれも大人）", "http://www.hotpia.jp/pdf/price2505-2.pdf"),
       factNov14("営業時間", "8:00～23:00（最終入場22:30）。12月31日は8:00～20:00（最終入場19:30）", "http://www.hotpia.jp/pdf/251217.pdf"),
-    ],
+     {"label":"住所","value":"新潟県見附市本町1丁目4番23号","sourceUrl":"http://www.hotpia.jp/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0258-86-1126","sourceUrl":"http://www.hotpia.jp/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-niigata-2080"], name: "桂の関温泉ゆーむ", officialUrl: "https://www.sekikawamura.org/yu-mu",
@@ -8842,12 +8842,12 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["kyoto-user-139djtj"], name: "MOKSA（モクサ）", officialUrl: "https://moksa.jp/",
+    ids: ["kyoto-user-139djtj", "si-20147"], name: "MOKSA（モクサ）", officialUrl: "https://moksa.jp/",
     features: ["個室", "貸切可", "宿泊可"],
     facts: [
       factNov14("設備", "窯風呂から着想した完全予約制プライベートサウナ『蒸庵』3種（炭蒸／檜蒸／美蒸）", "https://moksa.jp/"),
       factNov14("利用条件", "サウナは完全予約制の貸切（プライベートサウナ）。宿泊施設『moksa Rebirth Hotel』内", "https://moksa.jp/"),
-     {"label":"住所","value":"〒601-1255 京都府京都市左京区上高野東山65","sourceUrl":"https://moksa.jp/","checkedAt":"2026-12-04"}, {"label":"電話","value":"075-744-1001","sourceUrl":"https://moksa.jp/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"7:00～26:00（最終受付24:30）","sourceUrl":"https://moksa.jp/sauna.html","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒601-1255 京都府京都市左京区上高野東山65","sourceUrl":"https://moksa.jp/","checkedAt":"2026-12-04"}, {"label":"電話","value":"075-744-1001","sourceUrl":"https://moksa.jp/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"プライベートサウナ「蒸庵」：7:00～26:00（最終受付24:30）。1回90分間の貸切利用","sourceUrl":"https://moksa.jp/sauna.html","checkedAt":"2026-12-05"}, {"label":"料金","value":"蒸庵（1回90分・貸切、宿泊者料金・税込）：炭蒸 19,800円、檜蒸 16,500円、美蒸 13,200円","sourceUrl":"https://moksa.jp/sauna.html","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["kyoto-user-be4qvn", "si-78133"], name: "Private City Sauna RE:ZONE", officialUrl: "https://sauna-rezone.com/",
@@ -9244,7 +9244,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("設備", "大浴場（男性のみ）や休憩コーナー、キャビンルーム、カプセルルーム、女性専用フロア（3Fレディースフロア、パウダールーム完備）", "https://jgarden-hotel.jp/"),
       factNov14("利用条件", "カプセルホテル（宿泊施設）。大浴場は男性のみで、女性はフロア内のシャワーを利用", "https://jgarden-hotel.jp/"),
-    ],
+     {"label":"住所","value":"〒532-0002 大阪府大阪市淀川区東三国4-2-13","sourceUrl":"https://jgarden-hotel.jp/","checkedAt":"2026-12-05"}, {"label":"電話","value":"06-4867-4455","sourceUrl":"https://jgarden-hotel.jp/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["osaka-user-1o8217c"], name: "キャビン＆カプセルホテル J-SHIP大阪難波", officialUrl: "https://hotel-j-ship.com/",
@@ -9960,7 +9960,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("料金", "2026年11月21日から土日・祝・祝前日の大人入浴料を800円から1,000円に、岩盤浴を1,500円から1,700円に改定（公式ニュース）", "https://kaikehotel.com/?p=12012"),
       factNov14("設備", "日本海を望む展望浴場「汐の湯」と韓国式低温サウナ「汗溌房」がある", "https://kaikehotel.com/"),
-    ],
+     {"label":"住所","value":"鳥取県米子市皆生温泉4丁目21-1","sourceUrl":"https://kaikehotel.com/access/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0859-35-0006","sourceUrl":"https://kaikehotel.com/onsen/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"汐の湯：早朝6:00〜10:00（最終入場9:00）、11:00〜23:00（最終入場22:00）。サウナ・水風呂の利用時間は11:00〜23:00","sourceUrl":"https://kaikehotel.com/onsen/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-tottori-3600"], name: "ホテルモナーク鳥取", officialUrl: "https://hotel-monarque.jp/",
@@ -10091,9 +10091,9 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ids: ["st-ehime-3731"], name: "しまなみ温泉 喜助の湯", officialUrl: "https://www.kisuke.com/yu-imabari/",
     features: ["温泉付き"],
     facts: [
-      factNov14("営業時間", "6:00～24:00（最終受付 23:00）", "https://www.mapion.co.jp/news/release/000000393.000110610-all/"),
-      factNov14("料金", "入浴料：一般800円、子ども300円", "https://topics.smt.docomo.ne.jp/amp/article/eventbank/region/eventbank-10603139"),
-    ],
+      {"label":"営業時間","value":"6:00～24:00（最終受付23:15）","sourceUrl":"https://www.kisuke.com/yu-imabari/information/","checkedAt":"2026-12-05"},
+      {"label":"料金","value":"入浴料（温泉）：一般 平日850円・土日祝900円、会員 平日650円・土日祝700円、子供（4歳～小学生）300円。朝風呂サービスタイム（6:00〜10:00）の一般は平日750円・土日祝800円","sourceUrl":"https://www.kisuke.com/yu-imabari/information/","checkedAt":"2026-12-05"},
+     {"label":"住所","value":"愛媛県今治市中日吉町1丁目2-30","sourceUrl":"https://www.kisuke.com/yu-imabari/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0898-22-0026","sourceUrl":"https://www.kisuke.com/yu-imabari/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-ehime-4253"], name: "マーレ・グラッシア大三島", officialUrl: "http://jf-omishima.or.jp/publics/index/19/",
@@ -11019,7 +11019,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       { label: "営業時間", value: "9:00-23:00", sourceUrl: "https://reset-sauna.com/", checkedAt: "2026-11-26" },
       { label: "設備", value: "姫路初の完全プライベートサウナ", sourceUrl: "https://reset-sauna.com/", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"〒670-0811 兵庫県姫路市野里304","sourceUrl":"https://reset-sauna.com/","checkedAt":"2026-12-05"}, {"label":"電話","value":"079-255-5420","sourceUrl":"https://reset-sauna.com/","checkedAt":"2026-12-05"}, {"label":"料金","value":"60分 1名3,500円（2名利用3,000円/人、3名利用2,500円/人、4名利用2,000円/人）、90分 1名5,250円、120分 1名6,500円","sourceUrl":"https://reset-sauna.com/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-nara-2845"], name: "かしば屯鶴峯温泉", officialUrl: "https://www.city.kashiba.lg.jp/soshiki/18/4323.html",
@@ -19845,7 +19845,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.sauna-nj.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"082-243-0227","sourceUrl":"https://www.sauna-nj.com/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -20179,7 +20179,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://tokino-hotel.jp",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0572-54-9133","sourceUrl":"https://tokino-hotel.jp","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -24573,7 +24573,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://yamadaya-onsen.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0279-97-2057","sourceUrl":"https://yamadaya-onsen.com/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -25100,11 +25100,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     },
     {
       "label": "住所",
-      "value": "〒064-8533 札幌市中央区南7条西3丁目",
+      "value": "〒064-8533 北海道札幌市中央区南7条西3丁目425",
       "sourceUrl": "https://www.toukakyo.jp/",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-05"
     }
-  ]
+  , {"label":"電話","value":"011-513-8107","sourceUrl":"https://www.toukakyo.jp/","checkedAt":"2026-12-05"}, {"label":"料金","value":"大人（中学生以上）2,750円、子供（小学生以下）1,430円（いずれも税込。入泉料にフェイスタオル・バスタオル・浴衣各1枚を含む）","sourceUrl":"https://www.toukakyo.jp/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -48764,28 +48764,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
 },
 {
   "ids": [
-    "si-20147"
-  ],
-  "name": "moksa",
-  "officialUrl": "https://moksa.jp/",
-  "features": [],
-  "facts": [
-    {
-      "label": "住所",
-      "value": "〒601-1255 京都府京都市左京区上高野東山65",
-      "sourceUrl": "https://moksa.jp/",
-      "checkedAt": "2026-11-28"
-    },
-    {
-      "label": "設備",
-      "value": "3種の完全予約制プライベートサウナ（貸切サウナ「蒸庵」など）",
-      "sourceUrl": "https://moksa.jp/",
-      "checkedAt": "2026-11-28"
-    }
-  ]
-},
-{
-  "ids": [
     "si-20148"
   ],
   "name": "CABIN&HOTEL CONSTANT NAHA",
@@ -48794,9 +48772,9 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   "facts": [
     {
       "label": "住所",
-      "value": "〒901-0065 沖縄県那覇市壺屋1丁目",
+      "value": "〒901-0065 沖縄県那覇市壺屋1丁目1-3",
       "sourceUrl": "https://constant-naha.com/",
-      "checkedAt": "2026-11-28"
+      "checkedAt": "2026-12-05"
     },
     {
       "label": "設備",
@@ -48804,7 +48782,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://constant-naha.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"098-869-0701","sourceUrl":"https://constant-naha.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"チェックイン PM16:00から、チェックアウト AM10:00まで","sourceUrl":"https://constant-naha.com/","checkedAt":"2026-12-05"}, {"label":"営業状況","value":"館内改修工事に伴い、2026年12月7日(月)～12月19日(土)ご宿泊分（12月20日(日)チェックアウトまで）を休館","sourceUrl":"https://constant-naha.com/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49168,7 +49146,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://ishikawa1010.com/bath/2/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"石川県金沢市泉野町3丁目18番16号","sourceUrl":"https://ishikawa1010.com/bath/2/","checkedAt":"2026-12-05"}, {"label":"電話","value":"076-243-4205","sourceUrl":"https://ishikawa1010.com/bath/2/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49816,7 +49794,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.centrair.jp/shop-dine/shop/fu-no-yu.html",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0569-38-7077","sourceUrl":"https://www.centrair.jp/shop-dine/shop/fu-no-yu.html","checkedAt":"2026-12-05"}, {"label":"料金","value":"入浴料（税込）：大人（12歳以上）タオル付 平日1,600円・土日祝1,700円、タオルなし 平日1,400円・土日祝1,500円。小人（6歳～11歳）タオル付 平日1,000円・土日祝1,060円、タオルなし 平日800円・土日祝860円。幼児（3歳～5歳）タオル付 平日700円・土日祝760円。乳幼児は無料","sourceUrl":"https://www.centrair.jp/shop-dine/shop/fu-no-yu.html","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49898,7 +49876,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://karankoron.denen.biz/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"営業時間","value":"5:00～22:00","sourceUrl":"https://karankoron.denen.biz/hotspring","checkedAt":"2026-12-05"}, {"label":"料金","value":"大人 450円（5:00～8:00迄にご入館の方は380円）、小学生 150円、乳幼児 無料","sourceUrl":"https://karankoron.denen.biz/hotspring","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49980,9 +49958,9 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   "facts": [
     {
       "label": "住所",
-      "value": "〒986-2211 宮城県牡鹿郡女川町",
+      "value": "〒986-2211 宮城県牡鹿郡女川町出島字別当浜2-33",
       "sourceUrl": "https://juurisauna.com/",
-      "checkedAt": "2026-11-28"
+      "checkedAt": "2026-12-05"
     },
     {
       "label": "設備",
@@ -49990,7 +49968,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://juurisauna.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"料金","value":"1グループ3時間貸切：平日 1〜4名まで34,000円（5名以上の場合、追加料金8,000円/人、8名まで）、休日 1〜4名まで36,000円（追加料金8,500円/人）。完全予約・貸切制","sourceUrl":"https://juurisauna.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"10:30〜19:30（定休日：火曜・不定休）","sourceUrl":"https://juurisauna.com/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -56326,7 +56304,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://f-meguspa.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"047-457-5151","sourceUrl":"https://f-meguspa.jp/access","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"9:00～21:00（退館手続きは21:00まで）。休館日：月曜日（休日の場合は翌平日）、12月29日～翌年1月3日、その他施設メンテナンスによる休館あり","sourceUrl":"https://f-meguspa.jp/guidance","checkedAt":"2026-12-05"}, {"label":"料金","value":"温浴・健康浴施設料金（税込）：一般500円、小中学生250円、65歳以上400円（回数券6回分：一般2,500円・小中学生1,250円・65歳以上2,000円）。小学校就学前の幼児は無料","sourceUrl":"https://f-meguspa.jp/guidance","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -57012,7 +56990,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.sauna-sun.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"〒857-0876 長崎県佐世保市塩浜町6-15","sourceUrl":"https://www.sauna-sun.com","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"入泉は朝7時～深夜24時の間で利用可能（ナイトサウナは深夜24時～朝7時の間で2時間）","sourceUrl":"https://www.sauna-sun.com/price","checkedAt":"2026-12-05"}, {"label":"料金","value":"入泉料金：30分サウナ800円、1時間サウナ1,600円、2時間サウナ2,200円、フリータイム3,300円、ナイトサウナ1,600円","sourceUrl":"https://www.sauna-sun.com/price","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -74254,7 +74232,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://kawaroku.co.jp/erta/bath/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"〒760-0041 香川県高松市百間町1-2","sourceUrl":"https://kawaroku.co.jp/erta/bath/","checkedAt":"2026-12-05"}, {"label":"電話","value":"087-821-5666","sourceUrl":"https://kawaroku.co.jp/erta/bath/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -81611,7 +81589,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://hmihotelgroup.com/ryokan-saikyo",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"0837-25-3111","sourceUrl":"https://hmihotelgroup.com/ryokan-saikyo","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"日帰り温泉：11時30分～24時（最終受付22時）。ただし当面の間、旅館営業日の12:00～22:00（最終受付21:00）までの営業","sourceUrl":"https://hmihotelgroup.com/ryokan-saikyo/onsen/","checkedAt":"2026-12-05"}, {"label":"料金","value":"日帰り温泉：大人1,200円（税込）、こども（1才～小学生）600円（税込）","sourceUrl":"https://hmihotelgroup.com/ryokan-saikyo/onsen/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -83952,7 +83930,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.terihaspa.jp",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"092-683-1010","sourceUrl":"https://www.terihaspa.jp/access","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"ご入浴 AM8:00～翌AM2:00（最終受付 翌1時）","sourceUrl":"https://www.terihaspa.jp/guide","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -91912,7 +91890,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://kirara289.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"0241-71-1289","sourceUrl":"https://kirara289.jp/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
