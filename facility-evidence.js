@@ -154611,6 +154611,32 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-miyagi-278"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "ホテルリブマックス多賀城の大浴場「ゆ処 悠々」は、広々とした大浴場に露天風呂やサウナも備えています。ご宿泊のお客様はもちろん、日帰りでのご利用も可能です。",
+        "sourceUrl": "https://www.hotel-livemax.com/miyagi/tagajo/bath",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場15：00～24：0006：00～10：30／日帰り利用時間15：00～22：00（最終受付21：30）06：00～10：30（最終受付10：00）",
+        "sourceUrl": "https://www.hotel-livemax.com/miyagi/tagajo/bath",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "日帰りご利用料金 大人：￥1,000 未就学児：無料",
+        "sourceUrl": "https://www.hotel-livemax.com/miyagi/tagajo/bath",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
