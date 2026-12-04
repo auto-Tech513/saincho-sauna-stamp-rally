@@ -155664,6 +155664,214 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "osaka-user-17du82o"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男性用大浴場に大浴場、サウナがあります。サウナご利用時間 16:00 – 24:00（男性大浴場のみ）です。",
+        "sourceUrl": "https://hotelmorningbox.com/bath-public",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒542-0083 大阪府大阪市中央区東心斎橋1-10-3",
+        "sourceUrl": "https://hotelmorningbox.com/access",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "06-6243-0777",
+        "sourceUrl": "https://hotelmorningbox.com/access",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場ご利用時間 （夜）16:00 – 2:00（深夜2時）、（朝）6:30 – 10:00",
+        "sourceUrl": "https://hotelmorningbox.com/bath-public",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3272"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "乾式サウナ・湿式サウナ・電気風呂・水風呂・軟水風呂・ラドン風呂・露天風呂があります。",
+        "sourceUrl": "https://osaka268.com/sento/めがね温泉/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒544-0011 大阪府大阪市生野区田島4-2-20",
+        "sourceUrl": "https://osaka268.com/sento/めがね温泉/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "06-6758-0619",
+        "sourceUrl": "https://osaka268.com/sento/めがね温泉/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "1:00PM〜11:30PM／定休日 不定休（月3回定休）",
+        "sourceUrl": "https://osaka268.com/sento/めがね温泉/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料金 大人（高校生以上）520円・中学生400円・小学生200円・0歳〜幼稚園100円",
+        "sourceUrl": "https://e-sento.com/めがね温泉/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-nagano-4374"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "現在、この施設は公益財団法人日本サウナ・スパ協会が所有しており、いくつかの種類のサウナが楽しめます。",
+        "sourceUrl": "https://www.koumi-town.jp/office2/archives/tourism/tips/finland-village.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-106586"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "貸切の個室サウナになります。水着をご着用のうえ、ご利用ください。当施設の薪ストーブを利用したサウナは、電気ストーブとは異なり、柔らかな熱で肌にゆっくりと浸透していきます。",
+        "sourceUrl": "https://www.keiyamakura.com/service/sauna/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒957-0116 新潟県北蒲原郡聖籠町山倉",
+        "sourceUrl": "https://www.keiyamakura.com/info/overview/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0254-20-8926",
+        "sourceUrl": "https://www.keiyamakura.com/info/overview/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10：00～21：30／休日 不定休",
+        "sourceUrl": "https://www.keiyamakura.com/info/overview/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-67303"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "一棟貸しの別荘で、施設情報の設備にサウナルームがあります。一日一組（14時間予約）です。",
+        "sourceUrl": "https://harunosauna.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒437-0604 静岡県浜松市天竜区春野町宮川1420-35",
+        "sourceUrl": "https://harunosauna.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "ご利用可能時間 10:00～24:00（最大14時間利用可能）",
+        "sourceUrl": "https://harunosauna.com/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5250"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場 サウナ（男性のみ）があります。",
+        "sourceUrl": "https://hearts81.com/cs/spa.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒812-0011 福岡市博多区博多駅前4-14-13",
+        "sourceUrl": "https://hearts81.com/cs/spa.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴：ご利用時間は2時間まで、入浴のみ 800円、アメニティ付き 1,000円",
+        "sourceUrl": "https://hearts81.com/cs/spa.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4013"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "熊本市北部に位置する泉源を循環させずに用いた天然温泉です。露天風呂、サウナなどがあり、家族湯、レストランも併設しています。",
+        "sourceUrl": "https://kumamoto-guide.jp/spots/detail/5",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒861-5512 熊本市北区梶尾町1294-2",
+        "sourceUrl": "https://kumamoto-guide.jp/spots/detail/5",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "096-245-0677",
+        "sourceUrl": "https://kumamoto-guide.jp/spots/detail/5",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "利用可能時間 10時00分～23時00分／定休日 第1第3月曜",
+        "sourceUrl": "https://kumamoto-guide.jp/spots/detail/5",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料400円、休憩900円(休憩料金は入浴料込みの価格です)",
+        "sourceUrl": "https://kumamoto-guide.jp/spots/detail/5",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
