@@ -154409,6 +154409,208 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-saitama-1550"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ 乾式（女性）があり、サウナ料金は680円です。",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/1022/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "川口市朝日3-15-20（〒332-0001）",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/1022/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "048-223-1234",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/1022/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "開店 2:00 PM・閉店 10:00 PM／週休日 月曜日 ※祝日の場合、翌火曜日に変更する場合もあります",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/1022/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "サウナ料金 ￥680",
+        "sourceUrl": "https://www.saiyoku.jp/id-1/1022/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1529"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "ニュー松の湯は、露天風呂、サウナ、ボディーマッサージ等のご満足いただける設備を各種ご用意しております。新緑の湯（2F）と泉の湯（1F）のいずれにもサウナ・水風呂があります。",
+        "sourceUrl": "http://ebl.jp/hp/matsunoyu/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "埼玉県川口市芝 5-21-18",
+        "sourceUrl": "http://ebl.jp/hp/matsunoyu/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "048-265-6117",
+        "sourceUrl": "http://ebl.jp/hp/matsunoyu/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日・土曜・祝日 昼 3：00 〜 夜 11：30／日曜 昼 1：00 〜 夜 11：30／休業日 毎週 火曜日",
+        "sourceUrl": "http://ebl.jp/hp/matsunoyu/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "大人 480円 ・ 小学生 180円 ・ 幼児 70円、サウナ 200円、手ぶらセット 620円",
+        "sourceUrl": "http://ebl.jp/hp/matsunoyu/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82009"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "個室＆シェアサウナの施設です。お好みに合わせた温度設定で全室アウフグースの体験ができる個室をご用意しました。全室水風呂を完備してチラー設備による水温調整を徹底しています。",
+        "sourceUrl": "https://kuuma-sauna.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒330-0845 埼玉県さいたま市大宮区仲町1-24 大宮オリンピアビル3階（JR大宮駅東口より徒歩2分）",
+        "sourceUrl": "https://kuuma-sauna.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "048-782-8388",
+        "sourceUrl": "https://kuuma-sauna.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "月〜日 6:30〜24:00 ※年末年始休業日あり ※最終受付 個室 22:50 シェアルーム 23:20",
+        "sourceUrl": "https://kuuma-sauna.jp/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "一人専用個室サウナ 70分 3,500円・100分 4,500円・延長10分 1,000円、広々個室サウナ（1〜2名用）100分 1名利用 5,500円・2名利用 8,500円 等",
+        "sourceUrl": "https://kuuma-sauna.jp/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1339"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "日帰り天然温泉「美肌の湯」では、１０種の浴槽と２種のサウナをご利用いただけます。約90℃のロッキーサウナと塩サウナがあります。",
+        "sourceUrl": "https://hana-hotel.com/spa",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-87895"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "全部屋プライベートサウナ付きです。バスタブ、オーバーヘッドシャワー、サウナチェアなどの設備にもこだわっています。",
+        "sourceUrl": "https://anabuki-spaceshare.co.jp/news/entry-57.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "香川県丸亀市福島町30-1",
+        "sourceUrl": "https://anabuki-spaceshare.co.jp/news/entry-57.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82236"
+    ],
+    "features": [
+      "テントサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "2025年10月より、桟橋から海に直接飛び込む新しいサウナ体験「ととのいダイブ」を開始しました。テントサウナでしっかりと汗を流した後、目の前の瀬戸内海にそのままダイブ。自然の海を水風呂として利用できます。",
+        "sourceUrl": "https://dive.design/news/article/qPnJZ1Ls",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-105893"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "レトロな佇まいの「ニュー檸檬樹」は、朝の光が差し込む喫茶と、心までととのう石見式サウナのある宿です。石見式サウナは、石州瓦と石見地方で育った木材を使用して石見の魅力を肌で感じることができます。",
+        "sourceUrl": "https://www.chillnn.com/ja/199ff7f30f8395",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-9234"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナは70℃強に温度設定した遠赤外線サウナです。",
+        "sourceUrl": "https://meteor-plaza.studio.site/sauna",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "松江市美保関町下宇部尾546",
+        "sourceUrl": "https://meteor-plaza.studio.site/sauna",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
