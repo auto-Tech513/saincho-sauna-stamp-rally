@@ -155406,6 +155406,264 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-83869"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "令和6年12月10日にリニューアルオープンし、「サウナ」や「売店」を設置したほか、エアコンを完備、「キッズルーム」を設置するなど、幅広い年代のかたにご利用いただける環境が整いました。",
+        "sourceUrl": "https://www.city-yuzawa.jp/soshiki/33/575.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "湯沢市駒形町字八面寺下谷地22番地1",
+        "sourceUrl": "https://www.city-yuzawa.jp/soshiki/33/575.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0183-42-2310",
+        "sourceUrl": "https://www.city-yuzawa.jp/soshiki/33/575.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "午前9時から午後9時まで（入館は午後8時30分まで）／休館日 毎週水曜日（祝日の場合はその翌日）ほか",
+        "sourceUrl": "https://www.city-yuzawa.jp/soshiki/33/575.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "入館料 大人（中学生以上）500円・高齢者（65歳以上）及び障がい者450円・小人（小学生）250円（入湯税150円を含む）",
+        "sourceUrl": "https://www.city-yuzawa.jp/soshiki/33/575.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7252"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男湯・女湯にサウナがあります。低温サウナ（70℃～80℃）で、身体に負担が少ない低温サウナで、じわじわと体が温まる感覚が強いです。",
+        "sourceUrl": "https://www.tenbo.com/onsen/appare",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒377-0195 群馬県渋川市伊香保町伊香保396-20",
+        "sourceUrl": "https://www.tenbo.com/onsen/appare",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0279-72-3880（代表）",
+        "sourceUrl": "https://www.tenbo.com/onsen/appare",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-925"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナにセルフロウリュが新設されました。内風呂・ジャグジー・サウナがあります。",
+        "sourceUrl": "https://www.angel-g.co.jp/onsen/annex",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒949-6103 新潟県南魚沼郡湯沢町土樽4707-1",
+        "sourceUrl": "https://www.angel-g.co.jp/onsen/annex",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0570-012334（予約専用ナビダイヤル）",
+        "sourceUrl": "https://www.angel-g.co.jp/onsen/annex",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-10009"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "客室設備として、201・211号室にサウナがあります（ジェットバス等の客室設備の列挙）。",
+        "sourceUrl": "https://caribbean-ryugasaki.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "茨城県龍ケ崎市姫宮8175",
+        "sourceUrl": "https://caribbean-ryugasaki.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0297-64-2122",
+        "sourceUrl": "https://caribbean-ryugasaki.com/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-46051"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "重要文化的景観内にある土蔵をリノベートした醸し風呂（低温で体の芯をゆっくりと温める土蔵型）で、運営者は貸切サウナとして案内しています。水風呂は汲み上げた井戸水を使用しています。",
+        "sourceUrl": "https://wakatsu.jp/kokonotsu/sauna/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0748-36-2745",
+        "sourceUrl": "https://wakatsu.jp/kokonotsu/sauna/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "貸切サウナ予約 DAY USE SAUNA 貸切1万円 / 1名様 (4名様まで)。サウナ宿泊プランは宿泊料金 +1万円 (1名様)",
+        "sourceUrl": "https://wakatsu.jp/kokonotsu/sauna/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3969"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "本館の浴場内には泡風呂、サウナもございます。サウナ完備です。",
+        "sourceUrl": "https://www.yunokura.jp/guide/honkan",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒861-0556 熊本県山鹿市平山5255-2",
+        "sourceUrl": "https://www.yunokura.jp/guide/honkan",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0968-43-4070",
+        "sourceUrl": "https://www.yunokura.jp/guide/honkan",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "AM10:00～PM10:00／定休日 第2火曜（8月は不定休）",
+        "sourceUrl": "https://www.yunokura.jp/guide/honkan",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴料金 休憩入浴込み 大人800円・子ども400円、入浴のみ 大人600円・子ども300円（税込み）",
+        "sourceUrl": "https://www.yunokura.jp/guide/honkan",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7265"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男性専用 サウナがあります。人気の身も心もリラックスできるHOTサウナで体の中からスッキリできます。",
+        "sourceUrl": "https://www.tsurumaru.sc/sunplaza/kannai-01.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒885-0012 宮崎県都城市上川東4丁目5975番地1",
+        "sourceUrl": "https://www.tsurumaru.sc/sunplaza/kannai-01.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0986-25-7070",
+        "sourceUrl": "https://www.tsurumaru.sc/sunplaza/kannai-01.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3042"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ・スチームサウナ・露天風呂など、お風呂の楽しさを十分に堪能できる設備が整っております。",
+        "sourceUrl": "https://e-sento.com/ohmiya-onsen",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "守口市大宮通4-2-5",
+        "sourceUrl": "https://e-sento.com/ohmiya-onsen",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "06-6996-0535",
+        "sourceUrl": "https://e-sento.com/ohmiya-onsen",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "午後2時〜翌1時／定休日 9・19・29日（土日祝日の際は営業）",
+        "sourceUrl": "https://e-sento.com/ohmiya-onsen",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1865"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男性専用施設です。SAUNA サウナでは毎日13時～22時の間、1時間おきにロウリュサービスを行なっております。仕様はフィンランドサウナ ロウリュです。",
+        "sourceUrl": "https://www.centurion-hotel.com/sauna-oriental/facilities/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "60分コース 1,500円（税込）・90分 1,800円・2時間 2,100円・3時間 2,700円・8時間 4,500円、延長30分500円、土・日・祝は全コース+200円",
+        "sourceUrl": "https://www.centurion-hotel.com/sauna-oriental/facilities/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
