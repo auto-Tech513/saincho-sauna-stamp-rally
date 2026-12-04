@@ -154893,6 +154893,299 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-2719"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ",
+        "sourceUrl": "https://1010.kyoto/spot/hakusanyurokujo",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "京都府京都市下京区新町通六条下ル艮町893",
+        "sourceUrl": "https://1010.kyoto/spot/hakusanyurokujo",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "075-351-2733",
+        "sourceUrl": "https://1010.kyoto/spot/hakusanyurokujo",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～24:00（土曜日・日曜日・祝日は7:00～）／定休日 水曜日",
+        "sourceUrl": "https://1010.kyoto/spot/hakusanyurokujo",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2652"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ",
+        "sourceUrl": "https://1010.kyoto/spot/yamashiroonsen",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "京都府京都市上京区仁和寺街道御前西入ル下横町218",
+        "sourceUrl": "https://1010.kyoto/spot/yamashiroonsen",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "075-461-1345",
+        "sourceUrl": "https://1010.kyoto/spot/yamashiroonsen",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "15:00～25:00（土・日・祝は8:00～）／定休日 なし",
+        "sourceUrl": "https://1010.kyoto/spot/yamashiroonsen",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2751"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ・ミストサウナ",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu2",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "京都府京都市南区唐橋羅城門町20",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu2",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "075-691-5374",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu2",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "14:00～24:30（日曜日は8:00～24:00）／定休日 月曜日",
+        "sourceUrl": "https://1010.kyoto/spot/asahiyu2",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "hyogo-user-1s3mclq"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "テルマリウムサウナ（低温サウナ）、ひのきサウナ（高温サウナ）、美肌サウナ（低温サウナ）、珪藻土サウナ（高温サウナ）があります。美肌サウナは塩サウナで、赤穂産の天然塩が使い放題です。",
+        "sourceUrl": "https://yu-an.com/kinoyu",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒673-0445 兵庫県三木市別所町西這田566-2",
+        "sourceUrl": "https://yu-an.com/kinoyu",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0794-86-1126",
+        "sourceUrl": "https://yu-an.com/kinoyu",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79785"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "鉄瓶鎮座式の『円相サウナ』があります。室温は75℃～80℃がベストで、常に鉄瓶から蒸気が出ており、庭のヨモギとフレッシュなハーブのロウリュで和を感じていただけます。一日一組の宿です。",
+        "sourceUrl": "https://kumihimo-kobe.jp/facility.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "所在地",
+        "value": "神戸市西区櫨谷（はせたに）の古民家",
+        "sourceUrl": "https://kumihimo-kobe.jp/facility.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-46480"
+    ],
+    "features": [
+      "テントサウナ",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "完全貸切制のイザナギサウナです。テントサウナと小屋サウナの2プログラムがあり、国生み神話にちなんで海水を使った水風呂をご用意しています。",
+        "sourceUrl": "https://janohire.co.jp/experience/sauna",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "所在地",
+        "value": "淡路じゃのひれアウトドアリゾート（兵庫県南あわじ市）内",
+        "sourceUrl": "https://janohire.co.jp/experience/sauna",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-10291"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "志ん屋のサウナは裏庭でおこなう貸切のアウトドアログサウナです。神鍋高原の空気や音、光や四季を感じながら、自分たちだけのプライベート空間をお楽しみください。",
+        "sourceUrl": "https://4n8.jp/experience",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒669-5379 兵庫県豊岡市日高町名色1572",
+        "sourceUrl": "https://4n8.jp/experience",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3833"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場・サウナ・水風呂・脱衣場があります。",
+        "sourceUrl": "https://www.natureresort.jp/shimanto-services",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒789-1414 高知県高岡郡中土佐町大野見神母野652",
+        "sourceUrl": "https://www.natureresort.jp/shimanto-services",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0889-57-2126",
+        "sourceUrl": "https://www.natureresort.jp/shimanto-services",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 15:00～21:00（20:30札止め）。平日は宿泊者がいらっしゃる時のみ営業です",
+        "sourceUrl": "https://www.natureresort.jp/shimanto-services",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-12156"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "露天風呂やサウナ付きのお部屋など（一部設置）があります。全25部屋で、フリータイム料金設定があります。",
+        "sourceUrl": "https://www.maruwa-jp.net/taiheiyo/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "高知市長浜6016-8",
+        "sourceUrl": "https://www.maruwa-jp.net/taiheiyo/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "088-842-2680",
+        "sourceUrl": "https://www.maruwa-jp.net/taiheiyo/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2456"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "バズーカロウリュサウナ（ロウリュは毎時00分・30分開始）があります。メディサウナ(男性)は露天エリアでメディテーション(瞑想)サウナが体験できるセルフロウリュです。サウナの利用は中学生以上です。",
+        "sourceUrl": "https://www.ryusenjinoyu.com/moriyama/furo",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "名古屋市守山区竜泉寺1丁目1501番地",
+        "sourceUrl": "https://www.ryusenjinoyu.com/moriyama/furo",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "ご入浴 朝6:00～深夜2:30（最終受付／深夜1:45）",
+        "sourceUrl": "https://www.ryusenjinoyu.com/moriyama/furo",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-41464"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "伊勢湾を望むビーチに佇むサウナリゾートです。男女で利用できる貸切プライベートサウナ、天然の海の水風呂、開放的な外気浴が楽しめます。そして全てのサウナがオーシャンビューです。",
+        "sourceUrl": "https://steamers-sauna.com/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "所在地",
+        "value": "愛知県常滑市のりんくうビーチ",
+        "sourceUrl": "https://steamers-sauna.com/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
