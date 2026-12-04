@@ -3492,7 +3492,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["温泉付き", "宿泊可"],
     facts: [
       factNov14("設備", "3箇所の自家源泉から引き込んだ天然温泉を掛け流しで提供。登録有形文化財の桃山大浴殿、庭園露天風呂、部屋付き露天風呂あり", "https://yudanaka-yoroduya.com/concept.html"),
-     {"label":"住所","value":"〒381-0401 長野県下高井郡山ノ内町平穏3137","sourceUrl":"https://yudanaka-yoroduya.com/concept.html","checkedAt":"2026-12-04"}, {"label":"電話","value":"0269-33-2111","sourceUrl":"https://yudanaka-yoroduya.com/concept.html","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒381-0401 長野県下高井郡山ノ内町平穏3137","sourceUrl":"https://yudanaka-yoroduya.com/concept.html","checkedAt":"2026-12-04"}, {"label":"電話","value":"0269-33-2111","sourceUrl":"https://yudanaka-yoroduya.com/concept.html","checkedAt":"2026-12-04"}, {"label":"設備","value":"本館地下1FのプライベートSPA「梵」に、2種類のサウナ（ロウリュ／スチーム）と水風呂がある","sourceUrl":"https://yudanaka-yoroduya.com/hs_bon.html","checkedAt":"2026-12-04"}],
   },
   {
     ids: ["st-nagano-4684"], name: "八千穂SAUNA\t", officialUrl: "https://yachiho-sauna.jp/",
@@ -4525,7 +4525,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["温泉付き", "宿泊可"],
     facts: [
       factNov14("設備", "敷地内に2つの源泉、鳥羽本浦温泉「珠光の湯」（pH9.5）と「新 珠光の湯」（pH9.8）。男女それぞれに大浴場と、あつ湯・ぬる湯のある多種の露天風呂を完備", "https://www.sun-urashima.co.jp/"),
-     {"label":"住所","value":"〒517-0025 三重県鳥羽市本浦温泉","sourceUrl":"https://www.sun-urashima.co.jp/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0599-32-6111","sourceUrl":"https://www.sun-urashima.co.jp/","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒517-0025 三重県鳥羽市本浦温泉","sourceUrl":"https://www.sun-urashima.co.jp/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0599-32-6111","sourceUrl":"https://www.sun-urashima.co.jp/","checkedAt":"2026-12-04"}, {"label":"設備","value":"9階のサウナ付き特別室（和室）に、1人様用プライベートサウナ（セルフロウリュ）がある","sourceUrl":"https://sun-urashima.com/guest-room/","checkedAt":"2026-12-04"}],
   },
   {
     ids: ["manual-mie-bl-kuwana"], name: "ビジネスホテルビーエル桑名", officialUrl: "https://b-l.jp/",
@@ -4584,7 +4584,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["温泉付き", "貸切可", "宿泊可"],
     facts: [
       factNov14("設備", "風流野天風呂棟「湯亭」に樽風呂・陶器風呂・岩風呂など。無料の貸切風呂5つ", "https://www.todaya.co.jp/"),
-     {"label":"住所","value":"〒517-0011 三重県鳥羽市鳥羽1丁目24-26","sourceUrl":"https://www.todaya.co.jp/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0599-25-2500","sourceUrl":"https://www.todaya.co.jp/","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒517-0011 三重県鳥羽市鳥羽1丁目24-26","sourceUrl":"https://www.todaya.co.jp/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0599-25-2500","sourceUrl":"https://www.todaya.co.jp/","checkedAt":"2026-12-04"}, {"label":"設備","value":"男湯、女湯にそれぞれサウナがある（利用時間は15時～21時）","sourceUrl":"https://www.todaya.co.jp/faq/","checkedAt":"2026-12-04"}],
   },
   {
     ids: ["manual-mie-kumano-no-sato-matsusaka"], name: "松阪温泉 熊野の郷", officialUrl: "https://www.kumano-no-sato.com/matsusaka/",
@@ -4767,7 +4767,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["温泉付き", "宿泊可"],
     facts: [
       factNov14("設備", "源泉100%かけ流しの天然温泉（泉質：ナトリウム炭酸水素塩泉）。露天風呂、大浴場、檜風呂・五右衛門風呂、打たせ湯、寝湯、飲泉、足湯", "https://www.hotel-subaru.jp/spa/"),
-     {"label":"住所","value":"〒637-1554 奈良県吉野郡十津川村平谷909-4","sourceUrl":"https://www.hotel-subaru.jp/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0746-64-1111","sourceUrl":"https://www.hotel-subaru.jp/","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒637-1554 奈良県吉野郡十津川村平谷909-4","sourceUrl":"https://www.hotel-subaru.jp/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0746-64-1111","sourceUrl":"https://www.hotel-subaru.jp/","checkedAt":"2026-12-04"}, {"label":"設備","value":"大浴場にサウナ（定員1名）がある","sourceUrl":"https://www.hotel-subaru.jp/faq/","checkedAt":"2026-12-04"}],
   },
   {
     ids: ["st-nara-2843", "si-nara-3154"], name: "奈良ロイヤルホテル ラ・ロイヤル・スパ", officialUrl: "https://nara-royal.co.jp/onsen/",
@@ -5329,7 +5329,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["外気あり", "宿泊可"],
     facts: [
       factNov14("設備", "最上階8Fに展望露天風呂と展望大浴場（男湯「いごっそうの湯」・女湯「はちきんの湯」）。湯上がり茶屋「城見櫓」あり", "https://www.jyoseikan.co.jp/spa/large-bath/"),
-     {"label":"住所","value":"〒780-0901 高知県高知市上町2-5-34","sourceUrl":"https://www.jyoseikan.co.jp/spa/large-bath/","checkedAt":"2026-12-04"}, {"label":"電話","value":"088-875-0111","sourceUrl":"https://www.jyoseikan.co.jp/spa/large-bath/","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒780-0901 高知県高知市上町2-5-34","sourceUrl":"https://www.jyoseikan.co.jp/spa/large-bath/","checkedAt":"2026-12-04"}, {"label":"電話","value":"088-875-0111","sourceUrl":"https://www.jyoseikan.co.jp/spa/large-bath/","checkedAt":"2026-12-04"}, {"label":"設備","value":"最上階の展望露天風呂・内風呂にサウナがある","sourceUrl":"https://www.jyoseikan.co.jp/stay/spa/","checkedAt":"2026-12-04"}],
   },
   {
     ids: ["st-kochi-4659", "si-4741"], name: "天然温泉 紺碧の湯 ドーミーイン高知", officialUrl: "https://www.hotespa.net/hotels/kochi/",
@@ -6071,7 +6071,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["宿泊可"],
     facts: [
       factNov14("設備", "ヴィラガーデン グランドコート1Fに大浴場あり（ソルトスパ「美塩」は大浴場隣に所在）", "https://www.grandvrio-hotelresort.com/ishigaki/grandvriogarden/relaxation/"),
-     {"label":"住所","value":"〒907-0024 沖縄県石垣市新川舟蔵2481-1","sourceUrl":"https://www.grandvrio-hotelresort.com/ishigaki/grandvriogarden/relaxation/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0980-88-0030","sourceUrl":"https://www.grandvrio-hotelresort.com/ishigaki/grandvriogarden/relaxation/","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒907-0024 沖縄県石垣市新川舟蔵2481-1","sourceUrl":"https://www.grandvrio-hotelresort.com/ishigaki/grandvriogarden/relaxation/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0980-88-0030","sourceUrl":"https://www.grandvrio-hotelresort.com/ishigaki/grandvriogarden/relaxation/","checkedAt":"2026-12-04"}, {"label":"設備","value":"オーシャンズウイング ティンガーラ棟の大浴場バス&サウナ「華のゆ」に、露天風呂・岩盤浴・サウナがある","sourceUrl":"https://www.grandvrio-hotelresort.com/ishigaki/spa/","checkedAt":"2026-12-04"}],
   },
   {
     ids: ["st-okinawa-4734", "si-61133"], name: "プロスタイル旅館那覇県庁前", officialUrl: "https://www.prostyleryokan.com/okinawa/kenchomae/",
@@ -7682,7 +7682,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: [],
     facts: [
       factNov14("料金", "大人450円・小人（3歳以上中学生まで）300円・大人回数券（6回分）2,250円（令和6年1月1日改定）。家族風呂は廃止、3歳未満は無料", "https://www.town.taragi.lg.jp/material/files/group/16/ebisunoyuryoukin.pdf"),
-    ],
+     {"label":"設備","value":"乾式サウナがあり、利用可能日は男性が偶数日・女性が奇数日","sourceUrl":"https://www.town.taragi.lg.jp/gyousei/kurashi/ebisunoyu/ebisunoyu/2558.html","checkedAt":"2026-12-04"}],
   },
   {
     ids: ["st-oita-821"], name: "スーパー温泉やまなみの湯", officialUrl: "http://diamondgroup.co.jp/yamanaminoyu/beppu/",
@@ -8411,7 +8411,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["温泉付き", "宿泊可", "サ飯あり"],
     facts: [
       factNov14("設備", "温浴施設に福祉旅館・レストラン・バーベキュー場・キャンプサイトを併設したバリアフリーな温泉旅館", "https://sakakibaraonsen.com/"),
-     {"label":"住所","value":"〒514-1251 三重県津市榊原町6103番地","sourceUrl":"https://sakakibaraonsen.com/","checkedAt":"2026-12-04"}, {"label":"電話","value":"059-252-1313","sourceUrl":"https://sakakibaraonsen.com/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"温浴施設 8:00〜21:00（最終入館受付20:30）","sourceUrl":"https://sakakibaraonsen.com/price","checkedAt":"2026-12-04"}, {"label":"料金","value":"温浴施設 一般 平日550円・土日祝650円／65歳以上 平日350円・土日祝450円／こども（12歳未満）平日・土日祝とも200円","sourceUrl":"https://sakakibaraonsen.com/price","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒514-1251 三重県津市榊原町6103番地","sourceUrl":"https://sakakibaraonsen.com/","checkedAt":"2026-12-04"}, {"label":"電話","value":"059-252-1313","sourceUrl":"https://sakakibaraonsen.com/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"温浴施設 8:00〜21:00（最終入館受付20:30）","sourceUrl":"https://sakakibaraonsen.com/price","checkedAt":"2026-12-04"}, {"label":"料金","value":"温浴施設 一般 平日550円・土日祝650円／65歳以上 平日350円・土日祝450円／こども（12歳未満）平日・土日祝とも200円","sourceUrl":"https://sakakibaraonsen.com/price","checkedAt":"2026-12-04"}, {"label":"設備","value":"定員7名のサウナと水風呂がある","sourceUrl":"https://sakakibaraonsen.com/faq/","checkedAt":"2026-12-04"}],
   },
   {
     ids: ["manual-mie-mantennoyu"], name: "三滝温泉 満殿の湯", officialUrl: "http://www.mantennoyu.net/",
@@ -9985,7 +9985,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["温泉付き"],
     facts: [
       factNov14("営業時間", "ご入浴時間 10:00～21:00（最終受付20:30）", "http://www.yumeikan.com/"),
-     {"label":"住所","value":"〒682-0411 鳥取県倉吉市関金町関金宿1139","sourceUrl":"https://yumeikan.com/ホームページ/fee/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0858-45-2000","sourceUrl":"https://yumeikan.com/ホームページ/fee/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"10:00-21:00（受付時間20:30まで）／休館日 月曜日","sourceUrl":"https://yumeikan.com/ホームページ/fee/","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒682-0411 鳥取県倉吉市関金町関金宿1139","sourceUrl":"https://yumeikan.com/ホームページ/fee/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0858-45-2000","sourceUrl":"https://yumeikan.com/ホームページ/fee/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"10:00-21:00（受付時間20:30まで）／休館日 月曜日","sourceUrl":"https://yumeikan.com/ホームページ/fee/","checkedAt":"2026-12-04"}, {"label":"設備","value":"岩風呂・木風呂の浴場にサウナがある（うたせ湯・あわ湯・水風呂など8種類のお風呂）","sourceUrl":"https://www.city.kurayoshi.lg.jp/5491.htm","checkedAt":"2026-12-04"}],
   },
   {
     ids: ["st-tottori-3603"], name: "渓泉閣", officialUrl: "https://www.keisenkaku.com/",
