@@ -616,5 +616,23 @@
     "og": "/assets/news/totonoi-osama-2026-facility-battle-og.png",
     "thumb": "/assets/news/totonoi-osama-2026-facility-battle-thumb.webp",
     "generatedAt": "2026-12-03"
+  },
+  "fuua-atami-tenbo-sauna-renewal-2026": {
+    "hero": "/assets/news/fuua-atami-tenbo-sauna-renewal-2026-hero.webp",
+    "og": "/assets/news/fuua-atami-tenbo-sauna-renewal-2026-og.png",
+    "thumb": "/assets/news/fuua-atami-tenbo-sauna-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-04"
+  },
+  "awakamura-tateyama-opening-2026": {
+    "hero": "/assets/news/awakamura-tateyama-opening-2026-hero.webp",
+    "og": "/assets/news/awakamura-tateyama-opening-2026-og.png",
+    "thumb": "/assets/news/awakamura-tateyama-opening-2026-thumb.webp",
+    "generatedAt": "2026-12-04"
+  },
+  "okazaki-rakunoyu-traffic-safety-2026": {
+    "hero": "/assets/news/okazaki-rakunoyu-traffic-safety-2026-hero.webp",
+    "og": "/assets/news/okazaki-rakunoyu-traffic-safety-2026-og.png",
+    "thumb": "/assets/news/okazaki-rakunoyu-traffic-safety-2026-thumb.webp",
+    "generatedAt": "2026-12-04"
   }
 }
