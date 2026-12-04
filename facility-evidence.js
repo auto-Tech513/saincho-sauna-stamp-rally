@@ -154637,6 +154637,262 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-10653"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "男女浴室には、ともにサウナ室を新設しました。およそ90度と高めに室温を設定。遠赤外線と温浴効果で全身を芯から温め、新陳代謝を促進して老廃物を汗と一緒に流します。",
+        "sourceUrl": "https://ponpokan.com/spa",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒999-6314 山形県最上郡戸沢村松坂155",
+        "sourceUrl": "https://ponpokan.com/spa",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0233-72-3600",
+        "sourceUrl": "https://ponpokan.com/spa",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "5月～9月 9:00～21:00（最終受付20:30）・10月～4月 9:00～20:00（最終受付19:30）",
+        "sourceUrl": "https://ponpokan.com/spa",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "利用料金（お風呂）大人 500円・子ども 250円",
+        "sourceUrl": "https://ponpokan.com/spa",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-8120"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "新築コテージには室内にサウナ室を備えた2名用コテージがあり、お風呂（シャワー付き）完備・サウナ室完備です（別途大浴場はありません）。",
+        "sourceUrl": "https://shizenkan.jp/cottage/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒990-1574 山形県西村山郡朝日町大字白倉745-1",
+        "sourceUrl": "https://shizenkan.jp/cottage/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0237-83-7111",
+        "sourceUrl": "https://shizenkan.jp/cottage/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-yumekodo-no-yu"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "夢古道おわせのお風呂には、現在サウナがあります。海洋深層水を使ったお風呂で身体をあたため、サウナで汗を流す時間を楽しんでくださる方もいます。",
+        "sourceUrl": "https://camp-fire.jp/projects/958742/view",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒519-3625 三重県尾鷲市大字向井12-4",
+        "sourceUrl": "https://www.city.owase.lg.jp/owatabi/0000017461.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0597-22-1124",
+        "sourceUrl": "https://www.city.owase.lg.jp/owatabi/0000017461.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10：00～21：30（21:00受付終了）／定休日 無休（メンテナンス休業有）",
+        "sourceUrl": "https://www.city.owase.lg.jp/owatabi/0000017461.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "平日 一般：700円・65歳以上：600円・4歳～小学生：350円・3歳以下：無料／土日祝 一般：750円・65歳以上：650円・4歳～小学生：350円・3歳以下：無料",
+        "sourceUrl": "https://www.city.owase.lg.jp/owatabi/0000017461.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-79266"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "自然の中で整う完全貸切サウナです。木の香りに包まれる本格バレルサウナを完全貸切で利用できます。",
+        "sourceUrl": "https://bbq-plan-preview.987sauna.pages.dev/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "三重県桑名市大字西方小谷2411（スポーツマジック桑名内）",
+        "sourceUrl": "https://bbq-plan-preview.987sauna.pages.dev/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜23:30（定休日なし）",
+        "sourceUrl": "https://bbq-plan-preview.987sauna.pages.dev/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "完全貸切バレルサウナプラン 3時間 5000円〜 / 人（2人利用 ¥7,000/人・3人利用 ¥6,000/人・4人利用 ¥5,500/人・5人以上 ¥5,000/人）",
+        "sourceUrl": "https://bbq-plan-preview.987sauna.pages.dev/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-11729"
+    ],
+    "features": [
+      "テントサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "多度の自然の中で楽しむ予約制のテントサウナです。耐熱テントのなかで薪ストーブをあたためてサウナストーンにアロマ水をかければ、体感100℃以上の本格的なサウナを楽しむことが出来ます。",
+        "sourceUrl": "https://bbqvillagetadokyo.wixsite.com/tentosauna",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "ご利用時間 開始 11:00 終了 15:00（夜の利用は食事の予約をした客のみ、最終21:00まで）／要予約制",
+        "sourceUrl": "https://bbqvillagetadokyo.wixsite.com/tentosauna",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3484"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "塩サウナ(女子浴場のみ)があります。肌をつるつるに、髪をいきいきとさせ、脂肪も疲れもとれることから大人気の塩サウナです。男子浴場には通常のサウナがございます。",
+        "sourceUrl": "https://www.parque-net.com/himawari/onsen.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒517-0212 三重県志摩市磯部町坂崎",
+        "sourceUrl": "https://www.parque-net.com/himawari/onsen.html",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0599-57-3700(代)",
+        "sourceUrl": "https://www.parque-net.com/himawari/onsen.html",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3425"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "社の湯・森の湯の各大浴場にドライサウナ 1か所・水風呂 1か所があります。",
+        "sourceUrl": "https://www.dormy-hotels.com/resort/hotels/ikyu/spa/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒516-0023 三重県伊勢市宇治館町字岩井田山679-2",
+        "sourceUrl": "https://www.dormy-hotels.com/resort/hotels/ikyu/spa/",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0596-20-3777（10:00～19:00）",
+        "sourceUrl": "https://www.dormy-hotels.com/resort/hotels/ikyu/spa/",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-fukuoka-10007"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "キャンプ場内の貸し切りサウナです。サウナ料金表：2時間貸し切り 12,000円（3人含む）、追加1人につき 4,000円（4人目以降）。貸し切り利用時間枠 9:00〜11:00・11:30〜13:30・14：00〜16:00・16:30〜18:30",
+        "sourceUrl": "https://hideaway-sunsetcamp.com/plan",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒819-1631 福岡県糸島市二丈福井2625",
+        "sourceUrl": "https://hideaway-sunsetcamp.com/plan",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-44632"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "プライベートサウナ付きの客室があります（碓井邸 104 など一部客室の付帯設備です）。",
+        "sourceUrl": "https://www.rita-community.jp/minamo",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒839-1321 福岡県うきは市吉井町1302",
+        "sourceUrl": "https://www.rita-community.jp/minamo",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0943-76-9882",
+        "sourceUrl": "https://www.rita-community.jp/minamo",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
