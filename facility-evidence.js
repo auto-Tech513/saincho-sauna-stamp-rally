@@ -155186,6 +155186,226 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-04"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-5701"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場 千楽には庭を眺めながらととのうサウナや露天水風呂など特徴のある十一種のお風呂があります。千遊にはロウリュ効果のあるウォーターセレモニーサウナなど十種類の湯船が揃います。",
+        "sourceUrl": "https://www.hotel-kogure.com/onsen/senraku.php",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒377-0102 群馬県渋川市伊香保町伊香保135番地",
+        "sourceUrl": "https://www.hotel-kogure.com/onsen/senraku.php",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0279-72-2701（9:00 - 19:00）",
+        "sourceUrl": "https://www.hotel-kogure.com/onsen/senraku.php",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場 千楽 男性専用 14：30〜24：00（露天風呂・サウナは23：00まで）・女性専用 5：00〜10：00（サウナは営業しておりません）。千遊は男女入替えです",
+        "sourceUrl": "https://www.hotel-kogure.com/onsen/senraku.php",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-chiba-2338"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "木更津の地で60年。国内でも数少ない高温120℃超のサウナに、井戸水を使用した水風呂、昭和の雰囲気そのままの休憩所が人気の男性専用の老舗サウナ店です。水風呂は井戸水かけ流しで20℃前後です。",
+        "sourceUrl": "https://www.c-value.jp/projects/tsuboya001",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "千葉県木更津市潮見7-3-2",
+        "sourceUrl": "https://www.c-value.jp/projects/tsuboya001",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00〜24:00／定休日：木曜日",
+        "sourceUrl": "https://www.c-value.jp/projects/tsuboya001",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4351"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "館内にはサウナがあり、お風呂やサウナで温まった状態でリラクゼーションメニューをご利用いただくと、より効果を実感することができます。",
+        "sourceUrl": "https://tokyosomeionsensakura.com/facility",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒170-0003 東京都豊島区駒込5-4-24",
+        "sourceUrl": "https://tokyosomeionsensakura.com/facility",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～23:00（入館受付終了 22：30）",
+        "sourceUrl": "https://tokyosomeionsensakura.com/facility",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "料金",
+        "value": "入館料 大人 平日営業日 2,100円・休日営業日 2,900円、子供（6歳以上小学生まで）1,200円（いずれも税込み）",
+        "sourceUrl": "https://tokyosomeionsensakura.com/facility",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1653"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "フロント・温泉・露天風呂・薬湯・サウナ・水風呂・炭酸泉・ランドリーがあります。大きな天然温泉の露天風呂、人工炭酸泉、電気マッサージ風呂、冷水風呂、冷水シャワー、サウナなどを設置しています。",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-627",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒176-0002 練馬区桜台４−３２−１５",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-627",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "03-3991-5092",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-627",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "１１：００−２３：００／休日 火曜",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-627",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-kanagawa-9073"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "TTNE incプロデュースの、ヒノキの香りに癒されるフィンランド式本格サウナは、セルフロウリュもOKです。13℃の冷水シャワーも完備しており、水着着用の男女共有サウナです。",
+        "sourceUrl": "https://chigasaki.8hotel.jp/service",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒253-0052 茅ヶ崎市幸町18-35",
+        "sourceUrl": "https://chigasaki.8hotel.jp/service",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0467-55-5175",
+        "sourceUrl": "https://chigasaki.8hotel.jp/service",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "サウナご利用時間 6:30～23:30",
+        "sourceUrl": "https://chigasaki.8hotel.jp/service",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-877"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "本館のふるさとの湯には檜の露天風呂、ドライサウナを併設しています。本館／ドライサウナ（ストーン対流式）※セルフロウリュ可 収容人数 8名、サウナ温度 85～90℃、水風呂温度：14～15℃。別館／ドライサウナ（ボナサーム） 収容人数 6名、サウナ温度 75℃、水風呂温度：15～20℃です。",
+        "sourceUrl": "https://www.belnatio.com/hotspring",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒949-8556 新潟県十日町市珠川",
+        "sourceUrl": "https://www.belnatio.com/hotspring",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "025-758-4888",
+        "sourceUrl": "https://www.belnatio.com/hotspring",
+        "checkedAt": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4461"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "桧風呂（内風呂・露天風呂・サウナ）と岩風呂（内風呂・露天風呂・サウナ）があります。",
+        "sourceUrl": "https://abamura.jp/onsen",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "住所",
+        "value": "〒709-3951 岡山県津山市阿波１１９８",
+        "sourceUrl": "https://abamura.jp/onsen",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "電話",
+        "value": "0868-46-2627",
+        "sourceUrl": "https://abamura.jp/onsen",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00～21:00（最終受付 20:20）※12月-3月 11:00～20:30（最終受付 19:45）※定休日：水曜",
+        "sourceUrl": "https://abamura.jp/onsen",
+        "checkedAt": "2026-12-04"
+      }
+    ]
   }
 ];
 
