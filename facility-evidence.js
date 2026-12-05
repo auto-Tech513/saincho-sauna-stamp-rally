@@ -40412,9 +40412,9 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   "facts": [
     {
       "label": "営業状況",
-      "value": "「令和8年熊本地震」を受け当面の間、臨時休業",
+      "value": "「令和8年熊本地震」を受け臨時休業していたが、通常営業を再開した（公式トップに12月の休館日・イベント案内が掲載され、臨時休業の案内は表示されていない。2026年12月6日に確認）",
       "sourceUrl": "https://suisyun.jp/kumamoto",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-06"
     },
     {
       "label": "住所",
@@ -40447,7 +40447,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "checkedAt": "2026-11-26"
     }
   ],
-  "status": "suspended"
 },
 {
   "ids": [
@@ -42188,10 +42187,10 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
      {"label":"料金","value":"入浴料は町外：中学生以上500円・70歳以上／障がい者400円・小学生300円、町内：中学生以上350円・70歳以上／障がい者300円・小学生150円（高千穂町公式ページ）","sourceUrl":"https://www.town-takachiho.jp/top/soshiki/kikakukanko/3/2_1/271.html","checkedAt":"2026-11-29"}, {"label":"設備","value":"手力雄の湯、鈿女の湯と神楽にちなんだ大浴場と、電気風呂、サウナ室がある","sourceUrl":"https://www.town-takachiho.jp/top/soshiki/kikakukanko/3/2_1/271.html","checkedAt":"2026-11-29"}, {"label":"電話","value":"0982-74-8288","sourceUrl":"https://www.town-takachiho.jp/top/soshiki/kikakukanko/3/2_1/271.html","checkedAt":"2026-11-29"}],
   },
   {
-    ids: ["st-wakayama-2852"], name: "リヴァージュ・スパひきがわ", officialUrl: "https://www.rivage-spa-hikigawa.jp/",
+    ids: ["st-wakayama-2852"], name: "リヴァージュ・スパひきがわ", officialUrl: "https://www.rivage-spa-hikigawa.com/",
     features: [],
     facts: [
-      {"label":"営業状況","value":"白浜町との指定管理者契約の終了に伴い、運営会社による営業は2026年3月22日をもって終了（公式サイトの告知）。施設自体の現在の営業状況は公式ページでは未確認","sourceUrl":"https://www.rivage-spa-hikigawa.jp/","checkedAt":"2026-11-26"},
+      {"label":"営業状況","value":"白浜町との指定管理者契約の終了に伴い前運営会社による営業は2026年3月22日をもって終了したが、新しい公式サイトで2026年8月1日にプレオープンし、温浴施設を含む営業を再開した（2026年12月6日に確認）","sourceUrl":"https://www.rivage-spa-hikigawa.com/","checkedAt":"2026-12-06"},
       {"label":"住所","value":"〒649-2511 和歌山県西牟婁郡白浜町日置1013-25","sourceUrl":"https://www.rivage-spa-hikigawa.jp/","checkedAt":"2026-11-26"},
       {"label":"電話","value":"0739-52-2370","sourceUrl":"https://www.rivage-spa-hikigawa.jp/","checkedAt":"2026-11-26"},
     ],
@@ -42335,7 +42334,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "営業時間", "value": "宿泊者5:00～23:00（毎日10:00～11:00は清掃のため利用不可）。日帰り11:00～22:00（最終受付21:00）", "sourceUrl": "https://www.anahirmiyazaki.com/hotspa", "checkedAt": "2026-11-27"},
       {"label": "料金", "value": "日帰り入浴 大人1,100円・小人（小学生以下）550円・学割（大学生、学生証提示）650円（税込）。宿泊者は無料（入湯税150円が別途）", "sourceUrl": "https://www.anahirmiyazaki.com/hotspa", "checkedAt": "2026-11-27"},
       {"label": "設備", "value": "日向灘を望む展望温泉。大浴場、うたせ湯、陶器風呂、サウナを完備", "sourceUrl": "https://www.anahirmiyazaki.com/hotspa", "checkedAt": "2026-11-27"},
-      {"label": "営業状況", "value": "公式お知らせ：男性用浴場は11月9日より安全が確認できるまで営業を自粛し、男女時間交代制で案内。日帰り入浴は男性用浴場の再開まで休止", "sourceUrl": "https://www.anahirmiyazaki.com/hotspa", "checkedAt": "2026-11-27"},
+      {"label": "営業状況", "value": "公式お知らせ：男性用浴場の営業自粛と男女時間交代制は進展し、12月3日から女性浴場の改修工事までの期間は男女浴場とも通常通り利用できる（改修工事期間中のみ時間交代制）。外来（日帰り）入浴は引き続き休止し、2027年1月4日以降の営業再開を予定", "sourceUrl": "https://www.anahirmiyazaki.com/hotspa", "checkedAt": "2026-12-06"},
     ],
   },
   {
@@ -52243,9 +52242,9 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     },
     {
       "label": "営業状況",
-      "value": "今期は12月末までの営業（公式サイト記載）。メンテナンス定休（不定休）の日がある",
+      "value": "2026年12月31日をもって営業を休止する（公式サイトの告知）。当面の間、営業再開の予定は未定",
       "sourceUrl": "http://www.karuizawa.camp",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-12-06"
     }
   ]
 },
