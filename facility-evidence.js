@@ -3402,7 +3402,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: [], status: "suspended",
     facts: [
       factNov14("営業状況", "公式サイトの挨拶で、諸般の事情により休業する旨が案内されている（再開時期の記載なし）。グループホテルの季がさねは営業を継続", "http://kagakankoh-hotel.co.jp/"),
-    ],
+     {"label":"住所","value":"〒922-0412 石川県加賀市片山津温泉ウ41","sourceUrl":"http://kagakankoh-hotel.co.jp/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-nagano-4696"], name: "つたの湯", officialUrl: "http://www.tsutakijuku.jp/spa/index.html",
@@ -4042,7 +4042,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["宿泊可"],
     facts: [
       factNov14("料金", "宿泊 1名1泊 3,600円（税込）～", "https://castleshizuoka.hotel-support.co.jp/"),
-    ],
+     {"label":"住所","value":"〒420-0032 静岡県静岡市葵区両替町1丁目4-8","sourceUrl":"https://castleshizuoka.hotel-support.co.jp/","checkedAt":"2026-12-05"}, {"label":"電話","value":"054-252-7755","sourceUrl":"https://castleshizuoka.hotel-support.co.jp/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"チェックイン16:00（公式・TEL予約の場合は15:00）、チェックアウト10:00（公式・TEL予約の場合は11:00）","sourceUrl":"https://castleshizuoka.hotel-support.co.jp/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["manual-shizuoka-yufukei-shiori"], name: "湯風景しおり", officialUrl: "https://yufukeishiori.com/",
@@ -5718,7 +5718,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: [],
     facts: [
       factNov14("営業状況", "公式サイトに「豪雨被害による営業停止のお知らせ」を掲載。令和2年7月豪雨で1階部分が甚大な被害を受け営業を停止しており、再開の告知は公式サイトで確認できない", "http://yunoeki.com/"),
-    ],
+     {"label":"住所","value":"〒869-6401 熊本県球磨郡球磨村渡乙2206","sourceUrl":"http://yunoeki.com/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0966-33-0889","sourceUrl":"http://yunoeki.com/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-kumamoto-4024"], name: "大谷の湯", officialUrl: "https://ootanino-yu.com/",
@@ -7906,7 +7906,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["温泉付き", "宿泊可"],
     facts: [
       factNov14("料金", "日帰り入浴1日コース通常1,700円（風呂の日は1,000円）", "https://gekkouonsen.co.jp/news/furo/"),
-    ],
+     {"label":"住所","value":"福島県郡山市安積町笹川字四角坦43-1","sourceUrl":"http://www.gekkouonsen.co.jp/","checkedAt":"2026-12-05"}, {"label":"電話","value":"024-947-1126","sourceUrl":"http://www.gekkouonsen.co.jp/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-fukushima-1487", "si-fukushima-777"], name: "富士の湯(会津若松)", officialUrl: "http://fujinoyu.jp/",
@@ -8227,18 +8227,18 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["manual-shizuoka-rapec"], name: "ラペック静岡", officialUrl: "",
+    ids: ["manual-shizuoka-rapec"], name: "ラペック静岡", officialUrl: "https://lapecshizuoka.com/cms/",
     features: [],
     facts: [
       factNov14("設備", "4階の男女更衣室にシャワー・浴室・サウナ施設が付属（静岡市の指定管理者募集要項による）。トレーニング場・フィットネス場を併設", "https://www.city.shizuoka.lg.jp/documents/59682/01-shizuoka-hontori-boshuyoko.pdf"),
-    ],
+     {"label":"住所","value":"〒420-0064 静岡市葵区本通7丁目11-9","sourceUrl":"https://lapecshizuoka.com/cms/","checkedAt":"2026-12-05"}, {"label":"電話","value":"054-251-2315","sourceUrl":"https://lapecshizuoka.com/cms/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"開館時間 午前10時～午後10時","sourceUrl":"https://lapecshizuoka.com/cms/access/","checkedAt":"2026-12-05"}, {"label":"定休日","value":"第2・第4・第5日曜日、国民の祝日、年末年始（12/28～1/5）","sourceUrl":"https://lapecshizuoka.com/cms/access/","checkedAt":"2026-12-05"}],
   },
   {
-    ids: ["manual-shizuoka-oasis-gotemba"], name: "御殿場スパリゾート オアシス御殿場", officialUrl: "http://www.oasisgotemba.com/",
+    ids: ["manual-shizuoka-oasis-gotemba", "si-2388"], name: "御殿場スパリゾート オアシス御殿場", officialUrl: "http://www.oasisgotemba.com/",
     features: ["水風呂あり", "外気あり", "サ飯あり", "宿泊可"],
     facts: [
       factNov14("設備", "サウナ・水風呂・外気浴あり（公式サイト表記）。炭酸泉などバラエティーに富んだお風呂、館内調理の食事、ボディケア・あかすり等のリフレッシュコース", "http://www.oasisgotemba.com/"),
-    ],
+     {"label":"住所","value":"〒412-0043 静岡県御殿場市新橋420-1","sourceUrl":"http://www.oasisgotemba.com/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0550-84-6578","sourceUrl":"http://www.oasisgotemba.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"朝10:00～翌朝09:00の23時間営業（浴室の利用は朝8時まで、サウナの利用は朝3時まで）","sourceUrl":"http://www.oasisgotemba.com/","checkedAt":"2026-12-05"}, {"label":"料金","value":"入館料 大人（中学生以上）平日1,500円／土日祝2,000円、小学生 平日700円／土日祝1,000円、未就学児（3才以上）500円、3才未満無料","sourceUrl":"http://www.oasisgotemba.com/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["manual-shizuoka-waraku"], name: "工芸ノ宿 和楽", officialUrl: "https://craftinn-waraku.jp/",
@@ -8961,7 +8961,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["宿泊可"],
     facts: [
       factNov14("設備", "任天堂旧本社社屋（既存棟3棟）と安藤忠雄氏設計監修の新棟からなる全18室（スイート4室含む）のホテル。ゲストラウンジ、レストランを併設", "https://marufukuro.com/"),
-    ],
+     {"label":"住所","value":"〒600-8126 京都市下京区正面通加茂川西入鍵屋町342番地","sourceUrl":"https://marufukuro.com/","checkedAt":"2026-12-05"}, {"label":"電話","value":"075-353-3355","sourceUrl":"https://marufukuro.com/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["kyoto-user-1ubgh8r"], name: "京都 玉の湯", officialUrl: "https://kyoto-tamanoyu.com/",
@@ -10129,7 +10129,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: [],
     facts: [
       factNov14("営業状況", "しばらくのあいだ休業中（尼崎浴場組合が2026年11月2日に発表。再開時期は見込みが整い次第案内するとしている）", "https://amagasaki.mypl.net/shop/00000387904/news?d=3476859"),
-    ],
+     {"label":"住所","value":"〒660-0083 兵庫県尼崎市道意町2丁目21番2","sourceUrl":"https://houraiyu.jp/","checkedAt":"2026-12-05"}, {"label":"電話","value":"06-6411-0567","sourceUrl":"https://houraiyu.jp/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"平日17:00〜23:30／土日祝15:00～23:30（23時までに入場）","sourceUrl":"https://houraiyu.jp/","checkedAt":"2026-12-05"}, {"label":"定休日","value":"毎週金曜日（祝日は営業）","sourceUrl":"https://houraiyu.jp/","checkedAt":"2026-12-05"}, {"label":"料金","value":"入泉料金（洗髪料込）大人550円・中人（小学生）200円・小人（6才未満）100円","sourceUrl":"https://houraiyu.jp/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-fukuoka-792"], name: "グリーンランド中洲店", officialUrl: "http://greenland-group.jp/nakasu/",
@@ -10442,13 +10442,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("利用条件", "入墨・タトゥのある方は入館不可（当館専用カバーシールで完全に覆える場合に限り上限2枚で可）。中学生未満のみでの利用は不可。ホテル併設で宿泊可", "https://kaihotsunoyu.jp/"),
     ],
   },
-  {
-    ids: ["si-2388"], name: "スパリゾート オアシス御殿場", officialUrl: "http://www.oasisgotemba.com/",
-    features: ["水風呂あり", "外気あり", "サ飯あり"],
-    facts: [
-      factNov14("設備", "公式サイトのタイトルに「サウナ・水風呂・外気浴」と明記。バラエティーに富んだ風呂があり、食事は全て館内にて調理される", "http://www.oasisgotemba.com/"),
-    ],
-  },
  {
  ids: ["si-1377"], name: "越のゆ 福井店", officialUrl: "http://www.yu-iwashita.jp/fukui/", status: "closed",
  features: [],
@@ -10459,7 +10452,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   {
     ids: ["manual-okinawa-dormy-inn-naha"], name: "ドーミーイン那覇＜県庁前＞", status: "planned",
     features: [],
-    facts: [{ label: "営業状況", value: "開業予定（2027年2月3日プレオープン予定。2026年11月18日に公式サイトで宿泊予約の受付を開始。開業までは押印対象外）", sourceUrl: "https://dormy-hotels.com/dormyinn/hotels/naha/", checkedAt: "2026-11-19" }],
+    facts: [{ label: "営業状況", value: "開業予定（2027年2月3日プレオープン予定。2026年11月18日に公式サイトで宿泊予約の受付を開始。開業までは押印対象外）", sourceUrl: "https://dormy-hotels.com/dormyinn/hotels/naha/", checkedAt: "2026-11-19" }, {"label":"住所","value":"〒900-0015 沖縄県 那覇市久茂地1丁目5番15号","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/naha/","checkedAt":"2026-12-05"}, {"label":"電話","value":"06-6945-5400（ドーミーイン西日本予約センター／営業時間：平日10:00-17:00）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/naha/","checkedAt":"2026-12-05"}, {"label":"設備","value":"2階大浴場に露天風呂・高温サウナ・貸切風呂。天然温泉の大浴場、開放的な露天風呂、4つの貸切風呂（あかが～ら・てぃんが～ら・ぱいかじ・やんばる）、貸切サウナ","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/naha/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["manual-tokyo-centurion-edo-tokyo"], name: "ザ・センチュリオンサウナ レスト＆ステイ 江戸東京", status: "planned",
@@ -10604,7 +10597,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["薪サウナ"],
     facts: [
       { label: "設備", value: "薪ストーブのアウトドアサウナ", sourceUrl: "https://www.big-advance.site/s/137/2379", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"〒505-0301 岐阜県加茂郡八百津町八百津4780-7","sourceUrl":"https://www.big-advance.site/s/137/2379","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-fukuoka-4399"], name: "ホテルニューガイアイン中洲東", officialUrl: "http://www.hotelnewgaea.com/nakasuhigashi/bath/", status: "closed",
@@ -10793,8 +10786,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ids: ["manual-hyogo-be-wanderlust-hotel"], name: "BE WANDERLUST HOTEL", officialUrl: "https://hotel-wanderlust.jp",
     features: [],
     facts: [
-      { label: "営業状況", value: "開業前（2026年12月開業予定）", sourceUrl: "https://hotel-wanderlust.jp", checkedAt: "2026-11-26" },
-    ],
+      { label: "営業状況", value: "開業済み（公式トップに2026年10月3日付の開業記念プランの告知が掲載され、宿泊予約の受付が始まっている。開業日そのものの逐語は公式ページで未確認）", sourceUrl: "https://hotel-wanderlust.jp", checkedAt: "2026-12-05" },
+     {"label":"住所","value":"〒656-0545 兵庫県南あわじ市阿万西町AMA SUNSET CLIFF","sourceUrl":"https://hotel-wanderlust.jp","checkedAt":"2026-12-05"}, {"label":"電話","value":"0799-53-5514","sourceUrl":"https://hotel-wanderlust.jp","checkedAt":"2026-12-05"}, {"label":"設備","value":"ヒノキのパノラマサウナ（約95℃、自生植物の蒸留水をロウリュに使用）、約13℃の水風呂、海風のなかの外気浴","sourceUrl":"https://hotel-wanderlust.jp","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-aomori-953"], name: "あすなろ温泉", officialUrl: "https://takashige-group.jp/asunaro",
@@ -10810,7 +10803,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: [],
     facts: [
       { label: "営業状況", value: "改修工事のため令和9年6月中旬まで入浴できない", sourceUrl: "https://www.dakenoyu.jp/", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"〒019-1701 秋田県大仙市神宮寺下川原前開86-1","sourceUrl":"https://www.dakenoyu.jp/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0187-87-1700","sourceUrl":"https://www.dakenoyu.jp/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"日帰り入浴 9:00～21:00、宿泊者の入浴 6:00～22:00（その他の月曜日は日帰り・宿泊とも 9:00～21:00、20:30受付終了）","sourceUrl":"https://www.dakenoyu.jp/","checkedAt":"2026-12-05"}, {"label":"料金","value":"入浴料 大人500円・小人250円（中学生以上は大人料金、5歳以下は無料）","sourceUrl":"https://www.dakenoyu.jp/","checkedAt":"2026-12-05"}, {"label":"定休日","value":"第1・第3月曜日（祝日の場合は翌日）、4月1日は臨時休業","sourceUrl":"https://www.dakenoyu.jp/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-yamagata-1369"], name: "おいたま温泉賜の湯", officialUrl: "https://tamanoyu.club/",
@@ -19859,7 +19852,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://toyota-hotaru.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業状況","value":"空調設備工事に伴い蛍の湯は休館中（2026年11月23日～12月25日、2027年1月4日～1月中旬頃。年末年始は営業予定）","sourceUrl":"https://toyota-hotaru.com/","checkedAt":"2026-12-05"}, {"label":"住所","value":"〒750-0441 山口県下関市豊田町大字中村876-4","sourceUrl":"https://toyota-hotaru.com/","checkedAt":"2026-12-05"}, {"label":"電話","value":"083-767-0241","sourceUrl":"https://toyota-hotaru.com/","checkedAt":"2026-12-05"}, {"label":"料金","value":"入館料 大人（中学生以上）850円・小人（小学生）400円・幼児（未就学児）100円・2才以下無料","sourceUrl":"https://toyota-hotaru.com/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49059,7 +49052,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.chillnn.com/18782da8331344",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"兵庫県丹波市青垣町文室244","sourceUrl":"https://www.chillnn.com/18782da8331344","checkedAt":"2026-12-05"}, {"label":"電話","value":"0795-87-5511","sourceUrl":"https://www.chillnn.com/18782da8331344","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"チェックイン15:00～18:00、チェックアウト～11:00","sourceUrl":"https://www.chillnn.com/18782da8331344","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49157,7 +49150,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.fujiokabase.com/riverside",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"群馬県藤岡市下日野170-1","sourceUrl":"https://www.fujiokabase.com/riverside","checkedAt":"2026-12-05"}, {"label":"営業状況","value":"重機作業のため 2026年12月1日～12月11日はキャンプ場を休業し、期間中は場内立ち入り禁止","sourceUrl":"https://www.fujiokabase.com/riverside","checkedAt":"2026-12-05"}, {"label":"定休日","value":"12月・1月は毎週水曜日（ほか月ごとに設定）","sourceUrl":"https://www.fujiokabase.com/riverside","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49189,7 +49182,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://goldenback.jp/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒511-0401 三重県いなべ市北勢町川原2906-2","sourceUrl":"https://goldenback.jp/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"チェックイン15:00以降19:00まで、チェックアウト10:00","sourceUrl":"https://goldenback.jp/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49327,7 +49320,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://suuh-saunahotel.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒350-1213 埼玉県日高市高萩1535-1","sourceUrl":"https://suuh-saunahotel.com/access","checkedAt":"2026-12-05"}, {"label":"電話","value":"042-978-9733","sourceUrl":"https://suuh-saunahotel.com/access","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"個室サウナとホテル客室は24時間営業","sourceUrl":"https://suuh-saunahotel.com/faq","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"サウナは1室最大3名まで、10歳以下はサウナ利用不可","sourceUrl":"https://suuh-saunahotel.com/sauna","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49441,7 +49434,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.chillnn.com/1968b05ad8524b",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"大分県佐伯市宇目大字南田原2021-8","sourceUrl":"https://www.chillnn.com/1968b05ad8524b","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"チェックイン15:00～16:30、チェックアウト～10:00","sourceUrl":"https://www.chillnn.com/1968b05ad8524b","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49653,7 +49646,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://shiokatsu-hirao.jp/?utm_source=businessprofile&utm_medium=organic&utm_campaign=gbp",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒742-1111 山口県熊毛郡平生町佐賀2103-5","sourceUrl":"https://shiokatsu-hirao.jp/","checkedAt":"2026-12-05"}, {"label":"電話","value":"050-1793-3583","sourceUrl":"https://shiokatsu-hirao.jp/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"11:00〜21:00（冬季営業時間）","sourceUrl":"https://shiokatsu-hirao.jp/","checkedAt":"2026-12-05"}, {"label":"定休日","value":"水曜（2026年12月からは火・水）","sourceUrl":"https://shiokatsu-hirao.jp/","checkedAt":"2026-12-05"}, {"label":"料金","value":"貸切バレルサウナ 60分 2,000円〜／1名","sourceUrl":"https://shiokatsu-hirao.jp/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49669,7 +49662,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://folkwood-camp.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒408-0044 山梨県北杜市小淵沢町3900-2","sourceUrl":"https://folkwood-camp.com/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0551-37-4130","sourceUrl":"https://folkwood-camp.com/","checkedAt":"2026-12-05"}, {"label":"料金","value":"パブリックサウナ90分 平日2,500円／土日祝3,000円、貸切サウナ120分 20,000円（全日同料金、定員8名まで、定員超過は＋1人/2,000円）","sourceUrl":"https://folkwood-camp.com/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"水着着用必須（男女混浴のため）、パブリックサウナは90分の入れ替え制","sourceUrl":"https://folkwood-camp.com/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49745,7 +49738,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.camp-uusi.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒299-5502 千葉県鴨川市内浦1480","sourceUrl":"https://www.camp-uusi.com/","checkedAt":"2026-12-05"}, {"label":"電話","value":"090-3199-8414（受付時間10:00-17:00の問い合わせ窓口として公式ページに表示）","sourceUrl":"https://www.camp-uusi.com/","checkedAt":"2026-12-05"}, {"label":"料金","value":"サウナ貸切（A）15,000円（4名まで2時間、追加1名につき+3,500円）／サウナ立ち寄り（B）2,500円/名（2名様より、2時間、要予約）／デイキャンプ＆サウナ（C・平日／D・日祝）20,000円（4名まで5時間・サウナ2時間、追加1名につき+5,000円）","sourceUrl":"https://www.camp-uusi.com/料金プラン/サウナ・デイキャンプ/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"25歳以上限定の施設（貸切プランは年齢制限なし）","sourceUrl":"https://www.camp-uusi.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"サウナ/シャワー棟利用時間 7:00〜22:00","sourceUrl":"https://www.camp-uusi.com/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49881,7 +49874,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.23-1111.com/sauna.html",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒880-0805 宮崎県宮崎市橘通東5丁目4番14号","sourceUrl":"https://www.23-1111.com/sauna.html","checkedAt":"2026-12-05"}, {"label":"電話","value":"0985-23-1111","sourceUrl":"https://www.23-1111.com/sauna.html","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49997,7 +49990,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://sauna-doty.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒435-0048 静岡県浜松市中央区上西町1020-33（浜松プラザフレスポ西側1階）","sourceUrl":"https://sauna-doty.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"OPEN 8:00／CLOSE 23:00（最終受付22:00）","sourceUrl":"https://sauna-doty.com/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -50583,7 +50576,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://osteria-sincerita.com/jp/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒999-2211 山形県南陽市赤湯3005","sourceUrl":"https://osteria-sincerita.com/jp/access/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0238-43-6111","sourceUrl":"https://osteria-sincerita.com/jp/access/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -50959,7 +50952,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://mmtv.jp/tottorisaunacar",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"料金","value":"レンタル33,000円（税込）（レンタル時間 7:00～21:00までの8時間、超過は1時間2,000円）／55,000円（税込）（レンタル時間24時間、超過は1時間2,000円）","sourceUrl":"https://mmtv.jp/tottorisaunacar","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"貸出・返却は株式会社エムアンドエムドットコー（鳥取市商栄町251）、ガソリンは満タン返し","sourceUrl":"https://mmtv.jp/tottorisaunacar","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -51285,7 +51278,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://lakearea.roots.jp",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"福島県耶麻郡猪苗代町大字山潟字浜志田1855","sourceUrl":"https://lakearea.roots.jp","checkedAt":"2026-12-05"}, {"label":"電話","value":"0242-93-9022","sourceUrl":"https://lakearea.roots.jp","checkedAt":"2026-12-05"}, {"label":"料金","value":"パブリックサウナ 90分 3,300円〜／名、貸切バレル・パノラマ 120分 11,000円〜／組","sourceUrl":"https://lakearea.roots.jp","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -52857,7 +52850,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://shiiyavillage.com",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"住所","value":"〒945-0401 新潟県柏崎市椎谷1839","sourceUrl":"https://shiiyavillage.com/facility/","checkedAt":"2026-12-05"}, {"label":"料金","value":"サウナ 3,300円（2時間半制／1名）、貸切 26,400円（2時間半制／貸切最大10名）","sourceUrl":"https://shiiyavillage.com/facility/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
