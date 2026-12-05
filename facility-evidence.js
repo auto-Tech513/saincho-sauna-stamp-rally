@@ -535,7 +535,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     facts: [
       factNov8("営業時間", "入館 9:00～24:00（最終受付23:00）", "https://www.ousama2603.com/hanakoganei/"),
       factNov8("定休日", "年中無休", "https://www.ousama2603.com/hanakoganei/"),
-      factNov8("営業状況", "2026年4月からリニューアル工事のため休館中。再開は2026年12月の予定と公式案内", "https://www.ousama2603.com/hanakoganei/"),
+      { label: "営業状況", value: "2026年4月からリニューアル工事のため休館中。2026年12月9日にリニューアルオープン予定（公式お知らせ）", sourceUrl: "https://www.ousama2603.com/news/680/", checkedAt: "2026-12-06" },
     ],
   },
   {
@@ -6479,7 +6479,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "スカイスパ（宿泊者）15:00〜翌11:00", "https://www.candeohotels.com/ja/nagano-chino/skyspa/"),
       factNov14("料金", "日帰り入浴（平日のみ、タオルセット付・税込）スタンダード15〜23時 大人1,000円・小人500円、朝湯6〜11時 大人800円・小人400円", "https://www.candeohotels.com/ja/nagano-chino/offers/skyspa_visitor_chino/"),
       factNov14("利用条件", "日帰り入浴は平日のみで、スカイスパ会員登録（顔写真付き身分証が必要）。タトゥーのある方は日帰り入浴不可", "https://www.candeohotels.com/ja/nagano-chino/offers/skyspa_visitor_chino/"),
-      { label: "営業状況", value: "公式のお知らせ（2026年11月4日付）により、機器故障のため男女ともスカイスパの露天風呂が利用不可（復旧日程は未定）。内風呂・サウナ・水風呂は通常通り利用可。2026年11月22日時点でも復旧の案内はなく、利用不可が継続", sourceUrl: "https://www.candeohotels.com/ja/nagano-chino/information/", checkedAt: "2026-11-22" },
       { label: "大浴場・サウナ", value: "15:00〜翌11:00", sourceUrl: "https://www.candeohotels.com/ja/nagano-chino/", checkedAt: "2026-11-08" },
     ],
   },
