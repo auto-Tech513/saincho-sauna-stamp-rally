@@ -55252,11 +55252,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "電話",
-        "value": "0244-26-6888",
-        "sourceUrl": "https://www.hotelgradoshinchi.com",
-        "checkedAt": "2026-11-29"
+        "value": "0244-26-8231",
+        "sourceUrl": "https://www.hotelgradoshinchi.com/tsurushinoyu",
+        "checkedAt": "2026-12-05"
       }
-    ]
+    , {"label":"住所","value":"〒979-2709 福島県相馬郡新地町駅前１丁目２番地","sourceUrl":"https://www.hotelgradoshinchi.com/tsurushinoyu","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"天然温泉つるしの湯 10:00〜22:00（最終受付21:00）、定休日は不定休","sourceUrl":"https://www.hotelgradoshinchi.com/tsurushinoyu","checkedAt":"2026-12-05"}, {"label":"料金","value":"入浴料は大人1,000円（会員900円）、学生（中学・高校生、学生証提示必須）550円、小人（3歳以上）350円、2歳以下無料。岩盤浴800円。すべて税込、平日・土日祝とも同一料金","sourceUrl":"https://www.hotelgradoshinchi.com/price","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -56595,7 +56595,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.tanukisou-doshi.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"1泊料金は平日 大人1名10,000円・子供（3歳〜小学生）5,000円・子供（0歳〜2歳）0円（最低料金4万円）／土日祝 大人12,000円・子供6,000円（最低料金6万円）／繁忙期 大人14,000円・子供7,000円（最低料金8万円）","sourceUrl":"https://www.tanukisou-doshi.com","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"チェックイン14時〜、チェックアウト午前10時まで","sourceUrl":"https://www.tanukisou-doshi.com","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -62404,7 +62404,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://cabin.kenhotels.com/obihiro",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"〒080-0011 北海道帯広市西1条南11丁目","sourceUrl":"https://cabin.kenhotels.com/obihiro","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"日帰り入浴の利用時間は14:00～23:00（最終受付22:00）。宿泊者の大浴場は14:00–翌10:00","sourceUrl":"https://cabin.kenhotels.com/obihiro/spa/","checkedAt":"2026-12-05"}, {"label":"料金","value":"日帰り入浴は大人 タオル付1,200円（税込）・タオルなし1,000円（税込）、小学生600円（税込）、未就学児無料","sourceUrl":"https://cabin.kenhotels.com/obihiro/spa/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -63976,7 +63976,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotel-androoms.com/asu",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"011-520-7111","sourceUrl":"https://www.hotel-androoms.com/asu","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -64725,7 +64725,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://hotarunomura.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"〒868-0091 熊本県球磨郡山江村大字万江甲423","sourceUrl":"http://hotarunomura.com","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"日帰り利用の営業時間は8:00～22:00。休業日は第3月曜日（月曜日が祝祭日の場合はその翌日）","sourceUrl":"https://hotarunomura.com/onsen","checkedAt":"2026-12-05"}, {"label":"料金","value":"日帰り入浴料は大人600円、高齢者（70歳以上）500円、子供（3歳から）350円","sourceUrl":"https://hotarunomura.com/onsen","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -70523,7 +70523,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.solosauna-tune.com/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"8:40-23:10（最終受付 21:20）、店休日なし","sourceUrl":"https://www.solosauna-tune.com/outline/","checkedAt":"2026-12-05"}, {"label":"料金","value":"シングルルーム（1名）90分 5,500円（休日+300円）／グループルーム（2名部屋）90分 12,000円・（2〜4名部屋）90分 16,000円（休日+500円）","sourceUrl":"https://www.solosauna-tune.com/outline/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -72324,7 +72324,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://milkjam.net/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"01564-2-3923（ミルクサウナの予約・問い合わせ先として公式ページに表示）","sourceUrl":"https://www.milkjam.net/2023/12/24/sauna/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"完全予約制。営業時間 10:00〜16:30（最終受付 14:30）","sourceUrl":"https://www.milkjam.net/2023/12/24/sauna/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"完全予約制。当日キャンセルは予約代金の100%","sourceUrl":"https://www.milkjam.net/2023/12/24/sauna/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -72698,7 +72698,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://vision-glamping.com/yamanakako/sauna",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"山梨県南都留郡山中湖村山中字栗木林1385-43","sourceUrl":"https://vision-glamping.com/yamanakako/access","checkedAt":"2026-12-05"}, {"label":"電話","value":"0120-522-085（受付時間 9:00～21:00。当施設自身のアクセスページに TEL として表示）","sourceUrl":"https://vision-glamping.com/yamanakako/access","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"チェックイン17:00・チェックアウト10:00。サウナ・水風呂・露天風呂は宿泊料金に含まれ追加料金なし。日帰り利用は不可で、宿泊中は24時間いつでも利用可（最大6名程度）","sourceUrl":"https://vision-glamping.com/yamanakako/sauna","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -74029,7 +74029,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://idemaru.com/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"貸切サウナの利用時間は2時間制・完全予約制で、1部10:00〜12:00／2部13:00〜15:00／3部15:30〜17:30／4部18:00〜20:00／5部20:30〜22:30。定休日は不定休","sourceUrl":"https://idemaru.com/sauna.html","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"水着等（湯浴水着）の着用が必要。宿泊予約済みの場合もサウナは別途予約が必要。支払いは現金またはPayPayのみ。説明があるため15分前を目安に到着を推奨","sourceUrl":"https://idemaru.com/sauna.html","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -74533,11 +74533,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "電話",
-        "value": "0470-44-1525",
+        "value": "055-244-3895（運営会社るうふの予約・問い合わせ窓口。受付時間10:00～19:00）",
         "sourceUrl": "https://loof-inn.com/hotels/seinoie",
-        "checkedAt": "2026-11-29"
+        "checkedAt": "2026-12-05"
       }
-    ]
+    , {"label":"住所","value":"千葉県南房総市和田町小川1135-1","sourceUrl":"https://loof-inn.com/hotels/seinoie","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"チェックイン15時・チェックアウト11時。オンラインでのチェックイン・チェックアウト手続きが可能","sourceUrl":"https://loof-inn.com/hotels/seinoie","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -77662,11 +77662,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "住所",
-        "value": "鹿児島市下荒田3-3-17",
+        "value": "〒890-0056 鹿児島市下荒田3-3-17",
         "sourceUrl": "http://www.kagoshima-onsen1010.net/sento-map/kagoshima/kamoike-kounan/post-45.php",
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-05"
       }
-    ]
+    , {"label":"電話","value":"099-254-3377","sourceUrl":"http://www.kagoshima-onsen1010.net/sento-map/kagoshima/kamoike-kounan/post-45.php","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"5:00～翌1:00。休日は26日（土日祝の場合は翌日）","sourceUrl":"http://www.kagoshima-onsen1010.net/sento-map/kagoshima/kamoike-kounan/post-45.php","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -80273,7 +80273,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://kikuchi.miraibase.net",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"料金","value":"プライベートサウナは90分 4,000円（4名様まで）／120分 5,000円（4名様まで）","sourceUrl":"https://kikuchi.miraibase.net/blogs/sauna","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"要予約（4名様まで）。アメニティの用意あり","sourceUrl":"https://kikuchi.miraibase.net/blogs/sauna","checkedAt":"2026-12-05"}, {"label":"設備","value":"水風呂は地下水を汲み上げたかけ流しで平均18度。外気浴スペースにトトノイ椅子（リクライニングチェア）2脚。アロマ水でのセルフローリューが可能","sourceUrl":"https://kikuchi.miraibase.net/blogs/sauna","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -81810,7 +81810,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dormy-hotels.com/spa/myoujin/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"東京都足立区大谷田1-18-1","sourceUrl":"https://dormy-hotels.com/spa/myoujin/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"9:00～23:00（最終入館22:30）。休館日は毎月第3火曜日（祝日の場合は翌日）","sourceUrl":"https://dormy-hotels.com/spa/myoujin/","checkedAt":"2026-12-05"}, {"label":"料金","value":"大人（中学生以上）は時間帯別料金。平日 9:00〜10:00 800円／10:00〜17:00 900円／17:00〜20:30 1,100円／20:30〜22:30 900円、土日祝日 9:00〜14:00 1,100円／14:00〜22:30 1,300円。小学生600円、シニア（60歳以上）1,000円、身障者（本人のみ）1,000円","sourceUrl":"https://dormy-hotels.com/spa/myoujin/price.php","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -82500,7 +82500,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.koshikano-onsen.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"〒899-5112 鹿児島県霧島市隼人町松永2625","sourceUrl":"https://www.koshikano-onsen.com/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -87412,7 +87412,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.shinwaen.com/pickup/sauna.html",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"利用条件","value":"バレルサウナの利用開始時間は4時・5時半・8時半から選択制。加温に1時間ほどかかるため、1時間前までの予約が必要","sourceUrl":"http://www.shinwaen.com/pickup/sauna.html","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -93370,7 +93370,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://tanadanosato.kinkai-town.com/2023/09/01/price/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"利用条件","value":"アウトドアサウナの持ち込みは不可","sourceUrl":"https://tanadanosato.kinkai-town.com/2023/09/01/price/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -97689,7 +97689,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://sizca.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"全5邸の所在地は、〒294-0302 千葉県館山市塩見233-4／塩見249-1／塩見284-1、〒294-0224 千葉県館山市藤原1495-1、〒294-0014 千葉県館山市山本695-1","sourceUrl":"http://sizca.jp/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -102271,11 +102271,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "電話",
-        "value": "0776-29-1020",
-        "sourceUrl": "https://fukui-academia.com/access/access/",
-        "checkedAt": "2026-11-30"
+        "value": "0776-29-1020（ホテルフロント、24時間365日対応）",
+        "sourceUrl": "http://www.fukui-academia.com/access/access/",
+        "checkedAt": "2026-12-05"
       }
-    ]
+    , {"label":"料金","value":"日帰り入浴 1,100円（税込）","sourceUrl":"http://www.fukui-academia.com/institution/bath/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -106979,7 +106979,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://azumakan.com/sauna/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"0243-24-2211（受付時間 9:00-19:00、休館日は17:00まで）","sourceUrl":"http://www.azumakan.com/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -116529,7 +116529,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://nasu-iono-campsite.com/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"利用条件","value":"サウナゾーンでは水着やスポーツウェアの着用が必要","sourceUrl":"https://nasu-iono-campsite.com/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -117171,7 +117171,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://fukui-sento.com/turugaonsen",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"料金","value":"プライベートサウナ（貸切）は1回2.5時間以内で、1〜4名9,800円（税込）／5〜7名11,800円／8〜9名13,400円／10〜11名14,800円","sourceUrl":"https://rural-coffee.com/プライベートサウナのご予約/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"プライベートサウナの枠は10:00〜13:00、土日のみ（水曜日も予約枠ありの場合あり）","sourceUrl":"https://rural-coffee.com/プライベートサウナのご予約/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"グループ貸切制で最大11名。水着着用可（男女で利用する場合は着用必須）。男湯側のみの利用で、無人営業","sourceUrl":"https://rural-coffee.com/プライベートサウナのご予約/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -127368,7 +127368,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://stay.rakuten.co.jp/awara-onsen/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"利用条件","value":"無人チェックイン（スマートロック等の IoT を活用し、事前に案内される暗証番号で解錠して入室。チェックイン・チェックアウトの連絡は客室のタブレット端末で手続き）","sourceUrl":"https://stay.rakuten.co.jp/awara-onsen/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -152893,7 +152893,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://aso-canyonterracelodge.com/facility/",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"住所","value":"〒869-1404 熊本県阿蘇郡南阿蘇村河陽4369-1","sourceUrl":"https://aso-canyonterracelodge.com/facility/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0967-67-1611","sourceUrl":"https://aso-canyonterracelodge.com/facility/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -153348,7 +153348,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ogimi-okinawa.jp/",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"住所","value":"沖縄県国頭郡大宜味村謝名城887","sourceUrl":"https://www.ogimi-okinawa.jp/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
