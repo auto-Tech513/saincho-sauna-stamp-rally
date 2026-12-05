@@ -55915,9 +55915,9 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "営業状況",
-        "value": "一般日帰り温泉の営業は終了（宿泊者向けに営業）。2026年1月5日から4月下旬まで客室・各施設の改修工事のため全施設休館の予定",
+        "value": "一般日帰り温泉の営業は終了（宿泊者向けに営業）。2026年1月5日から4月下旬までの改修工事による全施設休館は終了し、リニューアルして営業中（2027年1月・2月に設備点検による数日間の休館がある。公式サイトで2026年12月6日に確認）",
         "sourceUrl": "http://www.lakevilla.co.jp",
-        "checkedAt": "2026-11-29"
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "住所",
@@ -59548,7 +59548,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "si-65983"
     ],
     "name": "ダブルツリーbyヒルトン富山",
-    "officialUrl": "https://doubletree.hiltonhotels.jp/hotel/chubu/doubletree-by-hilton-hotel-toyama",
+    "officialUrl": "https://doubletree-toyama.hiltonjapan.co.jp/",
     "features": [],
     "facts": [
       {
@@ -59559,9 +59559,9 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "営業状況",
-        "value": "男性大浴場のサウナが利用休止中（2026年3月11日付のお知らせ）",
-        "sourceUrl": "https://doubletree.hiltonhotels.jp/hotel/chubu/doubletree-by-hilton-hotel-toyama",
-        "checkedAt": "2026-11-29"
+        "value": "男性大浴場のサウナは復旧作業が完了し、通常通り利用できるようになった（公式サイトの大浴場ページで2026年12月6日に確認。利用休止の注記はなく、サウナ併設大浴場として案内されている）",
+        "sourceUrl": "https://doubletree-toyama.hiltonjapan.co.jp/facilities/big-bath-room",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "住所",
