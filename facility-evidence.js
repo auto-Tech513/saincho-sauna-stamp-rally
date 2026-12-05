@@ -116587,9 +116587,9 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "営業状況",
-        "value": "リブランドオープンに伴い、大浴殿・露天風呂・サウナ・コインランドリーは2026年2月1日からリブランドオープンまでの期間休止",
-        "sourceUrl": "https://www.apahotel.com/hotel/hokuriku/ishikawa/komatsugrand/",
-        "checkedAt": "2026-12-02"
+        "value": "リブランドオープンに伴う大浴場・露天風呂・サウナの休止期間（2026年2月1日から）は終了し、現在は営業している（公式スパページに営業時間が掲載され、休止の注記はない。2026年12月6日に確認）",
+        "sourceUrl": "https://www.apahotel.com/spa/komatsugrand",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "料金",
