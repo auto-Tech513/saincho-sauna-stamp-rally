@@ -76892,7 +76892,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-79493"
+      "si-79493",
+      "st-tokushima-3700"
     ],
     "name": "天空のスカイビューホテル 眉山海月",
     "officialUrl": "https://bizan-kaigetsu.com/",
@@ -76927,6 +76928,12 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "value": "050-3161-9614",
         "sourceUrl": "https://bizan-kaigetsu.com/",
         "checkedAt": "2026-11-30"
+      },
+      {
+        "label": "営業状況",
+        "value": "旧かんぽの宿 徳島。公式サイトのメディア紹介ページとアクセスページに旧施設名の明記がある",
+        "sourceUrl": "https://bizan-kaigetsu.com/media/",
+        "checkedAt": "2026-12-06"
       }
     ]
   },
@@ -155664,7 +155671,56 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ]
   }
 ,
-
+  {
+    "ids": [
+      "si-tokushima-59152"
+    ],
+    "name": "山ノサウナ",
+    "officialUrl": "https://sites.google.com/haretoke-d.jp/haretoke/%E5%BB%83%E6%A0%A1%E6%B3%A8%E6%96%87%E3%81%AE%E5%A4%9A%E3%81%84%E8%AA%98%E7%9C%A0%E5%BA%97%E6%97%A7%E5%87%BA%E5%90%88%E5%B0%8F%E5%AD%A6%E6%A0%A1",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "山水のかけ流しが特徴のネイチャーサウナ。四国徳島、祖谷の入り口の山の景観も神秘的で喧騒から逃れて過ごせる秘境サウナ（運営者ハレとケデザイン舎の公式サイト）",
+        "sourceUrl": "https://sites.google.com/haretoke-d.jp/haretoke/%E5%BB%83%E6%A0%A1%E6%B3%A8%E6%96%87%E3%81%AE%E5%A4%9A%E3%81%84%E8%AA%98%E7%9C%A0%E5%BA%97%E6%97%A7%E5%87%BA%E5%90%88%E5%B0%8F%E5%AD%A6%E6%A0%A1",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "住所",
+        "value": "徳島県三好市池田町大利大西15番地",
+        "sourceUrl": "https://sites.google.com/haretoke-d.jp/haretoke/%E5%BB%83%E6%A0%A1%E6%B3%A8%E6%96%87%E3%81%AE%E5%A4%9A%E3%81%84%E8%AA%98%E7%9C%A0%E5%BA%97%E6%97%A7%E5%87%BA%E5%90%88%E5%B0%8F%E5%AD%A6%E6%A0%A1",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "電話",
+        "value": "0883-75-2208",
+        "sourceUrl": "https://sites.google.com/haretoke-d.jp/haretoke/%E5%BB%83%E6%A0%A1%E6%B3%A8%E6%96%87%E3%81%AE%E5%A4%9A%E3%81%84%E8%AA%98%E7%9C%A0%E5%BA%97%E6%97%A7%E5%87%BA%E5%90%88%E5%B0%8F%E5%AD%A6%E6%A0%A1",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00～16:00（土日祝は18:00まで）",
+        "sourceUrl": "https://sites.google.com/haretoke-d.jp/haretoke/%E5%BB%83%E6%A0%A1%E6%B3%A8%E6%96%87%E3%81%AE%E5%A4%9A%E3%81%84%E8%AA%98%E7%9C%A0%E5%BA%97%E6%97%A7%E5%87%BA%E5%90%88%E5%B0%8F%E5%AD%A6%E6%A0%A1",
+        "checkedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tokushima-6663"
+    ],
+    "name": "シモノロ・パーマネント",
+    "officialUrl": "https://sites.google.com/haretoke-d.jp/haretoke",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "川に飛び込むネイチャーサウナ「谷のサウナ」を中心とする自然体験型施設（運営者ハレとケデザイン舎の公式サイト）",
+        "sourceUrl": "https://sites.google.com/haretoke-d.jp/haretoke",
+        "checkedAt": "2026-12-06"
+      }
+    ]
+  }
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
