@@ -155720,6 +155720,36 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-06"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-nara-78935"
+    ],
+    "name": "Nagi no Ne東吉野（凪の音）",
+    "officialUrl": "https://naginone.studio.site/",
+    "features": [
+      "テントサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "中庭スペースでテントサウナが楽しめる（施設自身の公式サイト。オプション一覧にもテントサウナの記載がある）",
+        "sourceUrl": "https://naginone.studio.site/",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "住所",
+        "value": "奈良県吉野郡東吉野村木津川530",
+        "sourceUrl": "https://naginone.studio.site/",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "電話",
+        "value": "050-3696-2470",
+        "sourceUrl": "https://naginone.studio.site/",
+        "checkedAt": "2026-12-06"
+      }
+    ]
   }
 ];
 
