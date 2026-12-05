@@ -124564,7 +124564,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-kochi-3795"
+      "si-kochi-3795",
+      "st-kochi-742"
     ],
     "name": "OMO7高知 by 星野リゾート",
     "officialUrl": "https://hoshinoresorts.com/ja/hotels/omo7kochi",
@@ -124594,7 +124595,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://hoshinoresorts.com/ja/hotels/omo7kochi",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業状況","value":"旧ホテル日航高知 旭ロイヤル。運営者・星野リゾートの公式サイトで現行施設として掲載され、所在地（高知市九反田9-15）が旧施設と同一","sourceUrl":"https://hoshinoresorts.com/ja/hotels/omo7kochi","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -155747,6 +155748,40 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話",
         "value": "050-3696-2470",
         "sourceUrl": "https://naginone.studio.site/",
+        "checkedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-kochi-4256"
+    ],
+    "name": "サウスブリーズホテル",
+    "officialUrl": "https://sbh.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナ付大浴場がある。旅の疲れを癒す展望浴場で、大きな湯船に浸かって1日の疲れを取る（公式サイトのサービス案内）",
+        "sourceUrl": "https://sbh.co.jp/service",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場 6:00～9:00／17:00～23:00",
+        "sourceUrl": "https://sbh.co.jp/service",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "住所",
+        "value": "〒780-0825 高知県高知市農人町5-29",
+        "sourceUrl": "https://sbh.co.jp/service",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "電話",
+        "value": "088-885-5050（ホテル直通）",
+        "sourceUrl": "https://sbh.co.jp/service",
         "checkedAt": "2026-12-06"
       }
     ]
