@@ -55545,7 +55545,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://shoudoshima-ferry.co.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"利用条件","value":"展望浴室（男性用）は右舷側にあり、一度に5名まで利用できる。プレミア席（全席種）は無料で、自由席は「お風呂＆足湯券」（通常期500円・繁忙期1,000円）を船内ショップで購入すると利用できる。女性用はシャワールーム（無料）のみ（公式サイトの船舶ページ）","sourceUrl":"https://ferry.co.jp/home/ship/ferry-01/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58918,7 +58918,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.info.city.tsu.mie.jp/www/contents/1001000012002/index.html",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"〒515-2521 三重県津市一志町井関1792","sourceUrl":"http://www.info.city.tsu.mie.jp/www/contents/1001000012002/index.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"059-295-0118","sourceUrl":"http://www.info.city.tsu.mie.jp/www/contents/1001000012002/index.html","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"10:00〜21:00（受け付けは20:30まで）","sourceUrl":"http://www.info.city.tsu.mie.jp/www/contents/1001000012002/index.html","checkedAt":"2026-12-06"}, {"label":"定休日","value":"火曜日（祝日・休日に当たる場合はその翌日）、年末年始（12月29日から翌年1月1日まで）","sourceUrl":"http://www.info.city.tsu.mie.jp/www/contents/1001000012002/index.html","checkedAt":"2026-12-06"}]
+    , {"label":"住所","value":"〒515-2521 三重県津市一志町井関1792","sourceUrl":"http://www.info.city.tsu.mie.jp/www/contents/1001000012002/index.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"059-295-0118","sourceUrl":"http://www.info.city.tsu.mie.jp/www/contents/1001000012002/index.html","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"10:00〜21:00（受け付けは20:30まで）","sourceUrl":"http://www.info.city.tsu.mie.jp/www/contents/1001000012002/index.html","checkedAt":"2026-12-06"}, {"label":"定休日","value":"火曜日（祝日・休日に当たる場合はその翌日）、年末年始（12月29日から翌年1月1日まで）","sourceUrl":"http://www.info.city.tsu.mie.jp/www/contents/1001000012002/index.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"当日券 一般550円／老人（65歳以上）350円／子供（12歳未満）200円。回数券（12枚綴り）一般5,500円／老人3,500円／子供2,000円。年会員券 一般40,000円／老人30,000円／子供12,000円。タオルセット（レンタル）100円（津市公式の料金表）","sourceUrl":"https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/010/054/tokotomeryokin29.pdf","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -155813,7 +155813,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-06"
       }
     ]
-  }
+  },
+
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
