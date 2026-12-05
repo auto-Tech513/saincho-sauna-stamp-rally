@@ -295,6 +295,114 @@ export const GEAR_PRODUCTS = [
     "proof": "AmazonはRENTOサウナフレグランス白樺400mlへの直接リンク、楽天はレビュー評価順で比較",
     "amazonQuery": "Rento サウナ フレグランス 白樺",
     "rakutenQuery": "レント サウナフレグランス 白樺"
+  },
+  {
+    "category": "書籍",
+    "title": "医者が教えるサウナの教科書",
+    "amazonUrl": "https://www.amazon.co.jp/dp/447811031X",
+    "reason": "日本サウナ学会代表理事の医師が、サウナの効果と正しい入り方を医学的根拠で解説する定番書。「なんとなく入る」から「根拠を持ってととのう」へ進める一冊。",
+    "proof": "Amazonは加藤容崇『医者が教えるサウナの教科書』への直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "医者が教えるサウナの教科書",
+    "rakutenQuery": "医者が教えるサウナの教科書"
+  },
+  {
+    "category": "書籍",
+    "title": "医者が教える 究極にととのう サウナ大全",
+    "amazonUrl": "https://www.amazon.co.jp/dp/4478117500",
+    "reason": "『サウナの教科書』の著者による実践編。目的別・悩み別の入り方を掘り下げていて、サウナ習慣を一段深くしたい人に向く。",
+    "proof": "Amazonは『医者が教える 究極にととのう サウナ大全』への直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "医者が教える 究極にととのう サウナ大全",
+    "rakutenQuery": "医者が教える 究極にととのう サウナ大全"
+  },
+  {
+    "category": "入浴剤",
+    "title": "バブ 60錠 王道セレクト",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0HGB1N7K5",
+    "reason": "サウナ後の自宅風呂を「回復の仕上げ」にする炭酸入浴剤の大容量60錠。5種の香りの詰め合わせで、毎日の入浴に使い続けやすい。",
+    "proof": "Amazonは花王バブ60錠 王道セレクトへの直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "バブ 60錠 王道セレクト",
+    "rakutenQuery": "バブ 60錠 詰め合わせ"
+  },
+  {
+    "category": "防水ケース",
+    "title": "お風呂スマホ防水ケース",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0H8NRSNTF",
+    "reason": "大型吸盤で浴室の壁に固定できるIPX8防水ケース。長風呂や半身浴のお供に。サウナ室への持ち込み可否は施設のルールに従うこと。",
+    "proof": "AmazonはYOSHお風呂スマホ防水ケースへの直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "お風呂 スマホ 防水ケース 吸盤",
+    "rakutenQuery": "お風呂 スマホ 防水ケース"
+  },
+  {
+    "category": "サウナハット",
+    "title": "ニットサウナハット（ビーニー型）",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0DG2DW52M",
+    "reason": "伸縮する二重構造のニット生地で頭にフィットし、洗濯しやすいビーニー型。外気浴の防寒にも使える手頃な価格帯。",
+    "proof": "AmazonはOMKUYニットキャップ（サウナハット用途明記）への直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "ニット サウナハット ビーニー",
+    "rakutenQuery": "ニット サウナハット"
+  },
+  {
+    "category": "塩分補給",
+    "title": "塩分チャージタブレッツ 6袋セット",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0BY6LMRMJ",
+    "reason": "大量発汗後の塩分補給を手軽にする定番タブレット。81g×6袋で、サウナバッグへの常備やまとめ買いに向く。",
+    "proof": "Amazonはカバヤ塩分チャージタブレッツ81g×6袋への直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "塩分チャージタブレッツ 6袋",
+    "rakutenQuery": "塩分チャージタブレッツ"
+  },
+  {
+    "category": "ケア",
+    "title": "ハトムギ化粧水 500ml",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0BL33S71B",
+    "reason": "サウナ後の火照った肌に惜しみなく使える500ml大容量の定番化粧水。保湿の土台として価格と容量のバランスが良い。",
+    "proof": "Amazonはナチュリエ ハトムギ化粧水500mlへの直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "ナチュリエ ハトムギ化粧水 500ml",
+    "rakutenQuery": "ハトムギ化粧水 500ml"
+  },
+  {
+    "category": "ウェア",
+    "title": "サウナスーツ 上下セット",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B088PLRNMG",
+    "reason": "洗濯できる上下セットの発汗ウェア。サウナに行けない日の自宅トレーニングやランニングで、発汗の習慣を維持できる。",
+    "proof": "AmazonはSMARTYサウナスーツ上下セットへの直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "サウナスーツ 上下セット 洗濯可",
+    "rakutenQuery": "サウナスーツ 上下セット"
+  },
+  {
+    "category": "枕",
+    "title": "木製サウナヘッドレスト",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0CL43MRJ5",
+    "reason": "横になって入るサウナや岩盤浴で頭を安定させる、サウナ大国エストニア製の木製ヘッドレスト。自宅サウナ・貸切サウナの格上げに。",
+    "proof": "Amazonはエストニア製木製サウナヘッドレストへの直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "サウナ ヘッドレスト 木製",
+    "rakutenQuery": "サウナ ヘッドレスト"
+  },
+  {
+    "category": "リラックス",
+    "title": "蒸気でホットアイマスク 12枚",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B07FY45C46",
+    "reason": "サウナ後の休息や就寝前に、蒸気の温かさで目元をほぐす定番アイマスク。ととのった後のクールダウンの質を上げる使い切り12枚入。",
+    "proof": "Amazonは花王めぐりズム蒸気でホットアイマスク無香料12枚入への直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "めぐりズム 蒸気でホットアイマスク 無香料",
+    "rakutenQuery": "めぐりズム 蒸気でホットアイマスク"
+  },
+  {
+    "category": "ウェア",
+    "title": "お着替えタオルポンチョ",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B082MXTYMQ",
+    "reason": "吸水速乾の厚手マイクロファイバーの着替えポンチョ。テントサウナや屋外サウナ、銭湯後の着替えに使え、防寒になるので外気浴でも冷えにくい。",
+    "proof": "AmazonはWinthomeお着替えポンチョへの直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "お着替えポンチョ サウナ 速乾",
+    "rakutenQuery": "お着替えポンチョ サウナ"
+  },
+  {
+    "category": "香り",
+    "title": "白樺のヴィヒタ 2本",
+    "amazonUrl": "https://www.amazon.co.jp/dp/B0GWHQWL83",
+    "reason": "白樺の葉束で体を叩いて血行を促し、香りでリラックスするフィンランド式の本格アイテム。貸切サウナや自宅サウナで本場の体験ができる。",
+    "proof": "Amazonは白樺のヴィヒタ2本への直接リンク、楽天はレビュー評価順で比較",
+    "amazonQuery": "ヴィヒタ 白樺 サウナ",
+    "rakutenQuery": "ヴィヒタ 白樺"
   }
 ];
 
