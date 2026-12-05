@@ -835,7 +835,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     features: [],
     facts: [
       factNov8("大浴場・サウナ", "15：00～翌10：00（サウナのみ深夜1：00～早朝5：00は利用休止）", "https://dormy-hotels.com/dormyinn/hotels/mishima/"),
-    ],
+     {"label":"住所","value":"〒411-0035 静岡県三島市大宮町3-18-33","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/mishima/","checkedAt":"2026-12-05"}, {"label":"電話","value":"055-991-5489","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/mishima/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["manual-hotel-dormy-06"], name: "天然温泉 碧宝の湯 ドーミーイン小松", officialUrl: "https://dormy-hotels.com/dormyinn/hotels/komatsu/",
@@ -867,7 +867,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     features: [],
     facts: [
       factNov8("大浴場・サウナ", "15：00～翌10：00（サウナのみ深夜1：00～早朝5：00は利用休止）", "https://dormy-hotels.com/dormyinn/hotels/nanba_ax/"),
-    ],
+     {"label":"住所","value":"〒542-0083 大阪府大阪市中央区東心斎橋2-1-6","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/nanba_ax/","checkedAt":"2026-12-05"}, {"label":"電話","value":"06-6212-5489","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/nanba_ax/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["manual-hotel-dormy-10"], name: "天然温泉 夕霧の湯 ドーミーインPREMIUMなんば", officialUrl: "https://dormy-hotels.com/dormyinn/hotels/premium_nanba/",
@@ -1003,7 +1003,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     features: [],
     facts: [
       factNov8("大浴場・サウナ", "15：00～翌10：00（サウナのみ深夜1：00～早朝5：00は利用休止）", "https://dormy-hotels.com/dormyinn/hotels/kitami/"),
-    ],
+     {"label":"住所","value":"〒090-0044 北海道北見市北四条西2丁目7-1","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/kitami/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0157-23-5489","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/kitami/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["manual-hotel-dormy-27"], name: "天然温泉 神威の湯 ドーミーイン旭川", officialUrl: "https://dormy-hotels.com/dormyinn/hotels/asahikawa/",
@@ -1107,7 +1107,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     features: [],
     facts: [
       factNov8("大浴場・サウナ", "15:00～2:00 / 5:00～10:00", "https://www.route-inn.co.jp/hotel_list/gifu/index_hotel_id_33/"),
-    ],
+     {"label":"住所","value":"〒505-0041 岐阜県美濃加茂市太田町2449-1","sourceUrl":"https://www.route-inn.co.jp/hotel_list/gifu/index_hotel_id_33/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0574-26-1414","sourceUrl":"https://www.route-inn.co.jp/hotel_list/gifu/index_hotel_id_33/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["manual-hotel-routeinn-05"], name: "ホテルルートイン仙台東", officialUrl: "https://www.route-inn.co.jp/hotel_list/miyagi/index_hotel_id_664/",
@@ -1179,7 +1179,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     features: [],
     facts: [
       factNov8("大浴場・サウナ", "15:00～2:00 / 5:00～10:00", "https://www.route-inn.co.jp/hotel_list/chiba/index_hotel_id_674/"),
-    ],
+     {"label":"住所","value":"〒260-0824 千葉県千葉市中央区浜野町1025-110","sourceUrl":"https://www.route-inn.co.jp/hotel_list/chiba/index_hotel_id_674/","checkedAt":"2026-12-05"}, {"label":"電話","value":"050-5576-7800","sourceUrl":"https://www.route-inn.co.jp/hotel_list/chiba/index_hotel_id_674/","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["manual-hotel-routeinn-14"], name: "ホテルルートインGrand佐久-佐久平駅南-", officialUrl: "https://www.route-inn.co.jp/hotel_list/nagano/index_hotel_id_780/",
@@ -7176,7 +7176,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("営業時間", "日帰り温泉（展望温泉）通常13:00～21:00（最終受付 20:15）", "https://r.goope.jp/alpas/"),
       factNov14("定休日", "休館日は4月～11月の毎月第2・第4月曜日（祝日の場合は翌日）", "https://r.goope.jp/alpas/"),
-    ],
+     {"label":"住所","value":"秋田県鹿角市花輪字百合沢81-1","sourceUrl":"https://r.goope.jp/alpas/info","checkedAt":"2026-12-05"}, {"label":"電話","value":"0186-23-8000","sourceUrl":"https://r.goope.jp/alpas/info","checkedAt":"2026-12-05"}],
   },
   {
     ids: ["st-akita-1284"], name: "鶴舞温泉", officialUrl: "http://tsurumai.fun/",
@@ -26926,7 +26926,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://yaotome.in.net/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0235-73-3811","sourceUrl":"https://yaotome.in.net/access/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -46764,7 +46764,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://hotel-myth.jp/888/index.html",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"088-665-6661","sourceUrl":"https://hotel-myth.jp/888/index.html","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -49518,7 +49518,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   "facts": [
     {
       "label": "住所",
-      "value": "〒781-5704 高知県安芸郡芸西村",
+      "value": "〒781-5704 高知県安芸郡芸西村西分乙59-2",
       "sourceUrl": "https://namiterrace-geisei.com/",
       "checkedAt": "2026-11-28"
     },
@@ -50034,7 +50034,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.oceansideranch.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"070-2434-1173","sourceUrl":"https://www.oceansideranch.com/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -53018,7 +53018,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.cocochi-spa.com",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"電話","value":"0944-85-2388","sourceUrl":"https://www.cocochi-spa.com/","checkedAt":"2026-12-05"}, {"label":"料金","value":"個室料金（部屋により異なる）90分 9,800円～13,800円、120分 16,800円～19,800円","sourceUrl":"https://www.cocochi-spa.com/price/","checkedAt":"2026-12-05"}]
 },
 {
   "ids": [
@@ -56634,11 +56634,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "住所",
-        "value": "沖縄県石垣市真栄里254-19",
+        "value": "〒907-0002 沖縄県石垣市真栄里254-19",
         "sourceUrl": "https://sevenxseven.com/hotels/ishigaki",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"サウナ・プールの営業時間 7:00～24:00（22時で飲食その他のサービスは終了）","sourceUrl":"https://sevenxseven.com/ishigaki/pool-sauna/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"チェックイン15:00～23:00、チェックアウト11:00","sourceUrl":"https://sevenxseven.com/hotels/ishigaki","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -60116,7 +60116,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.korona.co.jp/onsen/nak",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"名古屋市中川区江松3-110","sourceUrl":"https://www.korona.co.jp/onsen/basic/nak/378","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"コロナの湯 月～木 8:00～深夜1:00、金・祝前日 8:00～深夜2:00、土曜日 6:00～深夜2:00、日・祝日 6:00～深夜1:00","sourceUrl":"https://www.korona.co.jp/onsen/basic/nak/378","checkedAt":"2026-12-05"}, {"label":"料金","value":"入泉料 大人（中学生以上）平日1,000円・土日祝1,200円、会員 平日900円・土日祝1,100円、小人（3歳～小学生）全日400円、2歳以下無料","sourceUrl":"https://www.korona.co.jp/onsen/basic/nak/378","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -62181,7 +62181,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ooedoonsen.jp/toba-saichoraku/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"〒517-0015 三重県鳥羽市小浜町城山610","sourceUrl":"https://www.ooedoonsen.jp/toba-saichoraku/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -69015,11 +69015,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "営業時間",
-        "value": "営業時間は8時～深夜1時（最終受付0時20分）です。",
+        "value": "営業時間は9時～深夜1時（最終受付0時20分）です。",
         "sourceUrl": "https://www.spajapo.com/",
-        "checkedAt": "2026-11-29"
+        "checkedAt": "2026-12-05"
       }
-    ]
+    , {"label":"住所","value":"東京都東久留米市上の原2-7-7","sourceUrl":"https://www.spajapo.com/info/","checkedAt":"2026-12-05"}, {"label":"電話","value":"042-473-2828","sourceUrl":"https://www.spajapo.com/info/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -75745,7 +75745,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ooedoonsen.jp/yamanaka-gh/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"〒922-0117 石川県加賀市山中温泉上野町ル-15-4","sourceUrl":"https://www.ooedoonsen.jp/yamanaka-gh/","checkedAt":"2026-12-05"}, {"label":"電話","value":"050-3615-3456","sourceUrl":"https://www.ooedoonsen.jp/yamanaka-gh/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -76043,11 +76043,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "住所",
-        "value": "長野県上田市真田町傍陽9097-70",
+        "value": "〒386-2203 長野県上田市真田町傍陽9097-70",
         "sourceUrl": "http://www.zippuku.net/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"0268-75-3855","sourceUrl":"https://zippuku.net/information","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"温泉 10:00～21:00（入館受付は20:30まで）","sourceUrl":"https://zippuku.net/information","checkedAt":"2026-12-05"}, {"label":"料金","value":"大人（中学生以上）平日900円・平日ナイト（17:00～）700円・土日祝日950円、子供（小学生）平日500円・平日ナイト400円・土日祝日500円","sourceUrl":"https://zippuku.net/information","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -76633,7 +76633,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://richmondhotel.jp/sendai/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"022-722-0055","sourceUrl":"https://richmondhotel.jp/sendai/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -80349,7 +80349,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.korona.co.jp/Onsen/odw/index.asp",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"神奈川県小田原市前川219-4","sourceUrl":"https://www.korona.co.jp/onsen/basic/odw/301","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"コロナの湯 全日 10:00～翌朝9:00（深夜1:00～6:00は入浴不可）、朝風呂 6:00～9:00（最終受付8:30）","sourceUrl":"https://www.korona.co.jp/onsen/basic/odw/301","checkedAt":"2026-12-05"}, {"label":"料金","value":"入館料 大人（中学生以上）平日1,100円・土日祝1,300円、会員 平日1,000円・土日祝1,200円、小人（3歳～小学生）全日600円、2歳以下無料","sourceUrl":"https://www.korona.co.jp/onsen/basic/odw/301","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -81318,11 +81318,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "住所",
-        "value": "大分県速見郡日出町大字平道1780-1",
+        "value": "〒879-1508 大分県速見郡日出町大字平道1780-1",
         "sourceUrl": "https://www.grandvrio-hotelresort.com/beppuwan",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"050-5211-5800","sourceUrl":"https://www.grandvrio-hotelresort.com/beppuwan/access/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -83240,7 +83240,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://sites.google.com/view/setouchisaunakawarade/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"料金","value":"1名さまプラン 120分 5,500円（税込）・180分 7,000円（税込）・180分トリートメント付き 8,000円（税込）／2名～3名さまプラン 120分 4,400円/人（税込）・180分 6,000円/人（税込）／4名～10名さまプラン 120分 3,850円/人（税込）・180分 5,000円/人（税込）。12歳まで 1,980円、13～18歳まで 3,300円","sourceUrl":"https://sites.google.com/view/setouchisaunakawarade/%E3%81%94%E5%88%A9%E7%94%A8%E6%96%99%E9%87%91%E3%83%97%E3%83%A9%E3%83%B3","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -83679,7 +83679,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ooedoonsen.jp/newshiobara/onsen",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"〒329-2921 栃木県那須塩原市塩原705","sourceUrl":"https://www.ooedoonsen.jp/newshiobara/","checkedAt":"2026-12-05"}, {"label":"電話","value":"050-3615-3456","sourceUrl":"https://www.ooedoonsen.jp/newshiobara/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -88358,11 +88358,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "営業時間",
-        "value": "最終受付は22:00",
-        "sourceUrl": "http://www.manten-no-yu.com/",
-        "checkedAt": "2026-11-30"
+        "value": "10:00~23:00（最終受付は22:00）",
+        "sourceUrl": "https://www.manten-no-yu.com/map/",
+        "checkedAt": "2026-12-05"
       }
-    ]
+    , {"label":"住所","value":"〒731-0221 広島市安佐北区可部7丁目4-13","sourceUrl":"https://www.manten-no-yu.com/map/","checkedAt":"2026-12-05"}, {"label":"電話","value":"082-819-3002","sourceUrl":"https://www.manten-no-yu.com/map/","checkedAt":"2026-12-05"}, {"label":"料金","value":"基本入浴料金 大人550円・小学生250円・幼児（3歳～5歳）150円（令和8年11月1日改定）","sourceUrl":"https://www.manten-no-yu.com/app/download/16938485522/%E5%9F%BA%E6%9C%AC%E5%85%A5%E6%B5%B4%E6%96%99%E9%87%91%E6%94%B9%E5%AE%9A%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -90919,7 +90919,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "住所",
-        "value": "香川県三豊市仁尾町仁尾己1117",
+        "value": "〒769-1401 香川県三豊市仁尾町仁尾己1117",
         "sourceUrl": "https://villa-yunami.com/",
         "checkedAt": "2026-11-30"
       }
@@ -94851,7 +94851,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ooedoonsen.jp/shirahamagyoen/onsen/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"〒649-2211 和歌山県西牟婁郡白浜町1011","sourceUrl":"https://www.ooedoonsen.jp/shirahamagyoen/","checkedAt":"2026-12-05"}, {"label":"電話","value":"050-3615-3456","sourceUrl":"https://www.ooedoonsen.jp/shirahamagyoen/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -96010,7 +96010,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.naf.co.jp/yuparu/onsen.stm",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"福島県東白川郡矢祭町大字東舘字蔵屋敷108-1","sourceUrl":"https://www.yuparu.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"日帰り温泉 火・水・木・土・日 11:00～20:00（最終受付19:30）、月・金 15:00～20:00（最終受付19:30）","sourceUrl":"https://www.yuparu.com/price.stm","checkedAt":"2026-12-05"}, {"label":"料金","value":"温泉施設 冬季料金（令和8年12月1日～令和9年3月31日）大人 11:00～15:00 800円・15:00～20:00 500円（月・金は15:00～20:00 500円）、小学生以下 一律300円（3歳未満の幼児 無料）","sourceUrl":"https://www.yuparu.com/price.stm","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -97386,7 +97386,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://5650-sakai.jp/?page_id=2871",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"茨城県猿島郡境町1327-1","sourceUrl":"https://5650-sakai.jp/?page_id=88","checkedAt":"2026-12-05"}, {"label":"電話","value":"0280-33-4126","sourceUrl":"https://5650-sakai.jp/?page_id=88","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -104209,7 +104209,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/fukui/spa",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"〒910-0006 福井県福井市中央1丁目18-1","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/fukui/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0776-21-5489","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/fukui/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -126214,7 +126214,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.tsuyama-bettei.com/hotspring/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"住所","value":"〒708-0022 岡山県津山市山下30番地1","sourceUrl":"https://www.tsuyama-bettei.com/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0570-078857","sourceUrl":"https://www.tsuyama-bettei.com/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -151367,7 +151367,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://konjakuso.jp/faq",
         "checkedAt": "2026-12-03"
       }
-    ]
+    , {"label":"利用条件","value":"チェックイン15時・チェックアウト10時（フロントのない無人施設）","sourceUrl":"https://konjakuso.jp/faq","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
