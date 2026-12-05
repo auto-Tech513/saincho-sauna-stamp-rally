@@ -195,7 +195,7 @@ const SAUNA_EVENTS = [
     endDate: "2026-11-30",
     howTo: "対象施設にあるQRコードでスタンプを集めます。3個・5個で抽選、15個で全員プレゼントがあります。",
     goshuin: false,
-    checkedAt: "2026-11-15",
+    checkedAt: "2026-12-06",
   },
   {
     id: "kumamoto-gosaincho",
@@ -234,7 +234,7 @@ const SAUNA_EVENTS = [
     endDate: "2027-02-28",
     howTo: "対象施設の宿泊者限定のスタンプラリー。各施設の専用POPのコードを読み取り、LINEのショップカード機能でスタンプを集めます。参加は無料（宿泊料は別）。スタンプ数に応じて限定ステッカーや銭湯タオルがもらえ、5個で宿泊券の抽選応募権があります。",
     goshuin: false,
-    checkedAt: "2026-12-01",
+    checkedAt: "2026-12-06",
   },
 ];
 const SAMESHI_BY_PREF = new Map();
