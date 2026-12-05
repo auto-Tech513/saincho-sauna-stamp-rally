@@ -10775,7 +10775,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ids: ["manual-hyogo-be-wanderlust-hotel"], name: "BE WANDERLUST HOTEL", officialUrl: "https://hotel-wanderlust.jp",
     features: [],
     facts: [
-      { label: "営業状況", value: "開業済み（公式トップに2026年10月3日付の開業記念プランの告知が掲載され、宿泊予約の受付が始まっている。開業日そのものの逐語は公式ページで未確認）", sourceUrl: "https://hotel-wanderlust.jp", checkedAt: "2026-12-05" },
+      { label: "営業状況", value: "2026年12月開業予定（公式トップに「2026年12月開業。」と明記され、グランドオープンの先行予約を受け付けている。公式サイトで2026年12月6日に確認）", sourceUrl: "https://hotel-wanderlust.jp", checkedAt: "2026-12-06" },
      {"label":"住所","value":"〒656-0545 兵庫県南あわじ市阿万西町AMA SUNSET CLIFF","sourceUrl":"https://hotel-wanderlust.jp","checkedAt":"2026-12-05"}, {"label":"電話","value":"0799-53-5514","sourceUrl":"https://hotel-wanderlust.jp","checkedAt":"2026-12-05"}, {"label":"設備","value":"ヒノキのパノラマサウナ（約95℃、自生植物の蒸留水をロウリュに使用）、約13℃の水風呂、海風のなかの外気浴","sourceUrl":"https://hotel-wanderlust.jp","checkedAt":"2026-12-05"}],
   },
   {
