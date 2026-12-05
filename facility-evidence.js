@@ -3382,7 +3382,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
      {"label":"料金","value":"日帰り入浴の入館料は大人平日800円、土日祝950円、特別期間1,000円","sourceUrl":"https://uruoikan.com/","checkedAt":"2026-11-30"}, {"label":"住所","value":"長野県長野市妻科98","sourceUrl":"https://uruoikan.com/","checkedAt":"2026-11-30"}, {"label":"電話","value":"026-237-4126","sourceUrl":"https://uruoikan.com/","checkedAt":"2026-11-30"}],
   },
   {
-    ids: ["st-nagano-446"], name: "かじかの湯(長野)", officialUrl: "https://kajikanoyu.com/kajikanoyu.html",
+    ids: ["st-nagano-446"], name: "かじかの湯(長野)", officialUrl: "https://kajikanoyu.com/kajikanoyu/",
     features: ["温泉付き", "サ飯あり"],
     facts: [
       factNov14("料金", "大人（中学生以上）800円、小人（3歳以上小学生以下）400円、3歳未満無料（2026年4月1日改定）", "https://kajikanoyu.com/kajikanoyu/"),
