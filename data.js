@@ -64959,7 +64959,7 @@ export const SEED_FACILITIES = [
   },
   {
     "id": "si-80573",
-    "name": "ザランタン三瀬高原 | やまびこの湯",
+    "name": "ザランタン三瀬高原",
     "prefecture": "佐賀県",
     "city": "佐賀市 宿泊者限定",
     "trait": "private",
