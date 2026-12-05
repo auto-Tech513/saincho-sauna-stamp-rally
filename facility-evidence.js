@@ -3833,7 +3833,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "設備", value: "男性側のバレルサウナ・水風呂と女性側の炭酸風呂・寝湯は改修中で、2026年12月中旬頃にリニューアルオープン予定（公式サイトで2026年11月22日に確認）", sourceUrl: "https://www.spa-yunohana.com/", checkedAt: "2026-11-22" },
       {"label": "営業時間", "value": "温泉スパ施設 全日 9:00〜深夜1:00（受付0:00まで）、年中無休", "sourceUrl": "http://www.spa-yunohana.com/", "checkedAt": "2026-11-26"},
       {"label": "電話", "value": "0574-26-1187", "sourceUrl": "http://www.spa-yunohana.com/", "checkedAt": "2026-11-26"},
-     {"label":"営業状況","value":"湯の華温泉は冬季休館（12月初旬〜3月中旬頃まで）がある","sourceUrl":"http://www.spa-yunohana.com/","checkedAt":"2026-11-29"}],
+     {"label":"営業状況","value":"冬季休館（12月初旬〜3月中旬頃まで）は湯の華BBQ場（湯の華アウトドアパーク）のもので、湯の華温泉は冬季も営業している（年末年始の営業案内あり。公式サイトで2026年12月6日に確認）","sourceUrl":"https://www.spa-yunohana.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-gifu-mugegawa-onsen", "si-2124"], name: "武芸川温泉", officialUrl: "https://www.mugegawa.jp/",
@@ -5941,7 +5941,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "ドライサウナ（壁やベンチをヒノキで一新、TV完備）、主浴、電気風呂、リラックス風呂、屋根つき露天風呂。泉質はナトリウム-塩化物温泉", "http://www.city.aira.lg.jp/chiiki-kamo/gyosei/shisetsu/kanko/kusunoyu.html"),
       factNov14("水風呂", "豊富な天然水を使用した深さ1メートルの水風呂", "http://www.city.aira.lg.jp/chiiki-kamo/gyosei/shisetsu/kanko/kusunoyu.html"),
       factNov14("利用条件", "シャンプー、ボディーソープ、タオルなどは各自持参（売店で販売もあり）。ドライヤー（無料）完備", "http://www.city.aira.lg.jp/chiiki-kamo/gyosei/shisetsu/kanko/kusunoyu.html"),
-      factNov14("営業状況", "姶良市公式ページの臨時休館のお知らせにより、サウナベンチリニューアルのため11月24日から11月30日まで臨時休館（営業再開は12月1日10時からの予定）", "http://www.city.aira.lg.jp/chiiki-kamo/gyosei/shisetsu/kanko/kusunoyu.html"),
+      { label: "営業状況", value: "サウナ室の木部（ベンチ・スノコ）の修繕のため11月24日から30日まで臨時休館したが、修繕は完了し、サウナ室はリニューアルされた（姶良市公式ページで2026年12月6日に確認）", sourceUrl: "http://www.city.aira.lg.jp/chiiki-kamo/gyosei/shisetsu/kanko/kusunoyu.html", checkedAt: "2026-12-06" },
     ],
   },
   {
@@ -7418,7 +7418,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ids: ["st-akita-1271"], name: "あいのの温泉 鶴ヶ池荘", officialUrl: "http://tsurugaikesou.com/index.html", status: "suspended",
     features: [],
     facts: [
-      factNov14("営業状況", "休館中（横手市の公共温泉施設で、入浴サービスは休止中。市は改修工事と指定管理者の選定を進め、令和9年1月頃の入浴サービス再開を目指している。横手市山内地域課だより令和6年6月1日号で確認）", "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/003/307/sannai36.pdf"),
+      { label: "営業状況", value: "休館中（横手市の公共温泉施設で、入浴サービスは休止中。当初は大規模改修による再開が見込まれていたが、横手市は資材等の価格高騰で改修コストが膨大となる見込みのため大規模改修を断念し、現在の施設を解体することとした。横手市公式ページで2026年12月6日に確認）", sourceUrl: "https://www.city.yokote.lg.jp/shisei/1001179/1001469/1001474/1006538/1006544.html", checkedAt: "2026-12-06" },
     ],
   },
   {
@@ -9732,12 +9732,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["hyogo-user-iezsww"], name: "森の湯", officialUrl: "http://www.morinoyu.com/", status: "suspended",
+    ids: ["hyogo-user-iezsww"], name: "森の湯", officialUrl: "http://www.morinoyu.com/",
     features: [],
     facts: [
- factNov14("営業状況", "浴室内天井の修繕工事のため11月5日（木）より臨時休業中。再開時期は決まり次第HPやSNSで案内（公式サイトの重要なお知らせ）", "http://www.morinoyu.com/"),
+      { label: "営業状況", value: "浴室内天井の修繕工事のため11月5日より臨時休業していたが、11月22日より営業を再開した（公式サイトの重要なお知らせで2026年12月6日に確認）", sourceUrl: "http://www.morinoyu.com/", checkedAt: "2026-12-06" },
       factNov14("料金", "2026年3月19日より 大人570円・中人200円・小人100円、入浴・サウナ750円（公式サイトの料金改定のお知らせ）", "http://www.morinoyu.com/kakakukaitei_26.html"),
-      factNov14("利用条件", "浴室内天井の修繕工事のため11月5日（木）より臨時休業中。再開時期は決まり次第HPやSNSで案内するとしている", "http://www.morinoyu.com/"),
     ],
   },
   {
