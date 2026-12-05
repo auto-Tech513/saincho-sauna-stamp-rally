@@ -634,5 +634,23 @@
     "og": "/assets/news/okazaki-rakunoyu-traffic-safety-2026-og.png",
     "thumb": "/assets/news/okazaki-rakunoyu-traffic-safety-2026-thumb.webp",
     "generatedAt": "2026-12-04"
+  },
+  "obu-matsumoto-24th-anniversary-2026": {
+    "hero": "/assets/news/obu-matsumoto-24th-anniversary-2026-hero.webp",
+    "og": "/assets/news/obu-matsumoto-24th-anniversary-2026-og.png",
+    "thumb": "/assets/news/obu-matsumoto-24th-anniversary-2026-thumb.webp",
+    "generatedAt": "2026-12-05"
+  },
+  "karinnoyu-singing-bowl-sauna-2026": {
+    "hero": "/assets/news/karinnoyu-singing-bowl-sauna-2026-hero.webp",
+    "og": "/assets/news/karinnoyu-singing-bowl-sauna-2026-og.png",
+    "thumb": "/assets/news/karinnoyu-singing-bowl-sauna-2026-thumb.webp",
+    "generatedAt": "2026-12-05"
+  },
+  "karinnoyu-yuzu-toji-buro-2026": {
+    "hero": "/assets/news/karinnoyu-yuzu-toji-buro-2026-hero.webp",
+    "og": "/assets/news/karinnoyu-yuzu-toji-buro-2026-og.png",
+    "thumb": "/assets/news/karinnoyu-yuzu-toji-buro-2026-thumb.webp",
+    "generatedAt": "2026-12-05"
   }
 }
