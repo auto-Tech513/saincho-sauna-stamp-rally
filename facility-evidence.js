@@ -153845,7 +153845,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.chillnn.com/ja/18b1d7713d519",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"利用条件","value":"チェックイン16:00～20:00、チェックアウト11:00まで。キャンセル料は5日前50%・1日前70%・当日100%（いずれも税込料金に対して）","sourceUrl":"https://www.chillnn.com/ja/18b1d7713d519","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -153897,7 +153897,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://hotel-nagasaki.jp/",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"電話","value":"095-811-0303（ご予約・お問い合わせの番号として公式ページに表示。フッターには095-826-7261の表示もある）","sourceUrl":"https://hotel-nagasaki.jp/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"チェックイン15:00～、チェックアウト～10:00","sourceUrl":"https://hotel-nagasaki.jp/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -154258,7 +154258,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://anabuki-spaceshare.co.jp/news/entry-57.html",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"電話","value":"087-810-1155（運営会社あなぶきスペースシェアの24時間コールセンター。当施設の公式予約ページのお問い合わせ欄に表示）","sourceUrl":"https://alphabed.airhost.co/ja/houses/613407","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -154490,7 +154490,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://bbqvillagetadokyo.wixsite.com/tentosauna",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"住所","value":"三重県桑名市多度町多度字八壷谷1723-3","sourceUrl":"https://bbqvillagetadokyo.wixsite.com/tentosauna","checkedAt":"2026-12-05"}, {"label":"電話","value":"0594-37-6405","sourceUrl":"https://bbqvillagetadokyo.wixsite.com/tentosauna","checkedAt":"2026-12-05"}, {"label":"料金","value":"テントサウナ貸切プランは2時間7,000円／3時間8,000円／4時間9,000円（いずれも最大6名まで）。BBQと一緒に利用すると利用料金より10%OFF","sourceUrl":"https://bbqvillagetadokyo.wixsite.com/tentosauna","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"テントサウナは最大6名まで。水着（スポーツウェア）・タオルは各自で持参","sourceUrl":"https://bbqvillagetadokyo.wixsite.com/tentosauna","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
@@ -155361,7 +155361,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.centurion-hotel.com/sauna-oriental/facilities/",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"住所","value":"〒107-0052 東京都港区赤坂3-19-3 2F","sourceUrl":"https://www.centurion-hotel.com/sauna-oriental/facilities/","checkedAt":"2026-12-05"}, {"label":"電話","value":"03-6435-5381","sourceUrl":"https://www.centurion-hotel.com/sauna-oriental/facilities/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"24時間営業（大浴場は毎週月曜午前2時〜5時の間、清掃のため利用不可）","sourceUrl":"https://www.centurion-hotel.com/sauna-oriental/facilities/","checkedAt":"2026-12-05"}]
   },
   {
     "ids": [
