@@ -155785,6 +155785,34 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-06"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-422"
+    ],
+    "name": "大鰐温泉 不二やホテル",
+    "officialUrl": "https://www.fujiya-hotel.net/",
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "大浴場「四季の湯」に露天風呂・大浴場・サウナがある（公式サイトの温泉ページ）",
+        "sourceUrl": "https://www.fujiya-hotel.net/s/spa/",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "住所",
+        "value": "〒038-0212 青森県南津軽郡大鰐町蔵館川原田63",
+        "sourceUrl": "https://www.fujiya-hotel.net/s/spa/",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "電話",
+        "value": "0172-48-3221",
+        "sourceUrl": "https://www.fujiya-hotel.net/s/spa/",
+        "checkedAt": "2026-12-06"
+      }
+    ]
   }
 ];
 
