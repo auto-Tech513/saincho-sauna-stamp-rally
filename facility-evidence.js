@@ -5567,15 +5567,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-nagasaki-2935"], name: "出島の湯ドーミーイン長崎", officialUrl: "https://www.hotespa.net/hotels/nagasaki/",
-    features: ["ドライサウナ", "水風呂あり", "宿泊可"],
-    facts: [
-      factNov14("設備", "3Fに男女別大浴場「出島の湯」。男女とも二槽の内湯（超軟水の沸かし湯とシルキーバス）と高温ドライサウナ、チラー付きの水風呂", "https://www.hotespa.net/hotels/nagasaki/"),
-      factNov14("水風呂", "チラー付きの水風呂あり", "https://www.hotespa.net/hotels/nagasaki/"),
-      factNov14("営業状況", "公式のお知らせにより、改修工事のため2026年12月1日から2027年2月28日まで全館休館予定", "https://www.hotespa.net/hotels/nagasaki/"),
-    ],
-  },
-  {
     ids: ["st-nagasaki-806"], name: "諫早グリーンホテル", officialUrl: "https://www.isahaya-greenhotel.jp/index.html",
     features: ["宿泊可"],
     facts: [
@@ -5739,7 +5730,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("定休日", "立ち寄り湯は年中無休（施設の点検、補修時を除く）", "https://tsujun.jp/"),
       factNov14("設備", "天然温泉の大浴場、サウナ、露天風呂", "https://tsujun.jp/"),
       factNov14("利用条件", "日帰り入浴（立ち寄り湯）可。立ち寄り湯の支払いは現金のみ", "https://tsujun.jp/"),
-      factNov14("営業状況", "公式サイトのお知らせ（2026年9月1日付）により、令和8年熊本地震のためサウナ・露天風呂は利用不可。露天風呂は11月1日から3月31日まで営業休止", "https://tsujun.jp/"),
+      {"label": "営業状況", "value": "地震のため利用不可だったサウナは復旧し、現在は試験運転中で利用可能。露天風呂は11月1日から3月31日まで営業休止（公式サイトのお知らせ）", "sourceUrl": "https://tsujun.jp/", "checkedAt": "2026-12-06"},
     ],
   },
   {
@@ -57638,12 +57629,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "営業状況",
-        "value": "メンテナンス休館の告知がある（2026年11月2日付。休館期間は未確認）",
-        "sourceUrl": "https://amanekhotels.jp/beppu",
-        "checkedAt": "2026-11-29"
+        "value": "メンテナンス休館の期間が公式お知らせ（2026年11月26日付）で確定した。アマネク別府ゆらりは2027年1月11日チェックアウト（11時）から1月16日15時再開予定、アマネクイン別府は1月10日チェックアウト（10時）から1月16日15時再開予定",
+        "sourceUrl": "https://amanekhotels.jp/beppu/news/744/",
+        "checkedAt": "2026-12-06"
       }
-    ],
-    "status": "suspended"
+    ]
   },
   {
     "ids": [
@@ -72049,23 +72039,30 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "si-nagasaki-4056"
+      "si-nagasaki-4056",
+      "st-nagasaki-2935"
     ],
     "name": "出島の湯 ドーミーイン長崎新地中華街",
-    "officialUrl": "http://www.hotespa.net/hotels/nagasaki/",
+    "officialUrl": "https://www.hotespa.net/hotels/nagasaki/",
     "features": [],
     "facts": [
       {
         "label": "設備",
-        "value": "3Fの男女別大浴場「出島の湯」に高温ドライサウナとチラー付きの水風呂、二槽の内湯がある",
-        "sourceUrl": "http://www.hotespa.net/hotels/nagasaki/",
-        "checkedAt": "2026-11-29"
+        "value": "3Fに男女別大浴場「出島の湯」。男女とも二槽の内湯（超軟水の沸かし湯とシルキーバス）と高温ドライサウナ、チラー付きの水風呂",
+        "sourceUrl": "https://www.hotespa.net/hotels/nagasaki/",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "水風呂",
+        "value": "チラー付きの水風呂あり",
+        "sourceUrl": "https://www.hotespa.net/hotels/nagasaki/",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "営業状況",
-        "value": "公式サイトに改修休館のお知らせ（2026年9月16日付）が掲載されている。休館期間は取得したページでは未確認",
-        "sourceUrl": "http://www.hotespa.net/hotels/nagasaki/",
-        "checkedAt": "2026-11-29"
+        "value": "公式のお知らせにより、改修工事のため2026年12月1日から2027年2月28日まで全館休館",
+        "sourceUrl": "https://www.hotespa.net/hotels/nagasaki/",
+        "checkedAt": "2026-12-06"
       },
       {
         "label": "住所",
