@@ -62488,7 +62488,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hinodeyu-osaka.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"入浴料（サウナ込み）大人（高校生以上）600円／中学生 400円／小学生 200円／小人（0歳から幼稚園児）100円","sourceUrl":"https://www.hinodeyu-osaka.com/price/","checkedAt":"2026-12-06"}, {"label":"住所","value":"大阪府大阪市西成区山王2-7-9","sourceUrl":"https://www.hinodeyu-osaka.com","checkedAt":"2026-12-06"}, {"label":"電話","value":"06-6649-1350","sourceUrl":"https://www.hinodeyu-osaka.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -62618,7 +62618,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.yamanaminoyu.net",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"営業時間","value":"入浴 10:00〜21:30（最終受付21:00）／プール 10:00〜20:00／定休日 水曜日（祝日の場合は翌木曜日）","sourceUrl":"https://www.yamanaminoyu.net/onsen","checkedAt":"2026-12-04"}, {"label":"料金","value":"入館料（浴室・プール両施設を含む）大人 2時間600円・1日利用900円。夜間は大人600円・子供300円。3歳未満は無料","sourceUrl":"https://www.yamanaminoyu.net/onsen","checkedAt":"2026-12-04"}]
+    , {"label":"営業時間","value":"入浴 10:00〜21:30（最終受付21:00）／プール 10:00〜20:00／定休日 水曜日（祝日の場合は翌木曜日）","sourceUrl":"https://www.yamanaminoyu.net/onsen","checkedAt":"2026-12-04"}, {"label":"料金","value":"入館料（浴室・プール両施設を含む）大人 2時間600円・1日利用900円。夜間は大人600円・子供300円。3歳未満は無料","sourceUrl":"https://www.yamanaminoyu.net/onsen","checkedAt":"2026-12-04"}, {"label":"定休日","value":"水曜日（GW・お盆・年末年始の水曜は営業。水曜が祝日の場合は翌木曜）","sourceUrl":"https://www.yamanaminoyu.net/onsen","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -62646,7 +62646,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://sauna-rakudatopenguin.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"10:00 am ー 12:00 pm","sourceUrl":"https://sauna-rakudatopenguin.com","checkedAt":"2026-12-06"}, {"label":"料金","value":"南極のお部屋（共有・90分）1名 4,500円／2名 8,000円／3名 11,000円。砂漠のお部屋（60分）1名 3,500円／2名 5,500円","sourceUrl":"https://sauna-rakudatopenguin.com","checkedAt":"2026-12-06"}, {"label":"電話","value":"055-225-3840","sourceUrl":"https://sauna-rakudatopenguin.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -62764,7 +62764,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.aoawo-naruto.com",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"〒772-0053 徳島県鳴門市鳴門町土佐泊浦字大毛16-45","sourceUrl":"https://www.aoawo-naruto.com/","checkedAt":"2026-12-04"}, {"label":"電話","value":"088-687-2580","sourceUrl":"https://www.aoawo-naruto.com/","checkedAt":"2026-12-04"}]
+    , {"label":"住所","value":"〒772-0053 徳島県鳴門市鳴門町土佐泊浦字大毛16-45","sourceUrl":"https://www.aoawo-naruto.com/","checkedAt":"2026-12-04"}, {"label":"電話","value":"088-687-2580","sourceUrl":"https://www.aoawo-naruto.com/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"1F露天風呂 月曜日 5:00～11:00／12:00～24:00、火曜日 5:00～9:00／15:00～24:00、水曜日～日曜日 5:00～10:00／12:00～24:00。8F展望風呂 月曜日 5:00～9:00／15:00～24:00、火曜日 5:00～11:00／12:00～24:00、水曜日～日曜日 5:00～12:00／15:00～24:00","sourceUrl":"https://www.aoawo-naruto.com/publics/index/105/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム塩化物泉","sourceUrl":"https://www.aoawo-naruto.com/publics/index/105/","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"リニューアル工事に伴い、2027年1月5日から4月30日まで全館休館します。リニューアルオープン後の2027年5月より、露天風呂・展望風呂は宿泊者専用となります","sourceUrl":"https://www.aoawo-naruto.com/pages/655/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63028,7 +63028,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://hitotsu-notojima.com",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"石川県七尾市能登島須曽町42-4","sourceUrl":"https://hitotsu-notojima.com","checkedAt":"2026-12-04"}, {"label":"電話","value":"0767-85-2150","sourceUrl":"https://hitotsu-notojima.com","checkedAt":"2026-12-04"}]
+    , {"label":"住所","value":"石川県七尾市能登島須曽町42-4","sourceUrl":"https://hitotsu-notojima.com","checkedAt":"2026-12-04"}, {"label":"電話","value":"0767-85-2150","sourceUrl":"https://hitotsu-notojima.com","checkedAt":"2026-12-04"}, {"label":"利用条件","value":"貸切スパ・サウナは、宿泊以外の方にもデイユースでご利用いただけます","sourceUrl":"https://hitotsu-notojima.com/spa/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63050,7 +63050,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ohtomari.com",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"〒926-0384 石川県七尾市大泊町29-67-1","sourceUrl":"https://www.ohtomari.com","checkedAt":"2026-12-05"}]
+    , {"label":"住所","value":"〒926-0384 石川県七尾市大泊町29-67-1","sourceUrl":"https://www.ohtomari.com","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"サウナ利用はチェックイン後〜22:00／翌朝7:00〜9:00","sourceUrl":"https://www.ohtomari.com","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナは一度に4名様まで。小学生・12歳以下のお子さまは、サウナエリアへの立ち入り・サウナの利用ができません","sourceUrl":"https://www.ohtomari.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63168,7 +63168,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.pavilio.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"10:00〜24:00（入館受付は閉店時間1時間前まで）","sourceUrl":"http://www.pavilio.jp/hiagari.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"入浴料 平日900円・土日祝1,000円／子供（3歳〜小学生）450円","sourceUrl":"http://www.pavilio.jp/hiagari.html","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"http://www.pavilio.jp/hiagari.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63184,7 +63184,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://kurbio.com",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"群馬県吾妻郡草津町草津226-63","sourceUrl":"http://kurbio.com/access.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"0120-89-0932（施設自身の電話としてアクセスページに表示）","sourceUrl":"http://kurbio.com/access.html","checkedAt":"2026-12-06"}]
+    , {"label":"住所","value":"群馬県吾妻郡草津町草津226-63","sourceUrl":"http://kurbio.com/access.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"0120-89-0932（施設自身の電話としてアクセスページに表示）","sourceUrl":"http://kurbio.com/access.html","checkedAt":"2026-12-06"}, {"label":"泉質","value":"酸性低張性高温泉（100％源泉かけ流し）","sourceUrl":"http://kurbio.com/onsen.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63213,7 +63213,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "si-akita-506"
     ],
     "name": "中通温泉こまちの湯 ドーミーイン秋田",
-    "officialUrl": "http://www.hotespa.net/hotels/akita",
+    "officialUrl": "https://www.dormy-hotels.com/dormyinn/hotels/akita/",
     "features": [],
     "facts": [
       {
@@ -63234,7 +63234,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.hotespa.net/hotels/akita",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 15:00～翌10:00（サウナのみ深夜1:00～早朝5:00は利用休止）","sourceUrl":"https://www.dormy-hotels.com/dormyinn/hotels/akita/spa","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム塩化物炭酸水素塩泉","sourceUrl":"https://www.dormy-hotels.com/dormyinn/hotels/akita/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青･タトゥー等をされている方のご入浴はお断りしております","sourceUrl":"https://www.dormy-hotels.com/dormyinn/hotels/akita/spa","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63431,7 +63431,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://ito-marinetown.co.jp/seasidespa",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"定休日","value":"年中無休","sourceUrl":"http://ito-marinetown.co.jp/facilities/businesshours","checkedAt":"2026-12-06"}, {"label":"泉質","value":"カルシウム、ナトリウム―塩化物・硫酸塩温泉","sourceUrl":"https://ito-marinetown.co.jp/seasidespa/aboutspa/","checkedAt":"2026-12-06"}, {"label":"住所","value":"静岡県伊東市湯川571-19（道の駅伊東マリンタウンの所在地）","sourceUrl":"http://ito-marinetown.co.jp/facilities/access","checkedAt":"2026-12-06"}, {"label":"電話","value":"0557-38-1811","sourceUrl":"http://ito-marinetown.co.jp/facilities/businesshours","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"休館日：2026年12月10日・11日、2027年3月11日・12日（館内施設メンテナンス）","sourceUrl":"http://ito-marinetown.co.jp/seasidespa","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63516,7 +63516,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://ff-h.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"テントサウナ 12:00~22:00（最終受付 20:30）","sourceUrl":"https://ff-h.jp/hotel/tenku_field/sauna/","checkedAt":"2026-12-06"}, {"label":"料金","value":"テントサウナ貸切 90分 一般 4,000円/室・宿泊者 2,000円/室／3時間 一般 8,000円/室・宿泊者 4,000円/室","sourceUrl":"https://ff-h.jp/hotel/tenku_field/sauna/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63618,7 +63618,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/inahoikoinosato/6784.html",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"泉質","value":"ナトリウム塩化物泉","sourceUrl":"https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/inahoikoinosato/6784.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63646,7 +63646,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.towada-oosakaya.com/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場は夜21:00まで（21:00より清掃）","sourceUrl":"http://www.towada-oosakaya.com/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63674,7 +63674,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.utenayu.co.jp/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 当日15:00～23:00／翌朝06:00～08:00。サウナは当日15:00～23:00","sourceUrl":"https://utenayu.co.jp/faq/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナは男性大浴場のみとなります","sourceUrl":"https://utenayu.co.jp/facilities/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
