@@ -4419,7 +4419,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "全室個室のプライベートサウナ（ドライサウナ、約85℃〜95℃設定、定員2名）。個室露天風呂（ラドン含有人工温泉）、客室ごとに異なる天然鉱石の岩盤浴、リクライニングチェア", "https://nagoyahotel-hoqa.jp/spa-sauna/"),
       factNov14("水風呂", "専用の水風呂はなく、ロウリュ用の砕氷（無料）での対応が案内されている", "https://nagoyahotel-hoqa.jp/spa-sauna/"),
       factNov14("利用条件", "ショートステイ/デイユースなどの日帰り利用が可能。完全個室のため男女での利用も可能。フェイスタオル・バスタオル・館内着・サウナマット等のレンタル・アメニティあり", "https://nagoyahotel-hoqa.jp/spa-sauna/"),
-    ],
+     {"label":"住所","value":"〒457-0071 愛知県名古屋市南区千竃通1丁目46-3","sourceUrl":"https://nagoyahotel-hoqa.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"052-825-2701","sourceUrl":"https://nagoyahotel-hoqa.jp/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"全室ラドン含有人工温泉完備","sourceUrl":"https://nagoyahotel-hoqa.jp/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-aichi-kanayama-hotel"], name: "名古屋金山ホテル", officialUrl: "https://kanayama-hotel.jp/",
@@ -4467,7 +4467,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "テントサウナ体験 4,000円（プライベートパーゴラ付きラグジュアリーテントのオプション体験）", "https://kabuku-co.jp/stay/glamping/"),
       factNov14("設備", "フィンランド式テントサウナ体験、ドラム缶風呂体験（いずれも有料オプション）", "https://kabuku-co.jp/stay/glamping/"),
       factNov14("利用条件", "テントサウナ体験は有料オプションで一部客室のみ用意あり。オプション体験は消灯の22:00まで利用可", "https://kabuku-co.jp/stay/glamping/"),
-    ],
+     {"label":"住所","value":"三重県志摩市阿児町志島876","sourceUrl":"https://kabuku-co.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0599-77-7369（総合案内／電話予約、10:00~18:00）","sourceUrl":"https://kabuku-co.jp/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-mie-sauna152", "si-80402"], name: "SAUNA152", officialUrl: "https://sauna152.com/",
@@ -4521,7 +4521,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "10:00〜翌朝9:00（23時間営業）", "https://ofurocafe-yumoriza.com/en/"),
       factNov14("設備", "弱アルカリ単純温泉（加水なし・加温あり・ろ過循環使用あり）、温泉泥パック、大衆演劇を無料で観劇できる芝居小屋", "https://ofurocafe-yumoriza.com/"),
       factNov14("利用条件", "刺青・タトゥのある方、皮膚に疾患のある方などは入館不可", "https://ofurocafe-yumoriza.com/"),
-    ],
+     {"label":"住所","value":"三重県四日市市生桑町311番地","sourceUrl":"https://ofurocafe-yumoriza.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"059-332-2611","sourceUrl":"https://ofurocafe-yumoriza.com/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"弱アルカリ単純温泉","sourceUrl":"https://ofurocafe-yumoriza.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"フリータイムコース 一般 平日1,480円（10:00〜翌9:00、最大23時間滞在可能）","sourceUrl":"https://ofurocafe-yumoriza.com/information","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-mie-sun-urashima"], name: "サン浦島 悠季の里", officialUrl: "https://www.sun-urashima.co.jp/",
@@ -4612,7 +4612,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "営業時間は10時～23時（受付：22時まで）", "https://www.nagashima-onsen.co.jp/yuami/spa/index.html"),
       factNov14("設備", "男女あわせて17種類の露天風呂や内湯が揃う33,000㎡の日本最大級の温泉施設。サウナ・シャワー室も用意。泉質はアルカリ性単純温泉（美肌の湯）", "https://www.nagashima-onsen.co.jp/yuami/spa/index.html"),
       factNov14("利用条件", "オフィシャルホテル併設。ご宿泊のお客様は無料で湯あみの島をご利用いただけます", "https://www.nagashima-onsen.co.jp/yuami/spa/index.html"),
-    ],
+     {"label":"住所","value":"〒511-1192 三重県桑名市長島町浦安333番地","sourceUrl":"https://www.nagashima-onsen.co.jp/yuami/access/index.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"0594-45-1111","sourceUrl":"https://www.nagashima-onsen.co.jp/yuami/access/index.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-mie-jab"], name: "天然温泉ジャブ", officialUrl: "https://jab53.com/",
@@ -4664,7 +4664,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "入浴料 大人・中学生 平日 一般820円・会員770円、土・日・祝 一般920円・会員870円。子供（4歳以上）全日350円、3歳以下は無料。美汗房（岩盤浴）大人・中学生750円、子供350円（別途入浴料が必要）", "https://hanashobu.com/suzuka/"),
       factNov14("設備", "熱気風炉（高温乾燥サウナ）、漢方蒸気風炉（スチーム）、熱塩風炉（塩サウナ）、水風呂、炭酸風呂、岩風呂、壷湯、露天炭酸風呂。天然温泉は源泉49.3度のアルカリ性単純温泉で100%かけ流し。美汗房では定期的にロウリュウサービスを実施", "https://hanashobu.com/suzuka/facilities/"),
       factNov14("水風呂", "水風呂あり（汗をかいた開いた毛穴を引き締めます。足から腰にかけてゆっくりとお入りください）", "https://hanashobu.com/suzuka/facilities/"),
-    ],
+     {"label":"住所","value":"三重県鈴鹿市庄野羽山4丁目20-3","sourceUrl":"https://hanashobu.com/suzuka/","checkedAt":"2026-12-06"}, {"label":"電話","value":"059-367-1126","sourceUrl":"https://hanashobu.com/suzuka/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"日曜~木曜・祝日 朝9:00~深夜1:00（最終受付 深夜0:00）／金・土・祝前日 朝9:00~深夜2:00（最終受付 深夜1:00）","sourceUrl":"https://hanashobu.com/suzuka/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-shiga-4545", "si-6012"], name: "スポック富士見", officialUrl: "https://fujimi-pool.com/",
@@ -4682,7 +4682,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "入浴1時間まで 大人700円・小人350円、延長300円/時間。入浴＆休憩（男性のみ）4時間2,000円・6時間2,500円。回数券7,000円（11枚綴り）", "https://www.greens.co.jp/taga/spa/"),
       factNov14("営業時間", "大浴場 12:00～翌10:00、サウナ 15:00～24:00", "https://www.greens.co.jp/taga/spa/"),
       factNov14("利用条件", "日帰り入浴可（宿泊者以外も利用可）。バスタオル貸出100円・フェイスタオル50円", "https://www.greens.co.jp/taga/spa/"),
-    ],
+     {"label":"住所","value":"滋賀県犬上郡多賀町敏満寺字西谷66-36","sourceUrl":"https://www.greens.co.jp/taga/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0749-48-1233","sourceUrl":"https://www.greens.co.jp/taga/","checkedAt":"2026-12-06"}, {"label":"設備","value":"サウナ併設。ボディーソープ、リンス・シャンプーなどのアメニティを常備","sourceUrl":"https://www.greens.co.jp/taga/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-shiga-2809"], name: "健康パークあざいバーデあざい", officialUrl: "http://www.kenkoupark.com/index.html",
@@ -4732,7 +4732,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "サウナ 9:00～18:00", "https://grc.dog/information"),
       factNov14("料金", "バレルサウナ利用2時間30分：薪ストーブtahti 平日11,000円、薪ilma 平日13,200円～、薪vuori 平日22,000円～、遠赤外線ガスpolku 平日11,000円（税込・2名分含む、土日祝・ハイシーズンは増額）", "https://grc.dog/information"),
       factNov14("設備", "バレルサウナ4棟（薪ストーブ3種・遠赤外線ガス1種）と山の湧き水の水風呂（WATER BATH）。シャワー施設利用料・サウナセットレンタル込み", "https://grc.dog/"),
-    ],
+     {"label":"住所","value":"兵庫県丹波市山南町金屋1023-5","sourceUrl":"https://grc.dog/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0795-86-8005","sourceUrl":"https://grc.dog/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-hyogo-4819"], name: "HOTTERS24 西宮上ヶ原店", officialUrl: "https://hotters24.com/nishinomiyauegahara/",
@@ -4752,7 +4752,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "プライベートサウナ（10平米、サウナストーブ2台、高温対応80℃～110℃、アロマ使用のロウリュウ可）、チラー付き水風呂、野外デッキ、シャワーブース", "https://simanoyadoya.jp/"),
       factNov14("水風呂", "チラー付き水風呂（温度管理されており夏も冷たい）", "https://simanoyadoya.jp/"),
       factNov14("利用条件", "1日1組限定・一棟貸切の宿泊施設（チェックイン16:00／チェックアウト11:00、最大5名）。食事の用意なし。サウナは滞在中24時間利用可能", "https://simanoyadoya.jp/"),
-    ],
+     {"label":"住所","value":"兵庫県淡路市中持531-3","sourceUrl":"https://simanoyadoya.jp/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-nara-2847"], name: "ほてい湯", officialUrl: "http://hoteiyu.iiyudana.net/index.html",
@@ -4814,7 +4814,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "サウナ・大浴場 中学生以上1,500円、小学生以下550円（タオル・館内着付）。女性専用岩盤浴 一般3,000円。朝風呂 中学生以上800円・小学生以下330円。貸切（1〜20名）30,000円", "https://goodblessgarden.com/shop"),
       factNov14("設備", "サウナ・大浴場のほか女性専用の岩盤浴やチムジルバン、漫画コーナー、食事処も備える複合施設。7周年記念の24時間熱波イベントなど熱波イベントを開催", "https://goodblessgarden.com/shop"),
       factNov14("利用条件", "キャビン宿泊可（1名様 月〜木・日・祝4,500円〜/泊、金・土・祝日前5,500円〜/泊、スパ施設利用無料）。貸切は同性での利用のみ", "https://goodblessgarden.com/shop"),
-    ],
+     {"label":"住所","value":"鳥取県米子市角盤町1-27-2","sourceUrl":"https://goodblessgarden.com/access","checkedAt":"2026-12-06"}, {"label":"電話","value":"0859-21-9996","sourceUrl":"https://goodblessgarden.com/shop","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"10:00〜25:00（最終入館 24:00）","sourceUrl":"https://goodblessgarden.com/shop","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://goodblessgarden.com/shop","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-tottori-4693", "si-tottori-9626"], name: "Nature Sauna", officialUrl: "https://tottori-camppark.jp/sauna.html",
@@ -4842,7 +4842,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("設備", "自家源泉「宝生の泉」の大浴場（男性・女性ともサウナあり）、露天風呂、貸切露天風呂（家族風呂）4ヶ所", "https://www.kaike-grandhotel.co.jp/kasuitei/bihadanoyu.html"),
       factNov14("利用条件", "日帰り入浴の受け入れはなし（宿泊者専用）。貸切露天風呂も宿泊のお客様のみ利用可", "https://www.kaike-grandhotel.co.jp/kasuitei/bihadanoyu.html"),
-     {"label":"住所","value":"〒683-0001 鳥取県米子市皆生温泉4丁目19-10","sourceUrl":"https://kaikeonsenkasuitei.jp/bihadanoyu.html","checkedAt":"2026-12-05"}],
+     {"label":"住所","value":"〒683-0001 鳥取県米子市皆生温泉4丁目19-10","sourceUrl":"https://kaikeonsenkasuitei.jp/bihadanoyu.html","checkedAt":"2026-12-05"}, {"label":"電話","value":"0859-33-0001","sourceUrl":"https://www.kaike-grandhotel.co.jp/kasuitei/bihadanoyu.html","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム・カルシウム-塩化物泉（等張性 中性 高温泉）","sourceUrl":"https://www.kaike-grandhotel.co.jp/kasuitei/bihadanoyu.html","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"日帰り入浴 15:00〜21:00","sourceUrl":"https://www.kaike-grandhotel.co.jp/kasuitei/bihadanoyu.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴 大人：1,500円／子供（3歳〜小学生）：750円","sourceUrl":"https://www.kaike-grandhotel.co.jp/kasuitei/bihadanoyu.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-tottori-719"], name: "日帰り温泉オーシャン", officialUrl: "http://www.ocean-g.com/index.html",
@@ -4871,7 +4871,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "5,000円（税込）／1枠（2名様）", "https://hotel-the-cliff.jp/sauna/"),
       factNov14("設備", "ヒノキ造りのプライベートサウナルーム。セルフロウリュで蒸気浴も可。海と空のパノラマビュー", "https://hotel-the-cliff.jp/sauna/"),
       factNov14("利用条件", "宿泊者（ステイゲスト）のみ利用可。完全時間帯予約制で、宿泊予約の際にオプションの「スパ」より希望の時間枠を予約。サウナルームは1組ごとに貸切", "https://hotel-the-cliff.jp/sauna/"),
-    ],
+     {"label":"住所","value":"島根県出雲市多伎町久村1870 B1F","sourceUrl":"https://hotel-the-cliff.jp/access/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0853-86-3300（9:00 - 18:00）","sourceUrl":"https://hotel-the-cliff.jp/access/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-okayama-4818"], name: "HOTTERS24 岡山今店", officialUrl: "https://hotters24.com/okayamaima/",
@@ -4953,7 +4953,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "銭湯。サウナ、休憩スペース（畳）あり。備長炭で湯をきれいにし、ブラックシリカを使用", "http://www.inariyu.com/index.html"),
           {"label":"営業時間","value":"11:00～23:00","sourceUrl":"http://www.inariyu.com","checkedAt":"2026-11-29"},
       {"label":"定休日","value":"毎月第3木曜日","sourceUrl":"http://www.inariyu.com","checkedAt":"2026-11-29"},
- ],
+  {"label":"住所","value":"広島県広島市南区宇品海岸2-5-2","sourceUrl":"http://www.inariyu.com/index.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"082-251-2811","sourceUrl":"http://www.inariyu.com/index.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-hiroshima-730"], name: "お湯処 美福", officialUrl: "http://www.mifuku-yu.co.jp/mobile/",
@@ -4970,7 +4970,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "24時間年中無休", "https://www.grand-sauna.com/hiroshima/"),
       factNov14("設備", "オートロウリュサウナ、カプセルルーム（個室カプセルあり）、レストラン、ボディケア。アウフグース・熱波イベントを開催", "https://www.grand-sauna.com/hiroshima/"),
       factNov14("利用条件", "男性専用", "https://www.grand-sauna.com/hiroshima/"),
-    ],
+     {"label":"住所","value":"広島県広島市中区薬研堀6番17号","sourceUrl":"https://www.grand-sauna.com/hiroshima/access/","checkedAt":"2026-12-06"}, {"label":"電話","value":"082-246-2626","sourceUrl":"https://www.grand-sauna.com/hiroshima/access/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休（24時間営業）","sourceUrl":"https://www.grand-sauna.com/hiroshima/access/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-hiroshima-3510"], name: "スーパー銭湯 ゆらら", officialUrl: "https://yurara.ichifujinetwork.co.jp/",
