@@ -10540,7 +10540,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "設備", value: "樽型のバレルサウナを新設。男女それぞれの浴場に露天風呂も新たに整備した。大浴場は硫黄温泉", sourceUrl: "https://onsen-sumika.com/", checkedAt: "2026-11-22" },
       { label: "水風呂", value: "ラジウム鉱泉と硫黄水風呂（各40人可）を備える。奇数日と偶数日で男女の浴場が入れ替わる", sourceUrl: "https://onsen-sumika.com/", checkedAt: "2026-11-22" },
       { label: "営業時間", value: "日帰り入浴は午前6時〜午後8時30分", sourceUrl: "https://onsen-sumika.com/", checkedAt: "2026-11-22" },
-    ],
+     {"label":"住所","value":"〒018-0321 秋田県にかほ市前川菱潟1","sourceUrl":"https://onsen-sumika.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0184-38-3883","sourceUrl":"https://onsen-sumika.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴 サービスタイム（6:00～11:00）500円／通常（11:00～21:00）600円／土日祝日 700円","sourceUrl":"https://onsen-sumika.com/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"毎月第二水曜日（変更する場合があります）","sourceUrl":"https://onsen-sumika.com/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"単純硫黄冷鉱泉（低張性、中性、冷鉱泉）","sourceUrl":"https://onsen-sumika.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-ishikawa-2187"], name: "極楽湯 金沢野々市店", officialUrl: "https://www.gokurakuyu.ne.jp/tempo/nonoichi/index.html",
@@ -10549,7 +10549,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "料金", value: "おとな（中学生以上）は平日860円・土日祝960円、こども（4才〜小学生）は450円。3才以下は入館無料。回数券は10枚綴り7,500円（すべて税込）", sourceUrl: "https://www.gokurakuyu.ne.jp/tempo/nonoichi/index.html", checkedAt: "2026-11-22" },
       { label: "営業時間", value: "お風呂は平日9:00〜25:00、土日祝6:00〜25:00（最終受付24:20）", sourceUrl: "https://www.gokurakuyu.ne.jp/tempo/nonoichi/index.html", checkedAt: "2026-11-22" },
       { label: "利用条件", value: "入れ墨・ファッションタトゥー・タトゥーシールのある方は入館できない", sourceUrl: "https://www.gokurakuyu.ne.jp/tempo/nonoichi/index.html", checkedAt: "2026-11-22" },
-    ],
+     {"label":"住所","value":"〒921-8816 石川県野々市市若松町18-1","sourceUrl":"https://www.gokurakuyu.ne.jp/tempo/nonoichi/index.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"076-294-2641","sourceUrl":"https://www.gokurakuyu.ne.jp/tempo/nonoichi/index.html","checkedAt":"2026-12-06"}, {"label":"泉質","value":"塩化物泉","sourceUrl":"https://www.gokurakuyu.ne.jp/tempo/nonoichi/ofuro/index.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-mie-gokurakuyu-tsu"], name: "極楽湯 津店", officialUrl: "https://www.gokurakuyu.ne.jp/tempo/tsu/",
@@ -10788,7 +10788,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "営業時間", value: "大浴場は5:00〜24:00、年中無休", sourceUrl: "https://takashige-group.jp/asunaro", checkedAt: "2026-11-26" },
       { label: "料金", value: "入浴料は大人（中学生以上）530円、小人（小学生）200円、幼児（小学生未満）100円", sourceUrl: "https://takashige-group.jp/asunaro", checkedAt: "2026-11-26" },
       { label: "設備", value: "かけ流しの天然温泉とサウナルームがある", sourceUrl: "https://takashige-group.jp/asunaro", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"〒030-0136 青森県青森市牛館松枝6-3","sourceUrl":"https://takashige-group.jp/asunaro","checkedAt":"2026-12-06"}, {"label":"電話","value":"017-739-5911","sourceUrl":"https://takashige-group.jp/asunaro","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム塩化物泉（食塩泉・弱アルカリ性低拡張性低温泉）","sourceUrl":"https://takashige-group.jp/asunaro","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://takashige-group.jp/asunaro","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-akita-1255"], name: "かみおか温泉嶽の湯", officialUrl: "https://www.dakenoyu.jp/", status: "suspended",
@@ -10804,7 +10804,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "営業時間", value: "5:30〜22:00（冬季は5:30〜21:30）", sourceUrl: "https://tamanoyu.club/", checkedAt: "2026-11-26" },
       { label: "料金", value: "入浴料は大人¥400〜、お子様¥150〜", sourceUrl: "https://tamanoyu.club/", checkedAt: "2026-11-26" },
       { label: "設備", value: "源泉100%かけ流しの温泉とサウナ、砂風呂がある", sourceUrl: "https://tamanoyu.club/", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"〒992-0118 山形県米沢市上新田2300-1","sourceUrl":"https://tamanoyu.club/pricing","checkedAt":"2026-12-06"}, {"label":"電話","value":"0238-37-4126","sourceUrl":"https://tamanoyu.club/pricing","checkedAt":"2026-12-06"}, {"label":"泉質","value":"アルカリ性単純泉とナトリウム塩化物泉の2種類（源泉100%かけ流し）","sourceUrl":"https://tamanoyu.club/facilities","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青のある方、暴力団関係者の方のご入館はお断りしております","sourceUrl":"https://tamanoyu.club/guide","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-toyama-317"], name: "スーパー銭湯 満天の湯 魚津店", officialUrl: "https://www.manten-yu.co.jp/uozu",
@@ -10813,7 +10813,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "営業時間", value: "8:00−23:00（最終受付22:30）、年中無休", sourceUrl: "https://www.manten-yu.co.jp/uozu", checkedAt: "2026-11-26" },
       { label: "料金", value: "大人（中学生以上）は朝風呂（〜10時）700円・一般（10時〜）850円、中人（小学生）は朝風呂300円・一般380円、小人（5才以下）100円", sourceUrl: "https://www.manten-yu.co.jp/uozu", checkedAt: "2026-11-26" },
       { label: "設備", value: "立山の湯（奇数日は男性・偶数日は女性）はスチームサウナ（塩サウナ）、早月の湯（奇数日は女性・偶数日は男性）はスチームサウナ（ハーブミストサウナ）", sourceUrl: "https://www.manten-yu.co.jp/uozu", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"〒937-0851 富山県魚津市住吉535-1","sourceUrl":"https://www.manten-yu.co.jp/uozu","checkedAt":"2026-12-06"}, {"label":"電話","value":"0765-24-4126","sourceUrl":"https://www.manten-yu.co.jp/uozu","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://www.manten-yu.co.jp/uozu","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-ishikawa-2192"], name: "C.C.Z 松任海浜温泉", officialUrl: "https://hakusan-spa2.com/",
@@ -10830,7 +10830,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "営業時間", value: "大浴殿（アパスパ福井片町）は6:00～25:00、年中無休", sourceUrl: "https://www.apahotel.com/hotel/hokuriku/fukui/fukui-katamachi", checkedAt: "2026-11-26" },
       { label: "料金", value: "大浴殿の外来入浴は3時間1,200円（税込・フェイスタオル/バスタオル付）、宿泊者は無料", sourceUrl: "https://www.apahotel.com/hotel/hokuriku/fukui/fukui-katamachi", checkedAt: "2026-11-26" },
       { label: "設備", value: "天然温泉の大浴殿に露天風呂があり、男女共に高温サウナと水風呂を完備", sourceUrl: "https://www.apahotel.com/hotel/hokuriku/fukui/fukui-katamachi", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"〒910-0023 福井県福井市順化1-16-7","sourceUrl":"https://www.apahotel.com/hotel/hokuriku/fukui/fukui-katamachi","checkedAt":"2026-12-06"}, {"label":"泉質","value":"アルカリ性単純温泉（低張性・アルカリ性・高温泉）","sourceUrl":"https://www.apahotel.com/hotel/hokuriku/fukui/fukui-katamachi","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休（大浴場 6:00～25:00）","sourceUrl":"https://www.apahotel.com/hotel/hokuriku/fukui/fukui-katamachi","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["kyoto-user-l36i5j"], name: "Machiya de SAUNA", officialUrl: "https://www.nazuna.co/property/machiyadesauna/",
@@ -10839,7 +10839,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "設備", value: "1階に本格的なサウナ・水風呂・広々としたお風呂がある", sourceUrl: "https://www.nazuna.co/property/machiyadesauna/", checkedAt: "2026-11-26" },
       { label: "利用条件", value: "一棟貸しの宿で、宿泊可能人数は5人まで", sourceUrl: "https://www.nazuna.co/property/machiyadesauna/", checkedAt: "2026-11-26" },
       { label: "利用条件", value: "チェックイン15:00-20:00、チェックアウト11:00", sourceUrl: "https://www.nazuna.co/property/machiyadesauna/", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"〒601-8001 京都市南区東九条室町30-26","sourceUrl":"https://www.nazuna.co/property/machiyadesauna/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["ikitai-tottori-iwado-base"], name: "IWADO BASE", officialUrl: "https://iwadobase.jp/",
@@ -10848,7 +10848,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "設備", value: "バレルサウナが2台あり（〜4名用・予約制）", sourceUrl: "https://iwadobase.jp/", checkedAt: "2026-11-26" },
       { label: "水風呂", value: "水風呂は地下水を使用", sourceUrl: "https://iwadobase.jp/", checkedAt: "2026-11-26" },
       { label: "料金", value: "バレルサウナ1台ごとの貸し切り90分で1名4,400円（会員は月1回無料・2回目以降2,200円、同伴者3,300円）", sourceUrl: "https://iwadobase.jp/", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"〒689-0102 鳥取市福部町細川367","sourceUrl":"https://iwadobase.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0857-33-0303","sourceUrl":"https://iwadobase.jp/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"会員制の施設に移行する（現在はビジターの利用料を頂戴していないが、将来は利用料を頂戴する予定）","sourceUrl":"https://iwadobase.jp/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["sc2025-kolme-kyla", "si-okayama-81919"], name: "sauna kolme kylä", officialUrl: "https://sauna-kolme-kyla.jp/",
@@ -10870,7 +10870,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "営業時間", value: "24時間営業・年中無休", sourceUrl: "https://sauna.furec.jp/", checkedAt: "2026-11-26" },
       { label: "設備", value: "110°Cを超える高温サウナで毎日ロウリュを実施する、男性専科の施設", sourceUrl: "https://sauna.furec.jp/", checkedAt: "2026-11-26" },
       { label: "水風呂", value: "水風呂は17℃", sourceUrl: "https://sauna.furec.jp/", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"広島県福山市伏見町4-33 5F","sourceUrl":"https://sauna.furec.jp/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休（24時間営業）","sourceUrl":"https://sauna.furec.jp/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"男性専用の施設。タトゥー・入れ墨のある方はご利用出来ません","sourceUrl":"https://sauna.furec.jp/guide","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-kagawa-811"], name: "あかね温泉", officialUrl: "https://akaneonsen.com/",
@@ -10902,7 +10902,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "営業時間", value: "入浴は朝6:00〜深夜2:00（最終受付 深夜1:30）、岩盤浴は朝6:00〜深夜1:30。休館日は年中無休", sourceUrl: "https://www.ryusenjinoyu.com/spametsaotaka/", checkedAt: "2026-11-26" },
       { label: "設備", value: "3つのサウナと3種の水風呂があり、ドラゴンサウナでは毎時00分にドラゴンロウリュを実施", sourceUrl: "https://www.ryusenjinoyu.com/spametsaotaka/", checkedAt: "2026-11-26" },
       { label: "水風呂", value: "深さ157cmの深水風呂や水温一桁台の水風呂など3種", sourceUrl: "https://www.ryusenjinoyu.com/spametsaotaka/", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"〒270-0128 千葉県流山市おおたかの森西一丁目15番1","sourceUrl":"https://www.ryusenjinoyu.com/spametsaotaka/","checkedAt":"2026-12-06"}, {"label":"電話","value":"04-7178-3726","sourceUrl":"https://www.ryusenjinoyu.com/spametsaotaka/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://www.ryusenjinoyu.com/spametsaotaka/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"入れ墨・タトゥー（シール類を含む）をされている方はお断りいたします。ただし、当店指定のカバーシール2枚のみで覆えるサイズのタトゥーであれば貼ったうえで店内をご利用いただけます","sourceUrl":"https://www.ryusenjinoyu.com/spametsaotaka/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-tokyo-9134"], name: "黄金湯", officialUrl: "https://koganeyu.com",
