@@ -9899,7 +9899,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "入館料 大人870円、小人440円。八汗房（岩盤浴）大人800円、小人400円", "https://www.mizukinoyu.com/map.html"),
       factNov14("設備", "高濃度炭酸泉の大浴場、スタジアムサウナ（熱波風炉）で2時間に1回スタッフによるロウリュウアトラクション、熱風風炉でプロペラによるオートロウリュウが1時間に1回、岩盤浴ゾーンは8種類の発汗処", "https://mizukinoyu.com/bath.html"),
       factNov14("利用条件", "刺青・タトゥーのある方の入場はお断り", "https://www.mizukinoyu.com/map.html"),
-    ],
+     {"label":"住所","value":"〒660-0081 尼崎市蓬川町295番地3","sourceUrl":"http://www.mizukinoyu.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["hyogo-user-cz61n0"], name: "名湯 宝乃湯", officialUrl: "https://takaranoyu.jp/",
@@ -9908,7 +9908,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "入浴 10:00～24:00（最終受付23:00）、岩盤浴 10:00～23:00（最終受付22:00）", "https://takaranoyu.jp/"),
       factNov14("定休日", "年中無休（臨時メンテナンス日を除く）", "https://takaranoyu.jp/"),
       factNov14("設備", "男女浴室ともに屋内風呂1槽・露天風呂6種9槽、ロウリュサウナ、塩サウナ、女性浴室のみミストサウナ。自動ロウリュサウナは80℃～90℃。源泉かけ流しの黄金泉、岩盤浴施設5室、食事処あり", "https://takaranoyu.jp/"),
-    ],
+     {"label":"住所","value":"〒665-0874 兵庫県宝塚市中筋3丁目3番1号","sourceUrl":"https://takaranoyu.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0797-82-1126","sourceUrl":"https://takaranoyu.jp/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）平日 会員950円／一般1,050円、土日祝 会員1,000円／一般1,100円。小人（小学生以下）一律400円","sourceUrl":"https://takaranoyu.jp/price/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"含炭酸 ナトリウムー塩化物強塩温泉（高張性・中性・温泉）。療養泉にも指定。源泉名は「黄金泉」","sourceUrl":"https://takaranoyu.jp/spa/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"暴力団、反社会組織関係者、並びにその関係者の方、刺青、タトゥー（シール、ペイント含む）のある方のご入館はお断りいたします","sourceUrl":"https://takaranoyu.jp/price/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["hyogo-user-ttbeet"], name: "有馬温泉 太閤の湯", officialUrl: "https://www.taikounoyu.com/",
@@ -9935,7 +9935,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "6:00～23:30（最終受付23:00）", "https://uharanoyu.com/"),
       factNov14("料金", "大人（中学生以上）平日1,200円・土日祝1,300円、朝風呂（6時～9時入館・10時までに退館）平日850円・土日祝900円、小人（3歳～小学生）平日650円・土日祝700円、2歳以下無料。バスタオル+フェイスタオル1セット無料", "https://uharanoyu.com/"),
       factNov14("利用条件", "岩盤浴は9:00～22:30（最終受付22:00）、平日800円・土日祝900円。中学生以上のみ利用可、岩盤浴のみの利用は不可", "https://uharanoyu.com/"),
-    ],
+     {"label":"住所","value":"〒658-0052 兵庫県神戸市東灘区住吉東町4-1-3","sourceUrl":"https://uharanoyu.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"078-854-1126","sourceUrl":"https://uharanoyu.com/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム塩化物泉（地下1,089mから湧出、源泉かけ流し）","sourceUrl":"https://www.uharanoyu.com/facility/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-wakayama-4547", "si-wakayama-6255"], name: "幸福湯(和歌山)", officialUrl: "https://kofukuyu.com/",
@@ -9987,7 +9987,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "大浴場のご利用時間 6時～9時まで、11時～24時まで。家族風呂は16時～21時まで", "https://www.keisenkaku.com/html/onsen.html"),
       factNov14("設備", "男女大浴場に内湯・ジェットバス・サウナ・水風呂完備し、庭園露天風呂がある。貸切の家族風呂は事前予約制", "https://www.keisenkaku.com/html/onsen.html"),
       factNov14("水風呂", "男性大浴場・女性大浴場とも水風呂完備", "https://www.keisenkaku.com/html/onsen.html"),
-    ],
+     {"label":"住所","value":"〒682-0122 鳥取県東伯郡三朝町山田180","sourceUrl":"https://www.keisenkaku.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0858-43-0828","sourceUrl":"https://www.keisenkaku.com/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"含放射能／ナトリウム・塩化物泉、含放射能／単純泉（三朝温泉）","sourceUrl":"https://www.keisenkaku.com/html/onsen.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-tottori-3562"], name: "白鳳の里 淀江ゆめ温泉", officialUrl: "http://www.hakuhou.jp/",
@@ -9996,7 +9996,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "平日10:00～21:00（最終受付20:30）、土日祝10:00～22:00（最終受付21:00）", "http://www.hakuhou.jp/"),
       factNov14("定休日", "毎月第4水曜日（祝日の場合は翌日）", "http://www.hakuhou.jp/"),
       factNov14("設備", "源泉かけ流しの日帰り温泉施設で、サウナも完備。館内にレストランゆめ亭がある", "http://www.hakuhou.jp/"),
-    ],
+     {"label":"電話","value":"0859-56-6801（淀江ゆめ温泉直通）","sourceUrl":"https://www.hakuhou.jp/contact","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人 850円、中高生 600円、3歳〜小学生 450円","sourceUrl":"https://www.hakuhou.jp/onsen","checkedAt":"2026-12-06"}, {"label":"泉質","value":"アルカリ性単純泉（pH8.7）","sourceUrl":"https://www.hakuhou.jp/onsen","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-shimane-758"], name: "おろち湯ったり館", officialUrl: "http://unnan-ud.com/orochi/",
@@ -10277,7 +10277,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "温泉・サウナはホテル宿泊者は無料。レディースデー参加費2,200円／ホテル宿泊者は無料", "https://new-nishino.co.jp/news/events/ladysday/"),
       factNov14("設備", "大浴場、フィンランドサウナ（アロマ水ロウリュ実施）、備長炭蒸気サウナ（低温サウナ）あり。入泉料にタオル、館内着、シャンプー類等を含む", "https://new-nishino.co.jp/news/events/ladysday/"),
       factNov14("利用条件", "温泉・サウナは男性専用。女性は月1回のレディースデーのみ利用可", "https://new-nishino.co.jp/news/events/ladysday/"),
-    ],
+     {"label":"住所","value":"〒892-0843 鹿児島県鹿児島市千日町13-24","sourceUrl":"http://www.new-nishino.co.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"099-224-3232","sourceUrl":"http://www.new-nishino.co.jp/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-kagoshima-925"], name: "奄美体験交流館", officialUrl: "https://kenkoudotakara.org/", status: "suspended",
@@ -10465,7 +10465,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "設備", value: "30名が同時に利用できる本格フィンランド式サウナ。オートロウリュを備える", sourceUrl: "https://baba-sauna.com/", checkedAt: "2026-11-22" },
       { label: "水風呂", value: "水温約16℃・水深90cmの水風呂。潜水もできる", sourceUrl: "https://baba-sauna.com/", checkedAt: "2026-11-22" },
       { label: "利用条件", value: "男性専用施設", sourceUrl: "https://baba-sauna.com/", checkedAt: "2026-11-22" },
-    ],
+     {"label":"住所","value":"東京都新宿区高田馬場2-1-1 センテニアルタワー2階","sourceUrl":"https://baba-sauna.com/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"8:00〜23:00（最終受付22:00）","sourceUrl":"https://baba-sauna.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-mie-sarubino", "si-2935"], name: "大山田温泉 さるびの", officialUrl: "https://www.sarubino.com/",
@@ -10474,7 +10474,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "料金", value: "大人800円、小人400円、シルバー（70歳以上）650円、障がい者400円、障がい児200円。3歳未満は無料。回数券は12枚綴り（大人8,000円など）で有効期限は1年間", sourceUrl: "https://www.sarubino.com/?page_id=25", checkedAt: "2026-11-22" },
       { label: "営業時間", value: "10:00〜21:00（入浴最終受付20:30）", sourceUrl: "https://www.sarubino.com/?page_id=25", checkedAt: "2026-11-22" },
       { label: "定休日", value: "毎週火曜日（火曜日が祝祭日の場合は営業）", sourceUrl: "https://www.sarubino.com/?page_id=25", checkedAt: "2026-11-22" },
-     ],
+      {"label":"住所","value":"三重県伊賀市上阿波2953","sourceUrl":"https://www.sarubino.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0595-48-0268","sourceUrl":"https://www.sarubino.com/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム-炭酸水素塩・塩化物温泉","sourceUrl":"https://www.sarubino.com/?page_id=14","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-saitama-hakujyu"], name: "おふろcafé 白寿の湯", officialUrl: "https://ofurocafe-hakujyu.com/",
