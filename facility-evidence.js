@@ -10407,7 +10407,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("設備", "1階お風呂にミストサウナ完備。アメニティ表記にサウナ、露天風呂（温泉以外）・ジャグジーあり", "https://www.airbnb.jp/rooms/1199849915634981495"),
       factNov14("利用条件", "ゲスト8人、寝室2室、ベッド4、66㎡、1日1組の一棟貸し（舟屋）。車椅子利用の方は1級障害者手帳提示で宿泊料金の50%を返金と明記", "https://www.airbnb.jp/rooms/1199849915634981495"),
-    ],
+     {"label":"住所","value":"〒626-0424 京都府与謝郡伊根町亀島893（高級舟宿 Kansha）","sourceUrl":"https://www.ine-kankou.jp/inn/kansha","checkedAt":"2026-12-06"}, {"label":"料金","value":"25,000円～","sourceUrl":"https://www.ine-kankou.jp/inn/kansha","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-1995"], name: "スパ&ホテル 舞浜ユーラシア", officialUrl: "https://my-spa.jp/spa/",
@@ -25311,7 +25311,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.linnashotels.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"サウナ時間／13:00-15:00、16:00-18:00、19:00-21:00","sourceUrl":"https://www.linnashotels.com/kanazawa/sauna/","checkedAt":"2026-12-06"}, {"label":"料金","value":"120分 6,000円（税込）","sourceUrl":"https://www.linnashotels.com/kanazawa/sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"ご予約はご宿泊の方のみ、予約制となっております","sourceUrl":"https://www.linnashotels.com/kanazawa/sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -42324,7 +42324,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       {"label": "住所", "value": "〒621-0013 京都府亀岡市大井町並河2丁目737", "sourceUrl": "https://6ishiki.jp/en/access_en/", "checkedAt": "2026-11-27"},
       {"label": "設備", "value": "総ヒノキ造りのプライベートサウナ。温度を自分で設定でき、アロマ水によるセルフロウリュが楽しめる", "sourceUrl": "https://6ishiki.jp/en/sauna_en/", "checkedAt": "2026-11-27"},
-    ],
+     {"label":"利用条件","value":"サウナは22:00〜5:00の間は利用できません（近隣の住宅地のため）","sourceUrl":"https://6ishiki.jp/en/rooms_en/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-4181"], name: "ANAホリデイ・インリゾート宮崎", officialUrl: "https://www.anahirmiyazaki.com/hotspa",
@@ -42422,7 +42422,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       {"label": "住所", "value": "〒913-0064 福井県坂井市三国町安島58-31-8", "sourceUrl": "https://mrt.villas/", "checkedAt": "2026-11-27"},
       {"label": "設備", "value": "宿泊棟Uranusにはプールとセルフロウリュ可能なサウナ、Jupiterには岩盤浴と屋外プール、ジャグジー、サウナを完備", "sourceUrl": "https://mrt.villas/", "checkedAt": "2026-11-27"},
-    ],
+     {"label":"電話","value":"0120-295-151（9:00～18:00）","sourceUrl":"https://mrt.villas/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-78719"], name: "COCOFURO かが浴場", officialUrl: "https://cocofuro.com/kagayokujo/",
@@ -45986,7 +45986,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.fav-lux.com/hotel/hidatakayama/",
         "checkedAt": "2026-11-28"
       }
-    ]
+    , {"label":"電話","value":"050-1794-3945","sourceUrl":"https://www.fav-lux.com/hotel/hidatakayama/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -49510,7 +49510,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://namiterrace-geisei.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"営業時間","value":"午前／6:00〜10:00、午後／15:00〜21:00","sourceUrl":"https://namiterrace-geisei.com/sauna.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"ご宿泊者のみのご利用となります。男女混合となっておりますので水着の着用をお願いします","sourceUrl":"https://namiterrace-geisei.com/sauna.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51490,7 +51490,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://kashi-kiri.jp/maruta-susami/cottage",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"〒649-2621 和歌山県西牟婁郡すさみ町周参見55","sourceUrl":"https://kashi-kiri.jp/maruta-susami/cottage","checkedAt":"2026-12-04"}]
+  , {"label":"住所","value":"〒649-2621 和歌山県西牟婁郡すさみ町周参見55","sourceUrl":"https://kashi-kiri.jp/maruta-susami/cottage","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"昼の部：11時〜15時、夜の部：15時〜19時","sourceUrl":"https://kashi-kiri.jp/maruta-susami/sisetu","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -53609,7 +53609,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   {"ids":["si-78663"],"name":"sauna stillness","officialUrl":"http://www.sowhg.com/","features":[],"facts":[{"label":"住所","value":"〒879-5101 大分県由布市湯布院町塚原44-7","sourceUrl":"http://www.sowhg.com/","checkedAt":"2026-11-29"},{"label":"設備","value":"貸切サウナ「Stillness」は薪サウナと天然水の水風呂（2m×2m、深さ1m、天然水約4,000L）、森を望む外気浴を備える。貸切サウナと寝室がひとつになった「泊まれるサウナ棟」もある（運営は湯布院塚原高原センス・オブ・ワンダー）","sourceUrl":"http://www.sowhg.com/","checkedAt":"2026-11-29"},{"label":"利用条件","value":"サウナは時間枠で利用可能（別料金）","sourceUrl":"http://www.sowhg.com/","checkedAt":"2026-11-29"},{"label":"電話","value":"0977-85-5066","sourceUrl":"http://www.sowhg.com/","checkedAt":"2026-11-29"}]},
   {"ids":["si-78766"],"name":"OKUKUJI BASE CAMP","officialUrl":"https://basecamp-ibr.com","features":[],"facts":[{"label":"設備","value":"北欧・エストニアスタイルの屋外バレルサウナを一棟まるごと貸し切れるキャンプ施設。水風呂、休憩スペースも併せて利用できる","sourceUrl":"https://basecamp-ibr.com","checkedAt":"2026-11-29"},{"label":"利用条件","value":"サウナは午前または午後の3時間（サウナ・バレルバス・外気浴スペース利用2.5時間＋シャワー・着替え0.5時間）での利用が基本。サウナだけの利用も可能","sourceUrl":"https://basecamp-ibr.com","checkedAt":"2026-11-29"}, {"label":"住所","value":"〒319-3523 茨城県大子町袋田3708-1","sourceUrl":"https://basecamp-ibr.com","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"営業時間 10:00～17:00（通年営業。定休日は毎週水曜日・元旦）。バレルサウナは午前の部（10:00～13:00）と午後の部（13:00～16:00）の3時間貸切制","sourceUrl":"https://basecamp-ibr.com","checkedAt":"2026-12-05"}]},
   {"ids":["si-79381"],"name":"SAUTEL","officialUrl":"https://sautel.jp","features":[],"facts":[{"label":"住所","value":"〒321-3321 栃木県芳賀郡芳賀町下高根沢大字4030−50","sourceUrl":"https://sautel.jp","checkedAt":"2026-11-29"},{"label":"設備","value":"檜のサウナと栃木の天然地下水の水風呂がある。男性専用の日帰りサウナ利用案内がある","sourceUrl":"https://sautel.jp","checkedAt":"2026-11-29"},{"label":"利用条件","value":"日帰りサウナは男性専用","sourceUrl":"https://sautel.jp","checkedAt":"2026-11-29"},{"label":"電話","value":"028-677-5252","sourceUrl":"https://sautel.jp","checkedAt":"2026-11-29"}]},
-  {"ids":["si-79539"],"name":"MOTOSU BASE","officialUrl":"https://windfall-llc.com/","features":[],"facts":[{"label":"住所","value":"〒401-0337 山梨県南都留郡富士河口湖町本栖218-316","sourceUrl":"https://windfall-llc.com/","checkedAt":"2026-11-29"},{"label":"設備","value":"国産ヒノキを使用した樽型（バレル）サウナ小屋がある、本栖湖から徒歩7分のサウナ付き貸別荘","sourceUrl":"https://windfall-llc.com/","checkedAt":"2026-11-29"}]},
+  {"ids":["si-79539"],"name":"MOTOSU BASE","officialUrl":"https://windfall-llc.com/","features":[],"facts":[{"label":"住所","value":"〒401-0337 山梨県南都留郡富士河口湖町本栖218-316","sourceUrl":"https://windfall-llc.com/","checkedAt":"2026-11-29"},{"label":"設備","value":"国産ヒノキを使用した樽型（バレル）サウナ小屋がある、本栖湖から徒歩7分のサウナ付き貸別荘","sourceUrl":"https://windfall-llc.com/","checkedAt":"2026-11-29"}, {"label":"利用条件","value":"定員6名、1日1組限定の貸し切りです","sourceUrl":"https://windfall-llc.com/","checkedAt":"2026-12-06"}]},
   {"ids":["si-79655"],"name":"sauna&bath NiHITARU","officialUrl":"https://nihitaru.com","features":[],"facts":[{"label":"住所","value":"〒135-0016 東京都江東区東陽4丁目5番9号","sourceUrl":"https://nihitaru.com","checkedAt":"2026-11-29"},{"label":"営業時間","value":"週末は金曜13:30〜25:30（深夜営業）、土曜9:00〜23:30、日曜8:30〜23:30。水曜は朝ウナ営業6:30〜12:00","sourceUrl":"https://nihitaru.com","checkedAt":"2026-11-29"},{"label":"定休日","value":"毎週月曜日","sourceUrl":"https://nihitaru.com","checkedAt":"2026-11-29"},{"label":"利用条件","value":"客自身によるアウフグース、セルフロウリュ、アロマの持ち込みは禁止","sourceUrl":"https://nihitaru.com","checkedAt":"2026-11-29"}]},
   {"ids":["si-80007"],"name":"WEINS PARK U-BASE CAMP BATH & SAUNA","officialUrl":"https://u-base.jp/camp/ebina/bath","features":[],"facts":[{"label":"設備","value":"水素浴とサウナの温浴施設。水風呂にまで水素を導入した100°C設定のドライサウナがあり、「大地の湯」「起源の湯」の2タイプのお風呂がある","sourceUrl":"https://u-base.jp/camp/ebina/bath","checkedAt":"2026-11-29"}, {"label":"住所","value":"〒243-0422 神奈川県海老名市中新田3290-1","sourceUrl":"https://u-base.jp/camp/ebina/bath","checkedAt":"2026-12-06"}, {"label":"電話","value":"046-235-6204","sourceUrl":"https://u-base.jp/camp/ebina/bath","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"10:00〜22:00（最終受付19:00）。営業日は土日のみ（金・月が祝日の場合は営業）","sourceUrl":"https://u-base.jp/camp/ebina/bath","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人1,500円、こども（小学生）500円。未就学児は無料、中学生以上は大人料金","sourceUrl":"https://u-base.jp/camp/ebina/bath","checkedAt":"2026-12-06"}]},
   {"ids":["si-80223"],"name":"くらすサウナつるぎ","officialUrl":"https://kurasusaunatsurugi.jp","features":[],"facts":[{"label":"住所","value":"〒936-0844 富山県滑川市寺町183-1","sourceUrl":"https://kurasusaunatsurugi.jp","checkedAt":"2026-11-29"},{"label":"設備","value":"本格的なフィンランド式サウナと地下40mからの地下水の水風呂がある、1日1組限定の一棟貸しサウナの宿","sourceUrl":"https://kurasusaunatsurugi.jp","checkedAt":"2026-11-29"},{"label":"利用条件","value":"1日1組限定の一棟貸し","sourceUrl":"https://kurasusaunatsurugi.jp","checkedAt":"2026-11-29"}]},
@@ -155894,7 +155894,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-06"
       }
     ]
-  }
+  },
+
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
