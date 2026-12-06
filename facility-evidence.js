@@ -45723,7 +45723,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://sasauna.com/",
         "checkedAt": "2026-11-28"
       }
-    ]
+    , {"label":"料金","value":"1,500円（ドリンク飲み放題付き）","sourceUrl":"https://sasauna.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"男性専用施設です。また未就学児のお子様は保護者同伴であってもご利用いただけません","sourceUrl":"https://sasauna.com/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -45936,7 +45936,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.centurymarina.com/spa/",
         "checkedAt": "2026-11-28"
       }
-    ]
+    , {"label":"電話","value":"0138-23-2121","sourceUrl":"https://www.centurymarina.com/spa/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム-塩化物強塩泉（中性高張性高温泉）","sourceUrl":"https://www.centurymarina.com/spa/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青・タトゥーがある方も、当ホテルが定めるルールを守って頂ける方に関しましてはご入浴頂けます","sourceUrl":"https://www.centurymarina.com/spa/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -46002,7 +46002,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://blanc-fuji.com/",
         "checkedAt": "2026-11-28"
       }
-    , {"label":"電話","value":"0555-28-6299","sourceUrl":"https://blanc-fuji.com/","checkedAt":"2026-12-05"}]
+    , {"label":"電話","value":"0555-28-6299","sourceUrl":"https://blanc-fuji.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"サウナはチェックインから当日24時まで、チェックアウト日は7時から10時までご利用可能です","sourceUrl":"https://blan-c.com/fuji/faq/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -46052,7 +46052,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://gift-takayama.com/",
         "checkedAt": "2026-11-28"
       }
-    ]
+    , {"label":"電話","value":"0577-32-6210（ご予約・お問い合わせ）","sourceUrl":"https://gift-takayama.com/spa/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム炭酸泉／弱アルカリ性","sourceUrl":"https://gift-takayama.com/spa/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"タトゥーの大小にかかわらず、大浴場をご利用いただけません","sourceUrl":"https://gift-takayama.com/faq/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -46152,7 +46152,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://earthboat.jp/nasu",
         "checkedAt": "2026-11-28"
       }
-    , {"label":"営業時間","value":"チェックイン 15:00／チェックアウト 10:00","sourceUrl":"https://earthboat.jp/nasu","checkedAt":"2026-12-05"}]
+    , {"label":"営業時間","value":"チェックイン 15:00／チェックアウト 10:00","sourceUrl":"https://earthboat.jp/nasu","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"未就学児（0〜6歳）は人数カウントなし、追加料金なしでご利用いただけます","sourceUrl":"https://earthboat.jp/qa","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -46318,7 +46318,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://kinosuke-himaka.com/",
         "checkedAt": "2026-11-28"
       }
-    , {"label":"電話","value":"0569-68-2448","sourceUrl":"https://kinosuke-himaka.com/","checkedAt":"2026-12-05"}]
+    , {"label":"電話","value":"0569-68-2448","sourceUrl":"https://kinosuke-himaka.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"6:00～23:00","sourceUrl":"https://kinosuke-himaka.com/sauna.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"パブリック料金 2,900円～／貸切料金 19,000円～","sourceUrl":"https://kinosuke-himaka.com/sauna.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"男女混浴利用の予約制サウナで、水着を着てご利用いただきます","sourceUrl":"https://kinosuke-himaka.com/sauna.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -46368,7 +46368,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://takashige-group.jp/oobiraki/",
         "checkedAt": "2026-11-28"
       }
-    ]
+    , {"label":"電話","value":"0172-88-1280","sourceUrl":"https://takashige-group.jp/oobiraki/","checkedAt":"2026-12-06"}, {"label":"料金","value":"入浴料金 大人（中学生以上）530円。入浴チケット 5,300円（11回分）","sourceUrl":"https://takashige-group.jp/oobiraki/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://takashige-group.jp/oobiraki/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
