@@ -152730,7 +152730,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.itinoyu.com/koga/price.html",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"営業時間","value":"営業時間は9時～24時（土日祝日は7時～24時、最終受付23時）。年中無休","sourceUrl":"https://www.itinoyu.com/koga/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -155806,7 +155806,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-06"
       }
     ]
-  }
+  },
+
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
