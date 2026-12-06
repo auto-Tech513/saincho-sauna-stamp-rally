@@ -47372,7 +47372,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://gajucamp.com/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"〒641-0004 和歌山県和歌山市和田905-3","sourceUrl":"https://gajucamp.com/%e4%bc%9a%e7%a4%be%e6%a6%82%e8%a6%81/","checkedAt":"2026-12-05"}]
+  , {"label":"住所","value":"〒641-0004 和歌山県和歌山市和田905-3","sourceUrl":"https://gajucamp.com/%e4%bc%9a%e7%a4%be%e6%a6%82%e8%a6%81/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"テントサウナ＆露天ジャグジー風呂は1時間制。半袖、半ズボン、水着、サンダルのご準備をお願いします","sourceUrl":"http://gajucamp.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -47490,7 +47490,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.ooedoonsen.jp/taoya-wakura/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"050-3615-3456（大江戸温泉物語の公式予約サイトの施設情報に当館の電話として掲載）","sourceUrl":"https://go-ooedoonsen.reservation.jp/ja/hotels/taoya-wakura","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"サウナ 15:00～24:00／7:00〜10:00（大浴場・露天風呂は15:00～24:00／2:00～10:00）","sourceUrl":"https://www.ooedoonsen.jp/taoya-wakura/onsen/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム・カルシウム-塩化物泉（高張性・弱アルカリ性・高温泉）","sourceUrl":"https://www.ooedoonsen.jp/taoya-wakura/onsen/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -47840,7 +47840,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.lakesideglamping-tottori.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0858-41-2322","sourceUrl":"https://www.lakesideglamping-tottori.com/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム-塩化物・硫酸塩泉（低張性・中性・高温泉）※客室温泉（東郷温泉）のもの","sourceUrl":"https://www.lakesideglamping-tottori.com/pickup/hotspring/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナ利用は事前予約制となります。サウナは水着着用でのご利用となります","sourceUrl":"https://www.lakesideglamping-tottori.com/sauna","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48008,7 +48008,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.hotel-livemax.com/hokkaido/sapporo_odorikoen/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"011-219-4400","sourceUrl":"https://www.hotel-livemax.com/hokkaido/sapporo_odorikoen/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48036,7 +48036,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.uds-hotels.com/yuen/sapporo/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"011-271-1126","sourceUrl":"https://www.uds-hotels.com/yuen/sapporo/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"単純温泉（源泉は登別市カルルス温泉から運搬）","sourceUrl":"https://www.uds-hotels.com/yuen/sapporo/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48166,7 +48166,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.midorinokaze-resort.com/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"0570-026574（運営会社・野口観光グループの予約・お問い合わせ窓口として当施設の公式ページに表示。予約受付時間10:00～17:00）","sourceUrl":"https://midorinokaze-resort.com/","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"0570-026574（運営会社・野口観光グループの予約・お問い合わせ窓口として当施設の公式ページに表示。予約受付時間10:00～17:00）","sourceUrl":"https://midorinokaze-resort.com/","checkedAt":"2026-12-05"}, {"label":"泉質","value":"単純温泉（低張性弱アルカリ性高温泉）","sourceUrl":"https://midorinokaze-resort.com/spa","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"日中の11:00〜15:00、深夜1:30〜4:00は清掃、男女入れ替えのためご利用いただけません。女性浴場ご利用の際、男の子のご入場は未就学児童までとさせて頂きます","sourceUrl":"https://midorinokaze-resort.com/spa","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48194,7 +48194,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.takimotokan.co.jp/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0143-84-2111","sourceUrl":"http://www.takimotokan.co.jp/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"日帰り入浴 受付時間 9:00～18:00","sourceUrl":"https://takimotokan.co.jp/ja/day_spa/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴 大人2,500円／小人1,500円","sourceUrl":"https://takimotokan.co.jp/ja/day_spa/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48272,7 +48272,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://yuraku.tv/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"054-639-1126","sourceUrl":"http://yuraku.tv/contents/NOD6/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"9:00〜21:00（最終受付20:30）","sourceUrl":"http://yuraku.tv/contents/NOD6/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"月曜日（祝祭日の場合は翌平日）、年末年始","sourceUrl":"http://yuraku.tv/contents/NOD6/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム-炭酸水素塩・塩化物温泉（低張性-弱アルカリ性・低温泉）","sourceUrl":"http://yuraku.tv/contents/NOD14/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"混浴ができる年齢は6歳までです。浴室・脱衣所ではカメラ・携帯電話等の液晶機器のご利用は禁止です","sourceUrl":"http://yuraku.tv/info/DIV1/533221.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48300,7 +48300,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://hmihotelgroup.com/sainosato/relaxation/index.html",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0537-24-1111（代表）","sourceUrl":"https://hmihotelgroup.com/sainosato/relaxation/index.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"入館料 1,100円（税込）。シルバーデー（月曜日・60歳以上の方）とレディースデー（水曜日・大人の女性の方）は950円","sourceUrl":"https://hmihotelgroup.com/sainosato/relaxation/index.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"入れ墨・ワンポイントタトゥー・入れ墨シールをされている方の入浴はお断りさせていただきます。お子様の混浴は7歳未満までとさせていただきます","sourceUrl":"https://hmihotelgroup.com/sainosato/relaxation/index.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48356,7 +48356,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://izuglam385.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0558-36-4200","sourceUrl":"https://izuglam385.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48474,7 +48474,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.sunhatoya.co.jp/home/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"料金","value":"日帰り 海底温泉「お魚風呂」入浴プラン 2,000円（お一人様、税込）","sourceUrl":"https://www.sunhatoya.co.jp/higaeri/index.html","checkedAt":"2026-12-05"}]
+  , {"label":"料金","value":"日帰り 海底温泉「お魚風呂」入浴プラン 2,000円（お一人様、税込）","sourceUrl":"https://www.sunhatoya.co.jp/higaeri/index.html","checkedAt":"2026-12-05"}, {"label":"電話","value":"0557-36-4126（日帰り温泉「大漁苑」は0557-38-4126）","sourceUrl":"http://www.sunhatoya.co.jp/home/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"海底温泉「お魚風呂」早朝5:00〜深夜1:00","sourceUrl":"https://www.sunhatoya.co.jp/onsen/onsen/index.html","checkedAt":"2026-12-06"}, {"label":"泉質","value":"含塩化土類・弱食塩泉（海底1,000mより汲み上げた単純泉）","sourceUrl":"https://www.sunhatoya.co.jp/onsen/onsen/index.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青・タトゥー（類似のシール等含む）のある方はご利用を禁止させて頂いております。ラッシュガード等で隠されていても同様です","sourceUrl":"https://www.sunhatoya.co.jp/onsen/onsen/index.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
