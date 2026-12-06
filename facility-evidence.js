@@ -7673,7 +7673,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: [],
     facts: [
       factNov14("料金", "大人450円・小人（3歳以上中学生まで）300円・大人回数券（6回分）2,250円（令和6年1月1日改定）。家族風呂は廃止、3歳未満は無料", "https://www.town.taragi.lg.jp/material/files/group/16/ebisunoyuryoukin.pdf"),
-     {"label":"設備","value":"乾式サウナがあり、利用可能日は男性が偶数日・女性が奇数日","sourceUrl":"https://www.town.taragi.lg.jp/gyousei/kurashi/ebisunoyu/ebisunoyu/2558.html","checkedAt":"2026-12-04"}],
+     {"label":"設備","value":"乾式サウナがあり、利用可能日は男性が偶数日・女性が奇数日","sourceUrl":"https://www.town.taragi.lg.jp/gyousei/kurashi/ebisunoyu/ebisunoyu/2558.html","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"午後3時30分から午後9時30分まで","sourceUrl":"https://www.town.taragi.lg.jp/gyousei/soshiki/juminhoken/ebisunoyu/3422.html","checkedAt":"2026-12-06"}, {"label":"定休日","value":"毎月第2火曜日（但し、当該日が祝祭日の場合はその翌日）","sourceUrl":"https://www.town.taragi.lg.jp/gyousei/soshiki/juminhoken/ebisunoyu/3422.html","checkedAt":"2026-12-06"}, {"label":"住所","value":"熊本県球磨郡多良木町大字多良木1561番地","sourceUrl":"https://www.town.taragi.lg.jp/gyousei/soshiki/juminhoken/ebisunoyu/3422.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"0966-49-1212","sourceUrl":"https://www.town.taragi.lg.jp/gyousei/soshiki/juminhoken/ebisunoyu/3422.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-oita-821"], name: "スーパー温泉やまなみの湯", officialUrl: "http://diamondgroup.co.jp/yamanaminoyu/beppu/",
@@ -24611,7 +24611,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://newsunpia-tsuruga.co.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0770-24-2112（予約専用）","sourceUrl":"https://newsunpia-tsuruga.co.jp/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -26208,7 +26208,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.saspa99.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0956-28-5151","sourceUrl":"https://www.saspa99.jp/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -69465,7 +69465,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.city.ono.fukui.jp/kanko/kanko-joho/guide/urarakan.html",
         "checkedAt": "2026-12-06"
       }
-    ]
+    , {"label":"住所","value":"福井県大野市南六呂師169-136","sourceUrl":"https://www.ono-kankou.jp/spot/urarakan","checkedAt":"2026-12-06"}, {"label":"電話","value":"0779-67-7007","sourceUrl":"https://www.ono-kankou.jp/spot/urarakan","checkedAt":"2026-12-06"}, {"label":"定休日","value":"月曜日（祝日の場合はその翌日）、1月1日、施設の点検整備期間","sourceUrl":"https://www.ono-kankou.jp/spot/urarakan","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）：大野市民700円、大野市民（65歳以上）600円、大野市民以外800円","sourceUrl":"https://www.ono-kankou.jp/spot/urarakan","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -69814,7 +69814,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yoshino-kankou.jp/stay/002553.html",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"定休日","value":"無休","sourceUrl":"https://yoshino-kankou.jp/stay/002553.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"一棟貸しで、最大15名までお泊りいただけます","sourceUrl":"https://yoshino-kankou.jp/stay/002553.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -71759,7 +71759,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://mio-sabae.jp/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"0778-53-0490","sourceUrl":"http://mio-sabae.jp/access.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -83814,7 +83814,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.rio-hotels.co.jp/tsuchiura",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場：15:00～翌9:00／サウナ：15:00～24:00、5:00～9:00","sourceUrl":"https://www.rio-hotels.co.jp/tsuchiura/bath.html","checkedAt":"2026-12-06"}, {"label":"泉質","value":"塩化物湯（医薬部外品、承認番号23015DZX10015000）","sourceUrl":"https://www.rio-hotels.co.jp/tsuchiura/bath.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"タトゥー・刺青の方、泥酔している方のご利用はご遠慮ください","sourceUrl":"https://www.rio-hotels.co.jp/tsuchiura/bath.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"029-824-1211","sourceUrl":"https://www.rio-hotels.co.jp/tsuchiura/details.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
