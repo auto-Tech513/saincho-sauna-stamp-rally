@@ -314,7 +314,7 @@ export const CURATED_FACILITY_EVIDENCE = [
       factNov8("営業時間", "9時～24時（最終受付23時）", "https://www.yurakirari.com/kirari/tsukuba/"),
       factNov8("料金", "入館料（税込）大人：平日1,300円 / 土・休日1,500円。小学生：平日750円 / 土・休日850円。岩盤浴・温熱房：平日450円 / 土・休日600円。カード入館回数券（10回分）12,000円", "https://www.yurakirari.com/kirari/tsukuba/price.html"),
       factNov8("利用条件", "未就学児は入館不可", "https://www.yurakirari.com/kirari/tsukuba/price.html"),
-    ],
+     {"label":"住所","value":"〒305-0831 茨城県つくば市西大橋614-1","sourceUrl":"https://www.yurakirari.com/kirari/tsukuba","checkedAt":"2026-12-06"}, {"label":"電話","value":"029-846-2641","sourceUrl":"https://www.yurakirari.com/kirari/tsukuba","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム－塩化物泉（低張性･弱アルカリ性･温泉）","sourceUrl":"https://www.yurakirari.com/kirari/tsukuba/spa.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-hokkaido-15"], name: "ニコーリフレ",
@@ -328,7 +328,7 @@ export const CURATED_FACILITY_EVIDENCE = [
       factNov8("営業時間", "大浴殿（天然温泉アパスパ金沢中央）6:00～24:00、年中無休。宿泊者は入浴無料", "https://www.apahotel.com/hotel/hokuriku/07_kanazawa-chuou/"),
       factNov8("料金", "外来入浴は1日1,200円（税込、フェイスタオル・バスタオル付き）。入泉回数券（6枚綴り）5,500円（税込）", "https://www.apahotel.com/hotel/hokuriku/07_kanazawa-chuou/"),
       factNov8("設備", "岩盤浴（ヒーリングルーム）は14:00～22:30、別途500円（宿泊者も有料）", "https://www.apahotel.com/hotel/hokuriku/07_kanazawa-chuou/"),
-    ],
+     {"label":"泉質","value":"ナトリウム-塩化物泉","sourceUrl":"https://www.apahotel.com/spa/kanazawa-chuo","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-kanagawa-1993"], name: "おふろの王様 港南台店",
@@ -350,7 +350,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     facts: [
       factNov8("営業時間", "朝8:00～深夜1:00（最終受付 深夜0:00）。金曜日・土曜日・祝日の前日は朝8:00～深夜2:00（最終受付 深夜1:00）", "http://aratae.jp/"),
       factNov8("休館日", "店休日は第2水曜日", "http://aratae.jp/"),
-     {"label":"住所","value":"徳島県徳島市南田宮1丁目2番8号","sourceUrl":"http://aratae.jp","checkedAt":"2026-11-30"}],
+     {"label":"住所","value":"徳島県徳島市南田宮1丁目2番8号","sourceUrl":"http://aratae.jp","checkedAt":"2026-11-30"}, {"label":"利用条件","value":"入れ墨・タトゥー（シール類を含む）をされている方、暴力団関係者、過度の飲酒をされている方の入館はお断りいたします","sourceUrl":"https://aratae.jp/guide.html","checkedAt":"2026-12-06"}],
   },
   // 2026-11-08: facility added at the owner's request (Instagram @8seas_sauna).
   // All values read on the official site https://8sauna.jp/ the same day.
@@ -374,7 +374,7 @@ export const CURATED_FACILITY_EVIDENCE = [
       factNov8("営業時間", "10:00～深夜0:00（最終受付23:30）", "https://www.fukunoyu.co.jp/"),
       factNov8("定休日", "年中無休（年2～3回、設備点検のため休館あり）", "https://www.fukunoyu.co.jp/"),
       factNov8("料金", "入館料 大人（中学生以上）平日1,000円／土日祝特1,000円、子ども（3歳～小学生）平日300円／土日祝特400円、学割 全日700円、岩盤浴 全日1,000円", "https://www.fukunoyu.co.jp/"),
-    ],
+     {"label":"住所","value":"〒486-0812 愛知県春日井市大泉寺町220-1","sourceUrl":"https://www.fukunoyu.co.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0568-83-2683","sourceUrl":"https://www.fukunoyu.co.jp/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-tokyo-keio-takaosan"], name: "京王高尾山温泉 / 極楽湯", officialUrl: "https://www.takaosan-onsen.jp/",
@@ -427,7 +427,7 @@ export const CURATED_FACILITY_EVIDENCE = [
       factNov8("営業時間", "平日 10:00～翌2:00／土日祝 6:00～翌2:00（受付終了 翌1:30）", "https://www.gokurakuyu.com/hirakata/hirakata.html"),
       factNov8("定休日", "毎月第3水曜日", "https://www.gokurakuyu.com/hirakata/hirakata.html"),
       factNov8("料金", "入浴料 大人（中学生以上）600円、小学生200円、幼児（3歳以上）100円、2歳以下無料", "https://www.gokurakuyu.com/hirakata/hirakata.html"),
-    ],
+     {"label":"住所","value":"大阪府枚方市招提田近3-8-1","sourceUrl":"https://www.gokurakuyu.com/hirakata/hirakata.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"072-867-4126","sourceUrl":"https://www.gokurakuyu.com/hirakata/hirakata.html","checkedAt":"2026-12-06"}, {"label":"設備","value":"高濃度炭酸泉をはじめ、露天岩風呂や生薬風呂、広さが自慢のサウナ＆水風呂があります","sourceUrl":"https://www.gokurakuyu.com/hirakata/hirakata.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"暴力団、並びにその関係者とみなされる方、刺青、タトゥー（シール含む）、泥酔の方はご入館を固くお断りします","sourceUrl":"https://www.gokurakuyu.com/hirakata/hirakata.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-osaka-gokurakuyu-ibaraki"], name: "極楽湯 茨木店", officialUrl: "https://www.rakuspa.com/",
@@ -482,7 +482,7 @@ export const CURATED_FACILITY_EVIDENCE = [
       factNov8("営業時間", "午前10:00～翌朝9:00（深夜0:00～朝6:00は大浴場清掃のため入浴不可）", "https://www.manyo.co.jp/futomi/"),
       factNov8("定休日", "年中無休", "https://www.manyo.co.jp/futomi/"),
       factNov8("料金", "入館料 大人（中学生以上）1,800円、子ども（小学生）700円、幼児（3才以上）300円", "https://www.manyo.co.jp/futomi/"),
-    ],
+     {"label":"住所","value":"〒061-3776 北海道石狩郡当別町太美町1695","sourceUrl":"https://manyo.co.jp/futomi/access/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0133-26-2130","sourceUrl":"https://manyo.co.jp/futomi/access/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-hokkaido-manyo-asahikawa"], name: "旭川高砂台 万葉の湯", officialUrl: "https://www.manyo.co.jp/asahikawa/",
@@ -500,7 +500,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     facts: [
       factNov8("営業時間", "日帰り入浴 11:00～20:00（最終入場19:00）", "https://www.ooedoonsen.jp/kimitsu/day_trip/"),
       factNov8("料金", "日帰り入浴 大人 平日620円／土日祝800円／繁忙日1,000円、小学生 平日320円／土日祝470円／繁忙日590円、幼児 平日120円／土日祝140円／繁忙日170円、3歳未満無料", "https://www.ooedoonsen.jp/kimitsu/day_trip/"),
-     {"label":"住所","value":"〒292-1144 千葉県君津市法木384-119","sourceUrl":"https://www.ooedoonsen.jp/kimitsu/","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒292-1144 千葉県君津市法木384-119","sourceUrl":"https://www.ooedoonsen.jp/kimitsu/","checkedAt":"2026-12-04"}, {"label":"利用条件","value":"入れ墨・タトゥーのある方は大浴場をご利用いただけません。ただし、当館指定のカバーシール（有料）を貼って、入れ墨・タトゥーが完全に覆える場合に限り、大浴場をご利用いただけます","sourceUrl":"https://www.ooedoonsen.jp/kimitsu/day_trip/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-tokyo-yurakunosato-akishima"], name: "昭島温泉 湯楽の里", officialUrl: "https://www.yurakirari.com/akishima/",
@@ -536,7 +536,7 @@ export const CURATED_FACILITY_EVIDENCE = [
       factNov8("営業時間", "入館 9:00～24:00（最終受付23:00）", "https://www.ousama2603.com/hanakoganei/"),
       factNov8("定休日", "年中無休", "https://www.ousama2603.com/hanakoganei/"),
       { label: "営業状況", value: "2026年4月からリニューアル工事のため休館中。2026年12月9日にリニューアルオープン予定（公式お知らせ）", sourceUrl: "https://www.ousama2603.com/news/680/", checkedAt: "2026-12-06" },
-    ],
+     {"label":"住所","value":"〒187-0003 東京都小平市花小金井南町3-9-10","sourceUrl":"https://www.ousama2603.com/hanakoganei/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0570-02-2603","sourceUrl":"https://www.ousama2603.com/hanakoganei/","checkedAt":"2026-12-06"}, {"label":"料金","value":"入館料金：平日 大人（中学生以上）会員1,100円・一般1,200円／土・日・祝日 大人 会員1,250円・一般1,320円","sourceUrl":"https://www.ousama2603.com/hanakoganei/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-aichi-corona-handa"], name: "天然温泉コロナの湯 半田店", officialUrl: "https://www.korona.co.jp/onsen/han/",
@@ -546,7 +546,7 @@ export const CURATED_FACILITY_EVIDENCE = [
       factNov8("営業時間", "月～金 9:00～23:00（最終受付22:30）／土・日 7:00～23:00（最終受付22:30）", "https://www.korona.co.jp/onsen/han/"),
       factNov8("定休日", "4ヶ月に一度メンテナンス休館日あり（年3回不定休）", "https://www.korona.co.jp/onsen/han/"),
       factNov8("料金", "入泉料 大人（中学生以上）平日900円／土・日・祝1,000円、小人（3歳～小学生）400円、2歳以下無料", "https://www.korona.co.jp/onsen/han/"),
-    ],
+     {"label":"住所","value":"愛知県半田市旭町3-11-1","sourceUrl":"https://www.korona.co.jp/onsen/han/","checkedAt":"2026-12-06"}, {"label":"電話","value":"050-1726-7283","sourceUrl":"https://www.korona.co.jp/onsen/han/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-chiba-1750"], name: "大江戸温泉物語 浦安万華郷", officialUrl: "https://www.ooedoonsen.jp/",
@@ -675,7 +675,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     features: [],
     facts: [
       factNov8("大浴場・サウナ", "6:00～10:00 / 15:00～24:00", "https://www.apahotel.com/resort/sapporo/"),
-    ],
+     {"label":"住所","value":"〒005-0804 北海道札幌市南区川沿4条2丁目1-1","sourceUrl":"https://www.apahotel.com/resort/sapporo/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-hotel-candeo-01"], name: "カンデオホテルズ半田", officialUrl: "https://www.candeohotels.com/ja/aichi-handa/",
@@ -795,7 +795,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     features: [],
     facts: [
       factNov8("大浴場・サウナ", "15:00～24:00／6:00～10:00", "https://www.daiwaroynet.jp/matsue-ekimae/"),
-    ],
+     {"label":"住所","value":"〒690-0003 島根県松江市朝日町590-10","sourceUrl":"https://www.daiwaroynet.jp/matsue-ekimae/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0852-61-3255","sourceUrl":"https://www.daiwaroynet.jp/matsue-ekimae/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-hotel-dormy-01"], name: "天然温泉 つつじの湯 ドーミーインEXPRESS豊橋", officialUrl: "https://dormy-hotels.com/dormyinn/hotels/toyohashi/",
@@ -1027,7 +1027,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     features: [],
     facts: [
       factNov8("大浴場・サウナ", "15：00～翌10：00（サウナのみ深夜1：00～早朝5：00は利用休止）", "https://dormy-hotels.com/dormyinn/hotels/chitose"),
-    ],
+     {"label":"住所","value":"〒066-0063 北海道千歳市幸町4丁目20番地1号","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/chitose","checkedAt":"2026-12-06"}, {"label":"電話","value":"0123-29-6050","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/chitose","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-hotel-dormy-30"], name: "天然温泉 天都の湯 ドーミーイン網走", officialUrl: "https://dormy-hotels.com/dormyinn/hotels/abashiri/",
@@ -1115,7 +1115,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     features: [],
     facts: [
       factNov8("大浴場・サウナ", "15:00～2:00 / 5:00～10:00", "https://www.route-inn.co.jp/hotel_list/miyagi/index_hotel_id_664/"),
-    ],
+     {"label":"住所","value":"〒984-0011 宮城県仙台市若林区六丁の目西町1-60","sourceUrl":"https://www.route-inn.co.jp/hotel_list/miyagi/index_hotel_id_664/","checkedAt":"2026-12-06"}, {"label":"電話","value":"050-5864-0360","sourceUrl":"https://www.route-inn.co.jp/hotel_list/miyagi/index_hotel_id_664/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-hotel-routeinn-06"], name: "ホテルルートイン京都久御山", officialUrl: "https://www.route-inn.co.jp/hotel_list/kyoto/index_hotel_id_737/",
@@ -1171,7 +1171,7 @@ export const CURATED_FACILITY_EVIDENCE = [
     features: [],
     facts: [
       factNov8("大浴場・サウナ", "15:00～2:00 / 5:00～10:00", "https://www.route-inn.co.jp/hotel_list/shizuoka/index_hotel_id_26/"),
-    ],
+     {"label":"住所","value":"〒427-0104 静岡県島田市井口1194","sourceUrl":"https://www.route-inn.co.jp/hotel_list/shizuoka/index_hotel_id_26/","checkedAt":"2026-12-06"}, {"label":"電話","value":"050-1724-9779","sourceUrl":"https://www.route-inn.co.jp/hotel_list/shizuoka/index_hotel_id_26/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-hotel-routeinn-13"], name: "ホテルルートイン千葉浜野-東京湾岸道-", officialUrl: "https://www.route-inn.co.jp/hotel_list/chiba/index_hotel_id_674/",
