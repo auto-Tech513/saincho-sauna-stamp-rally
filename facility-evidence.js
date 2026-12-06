@@ -2608,7 +2608,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["個室"],
     facts: [
       factNov14("利用条件", "完全予約制の個室サウナ（ROOM1～4）。ROOM1～3は1～2名、ROOM4は1～4名。予約はスタート1時間前まで、14日先まで可能", "https://akasakasauna.hacomono.jp/reserve/schedule/1/1/"),
-    ],
+     {"label":"設備","value":"部屋はスタンダードルーム3室（定員2名）とVIPルーム1室（定員4名）。全室に水風呂を完備し、水温は14〜17℃に設定されています。全室オートアウフグース機能を搭載しています","sourceUrl":"https://www.private-sauna.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"03-6441-0079","sourceUrl":"https://www.private-sauna.jp/policy.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"スタンダードルーム90分6,000円・120分9,000円、プレミアムVIPルーム120分15,000円","sourceUrl":"https://www.private-sauna.jp/policy.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-tokyo-524"], name: "サウナ&カプセル サンフラワー", officialUrl: "http://www.sunflower-capsule.com/",
@@ -5251,7 +5251,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["ロウリュあり"],
     facts: [
       factNov14("設備", "ロウリュサウナがあり、毎週日曜は男性サウナで「朝から夜までロウリュ」、毎週金曜は「チャレンジロウリュ」を実施（公式トップの案内）", "http://www.kenkou-mura.com/"),
-    ],
+     {"label":"住所","value":"〒769-0201 香川県綾歌郡宇多津町浜一番丁6番地10","sourceUrl":"https://utazu-kanko.jp/tourism/708.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"0877-49-2600","sourceUrl":"https://utazu-kanko.jp/tourism/708.html","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"24時間営業","sourceUrl":"https://utazu-kanko.jp/tourism/708.html","checkedAt":"2026-12-06"}, {"label":"定休日","value":"原則第2木曜日（詳細は施設ホームページで確認）","sourceUrl":"https://utazu-kanko.jp/tourism/708.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-ehime-3744"], name: "たかのこの湯", officialUrl: "http://takanokono.jp/hotspring/",
@@ -7633,7 +7633,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: [],
     facts: [
       factNov14("利用条件", "日帰り入浴施設（太宰府市内、竈門神社から一番近くにある日帰り入浴施設と公式プロフィールに記載）", "https://www.instagram.com/tsukushi_no_yu/"),
-    ],
+     {"label":"料金","value":"大浴場（入館料）：平日800円／土日祝900円","sourceUrl":"https://tsukushino-yu.com/about/payment.html","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"平日16:00～24:00／土日祝11:00～24:00（家族風呂最終受付は24:00）","sourceUrl":"https://tsukushino-yu.com/about/payment.html","checkedAt":"2026-12-06"}, {"label":"定休日","value":"毎週水曜日","sourceUrl":"https://tsukushino-yu.com/about/payment.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-saga-3571"], name: "佐賀ぽかぽか温泉", officialUrl: "https://www.souyu.co.jp/shisetsu/saga_pokapoka",
@@ -7651,7 +7651,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["温泉付き"],
     facts: [
       factNov14("設備", "源泉かけ流しの高濃度炭酸泉（別名「心臓の湯」）", "https://furusato.jal.co.jp/goods/detail/fa198ee9260aaafcf12a3979655fcad3"),
-    ],
+     {"label":"住所","value":"〒859-3725 長崎県東彼杵郡波佐見町長野郷558-3","sourceUrl":"https://www.373nodenen.com/about","checkedAt":"2026-12-06"}, {"label":"電話","value":"0956-76-9008","sourceUrl":"https://www.373nodenen.com/about","checkedAt":"2026-12-06"}, {"label":"泉質","value":"炭酸水素塩泉／高濃度炭酸泉","sourceUrl":"https://www.373nodenen.com/spa","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）：平日800円／土日祝850円","sourceUrl":"https://www.373nodenen.com/spa","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-yamaguchi-3653", "si-3631"], name: "海眺の宿 あいお荘", officialUrl: "http://www.aioso.com/spa/", status: "suspended",
@@ -155833,7 +155833,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-06"
       }
     ]
-  }
+  },
+
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
