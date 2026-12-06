@@ -90921,7 +90921,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dansetsu.solarehotels.com/sapporo/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 15:00〜25:00、6:00〜10:00","sourceUrl":"https://dansetsu.solarehotels.com/sapporo/spa/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"アルカリ性単純温泉","sourceUrl":"https://dansetsu.solarehotels.com/sapporo/spa/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"大浴場・サウナは宿泊者専用で無料です。サウナのご利用は中学生（13歳）以上とさせていただきます。異性の大浴場に入浴できるお子さまの年齢は6歳（未就学児）までとなります","sourceUrl":"https://dansetsu.solarehotels.com/sapporo/spa/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -91017,7 +91017,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.fuusauna.com/",
         "checkedAt": "2026-11-30"
       }
-    , {"label":"料金","value":"FOREST（新棟エリア）スタンダードコース（2時間）3,000円/名（貸切ではない）、貸切コース（2時間・最大4名まで）9,500円（1組料金）","sourceUrl":"https://www.fuusauna.com/forest","checkedAt":"2026-12-05"}]
+    , {"label":"料金","value":"FOREST（新棟エリア）スタンダードコース（2時間）3,000円/名（貸切ではない）、貸切コース（2時間・最大4名まで）9,500円（1組料金）","sourceUrl":"https://www.fuusauna.com/forest","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"日帰りでサウナのみご利用のお客様は、屋外シャワーボックスをご利用いただきます。水風呂、外気浴スペースは屋外にございますが、雨天の場合も決行致します","sourceUrl":"https://www.fuusauna.com/forest","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -91205,7 +91205,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://nanashigure.iwate.jp/sauna",
         "checkedAt": "2026-11-30"
       }
-    , {"label":"住所","value":"〒028-7515 岩手県八幡平市古屋敷96","sourceUrl":"https://nanashigure.iwate.jp/","checkedAt":"2026-12-05"}]
+    , {"label":"住所","value":"〒028-7515 岩手県八幡平市古屋敷96","sourceUrl":"https://nanashigure.iwate.jp/","checkedAt":"2026-12-05"}, {"label":"営業状況","value":"季節営業で、営業期間は4月末から10月までです（2027年の営業は4月30日〜10月31日まで）","sourceUrl":"https://nanashigure.iwate.jp/sauna","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -91437,7 +91437,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://kamiaizuya.com/room2",
         "checkedAt": "2026-11-30"
       }
-    , {"label":"住所","value":"〒329-2921 栃木県那須塩原市塩原745","sourceUrl":"https://kamiaizuya.com/","checkedAt":"2026-12-05"}]
+    , {"label":"住所","value":"〒329-2921 栃木県那須塩原市塩原745","sourceUrl":"https://kamiaizuya.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"入浴時間 15:00～24:00、6:00～9:00。日帰り入浴は11:00～20:00","sourceUrl":"https://kamiaizuya.com/hot-spring","checkedAt":"2026-12-07"}, {"label":"料金","value":"日帰り入浴 800円","sourceUrl":"https://kamiaizuya.com/question","checkedAt":"2026-12-07"}, {"label":"泉質","value":"ナトリウム・カルシウム-塩化物・炭酸水素塩泉","sourceUrl":"https://kamiaizuya.com/hot-spring","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -91659,7 +91659,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://kirara289.jp/",
         "checkedAt": "2026-11-30"
       }
-    , {"label":"電話","value":"0241-71-1289","sourceUrl":"https://kirara289.jp/","checkedAt":"2026-12-05"}]
+    , {"label":"電話","value":"0241-71-1289","sourceUrl":"https://kirara289.jp/","checkedAt":"2026-12-05"}, {"label":"料金","value":"一回券 中学生以上 700円／小学生 300円（入湯税別）","sourceUrl":"https://www.kirara289.jp/spa/price/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"ナトリウム-塩化物泉","sourceUrl":"https://www.kirara289.jp/spa/","checkedAt":"2026-12-07"}, {"label":"住所","value":"南会津郡南会津町山口字橋尻1","sourceUrl":"https://www.kirara289.jp/spa/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"お客様の調理された飲食物の館内への持ち込みは、ご遠慮させていただいております","sourceUrl":"https://www.kirara289.jp/spa/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -91722,7 +91722,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ooarai.co.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 15:00〜24:00／6:00〜9:00。日帰りサウナ（サウナテラス）10:00〜22:00（最終入館21:00）","sourceUrl":"https://www.ooarai.co.jp/sauna/","checkedAt":"2026-12-07"}, {"label":"料金","value":"日帰りサウナ 平日 2,500円（税込）／土日祝 2,900円（税込）。3時間まで利用可能","sourceUrl":"https://www.ooarai.co.jp/sauna/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"塩化物泉","sourceUrl":"https://www.ooarai.co.jp/hotspring","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"サウナテラスの入浴スタイルは水着着用・男女共用（更衣室は男女別）。大浴場のサウナは朝晩で男女入れ替え制となります","sourceUrl":"https://www.ooarai.co.jp/sauna/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -91836,7 +91836,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.shinkabakawa.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"入浴時間 11:00〜23:00／6:00〜9:00。日帰り受付時間 10:30～21:00（最終受付20:00）","sourceUrl":"https://shinkabakawa.com/hotspring/","checkedAt":"2026-12-07"}, {"label":"料金","value":"入浴料金 大人 820円（税込）／シニア65歳以上 620円（税込）／小学生以上12歳まで 510円（税込）／幼児（2歳以上未就学児）300円（税込）","sourceUrl":"https://shinkabakawa.com/hotspring/","checkedAt":"2026-12-07"}, {"label":"営業状況","value":"ボイラー入れ替え工事の実施に伴い、2027年2月1日（月）～2月10日（水）は全館休業とさせていただきます","sourceUrl":"https://shinkabakawa.com/new_days_20261130_2/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -91938,7 +91938,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://futarishizuka.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"泉質","value":"単純温泉","sourceUrl":"https://futarishizuka.jp/spa/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -92223,7 +92223,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.resorthotels109.com/nankitanabe/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"泉質","value":"単純温泉（弱アルカリ性低張性温泉）","sourceUrl":"https://www.resorthotels109.com/nankitanabe/onsen/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -92251,7 +92251,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://king-and-queen.site/guide/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"定休日","value":"年中無休","sourceUrl":"https://king-and-queen.site/guide","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"泥酔者、暴力団関係者、刺青、タトゥー（シール含む）のある方、ペット連れの方は入館をご遠慮ください。小学生以下のお子様の入館には大人の方の同伴が必要となります。7歳以上もしくは120cm以上のお子様の混浴はできません","sourceUrl":"https://king-and-queen.site/guide","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -92313,7 +92313,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://comorebi-camp.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"温泉大浴場は24時間いつでもご利用いただけます","sourceUrl":"https://comorebi-camp.jp/faq","checkedAt":"2026-12-07"}, {"label":"泉質","value":"弱アルカリ性単純温泉","sourceUrl":"https://comorebi-camp.jp/hotspring","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"サウナ付きドームの専用サウナを利用する際、水着の着用は不要です","sourceUrl":"https://comorebi-camp.jp/faq","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -92449,7 +92449,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.himinohana.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"立ち寄り温泉 午前10時～午後4時半","sourceUrl":"https://www.himinohana.jp/hanadokei.html","checkedAt":"2026-12-07"}, {"label":"料金","value":"立ち寄り温泉（温泉入浴＋休憩処利用）6時間コース 大人 1,050円／子供 850円。1時間コース 大人 550円／子供 350円","sourceUrl":"https://www.himinohana.jp/hanadokei.html","checkedAt":"2026-12-07"}, {"label":"泉質","value":"ナトリウム‐塩化物泉（低張性・弱アルカリ性・高温泉）","sourceUrl":"https://www.himinohana.jp/onsen.html","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"予約不要でご利用いただけます","sourceUrl":"https://www.himinohana.jp/hanadokei.html","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -92511,7 +92511,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://seto.e-tsuyama.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"定休日","value":"定休日なし（年中無休）","sourceUrl":"https://setogawaonsen.com/information.html","checkedAt":"2026-12-07"}, {"label":"泉質","value":"冷鉱泉（低張性アルカリ性冷鉱泉）","sourceUrl":"http://seto.e-tsuyama.com/","checkedAt":"2026-12-07"}, {"label":"住所","value":"岡山県苫田郡鏡野町寺元425−9","sourceUrl":"https://setogawaonsen.com/information.html","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"入れ墨・TATTOOを入れた方のご入浴・ご入館をお断りします","sourceUrl":"https://setogawaonsen.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -92586,7 +92586,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://medifitusui.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"料金","value":"プライベートサウナ お手軽60分 1名 2,300円／2名 4,400円／3名 6,300円。基本90分 1名 2,800円／2名 5,400円／3名 7,800円","sourceUrl":"https://medifitusui.com/wp-content/uploads/2026/06/2026.7サウナ料金表.pdf","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"ご利用には予約が必要です（1〜3名様まで）。サウナオイルの持ち込みはご遠慮いただいております。衛生上の理由から食べ物の持ち込みは禁止です","sourceUrl":"https://medifitusui.com/sauna","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -92911,7 +92911,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.kanazawa-machiya-inn.com/jp/accommodations/sansuikyo/",
         "checkedAt": "2026-11-30"
       }
-    , {"label":"電話","value":"050-3786-2009（受付時間 10:00〜13:00／14:00〜17:00）","sourceUrl":"https://www.kanazawa-machiya-inn.com/jp/accommodations/sansuikyo/","checkedAt":"2026-12-05"}]
+    , {"label":"電話","value":"050-3786-2009（受付時間 10:00〜13:00／14:00〜17:00）","sourceUrl":"https://www.kanazawa-machiya-inn.com/jp/accommodations/sansuikyo/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"サウナのご利用にはサウナ付きプランのご予約が必要となります。12歳以下のお子様は、安全を考慮してサウナをご利用いただけません","sourceUrl":"https://www.kanazawa-machiya-inn.com/jp/sauna/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -92961,7 +92961,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://tsurugamine.ryusenjinoyu.com/fee",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"定休日","value":"年中無休（機械点検等の為お休みする場合がございます）","sourceUrl":"https://tsurugamine.ryusenjinoyu.com/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"ナトリウム — 塩化物温泉（等張性 — 弱アルカリ性 — 高温泉）","sourceUrl":"https://tsurugamine.ryusenjinoyu.com/furo","checkedAt":"2026-12-07"}, {"label":"住所","value":"神奈川県横浜市旭区白根8丁目8","sourceUrl":"https://tsurugamine.ryusenjinoyu.com/access","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"刺青、タトゥー（名称を問わずこれら類、ボディペイント、シール含む）のある方のご入館は固くお断りしております。小学生以下の方は岩盤浴『forest villa』のご利用はできません","sourceUrl":"https://tsurugamine.ryusenjinoyu.com/faq","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -93103,7 +93103,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.town.gojome.akita.jp/kanko/kankousyukuhakusisetu/syukuhakusisetu/2547",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"泉質","value":"天然の硫黄泉","sourceUrl":"https://www.town.gojome.akita.jp/kanko/kankousyukuhakusisetu/kankosisetu/2547","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"日帰り休憩可能","sourceUrl":"https://www.town.gojome.akita.jp/kanko/kankousyukuhakusisetu/kankosisetu/2547","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -93291,7 +93291,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.fukudaya.co.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"泉質","value":"単純酸性硫黄鉄（Ⅱ）温泉（硫化水素系・硫酸鉄型）（低張性酸性高温泉）","sourceUrl":"http://www.fukudaya.co.jp/bath.html","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"普賢の湯・白雲の湯は朝夕で男女入れ替えです。展望露天風呂は宿泊者専用です","sourceUrl":"http://www.fukudaya.co.jp/bath.html","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -93313,7 +93313,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://tanadanosato.kinkai-town.com/2023/09/01/price/",
         "checkedAt": "2026-11-30"
       }
-    , {"label":"利用条件","value":"アウトドアサウナの持ち込みは不可","sourceUrl":"https://tanadanosato.kinkai-town.com/2023/09/01/price/","checkedAt":"2026-12-05"}]
+    , {"label":"利用条件","value":"アウトドアサウナの持ち込みは不可","sourceUrl":"https://tanadanosato.kinkai-town.com/2023/09/01/price/","checkedAt":"2026-12-05"}, {"label":"住所","value":"長崎県長崎市長浦町2683-3","sourceUrl":"https://tanadanosato.kinkai-town.com/law","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -94090,7 +94090,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.ondo-onsen.co.jp/index.html",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"泉質","value":"ナトリウム塩化物泉","sourceUrl":"http://www.ondo-onsen.co.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -94186,7 +94186,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.dogoprince.co.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"日帰り入浴 15:00～23:30（内90分の利用。最終受付22:00）","sourceUrl":"https://www.dogoprince.co.jp/spa","checkedAt":"2026-12-07"}, {"label":"料金","value":"大人（中学生以上）1,650円（税込）、こども（2才以上）825円（税込）","sourceUrl":"https://www.dogoprince.co.jp/spa","checkedAt":"2026-12-07"}, {"label":"定休日","value":"なし（貸切日・休館日はご利用いただけません）","sourceUrl":"https://www.dogoprince.co.jp/spa","checkedAt":"2026-12-07"}, {"label":"泉質","value":"アルカリ単純温泉（弱張性アルカリ性高温泉）","sourceUrl":"https://www.dogoprince.co.jp/spa","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"貸切露天風呂「ゆらく」は、事前のご予約は承れません。土曜・連休など混雑時は日帰り入浴の受付を中止する場合がございます","sourceUrl":"https://www.dogoprince.co.jp/spa","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -94368,7 +94368,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.tawaraya.co.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 鶴仙 5:00~11:00（男湯）／15:00~0:00（女湯）。河鹿 5:00~11:00（女湯）／15:00~0:00（男湯）","sourceUrl":"http://www.tawaraya.co.jp/hotspring/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"単純温泉（低張性・弱アルカリ性・高温泉）","sourceUrl":"http://www.tawaraya.co.jp/hotspring/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"向こう岸に遊歩道があるため、本エリアは湯あみ着を着用してのご利用となります","sourceUrl":"http://www.tawaraya.co.jp/hotspring/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -95247,7 +95247,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.team-samourai.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"サウナ＆大浴場 平日 17:00-24:00／土日 15:00-24:00","sourceUrl":"http://www.team-samourai.com/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"ナトリウム、カルシウム塩化物泉","sourceUrl":"http://www.team-samourai.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -95562,7 +95562,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.dogokan.co.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 5:00 ～ 9:30 / 14:00 ～ 24:00（札止め）","sourceUrl":"https://www.dogokan.co.jp/page2","checkedAt":"2026-12-07"}, {"label":"泉質","value":"アルカリ性単純温泉（低張性アルカリ性高温泉）","sourceUrl":"https://www.dogokan.co.jp/page2","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"刺青・タトゥーの方、泥酔の方のご利用はお断りしております","sourceUrl":"https://www.dogokan.co.jp/page2","checkedAt":"2026-12-07"}, {"label":"営業状況","value":"館内メンテナンスのため、2026年12月6日（日）～12月12日（土）と2027年1月5日（火）～1月7日（木）は休館日とさせていただきます","sourceUrl":"http://www.dogokan.co.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -95966,7 +95966,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://maebashi-terminalhotel.co.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 16:00～翌朝10:00","sourceUrl":"https://maebashi-terminalhotel.co.jp/bath/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"大浴場は、ご宿泊者様専用（無料）です。刺青・タトゥーのある方のご入浴はお断りさせていただきます","sourceUrl":"https://maebashi-terminalhotel.co.jp/bath/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -96080,7 +96080,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/aomori/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 15:00～翌10:00（サウナのみ深夜1:00～早朝5:00は利用停止）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/aomori/spa","checkedAt":"2026-12-07"}, {"label":"泉質","value":"アルカリ性単純温泉（低張性アルカリ性高温泉）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/aomori/spa","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"当ホテルでは、刺青・タトゥー等をされている方のご入浴はお断りしております","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/aomori/spa","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -96108,7 +96108,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotespa.net/hotels/chuotakamatsu/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 15:00～翌10:00（サウナのみ深夜1:00～早朝5:00は利用休止）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/takamatsuchuo/spa","checkedAt":"2026-12-07"}, {"label":"泉質","value":"含弱放射能ーカルシウム・ナトリウムー塩化物冷鉱泉（低張性中性冷鉱泉）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/takamatsuchuo/spa","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"当ホテルでは、刺青・タトゥー等をされている方のご入浴はお断りしております","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/takamatsuchuo/spa","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -96588,7 +96588,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://ichinobo.com/matsushima/onsen/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"展望露天風呂（男女入替制）男性 15:00～24:00／女性 5:00～10:00。大浴場（内風呂）5:00～10:30 / 15:00～23:30","sourceUrl":"https://ichinobo.com/matsushima/onsen","checkedAt":"2026-12-07"}, {"label":"泉質","value":"アルカリ性単純温泉（低張性アルカリ性高温泉）","sourceUrl":"https://ichinobo.com/matsushima/onsen","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"当サウナは12歳未満のお子様はご利用いただけません","sourceUrl":"https://ichinobo.com/matsushima/spa","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -96662,7 +96662,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.kaiunnoyu.info/bath",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"泉質","value":"アルカリ性単純弱放射能温泉（低張性アルカリ性低温泉）","sourceUrl":"https://www.kaiunnoyu.info/bath","checkedAt":"2026-12-07"}, {"label":"住所","value":"岩手県盛岡市本宮三丁目8番","sourceUrl":"https://www.kaiunnoyu.info/access","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"入れ墨、タトゥー（シールの類を含む）のある方の入浴はお断りしております","sourceUrl":"https://www.kaiunnoyu.info/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -96718,7 +96718,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://siraisiya.com/",
         "checkedAt": "2026-11-30"
       }
-    , {"label":"住所","value":"〒699-0201 島根県松江市玉湯町玉造44-2","sourceUrl":"https://siraisiya.com/access/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0852-62-0521","sourceUrl":"https://siraisiya.com/access/","checkedAt":"2026-12-04"}]
+    , {"label":"住所","value":"〒699-0201 島根県松江市玉湯町玉造44-2","sourceUrl":"https://siraisiya.com/access/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0852-62-0521","sourceUrl":"https://siraisiya.com/access/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"大浴場（美肌の湯）15:00～25:00 / 5:00～9:00（男女入れ替え制）。サウナ利用 15:00～22:00","sourceUrl":"http://www.siraisiya.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -96860,7 +96860,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://satoyama-jujo.com/thehouse/sen/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"新潟県十日町市伊勢平治 13-1","sourceUrl":"https://satoyama-jujo.com/thehouse/sen/access/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -97110,7 +97110,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://onoya-yokota.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業状況","value":"今季の営業は、12月20日チェックアウトのお客様をもって終了いたします","sourceUrl":"https://onoya-yokota.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -97218,7 +97218,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/takasaki/",
         "checkedAt": "2026-11-30"
       }
-    , {"label":"電話","value":"027-330-5489","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/takasaki/","checkedAt":"2026-12-05"}]
+    , {"label":"電話","value":"027-330-5489","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/takasaki/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"大浴場 15:00～翌10:00（サウナのみ深夜1:00～早朝5:00は利用休止）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/takasaki/spa","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"当ホテルでは刺青・タトゥー等をされている方のご入浴はお断りしております","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/takasaki/spa","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -97506,7 +97506,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.yuinchi.jp/heal/hot-spring/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"毎日 6:30～23:00（最終受付22:30）","sourceUrl":"http://www.yuinchi.jp/hotspring/","checkedAt":"2026-12-07"}, {"label":"電話","value":"098-947-0112","sourceUrl":"http://www.yuinchi.jp/hotspring/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"大小にかかわらず刺青・タトゥーをされている方（タトゥーシールも含む）のご入浴をお断りしております","sourceUrl":"http://www.yuinchi.jp/hotspring/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -97610,7 +97610,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://jinzuuonsen.localinfo.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"11:00 - 20:00（食事ラストオーダーは19:00まで）","sourceUrl":"https://jinzuuonsen.localinfo.jp/pages/5945394/blog","checkedAt":"2026-12-07"}, {"label":"定休日","value":"毎週月曜日（祝日の場合は翌火曜日）","sourceUrl":"https://jinzuuonsen.localinfo.jp/pages/5945394/blog","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"サウナは曜日ごとの男女別営業です（男性：火・木・土／女性：水・金・日）","sourceUrl":"https://jinzuuonsen.localinfo.jp/pages/5945394/blog","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -97632,7 +97632,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://sizca.jp/",
         "checkedAt": "2026-11-30"
       }
-    , {"label":"住所","value":"全5邸の所在地は、〒294-0302 千葉県館山市塩見233-4／塩見249-1／塩見284-1、〒294-0224 千葉県館山市藤原1495-1、〒294-0014 千葉県館山市山本695-1","sourceUrl":"http://sizca.jp/","checkedAt":"2026-12-05"}]
+    , {"label":"住所","value":"全5邸の所在地は、〒294-0302 千葉県館山市塩見233-4／塩見249-1／塩見284-1、〒294-0224 千葉県館山市藤原1495-1、〒294-0014 千葉県館山市山本695-1","sourceUrl":"http://sizca.jp/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"姉妹館「花しぶき」の大浴場は 15:00～24:00 / 5:00～10:30（雫花の宿泊者も利用可）。客室のお風呂はご滞在中いつでもご利用いただけます","sourceUrl":"https://sizca.jp/faq/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"ナトリウム塩化物冷鉱泉（館山塩見温泉「こがねの湯」）","sourceUrl":"https://sizca.jp/faq/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"日帰り入浴のご用意はございません。13歳未満のお客様をご遠慮いただいております","sourceUrl":"https://sizca.jp/faq/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
