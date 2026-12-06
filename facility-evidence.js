@@ -11637,7 +11637,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://jonnobi.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0256-72-4126（電話受付時間 10:00～22:00）","sourceUrl":"http://jonnobi.com/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム、カルシウム-塩化物温泉（アルカリ性・低張性・高温泉）","sourceUrl":"https://www.jonnobi.com/saunanew","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"異性のお風呂への入浴は小学校1年生まで。公の施設のため、刺青・タトゥーのある方も特段の制限は設けていない","sourceUrl":"https://www.jonnobi.com/information1","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -11809,7 +11809,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.ookawaso.co.jp/",
       "checkedAt": "2026-11-26"
     }
-  , {"label":"電話","value":"0242-92-2111（電話受付時間8:00〜20:00）","sourceUrl":"http://www.ookawaso.co.jp","checkedAt":"2026-11-30"}]
+  , {"label":"電話","value":"0242-92-2111（電話受付時間8:00〜20:00）","sourceUrl":"http://www.ookawaso.co.jp","checkedAt":"2026-11-30"}, {"label":"泉質","value":"カルシウム・ナトリウム-硫酸塩・塩化物温泉（掲示用泉質名は硫酸塩泉）","sourceUrl":"https://www.ookawaso.co.jp/spa","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"入浴可能時間 5:30～24:00（清掃のため9:30～11:00は利用不可）","sourceUrl":"https://www.ookawaso.co.jp/spa","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -11867,7 +11867,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.minaminoyu.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"住所","value":"静岡県浜松市中央区松島町1960番地","sourceUrl":"https://www.minaminoyu.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"053-426-8000","sourceUrl":"https://www.minaminoyu.jp/pages/10/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人 1,000円（税込）、小人 500円（税込）","sourceUrl":"https://www.minaminoyu.jp/pages/10/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム・マグネシウム泉","sourceUrl":"https://www.minaminoyu.jp/pages/11/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青（入れ墨）・TATTOO（タトゥー）の入っている方のご利用・ご入場は固くお断りいたします","sourceUrl":"https://www.minaminoyu.jp/pages/10/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -11895,7 +11895,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.miesento.com/tamanoyu",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"住所","value":"四日市市中部4-3","sourceUrl":"https://www.miesento.com/tamanoyu","checkedAt":"2026-12-06"}, {"label":"電話","value":"059-352-4636","sourceUrl":"https://www.miesento.com/tamanoyu","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -12118,7 +12118,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://usui-kai.com/tanotano",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"住所","value":"高知県安芸郡田野町636-1","sourceUrl":"https://usui-kai.com/tanotano","checkedAt":"2026-12-06"}, {"label":"電話","value":"0887-38-3566","sourceUrl":"https://usui-kai.com/tanotano","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -12195,7 +12195,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.laspatakazaki.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"住所","value":"〒889-4505 宮崎県都城市高崎町大牟田1332-8","sourceUrl":"https://www.laspatakazaki.com/access.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"0986-62-5526","sourceUrl":"https://www.laspatakazaki.com/contact.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人 450円、子供 250円、幼児 130円（2025年11月1日改定）","sourceUrl":"https://www.laspatakazaki.com/onsen.html","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム-炭酸水素塩・塩化物温泉","sourceUrl":"https://www.laspatakazaki.com/onsen.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -12306,7 +12306,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.yurakirari.com/makuhari/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"住所","value":"〒261-0022 千葉県千葉市美浜区美浜26（JFA夢フィールド内）","sourceUrl":"https://www.yurakirari.com/makuhari/","checkedAt":"2026-12-06"}, {"label":"電話","value":"043-205-4126","sourceUrl":"https://www.yurakirari.com/makuhari/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"含よう素-ナトリウム-塩化物強塩泉（高張性-中性-温泉）","sourceUrl":"https://www.yurakirari.com/makuhari/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -12376,7 +12376,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://fromp-hakuba.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0261-72-3780","sourceUrl":"https://fromp-hakuba.jp/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰りサウナ 平日 1〜3名 3,000円／名、4名以上 2,500円／名。土日祝 1〜3名 4,000円／名、4名以上 3,500円／名","sourceUrl":"https://fromp-hakuba.jp/sauna/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"日帰りサウナの時間枠 ①10:00〜12:30 ②13:00〜15:30 ③16:00〜18:30 ④19:00〜21:30（着替え時間を含む）","sourceUrl":"https://fromp-hakuba.jp/sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -15034,7 +15034,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://guru-spa.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0598-54-2626","sourceUrl":"https://guru-spa.jp/","checkedAt":"2026-12-06"}, {"label":"料金","value":"一般（中学生以上）平日1,000円／土日祝日1,200円","sourceUrl":"https://guru-spa.jp/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"小学生以下は保護者同伴必須。身長120cm以上のお子様は混浴禁止（条例に従う）","sourceUrl":"https://guru-spa.jp/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -15194,7 +15194,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://new-nishino.co.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"099-224-3232","sourceUrl":"http://new-nishino.co.jp/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人 2,200円、学生 1,500円、午前プラン（7:00〜12:00入館、14:00まで滞在可）1,400円、120分プラン 1,800円","sourceUrl":"https://new-nishino.co.jp/hotel-onsen-sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"温泉＆サウナ施設は男性専用。入れ墨（タトゥーペイント・シール等）のある方、暴力団関係者、泥酔された方、伝染病の恐れのある方は利用不可","sourceUrl":"https://new-nishino.co.jp/hotel-onsen-sauna/","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"現在、天然温泉を使用しておらず、新源泉の提供開始は2027年2月頃の予定","sourceUrl":"https://new-nishino.co.jp/hotel-onsen-sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -19578,7 +19578,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://takaradanosato.co.jp/event_cate/tamakinoyu",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"住所","value":"〒769-0401 香川県三豊市財田町財田上1110番地8","sourceUrl":"https://takaradanosato.co.jp/event_cate/tamakinoyu","checkedAt":"2026-12-06"}, {"label":"電話","value":"0875-67-2614","sourceUrl":"https://takaradanosato.co.jp/event_cate/tamakinoyu","checkedAt":"2026-12-06"}, {"label":"定休日","value":"平日の月曜日、月曜祝日の翌火曜日","sourceUrl":"https://takaradanosato.co.jp/event_cate/tamakinoyu","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"イレズミの方、皮膚疾患、泥酔状態の方はご入館を固くお断りいたします","sourceUrl":"https://takaradanosato.co.jp/event_cate/tamakinoyu","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -19608,7 +19608,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.city.unzen.nagasaki.jp/kiji0034314/index.html",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"泉質","value":"ナトリウム-塩化物温泉（高張性-中性-高温泉）","sourceUrl":"https://www.city.unzen.nagasaki.jp/kiji0034314/index.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（高校生以上、市内の70歳以上および市内の身体障害者手帳保持者を除く）1人1回（10:00〜18:00）500円","sourceUrl":"https://www.city.unzen.nagasaki.jp/kiji0034314/index.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"0957-77-4126","sourceUrl":"https://www.city.unzen.nagasaki.jp/kiji0034314/index.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -19745,7 +19745,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.chillnn.com/17a33622a636d/plan/180f4f0f45b107",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"住所","value":"石川県金沢市片町1丁目1-31","sourceUrl":"https://www.chillnn.com/17a33622a636d/plan/180f4f0f45b107","checkedAt":"2026-12-06"}, {"label":"電話","value":"076-209-7766","sourceUrl":"https://www.chillnn.com/17a33622a636d/plan/180f4f0f45b107","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"90分間貸切（水着着用必須）","sourceUrl":"https://www.chillnn.com/17a33622a636d/plan/180f4f0f45b107","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -19825,7 +19825,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.sauna-nj.com/",
       "checkedAt": "2026-11-26"
     }
-  , {"label":"電話","value":"082-243-0227","sourceUrl":"https://www.sauna-nj.com/","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"082-243-0227","sourceUrl":"https://www.sauna-nj.com/","checkedAt":"2026-12-05"}, {"label":"料金","value":"フリータイム（5:00〜24:00、最大19時間）平日2,500円／土日祝2,800円。90分コース 平日1,700円／土日祝2,000円","sourceUrl":"https://www.sauna-nj.com/サウナ-大浴場/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://www.sauna-nj.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"男性専用施設。入れ墨・タトゥーの入った方はご入館いただけません","sourceUrl":"https://www.sauna-nj.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
