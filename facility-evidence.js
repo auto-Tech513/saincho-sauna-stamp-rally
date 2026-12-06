@@ -111292,9 +111292,9 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "facts": [
       {
         "label": "営業状況",
-        "value": "久米島町の公式お知らせで、施設の劣化・損傷のため2020年10月31日をもって一時閉館と発表された。町は再生事業者を再公募しており、再開時期は未定（2024年4月時点）",
-        "sourceUrl": "https://www.town.kumejima.okinawa.jp/docs/2020090800029",
-        "checkedAt": "2026-12-02"
+        "value": "久米島町の公式お知らせで、施設の劣化・損傷のため2020年10月31日をもって一時閉館と発表された。2025年7月には町が「バーデハウス久米島再生プロジェクト」を含む官民連携の事業パートナー基本協定の締結を公表したが、再開時期の告知はなく閉館が続いている",
+        "sourceUrl": "https://www.town.kumejima.okinawa.jp/docs/2025070200042",
+        "checkedAt": "2026-12-06"
       }
     ]
   },
@@ -155713,7 +155713,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://sites.google.com/haretoke-d.jp/haretoke",
         "checkedAt": "2026-12-06"
       }
-    ]
+    , {"label":"住所","value":"〒778-0032 徳島県三好市池田町西山1093番地","sourceUrl":"https://sites.google.com/haretoke-d.jp/haretoke/%E5%BB%83%E6%A0%A1%E3%82%B7%E3%83%A2%E3%83%8E%E3%83%AD%E3%83%91%E3%83%BC%E3%83%9E%E3%83%8D%E3%83%B3%E3%83%88%E6%97%A7%E4%B8%8B%E9%87%8E%E5%91%82%E5%86%85%E5%B0%8F%E5%AD%A6%E6%A0%A1","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"谷のサウナは1回2時間・4部制（10:00～12:00、12:00～14:00、14:00～16:00、16:00～18:00）。電話はありません（公式ページの明記）","sourceUrl":"https://sites.google.com/haretoke-d.jp/haretoke/%E5%BB%83%E6%A0%A1%E3%82%B7%E3%83%A2%E3%83%8E%E3%83%AD%E3%83%91%E3%83%BC%E3%83%9E%E3%83%8D%E3%83%B3%E3%83%88%E6%97%A7%E4%B8%8B%E9%87%8E%E5%91%82%E5%86%85%E5%B0%8F%E5%AD%A6%E6%A0%A1","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
