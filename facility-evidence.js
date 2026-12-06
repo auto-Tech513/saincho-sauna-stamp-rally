@@ -56260,7 +56260,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.candeohotels.com/ja/saitama-omiya",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"日帰り利用（スカイスパ・ビジター利用）スタンダードパッケージ 15～23時（最終受付 22時）／朝湯パッケージ 6～11時（最終受付 10時）","sourceUrl":"https://www.candeohotels.com/ja/saitama-omiya/offers/skyspa_visitor_omiya/index.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り利用 平日 大人 1,600円・小人 800円／土日祝 大人 1,800円・小人 900円","sourceUrl":"https://www.candeohotels.com/ja/saitama-omiya/offers/skyspa_visitor_omiya/index.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"タトゥーのある方は日帰り入浴のご利用をお断りしております。中学生以上は大人料金（18歳未満は保護者同伴のみ）となります","sourceUrl":"https://www.candeohotels.com/ja/saitama-omiya/offers/skyspa_visitor_omiya/index.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -56338,7 +56338,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://haaave.net",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"平日 10:00 ～ 24:15（最終受付 22:15）／土日 9:45 ～ 24:30（最終受付 22:30）","sourceUrl":"https://haaave.net","checkedAt":"2026-12-06"}, {"label":"定休日","value":"不定休","sourceUrl":"https://haaave.net","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -56522,7 +56522,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://kujira-rock.com",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"営業時間","value":"テントサウナ 8:00～12:00（うち3時間）・13:00～17:00（うち3時間）","sourceUrl":"https://kujira-rock.com/日帰り予約/","checkedAt":"2026-12-04"}, {"label":"料金","value":"テントサウナ利用料 8,000円（大人2名基本料金）、追加1名2,000円","sourceUrl":"https://kujira-rock.com/日帰り予約/","checkedAt":"2026-12-04"}]
+    , {"label":"営業時間","value":"テントサウナ 8:00～12:00（うち3時間）・13:00～17:00（うち3時間）","sourceUrl":"https://kujira-rock.com/日帰り予約/","checkedAt":"2026-12-04"}, {"label":"料金","value":"テントサウナ利用料 8,000円（大人2名基本料金）、追加1名2,000円","sourceUrl":"https://kujira-rock.com/日帰り予約/","checkedAt":"2026-12-04"}, {"label":"住所","value":"和歌山県東牟婁郡串本町津荷138－1","sourceUrl":"https://kujira-rock.com/__trashed","checkedAt":"2026-12-06"}, {"label":"定休日","value":"不定休（時期によって変更あり）","sourceUrl":"https://kujira-rock.com/booking","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -56694,7 +56694,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://hotelparkterrace-oga.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"スパ・サウナ（大浴場）15:00～24:00／5:00～9:30","sourceUrl":"https://hotelparkterrace-oga.com/spa","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"入浴のみのご利用はご遠慮いただいております","sourceUrl":"https://hotelparkterrace-oga.com/spa","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -56722,7 +56722,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.hotel-minatoya.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"088-883-6000","sourceUrl":"http://www.hotel-minatoya.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -56834,7 +56834,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://sauna-cotan.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"札幌市豊平区西岡4条3丁目7-45","sourceUrl":"https://sauna-cotan.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"011-857-2626","sourceUrl":"https://sauna-cotan.com/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://sauna-cotan.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"小人は保護者同伴のみ、浴場も保護者同伴でのご利用をお願いいたします。小学生のお連れ様の同性の保護者が必須となります","sourceUrl":"https://sauna-cotan.com/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -56918,7 +56918,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://mercure-tottoridaisen-resortandspa.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"日帰り入浴 月曜日～金曜日 13歳以上 1,500円・6歳～12歳 1,000円／土日祝日・ホテルが指定する特定日 13歳以上 2,000円・6歳～12歳 1,500円","sourceUrl":"https://mercure-tottoridaisen-resortandspa.jp/plan/day-use_hot-spring","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"入れ墨、タトゥーを入れている方の大浴場のご入浴は原則お断りしております","sourceUrl":"https://mercure-tottoridaisen-resortandspa.jp/spa","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
