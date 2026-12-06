@@ -63856,7 +63856,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://tachibana-onsen.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"受付時間 月〜土 15:00～24:00／日 7:00～24:00／祝 14:00～24:00","sourceUrl":"https://tachibana-onsen.com/price.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人 490円（中学生から）／中人 180円（小学生）／小人 80円（幼稚園まで）。電気サウナ 110円（貸バスタオル付き）","sourceUrl":"https://tachibana-onsen.com/price.html","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://tachibana-onsen.com/price.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"072-782-2246","sourceUrl":"https://tachibana-onsen.com/price.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63884,7 +63884,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://cabin.kenhotels.com/asahikawa",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"日帰り入浴 14:00～23:00（最終受付22:00）。宿泊者は14:00～翌10:00","sourceUrl":"https://cabin.kenhotels.com/asahikawa/spa/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴 大人 タオル付 1,200円（税込）・タオルなし 1,000円（税込）／小学生 600円（税込）／未就学児 無料","sourceUrl":"https://cabin.kenhotels.com/asahikawa/spa/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"中性低張性冷鉱泉（加温、ろ過循環式）","sourceUrl":"https://cabin.kenhotels.com/asahikawa/spa/","checkedAt":"2026-12-06"}, {"label":"電話","value":"050-1794-7829","sourceUrl":"https://cabin.kenhotels.com/asahikawa/spa/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青・タトゥー・泥酔状態の方はご入浴をご遠慮いただいております","sourceUrl":"https://cabin.kenhotels.com/asahikawa/spa/","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"機器の不調により、男性浴場（日曜14時～20時は入替のため女性浴場）のセルフロウリュを一時休止中です。サウナはセルフロウリュを除き通常どおり利用できます","sourceUrl":"https://cabin.kenhotels.com/asahikawa/news/2026/11/13/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63906,7 +63906,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotel-androoms.com/asu",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"電話","value":"011-520-7111","sourceUrl":"https://www.hotel-androoms.com/asu","checkedAt":"2026-12-05"}]
+    , {"label":"電話","value":"011-520-7111","sourceUrl":"https://www.hotel-androoms.com/asu","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"サウナ 15:00－26:00、6:00－10:00（宿泊者専用）","sourceUrl":"https://www.hotel-androoms.com/asu/information/","checkedAt":"2026-12-06"}, {"label":"料金","value":"サウナは宿泊者専用で無料。貸切個室サウナは4,000円（税込）/1回2時間（宿泊者専用・事前予約制）","sourceUrl":"https://www.hotel-androoms.com/asu/information/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナのご利用は、中学生（13歳）以上とさせていただきます","sourceUrl":"https://www.hotel-androoms.com/asu/information/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -63980,7 +63980,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://crest-sch.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"60分コース 会員 1,080円／3時間コース 会員 1,480円／6時間コース 会員 1,780円（一般料金は各+200円、延長 600円/1時間）","sourceUrl":"https://crest-sch.com/price","checkedAt":"2026-12-06"}, {"label":"住所","value":"千葉県松戸市本町19-18","sourceUrl":"https://crest-sch.com/access","checkedAt":"2026-12-06"}, {"label":"電話","value":"047-367-2681","sourceUrl":"https://crest-sch.com/access","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -64008,7 +64008,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://lib-web.com/01mm/ogura",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"15:00～24:00（受付終了 23:00）。女性貸切風呂の土日祝は13:00～24:00","sourceUrl":"https://lib-web.com/01mm/ogura/facilities.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"入館料 1,100円。貸切風呂 60分 3,000円／90分 4,000円／120分 5,000円","sourceUrl":"https://lib-web.com/01mm/ogura/facilities.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナやCafé＆Barは、本館ご宿泊のお客様や日帰りのご利用も承っております","sourceUrl":"https://lib-web.com/01mm/ogura/facilities.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -64189,7 +64189,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.morinokaze-tateyama.com/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"入浴時間 12/1～4/14 6:30～9:30、15:00～24:00／4/15～11/30 5:30～9:30、15:00～24:00。日帰入浴 平日15:00～18:00、土・日・祝 12:00～18:00","sourceUrl":"https://www.morinokaze-tateyama.com/hotspring/index.html","checkedAt":"2026-12-06"}, {"label":"泉質","value":"アルカリ性単純硫黄泉","sourceUrl":"https://www.morinokaze-tateyama.com/hotspring/index.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"0120-111-680（ホテル代表・24時間受付）","sourceUrl":"https://www.morinokaze-tateyama.com/hotspring/index.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"入れ墨・タトゥーのある方のご入館・ご入浴は原則お断り。ただしタトゥーが全て覆えるよう専用カバーシール等で隠していただければご入浴を受け入れます（2024年7月1日よりテスト運用）","sourceUrl":"https://www.morinokaze-tateyama.com/hotspring/index.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -64341,7 +64341,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.montein.jp/smart",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"展望大浴場は男女入替制。平日（月〜木）は男性のみ 15:00～翌11:00。その他の曜日は 15:00～19:30 女性／20:00～翌5:30 男性／6:00～11:00 女性","sourceUrl":"https://www.montein.jp/hot_spring","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"展望大浴場は男女入替制でございます。スパの貸切はいたしません","sourceUrl":"https://www.montein.jp/hot_spring","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -64425,7 +64425,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://kanogawaso.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"日帰り入浴 11:00～21:00（札止 20:00）。宿泊者入浴 朝 6:00～8:30、夜 ～22:00","sourceUrl":"https://kanogawaso.jp/onsen","checkedAt":"2026-12-06"}, {"label":"泉質","value":"低張性アルカリ性冷鉱泉（源泉名：鹿野川温泉）","sourceUrl":"https://kanogawaso.jp/onsen","checkedAt":"2026-12-06"}, {"label":"電話","value":"0893-34-2000","sourceUrl":"https://kanogawaso.jp/company","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -64543,7 +64543,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://teppen-saunadojo.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"24時間営業（水曜日 9:00～12:00は清掃時間）","sourceUrl":"https://teppen-saunadojo.com/price","checkedAt":"2026-12-06"}, {"label":"料金","value":"朝ウナ（6時～9時）60分 1,200円／9時〜24時 60分 1,500円・90分 1,800円／深夜24時～朝6時 60分 1,800円・90分 2,300円","sourceUrl":"https://teppen-saunadojo.com/price","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"男性専用サウナです。刺青・タトゥーが入っている方でもご利用いただけます。ご予約は承っておりません","sourceUrl":"https://teppen-saunadojo.com/faq","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -64571,7 +64571,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://ulfzrbhr.gensparkspace.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"90分ショート 3,800円〜／120分スタンダード 5,200円〜／150分ととのう 6,600円〜（税込・店舗・人数により異なる）","sourceUrl":"https://ulfzrbhr.gensparkspace.com","checkedAt":"2026-12-06"}, {"label":"住所","value":"栃木県宇都宮市一番町1-29 1F","sourceUrl":"https://ulfzrbhr.gensparkspace.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -64599,7 +64599,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://ulfzrbhr.gensparkspace.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"90分ショート 3,800円〜／120分スタンダード 5,200円〜／150分ととのう 6,600円〜（税込・店舗・人数により異なる）","sourceUrl":"https://ulfzrbhr.gensparkspace.com","checkedAt":"2026-12-06"}, {"label":"住所","value":"栃木県宇都宮市簗瀬町1865-1 BOSS15TOWN 2F","sourceUrl":"https://ulfzrbhr.gensparkspace.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -64683,7 +64683,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hot-ishikawa.jp/spot/detail_4691.html",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"泉質","value":"ナトリウム塩化物泉（弱アルカリ性低張性高温泉）","sourceUrl":"https://www.hot-ishikawa.jp/spot/detail_4691.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"0761-21-4126","sourceUrl":"https://www.hot-ishikawa.jp/spot/detail_4691.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -64835,7 +64835,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.hawaiians.co.jp",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"料金","value":"入場料金（通常）大人（中学生以上）3,570円・小人2,250円・幼児1,640円。アフターヌーン（15時以降）大人3,060円・小人1,940円・幼児1,430円、ナイト（18時以降）大人2,860円・小人1,840円・幼児1,330円","sourceUrl":"https://www.hawaiians.co.jp/sys/calendar/prices/","checkedAt":"2026-12-05"}]
+    , {"label":"料金","value":"入場料金（通常）大人（中学生以上）3,570円・小人2,250円・幼児1,640円。アフターヌーン（15時以降）大人3,060円・小人1,940円・幼児1,430円、ナイト（18時以降）大人2,860円・小人1,840円・幼児1,330円","sourceUrl":"https://www.hawaiians.co.jp/sys/calendar/prices/","checkedAt":"2026-12-05"}, {"label":"泉質","value":"硫黄泉","sourceUrl":"https://www.hawaiians.co.jp/play/lage-spa-palace/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"暴力団およびその関係者、刺青・タトゥ－（シール類を含む）をされた方の入館は固くお断りいたします","sourceUrl":"https://www.hawaiians.co.jp/guide/rule/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
