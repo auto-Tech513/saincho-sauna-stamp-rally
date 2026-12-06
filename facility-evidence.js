@@ -1942,7 +1942,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("営業時間", "9:00から20:30", "https://yurihonjo-kanko.jp/yrdb/kashiwaonsen/"),
       factNov14("定休日", "毎月第1、第3水曜日、12/31、1/1", "https://yurihonjo-kanko.jp/yrdb/kashiwaonsen/"),
-    ],
+     {"label":"住所","value":"秋田県由利本荘市西目町西目字釜ヶ沢96-5","sourceUrl":"https://yurihonjo-kanko.jp/yrdb/kashiwaonsen/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0184-33-2259","sourceUrl":"https://yurihonjo-kanko.jp/yrdb/kashiwaonsen/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"鉱泉","sourceUrl":"https://yurihonjo-kanko.jp/yrdb/kashiwaonsen/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-akita-1248"], name: "にかほ市温泉保養センター はまなす", officialUrl: "https://www.nikaho-onsen-hamanasu.jp/",
@@ -40672,7 +40672,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://suiden-terrasse.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0235-25-7424","sourceUrl":"https://suiden-terrasse.com/faq/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"スパ：5:30〜24:00（13:00〜14:30は清掃のためCLOSE）","sourceUrl":"https://suiden-terrasse.com/spa/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム・カルシウム – 硫酸塩・塩化物温泉","sourceUrl":"https://suiden-terrasse.com/spa/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49488,7 +49488,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://sankarahotel-spa.com/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"〒891-4402 鹿児島県熊毛郡屋久島町麦生字萩野上553","sourceUrl":"https://www.sankarahotel-spa.com/access/","checkedAt":"2026-12-04"}]
+  , {"label":"住所","value":"〒891-4402 鹿児島県熊毛郡屋久島町麦生字萩野上553","sourceUrl":"https://www.sankarahotel-spa.com/access/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"サウナの利用開始時間は7:00～、9:00～、11:00～、13:00～、15:00～、17:00～（最終受付）","sourceUrl":"https://www.sankarahotel-spa.com/wellness/sauna/","checkedAt":"2026-12-06"}, {"label":"料金","value":"60分 12,000円／90分 18,000円（最大収容人数6名様）","sourceUrl":"https://www.sankarahotel-spa.com/wellness/sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"SAUNA agni（サウナ アグニ）は、ご宿泊者様限定で1棟貸切のプライベートサウナとしてご利用いただけます。サウナご利用のお客様は、水着のご持参をお願いいたします","sourceUrl":"https://www.sankarahotel-spa.com/wellness/sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -52264,11 +52264,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     },
     {
       "label": "営業状況",
-      "value": "公式サイトのお知らせ一覧に「休業のお知らせ 2025年9月〜」（2025年9月26日付）が掲載されている。再開の告知は公式サイトで確認できない",
-      "sourceUrl": "http://ranta.website",
-      "checkedAt": "2026-11-29"
+      "value": "公式サイトの「休業のお知らせ 2025年9月〜」（2025年9月26日付）で、家族の急病によりしばらくの間休業すると告知されている。営業再開の時期は未定だが、来年春または夏頃を目標に準備を進めるとしている",
+      "sourceUrl": "https://ranta.website/%e4%bc%91%e6%a5%ad%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%802025%e5%b9%b49%e6%9c%88%e3%80%9c/",
+      "checkedAt": "2026-12-06"
     }
-  ],
+  , {"label":"営業時間","value":"11:00~16:00（サウナ入り放題）","sourceUrl":"https://ranta.website/service","checkedAt":"2026-12-06"}, {"label":"料金","value":"サウナのみ120分プラン 120分／税込13,200円","sourceUrl":"https://ranta.website/service","checkedAt":"2026-12-06"}],
   "status": "suspended"
 },
 {
@@ -53256,7 +53256,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://tinybase.co.jp",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"住所","value":"〒413-0513 静岡県賀茂郡河津町浜390-1","sourceUrl":"https://tinybase.co.jp/access/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -53692,7 +53692,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   {"ids":["si-wakayama-78711"],"name":"ele.sauna&coffee","officialUrl":"https://select-type.com/rsv/?id=dmW7lPspII4","features":[],"facts":[{"label":"住所","value":"和歌山市湊紺屋町2-11（南海和歌山市駅 徒歩5分ほど）","sourceUrl":"https://select-type.com/rsv/?id=dmW7lPspII4","checkedAt":"2026-11-29"},{"label":"設備","value":"完全個室型プライベートサウナ。水風呂温度を指定でき、レンタル水着＆バス・フェイスタオル付きで手ぶら利用できる","sourceUrl":"https://select-type.com/rsv/?id=dmW7lPspII4","checkedAt":"2026-11-29"},{"label":"料金","value":"1名利用5,000円〜11,000円、2名利用6,000円〜12,000円（利用時間により異なる）","sourceUrl":"https://select-type.com/rsv/?id=dmW7lPspII4","checkedAt":"2026-11-29"}]},
   {"ids":["st-oita-3863"],"name":"おおいた温泉物語三川の湯","officialUrl":"http://www.erewhon.co.jp/mitsugawanoyu.htm","features":[],"facts":[{"label":"設備","value":"サウナ、レストルーム、宿泊施設も完備した温泉施設（三川の湯）","sourceUrl":"http://www.erewhon.co.jp/mitsugawanoyu.htm","checkedAt":"2026-11-29"},{"label":"営業状況","value":"営業内容変更が続いており、2026年5月13日のお知らせでは営業開始時刻を15:00に変更。2026年4月20日のお知らせでは営業時間は10:00〜24:00とされている","sourceUrl":"http://www.erewhon.co.jp/mitsugawanoyu.htm","checkedAt":"2026-11-29"}, {"label":"住所","value":"大分県大分市三川新町1-1-11","sourceUrl":"http://www.erewhon.co.jp/mitsugawanoyu.htm","checkedAt":"2026-12-05"}, {"label":"電話","value":"097-556-5100","sourceUrl":"http://www.erewhon.co.jp/mitsugawanoyu.htm","checkedAt":"2026-12-05"}, {"label":"料金","value":"温泉の利用料金 大人530円／小人（小学生）200円／幼児（小学生以下）100円","sourceUrl":"http://www.erewhon.co.jp/mitsugawanoyu.htm","checkedAt":"2026-12-05"}]},
   {"ids":["si-31828"],"name":"グランピングスパリゾートレイクサイドテラス琵琶湖","officialUrl":"https://www.biwako-glamping.com/","features":[],"facts":[{"label":"住所","value":"〒520-1121 滋賀県高島市勝野1533（チェックイン場所）","sourceUrl":"https://www.biwako-glamping.com/","checkedAt":"2026-11-29"},{"label":"設備","value":"全18室のアウトドアリゾートで、客室内温泉・プライベートサウナ付きのSPAスイートがある。琵琶湖を一望できるデッキには直径約10mの大型円形プールとバレルサウナ（無料・水着着用）がある","sourceUrl":"https://www.biwako-glamping.com/","checkedAt":"2026-11-29"},{"label":"利用条件","value":"バレルサウナ・プールの利用時間は15:00～19:00（宿泊者のみ）","sourceUrl":"https://www.biwako-glamping.com/","checkedAt":"2026-11-29"}]},
-  {"ids":["si-11900"],"name":"UNPLAN Village Hakuba 3","officialUrl":"https://unplan.jp/hakuba","features":[],"facts":[{"label":"設備","value":"UNPLAN Village Hakuba1の1Fに併設されたプライベートサウナがあり、白馬の雪解け水を使用した水風呂がある。青木湖の目の前では湖に飛び込むモバイルサウナも運営","sourceUrl":"https://unplan.jp/hakuba","checkedAt":"2026-11-29"},{"label":"利用条件","value":"対象はUNPLAN Village Hakuba 3（Mobile SAUNA）。運営の公式ページ（UNPLAN Hakuba）で案内されている","sourceUrl":"https://unplan.jp/hakuba","checkedAt":"2026-11-29"}]},
+  {"ids":["si-11900"],"name":"UNPLAN Village Hakuba 3","officialUrl":"https://unplan.jp/hakuba","features":[],"facts":[{"label":"設備","value":"UNPLAN Village Hakuba1の1Fに併設されたプライベートサウナがあり、白馬の雪解け水を使用した水風呂がある。青木湖の目の前では湖に飛び込むモバイルサウナも運営","sourceUrl":"https://unplan.jp/hakuba","checkedAt":"2026-11-29"},{"label":"利用条件","value":"対象はUNPLAN Village Hakuba 3（Mobile SAUNA）。運営の公式ページ（UNPLAN Hakuba）で案内されている","sourceUrl":"https://unplan.jp/hakuba","checkedAt":"2026-11-29"}, {"label":"料金","value":"12,000円／グループ","sourceUrl":"https://unplan.jp/hakuba/sauna?lang=ja","checkedAt":"2026-12-06"}, {"label":"電話","value":"050-1721-8536","sourceUrl":"https://unplan.jp/hakuba/sauna?lang=ja","checkedAt":"2026-12-06"}]},
   {"ids":["si-106981"],"name":"sauna9 新潟妙高高原","officialUrl":"https://www.sauna9.com/saun9ne-nigata-myokokogen","features":[],"facts":[{"label":"住所","value":"新潟県妙高市大字田口1512","sourceUrl":"https://www.sauna9.com/saun9ne-nigata-myokokogen","checkedAt":"2026-11-29"},{"label":"営業時間","value":"日帰りサウナは11:00〜18:00（宿泊者の共用コンテナサウナ利用も営業時間内）","sourceUrl":"https://www.sauna9.com/saun9ne-nigata-myokokogen","checkedAt":"2026-11-29"},{"label":"定休日","value":"毎週月曜日・木曜日","sourceUrl":"https://www.sauna9.com/saun9ne-nigata-myokokogen","checkedAt":"2026-11-29"},{"label":"料金","value":"日帰りサウナは平日90分2,500円／180分4,000円、土日祝90分3,000円／180分5,000円。宿泊者は追加料金なし","sourceUrl":"https://www.sauna9.com/saun9ne-nigata-myokokogen","checkedAt":"2026-11-29"},{"label":"設備","value":"薪ストーブのコンテナサウナと、天然の井戸水を引いた大きな水風呂（鉄水風呂）がある。全7室のうち永棟の2室にはプライベートサウナ付き","sourceUrl":"https://www.sauna9.com/saun9ne-nigata-myokokogen","checkedAt":"2026-11-29"}]},
   {"ids":["manual-fukushima-honobono"],"name":"ペンション歩野慕野","officialUrl":"https://honobono-urabandai-pension.com/","features":[],"facts":[{"label":"住所","value":"福島県耶麻郡北塩原村大字桧原字甚九郎沢山1097-109","sourceUrl":"https://honobono-urabandai-pension.com/","checkedAt":"2026-11-29"},{"label":"設備","value":"サウナ付き大浴場がある。愛犬と寛げる客室やドッグランもあるペンション","sourceUrl":"https://honobono-urabandai-pension.com/","checkedAt":"2026-11-29"},{"label":"電話","value":"0241-23-6154","sourceUrl":"https://honobono-urabandai-pension.com/","checkedAt":"2026-11-29"}]},
   {"ids":["manual-fukushima-azumaso"],"name":"あづま荘","officialUrl":"http://www.f-adumasou.jp/","features":[],"facts":[{"label":"住所","value":"〒960-0201 福島県福島市飯坂町字中ノ内1-1","sourceUrl":"http://www.f-adumasou.jp/","checkedAt":"2026-11-29"},{"label":"設備","value":"ジェット風呂、サウナを併設した大浴場がある（公立学校共済組合飯坂保養所）","sourceUrl":"http://www.f-adumasou.jp/","checkedAt":"2026-11-29"},{"label":"営業状況","value":"令和9年（2027年）3月31日のチェックアウトをもって営業を終了する予定（公式のお知らせ）","sourceUrl":"http://www.f-adumasou.jp/","checkedAt":"2026-11-29"},{"label":"電話","value":"024-542-3381","sourceUrl":"http://www.f-adumasou.jp/","checkedAt":"2026-11-29"}]},
@@ -155894,7 +155894,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-06"
       }
     ]
-  },
+  }
 
 ];
 
