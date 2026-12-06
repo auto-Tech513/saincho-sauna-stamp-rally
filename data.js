@@ -4,10 +4,14 @@ export const DATASET_META = {
   "methodologyVersion": "2026-07-11",
   "minimumFacilitiesPerPrefecture": 80,
   "notes": "施設名・都道府県・参照URLを基礎情報とし、住所・特徴・公式URLは公開確認できた項目のみ掲載します。",
-  "addressEnrichedAt": "2026-07-11T12:29:06.524Z",
+  "addressEnrichedAt": "2026-12-06T17:03:20.032Z",
   "addressMethod": "公開参照ページの住所欄を取得し、都道府県一致を検証。推測値は不使用。",
   "lastSourceAuditAt": "2026-12-06",
-  "lastSourceAuditScope": "SaunaTime施設別参照ページ293件（2026-12-06照合分）。全施設の営業状況確認を意味しません。"
+  "lastSourceAuditScope": "SaunaTime施設別参照ページ293件（2026-12-06照合分）。全施設の営業状況確認を意味しません。",
+  "addressEnrichmentScope": "住所取得対象1件、反映0件。全施設の営業確認は未実施。",
+  "geoMergedAt": "2026-12-06T17:03:20.058Z",
+  "geoSource": "位置参照情報（国土交通省、令和7年版）を編集・加工して利用",
+  "geoMergedCount": 2169
 };
 
 export const PREFECTURES = [
@@ -807,7 +811,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "http://www.yoroushi.jp/",
     "address": "〒088-2684 北海道標津郡中標津町養老牛518",
     "addressSource": "公式",
-    "officialUrl": "http://www.yoroushi.jp/"
+    "officialUrl": "http://www.yoroushi.jp/",
+    "lat": 43.596711,
+    "lng": 144.648368,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-hokkaido-169",
@@ -947,7 +955,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1191/",
     "sourceCheckedAt": "2026-11-04",
     "address": "青森県つがる市木造若緑52",
-    "officialUrl": "https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/6793.html"
+    "officialUrl": "https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/6793.html",
+    "lat": 40.808422,
+    "lng": 140.379683,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-aomori-1230",
@@ -964,7 +976,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1230/",
     "sourceCheckedAt": "2026-11-04",
     "address": "青森県つがる市車力町花林48",
-    "officialUrl": "https://sr-onsen.com/"
+    "officialUrl": "https://sr-onsen.com/",
+    "lat": 40.95388,
+    "lng": 140.34381,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-aomori-1212",
@@ -1072,7 +1088,11 @@ export const SEED_FACILITIES = [
     "city": "西津軽郡深浦町",
     "sourceCheckedAt": "2026-11-04",
     "address": "青森県西津軽郡深浦町大字舮作字下清滝15",
-    "officialUrl": "https://www.furofushi.com/"
+    "officialUrl": "https://www.furofushi.com/",
+    "lat": 40.601811,
+    "lng": 139.872349,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-aomori-942",
@@ -1104,7 +1124,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/4281/",
     "sourceCheckedAt": "2026-11-04",
     "address": "青森県平川市岩館長田97-1",
-    "officialUrl": "http://www.hanano-yu.net/"
+    "officialUrl": "http://www.hanano-yu.net/",
+    "lat": 40.56004,
+    "lng": 140.543863,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-aomori-4166",
@@ -1152,7 +1176,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1205/",
     "sourceCheckedAt": "2026-11-04",
     "address": "青森県弘前市五所字野沢41-1",
-    "officialUrl": "https://www.city.hirosaki.aomori.jp/gaiyou/shisetsu/2026-0213-gosyo-hot-spring.html"
+    "officialUrl": "https://www.city.hirosaki.aomori.jp/gaiyou/shisetsu/2026-0213-gosyo-hot-spring.html",
+    "lat": 40.580701,
+    "lng": 140.396098,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-aomori-1231",
@@ -1448,7 +1476,11 @@ export const SEED_FACILITIES = [
     "city": "胆沢郡金ケ崎町",
     "sourceCheckedAt": "2026-11-04",
     "address": "岩手県胆沢郡金ケ崎町永沢石持沢6-284",
-    "officialUrl": "http://yumenoyu.jp/"
+    "officialUrl": "http://yumenoyu.jp/",
+    "lat": 39.167782,
+    "lng": 141.031588,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-iwate-3881",
@@ -1615,7 +1647,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1361/",
     "sourceCheckedAt": "2026-11-04",
     "address": "岩手県八幡平市平笠第24地割728",
-    "officialUrl": "https://yakehashiri.jimdofree.com/"
+    "officialUrl": "https://yakehashiri.jimdofree.com/",
+    "lat": 39.889655,
+    "lng": 141.055166,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-iwate-3362",
@@ -1701,7 +1737,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1353/",
     "sourceCheckedAt": "2026-11-04",
     "address": "岩手県二戸市浄法寺町野黒沢133-1",
-    "officialUrl": "https://tendainoyu.co.jp/"
+    "officialUrl": "https://tendainoyu.co.jp/",
+    "lat": 40.17617,
+    "lng": 141.109438,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-iwate-1359",
@@ -1719,7 +1759,11 @@ export const SEED_FACILITIES = [
     "city": "宮古市",
     "sourceCheckedAt": "2026-11-04",
     "address": "岩手県宮古市茂市8-53",
-    "officialUrl": "http://www.miyakoyuttari.jp/"
+    "officialUrl": "http://www.miyakoyuttari.jp/",
+    "lat": 39.62401,
+    "lng": 141.79147,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-iwate-1313",
@@ -1731,7 +1775,11 @@ export const SEED_FACILITIES = [
     "city": "八幡平市",
     "sourceCheckedAt": "2026-11-04",
     "address": "岩手県八幡平市松尾寄木1-590-4",
-    "officialUrl": "https://8mantai.jp/"
+    "officialUrl": "https://8mantai.jp/",
+    "lat": 39.918626,
+    "lng": 141.013448,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-iwate-1320",
@@ -2121,7 +2169,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1440/",
     "sourceCheckedAt": "2026-11-04",
     "address": "宮城県宮城郡七ヶ浜町吉田浜字野山5-1",
-    "officialUrl": "https://www.shichigahama.com/aquarena/facility01.html"
+    "officialUrl": "https://www.shichigahama.com/aquarena/facility01.html",
+    "lat": 38.305906,
+    "lng": 141.068922,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-miyagi-1444",
@@ -2294,7 +2346,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/276/",
     "sourceCheckedAt": "2026-11-04",
     "address": "宮城県仙台市泉区大沢2丁目5-9",
-    "officialUrl": "https://ryusenjinoyu.com/izumi/"
+    "officialUrl": "https://ryusenjinoyu.com/izumi/",
+    "lat": 38.352921,
+    "lng": 140.876311,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-akita-1271",
@@ -2897,7 +2953,11 @@ export const SEED_FACILITIES = [
     "city": "鶴岡市",
     "sourceCheckedAt": "2026-11-04",
     "address": "山形県鶴岡市熊出字東村157-3",
-    "officialUrl": "https://www.yamagatakanko.com/"
+    "officialUrl": "https://www.yamagatakanko.com/",
+    "lat": 38.625416,
+    "lng": 139.812485,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-yamagata-4423",
@@ -3318,7 +3378,11 @@ export const SEED_FACILITIES = [
     "city": "鶴岡市",
     "sourceCheckedAt": "2026-11-04",
     "address": "山形県鶴岡市由良三丁目16-31",
-    "officialUrl": "https://yaotome.in.net/"
+    "officialUrl": "https://yaotome.in.net/",
+    "lat": 38.724653,
+    "lng": 139.69217,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-yamagata-1375",
@@ -3336,7 +3400,11 @@ export const SEED_FACILITIES = [
     "city": "鶴岡市",
     "sourceCheckedAt": "2026-11-04",
     "address": "山形県鶴岡市湯野浜2-4-47",
-    "officialUrl": "https://www.tatsunoyu.jp/"
+    "officialUrl": "https://www.tatsunoyu.jp/",
+    "lat": 38.779779,
+    "lng": 139.756036,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-yamagata-1392",
@@ -3348,7 +3416,11 @@ export const SEED_FACILITIES = [
     "city": "鶴岡市 宿泊者限定",
     "sourceCheckedAt": "2026-11-04",
     "address": "山形県鶴岡市湯温海丁1",
-    "officialUrl": "https://www.bankokuya.jp/"
+    "officialUrl": "https://www.bankokuya.jp/",
+    "lat": 38.614934,
+    "lng": 139.60673,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-fukushima-4629",
@@ -4322,7 +4394,11 @@ export const SEED_FACILITIES = [
     "city": "ひたちなか市",
     "sourceCheckedAt": "2026-11-04",
     "address": "茨城県ひたちなか市東石川六ツ野3378-17",
-    "officialUrl": "http://acatsuki.co.jp/katsuta"
+    "officialUrl": "http://acatsuki.co.jp/katsuta",
+    "lat": 36.414592,
+    "lng": 140.534939,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-ibaraki-1648",
@@ -4340,7 +4416,11 @@ export const SEED_FACILITIES = [
     "city": "東茨城郡城里町",
     "sourceCheckedAt": "2026-11-04",
     "address": "茨城県東茨城郡城里町下古内1829-3",
-    "officialUrl": "https://www.hororunoyu.jp/"
+    "officialUrl": "https://www.hororunoyu.jp/",
+    "lat": 36.447306,
+    "lng": 140.324966,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-ibaraki-4594",
@@ -5105,7 +5185,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1588/",
     "sourceCheckedAt": "2026-11-04",
     "address": "群馬県利根郡みなかみ町猿ヶ京温泉1150-1",
-    "officialUrl": "https://www.mantenboshinoyu.com/"
+    "officialUrl": "https://www.mantenboshinoyu.com/",
+    "lat": 36.728716,
+    "lng": 138.883149,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gumma-4492",
@@ -5125,7 +5209,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-04",
     "addressCheckedAt": "2026-11-04",
     "officialUrl": "http://www.hotel-juraku.co.jp/minakami/",
-    "officialUrlSource": "https://saunatime.jp/saunas/4492/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4492/",
+    "lat": 36.770546,
+    "lng": 138.97078,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gumma-1589",
@@ -5137,7 +5225,11 @@ export const SEED_FACILITIES = [
     "city": "北群馬郡吉岡町",
     "sourceCheckedAt": "2026-11-04",
     "address": "群馬県北群馬郡吉岡町漆原1989番地",
-    "officialUrl": "https://www.yoshioka-onsen.jp/rivertopia/facility.html"
+    "officialUrl": "https://www.yoshioka-onsen.jp/rivertopia/facility.html",
+    "lat": 36.441141,
+    "lng": 139.034942,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "gunma-private-sauna-zero",
@@ -5161,7 +5253,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sauna-zero.jp/",
-    "officialUrl": "https://sauna-zero.jp/"
+    "officialUrl": "https://sauna-zero.jp/",
+    "lat": 36.34261,
+    "lng": 139.011812,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gumma-1638",
@@ -5229,7 +5325,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1641/",
     "sourceCheckedAt": "2026-11-04",
     "address": "群馬県吾妻郡嬬恋村芦生田533",
-    "officialUrl": "https://yamadaya-onsen.com/"
+    "officialUrl": "https://yamadaya-onsen.com/",
+    "lat": 36.53326,
+    "lng": 138.560612,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gumma-1614",
@@ -5246,7 +5346,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1614/",
     "sourceCheckedAt": "2026-11-04",
     "address": "群馬県多野郡上野村大字楢原塩ノ沢888",
-    "officialUrl": "https://yamabiko-so.com/"
+    "officialUrl": "https://yamabiko-so.com/",
+    "lat": 36.056298,
+    "lng": 138.687646,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gumma-1607",
@@ -5263,7 +5367,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1607/",
     "sourceCheckedAt": "2026-11-04",
     "address": "群馬県高崎市榛名湖町846-3",
-    "officialUrl": "https://www.yusuge.co.jp/"
+    "officialUrl": "https://www.yusuge.co.jp/",
+    "lat": 36.467432,
+    "lng": 138.8702,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gumma-1631",
@@ -5274,7 +5382,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1631/",
     "sourceCheckedAt": "2026-11-04",
     "address": "群馬県安中市磯部1-12-5",
-    "officialUrl": "https://www.isobesuzume.co.jp/"
+    "officialUrl": "https://www.isobesuzume.co.jp/",
+    "lat": 36.300281,
+    "lng": 138.847184,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gumma-1635",
@@ -5359,7 +5471,11 @@ export const SEED_FACILITIES = [
     "city": "伊勢崎市",
     "sourceCheckedAt": "2026-11-04",
     "address": "群馬県伊勢崎市太田町1136番地9号",
-    "officialUrl": "http://www.yumarl.com/"
+    "officialUrl": "http://www.yumarl.com/",
+    "lat": 36.329368,
+    "lng": 139.185663,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gumma-1590",
@@ -6003,7 +6119,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://satoyama-terrace.com/",
     "address": "〒299-1755 千葉県富津市田原898-1",
     "addressSource": "運営会社公式発表",
-    "officialUrl": "https://satoyama-terrace.com/"
+    "officialUrl": "https://satoyama-terrace.com/",
+    "lat": 35.204616,
+    "lng": 139.916185,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-chiba-4749",
@@ -6578,7 +6698,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://www.janu.com/janu-tokyo/ja/",
     "address": "〒106-0041 東京都港区麻布台1-2-2",
     "addressSource": "運営会社公式発表",
-    "officialUrl": "https://www.janu.com/janu-tokyo/ja/"
+    "officialUrl": "https://www.janu.com/janu-tokyo/ja/",
+    "lat": 35.662196,
+    "lng": 139.741791,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "sc2025-totopa",
@@ -6596,7 +6720,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://totopa.jp/",
     "address": "〒160-0013 東京都新宿区霞ヶ丘町5-7 都立明治公園内 A棟2・3階",
     "addressSource": "運営会社公式発表",
-    "officialUrl": "https://totopa.jp/"
+    "officialUrl": "https://totopa.jp/",
+    "lat": 35.674837,
+    "lng": 139.713118,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-tokyo-4937",
@@ -8457,7 +8585,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/2164/",
     "sourceCheckedAt": "2026-12-06",
     "address": "富山県富山市大手町4-8",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/toyama"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/toyama",
+    "lat": 36.690502,
+    "lng": 137.211962,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-toyama-2168",
@@ -8476,7 +8608,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/2168/",
     "sourceCheckedAt": "2026-12-06",
     "address": "富山県南砺市田向333-1",
-    "officialUrl": "https://www.gokasansou.com/"
+    "officialUrl": "https://www.gokasansou.com/",
+    "lat": 36.380037,
+    "lng": 136.945854,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-toyama-322",
@@ -8613,7 +8749,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/2165/",
     "sourceCheckedAt": "2026-12-06",
     "address": "富山県砺波市庄川町金屋839",
-    "officialUrl": "https://www.sanrakuen.com/"
+    "officialUrl": "https://www.sanrakuen.com/",
+    "lat": 36.568486,
+    "lng": 136.993346,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-toyama-2912",
@@ -9272,7 +9412,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-12-06",
     "addressCheckedAt": "2026-12-06",
     "officialUrl": "https://www.himenoyu.jp/#",
-    "officialUrlSource": "https://saunatime.jp/saunas/4480/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4480/",
+    "lat": 36.281657,
+    "lng": 136.657224,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-ishikawa-2231",
@@ -9464,7 +9608,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/491/",
     "sourceCheckedAt": "2026-12-06",
     "address": "福井県福井市足羽2丁目17-4",
-    "officialUrl": "https://www.huroya.com/"
+    "officialUrl": "https://www.huroya.com/",
+    "lat": 36.061361,
+    "lng": 136.20404,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-fukui-2279",
@@ -9503,7 +9651,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-12-06",
     "addressCheckedAt": "2026-12-06",
     "officialUrl": "http://www.riverge.com/",
-    "officialUrlSource": "https://saunatime.jp/saunas/4533/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4533/",
+    "lat": 36.062135,
+    "lng": 136.214361,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-fukui-2268",
@@ -9540,7 +9692,11 @@ export const SEED_FACILITIES = [
     "city": "あわら市 宿泊者限定",
     "sourceCheckedAt": "2026-12-06",
     "address": "福井県あわら市温泉4-418",
-    "officialUrl": "https://hotel-yagi.co.jp/"
+    "officialUrl": "https://hotel-yagi.co.jp/",
+    "lat": 36.225846,
+    "lng": 136.193016,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-fukui-2276",
@@ -9593,7 +9749,11 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://kaihotsunoyu.jp/",
     "status": "open",
-    "officialUrl": "https://kaihotsunoyu.jp/"
+    "officialUrl": "https://kaihotsunoyu.jp/",
+    "lat": 36.086132,
+    "lng": 136.241781,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-fukui-494",
@@ -9605,7 +9765,11 @@ export const SEED_FACILITIES = [
     "city": "鯖江市",
     "sourceCheckedAt": "2026-12-06",
     "address": "福井県鯖江市神中町2丁目2-26",
-    "officialUrl": "https://www.yu-iwashita.jp/sabae/"
+    "officialUrl": "https://www.yu-iwashita.jp/sabae/",
+    "lat": 35.969527,
+    "lng": 136.192217,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-fukui-573",
@@ -10195,7 +10359,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/2457/",
     "sourceCheckedAt": "2026-12-06",
     "address": "山梨県笛吹市石和町下平井578",
-    "officialUrl": "https://www.city.fuefuki.yamanashi.jp/shisetsu/onsen/001.html"
+    "officialUrl": "https://www.city.fuefuki.yamanashi.jp/shisetsu/onsen/001.html",
+    "lat": 35.64629,
+    "lng": 138.647755,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-yamanashi-2411",
@@ -10236,7 +10404,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/2688/",
     "sourceCheckedAt": "2026-12-06",
     "address": "山梨県都留市戸沢1353番地",
-    "officialUrl": "https://mgc.tatemono-golf.com/"
+    "officialUrl": "https://mgc.tatemono-golf.com/",
+    "lat": 35.538453,
+    "lng": 138.959054,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-yamanashi-447",
@@ -10304,7 +10476,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/2454/",
     "sourceCheckedAt": "2026-12-06",
     "address": "山梨県甲府市湯村3-16-2",
-    "officialUrl": "https://yumurayanagiya.com/"
+    "officialUrl": "https://yumurayanagiya.com/",
+    "lat": 35.683482,
+    "lng": 138.547678,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-yamanashi-2414",
@@ -10321,7 +10497,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/2414/",
     "sourceCheckedAt": "2026-12-06",
     "address": "山梨県南アルプス市鏡中條3782",
-    "officialUrl": "https://www.shisetsu-tds.jp/yamanashi-minami-alps-yuyu"
+    "officialUrl": "https://www.shisetsu-tds.jp/yamanashi-minami-alps-yuyu",
+    "lat": 35.621901,
+    "lng": 138.50291,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-yamanashi-2409",
@@ -10958,7 +11138,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://asp-sauna.com/",
-    "officialUrl": "https://asp-sauna.com/"
+    "officialUrl": "https://asp-sauna.com/",
+    "lat": 35.423608,
+    "lng": 136.729616,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-croce-glamping",
@@ -10975,7 +11159,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.croce-glamping.com/service/sauna/",
-    "officialUrl": "https://www.croce-glamping.com/service/sauna/"
+    "officialUrl": "https://www.croce-glamping.com/service/sauna/",
+    "lat": 35.646412,
+    "lng": 137.328488,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-itadori-sauna",
@@ -10992,7 +11180,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://itadori-sauna.com/",
-    "officialUrl": "https://itadori-sauna.com/"
+    "officialUrl": "https://itadori-sauna.com/",
+    "lat": 35.724923,
+    "lng": 136.76853,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-sauna-hotel-gifu",
@@ -11009,7 +11201,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://saunahotelgifu.com/",
-    "officialUrl": "https://saunahotelgifu.com/"
+    "officialUrl": "https://saunahotelgifu.com/",
+    "lat": 35.418649,
+    "lng": 136.763753,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-yohaku",
@@ -11025,7 +11221,11 @@ export const SEED_FACILITIES = [
       "プライベート"
     ],
     "source": "CHILLNN",
-    "sourceUrl": "https://www.chillnn.com/ja/1920c22bffa1c9/room/1966b3e21c825a"
+    "sourceUrl": "https://www.chillnn.com/ja/1920c22bffa1c9/room/1966b3e21c825a",
+    "lat": 35.724923,
+    "lng": 136.76853,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gifu-2633",
@@ -11062,7 +11262,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://m-fujihashi.com/spa/",
-    "officialUrl": "https://m-fujihashi.com/spa/"
+    "officialUrl": "https://m-fujihashi.com/spa/",
+    "lat": 35.598361,
+    "lng": 136.480062,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-iroha",
@@ -11079,7 +11283,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://iroha-gifu.net/",
-    "officialUrl": "https://iroha-gifu.net/"
+    "officialUrl": "https://iroha-gifu.net/",
+    "lat": 35.410593,
+    "lng": 136.753242,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-onsai-hiroba",
@@ -11109,7 +11317,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://totonou.dolphin-group.co.jp/",
-    "officialUrl": "https://totonou.dolphin-group.co.jp/"
+    "officialUrl": "https://totonou.dolphin-group.co.jp/",
+    "lat": 35.453,
+    "lng": 136.830335,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-kur-resort-yubunesawa",
@@ -11126,7 +11338,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://nakatsugawaonsen.com/",
-    "officialUrl": "https://nakatsugawaonsen.com/"
+    "officialUrl": "https://nakatsugawaonsen.com/",
+    "lat": 35.489982,
+    "lng": 137.596985,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-sasayurinoyu",
@@ -11142,7 +11358,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sasayurinoyu.jp/",
-    "officialUrl": "https://sasayurinoyu.jp/"
+    "officialUrl": "https://sasayurinoyu.jp/",
+    "lat": 35.261422,
+    "lng": 137.422895,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gifu-4823",
@@ -11176,7 +11396,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nukuinoyu.jp/",
-    "officialUrl": "https://www.nukuinoyu.jp/"
+    "officialUrl": "https://www.nukuinoyu.jp/",
+    "lat": 35.436504,
+    "lng": 136.646887,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-badenpark-sogi",
@@ -11193,7 +11417,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.badenpark.net/",
-    "officialUrl": "https://www.badenpark.net/"
+    "officialUrl": "https://www.badenpark.net/",
+    "lat": 35.293164,
+    "lng": 137.264701,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-hyoroku-sauna",
@@ -11210,7 +11438,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://hyorokusauna.com/",
-    "officialUrl": "https://hyorokusauna.com/"
+    "officialUrl": "https://hyorokusauna.com/",
+    "lat": 35.578724,
+    "lng": 136.899116,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-fiteasy-gifumasaki-sauna",
@@ -11227,7 +11459,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://fiteasy.co.jp/news/fit-easy-%E5%B2%90%E9%98%9C%E6%AD%A3%E6%9C%A8%E5%BA%97-sauna%E3%81%8C%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
-    "officialUrl": "https://fiteasy.co.jp/news/fit-easy-%E5%B2%90%E9%98%9C%E6%AD%A3%E6%9C%A8%E5%BA%97-sauna%E3%81%8C%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/"
+    "officialUrl": "https://fiteasy.co.jp/news/fit-easy-%E5%B2%90%E9%98%9C%E6%AD%A3%E6%9C%A8%E5%BA%97-sauna%E3%81%8C%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%89%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
+    "lat": 35.450114,
+    "lng": 136.742165,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-yoro-tamayura",
@@ -11260,7 +11496,11 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://www.hotel-fine.co.jp/hotel/g-gifu/",
     "status": "verify",
-    "officialUrl": "https://www.hotel-fine.co.jp/hotel/g-gifu/"
+    "officialUrl": "https://www.hotel-fine.co.jp/hotel/g-gifu/",
+    "lat": 35.392996,
+    "lng": 136.824993,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gifu-4833",
@@ -11317,7 +11557,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://kaizuonsen.com/",
-    "officialUrl": "https://kaizuonsen.com/"
+    "officialUrl": "https://kaizuonsen.com/",
+    "lat": 35.177194,
+    "lng": 136.660329,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-meguminoyu",
@@ -11334,7 +11578,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.meguminoyu.jp/",
-    "officialUrl": "https://www.meguminoyu.jp/"
+    "officialUrl": "https://www.meguminoyu.jp/",
+    "lat": 35.399788,
+    "lng": 136.897283,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-new-gifu-sauna",
@@ -11351,7 +11599,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://new-gifu-sauna.com/",
-    "officialUrl": "https://new-gifu-sauna.com/"
+    "officialUrl": "https://new-gifu-sauna.com/",
+    "lat": 35.417709,
+    "lng": 136.761786,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-kanzaki-sanga-sauna",
@@ -11416,7 +11668,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.p-castle.co.jp/yunoshiroogaki/",
-    "officialUrl": "https://www.p-castle.co.jp/yunoshiroogaki/"
+    "officialUrl": "https://www.p-castle.co.jp/yunoshiroogaki/",
+    "lat": 35.337385,
+    "lng": 136.613263,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-ikeda-onsen-shinkan",
@@ -11433,7 +11689,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.ikedaonsen.jp/",
-    "officialUrl": "https://www.ikedaonsen.jp/"
+    "officialUrl": "https://www.ikedaonsen.jp/",
+    "lat": 35.423674,
+    "lng": 136.546202,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-ikeda-onsen-honkan",
@@ -11450,7 +11710,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.ikedaonsen.jp/",
-    "officialUrl": "https://www.ikedaonsen.jp/"
+    "officialUrl": "https://www.ikedaonsen.jp/",
+    "lat": 35.423674,
+    "lng": 136.546202,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-tenko-no-yu",
@@ -11467,7 +11731,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tenko-spa.jp/",
-    "officialUrl": "https://tenko-spa.jp/"
+    "officialUrl": "https://tenko-spa.jp/",
+    "lat": 35.316295,
+    "lng": 137.135099,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-mitsumine",
@@ -11484,7 +11752,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.mitsumine-onsen.com/",
-    "officialUrl": "https://www.mitsumine-onsen.com/"
+    "officialUrl": "https://www.mitsumine-onsen.com/",
+    "lat": 35.388067,
+    "lng": 137.079857,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-ogaki-korona",
@@ -11501,7 +11773,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.korona.co.jp/onsen/ogk/",
-    "officialUrl": "https://www.korona.co.jp/onsen/ogk/"
+    "officialUrl": "https://www.korona.co.jp/onsen/ogk/",
+    "lat": 35.367384,
+    "lng": 136.630468,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gifu-4680",
@@ -11516,7 +11792,11 @@ export const SEED_FACILITIES = [
       "事前予約"
     ],
     "source": "Chill+",
-    "sourceUrl": "https://chillplus.jp/spot/tanabe_onnnetsu"
+    "sourceUrl": "https://chillplus.jp/spot/tanabe_onnnetsu",
+    "lat": 35.36513,
+    "lng": 136.653204,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-yorimichi-onsen",
@@ -11533,7 +11813,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.yorimichi-onsen.jp/",
-    "officialUrl": "https://www.yorimichi-onsen.jp/"
+    "officialUrl": "https://www.yorimichi-onsen.jp/",
+    "lat": 35.33426,
+    "lng": 137.17053,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-toyo-kenko-land",
@@ -11549,7 +11833,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "より湯",
     "sourceUrl": "https://yoriyu.com/result.php?num=6846",
-    "status": "verify"
+    "status": "verify",
+    "lat": 35.388312,
+    "lng": 136.742768,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-yudokoro-minori",
@@ -11566,7 +11854,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://yudocoro-minori.com/",
-    "officialUrl": "https://yudocoro-minori.com/"
+    "officialUrl": "https://yudocoro-minori.com/",
+    "lat": 35.390494,
+    "lng": 136.76989,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-yunohana-island",
@@ -11611,7 +11903,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.mugegawa.jp/",
-    "officialUrl": "https://www.mugegawa.jp/"
+    "officialUrl": "https://www.mugegawa.jp/",
+    "lat": 35.535048,
+    "lng": 136.843109,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-gifu-4679",
@@ -11627,7 +11923,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://yohshin-yakutoh.conohawing.com/",
-    "officialUrl": "https://yohshin-yakutoh.conohawing.com/"
+    "officialUrl": "https://yohshin-yakutoh.conohawing.com/",
+    "lat": 35.38757,
+    "lng": 136.769939,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-yusennosato",
@@ -11644,7 +11944,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://yusennosato.com/",
-    "officialUrl": "https://yusennosato.com/"
+    "officialUrl": "https://yusennosato.com/",
+    "lat": 35.298146,
+    "lng": 136.556788,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-gifu-rokujo-kitanoyu",
@@ -11661,7 +11965,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://super-sentou.com/shop-information/rokujyo-onsen/",
-    "officialUrl": "https://super-sentou.com/shop-information/rokujyo-onsen/"
+    "officialUrl": "https://super-sentou.com/shop-information/rokujyo-onsen/",
+    "lat": 35.388226,
+    "lng": 136.745728,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shizuoka-4835",
@@ -11694,7 +12002,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://hitoyadosauna.com/",
-    "officialUrl": "https://hitoyadosauna.com/"
+    "officialUrl": "https://hitoyadosauna.com/",
+    "lat": 34.971892,
+    "lng": 138.379594,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-fujinos",
@@ -11728,7 +12040,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "サウナイキタイ検索",
     "sourceUrl": "https://sauna-ikitai.com/search?keyword=HOTEL+CAPSULE+INN+SHIZUOKA&prefecture%5B%5D=shizuoka",
-    "status": "verify"
+    "status": "verify",
+    "lat": 34.96957,
+    "lng": 138.388193,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-oyugiwa-hamamatsu",
@@ -11758,7 +12074,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://rakuspa.com/hamamatsu/",
-    "officialUrl": "https://rakuspa.com/hamamatsu/"
+    "officialUrl": "https://rakuspa.com/hamamatsu/",
+    "lat": 34.692022,
+    "lng": 137.6986,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-sauna-mysa",
@@ -11774,7 +12094,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sauna-mysa.jp/",
-    "officialUrl": "https://sauna-mysa.jp/"
+    "officialUrl": "https://sauna-mysa.jp/",
+    "lat": 35.04817,
+    "lng": 138.347278,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shizuoka-4836",
@@ -11790,7 +12114,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sauna-kou.com/",
-    "officialUrl": "https://sauna-kou.com/"
+    "officialUrl": "https://sauna-kou.com/",
+    "lat": 35.003093,
+    "lng": 138.442713,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-sola-spa-hamakita",
@@ -11826,7 +12154,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/13581",
     "address": "静岡県 裾野市 須山2255番地3644",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 35.260216,
+    "lng": 138.805775,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-aratama-no-yu",
@@ -11843,7 +12175,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://aratamanoyu.jp/",
-    "officialUrl": "https://aratamanoyu.jp/"
+    "officialUrl": "https://aratamanoyu.jp/",
+    "lat": 34.840806,
+    "lng": 137.755651,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-fuua",
@@ -11859,7 +12195,11 @@ export const SEED_FACILITIES = [
       "スパ"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/5570"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/5570",
+    "lat": 35.08818,
+    "lng": 139.079367,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "sc2025-ochiairo",
@@ -11895,7 +12235,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://ofurocafe-bijinyu.com/",
-    "officialUrl": "https://ofurocafe-bijinyu.com/"
+    "officialUrl": "https://ofurocafe-bijinyu.com/",
+    "lat": 34.989827,
+    "lng": 138.37163,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-kajimachi-solani",
@@ -11913,7 +12257,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://spa-solani.com/store/74/",
-    "officialUrl": "https://spa-solani.com/store/74/"
+    "officialUrl": "https://spa-solani.com/store/74/",
+    "lat": 34.705247,
+    "lng": 137.730271,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-sauna-shikiji",
@@ -11930,7 +12278,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.saunashikiji.jp/",
-    "officialUrl": "https://www.saunashikiji.jp/"
+    "officialUrl": "https://www.saunashikiji.jp/",
+    "lat": 34.950982,
+    "lng": 138.414244,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-sauna-tenryu",
@@ -11946,7 +12298,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/12697",
     "address": "静岡県 浜松市 天竜区上野1494",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 34.890528,
+    "lng": 137.768961,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-superhotel-hamamatsu",
@@ -11963,7 +12319,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.superhotel.co.jp/s_hotels/hamamatsu/",
-    "officialUrl": "https://www.superhotel.co.jp/s_hotels/hamamatsu/"
+    "officialUrl": "https://www.superhotel.co.jp/s_hotels/hamamatsu/",
+    "lat": 34.69961,
+    "lng": 137.701663,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-seishin-aoinomori",
@@ -11979,7 +12339,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/11977",
-    "status": "verify"
+    "status": "verify",
+    "lat": 34.97904,
+    "lng": 138.3629,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-hotel-sunpu",
@@ -11995,7 +12359,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "サウナイキタイ検索",
     "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%9B%E3%83%86%E3%83%AB%E9%A7%BF%E5%BA%9C&prefecture%5B%5D=shizuoka",
-    "status": "verify"
+    "status": "verify",
+    "lat": 34.976907,
+    "lng": 138.387499,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-fukisarashi-yu",
@@ -12012,7 +12380,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.fukisarashi-yu.jp/",
-    "officialUrl": "https://www.fukisarashi-yu.jp/"
+    "officialUrl": "https://www.fukisarashi-yu.jp/",
+    "lat": 34.953201,
+    "lng": 138.329146,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-fujikaguyanoyu",
@@ -12028,7 +12400,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/9579",
     "address": "静岡県 富士市 大淵676",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 35.271033,
+    "lng": 138.738074,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-ole-inn",
@@ -12045,7 +12421,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.ole-inn.com/",
-    "officialUrl": "https://www.ole-inn.com/"
+    "officialUrl": "https://www.ole-inn.com/",
+    "lat": 34.97119,
+    "lng": 138.382427,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-hotel-prive",
@@ -12062,7 +12442,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.hotel-prive.com/",
-    "officialUrl": "https://www.hotel-prive.com/"
+    "officialUrl": "https://www.hotel-prive.com/",
+    "lat": 34.970453,
+    "lng": 138.38844,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-yudai-onsen",
@@ -12079,7 +12463,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://yugo.co.jp/",
-    "officialUrl": "https://yugo.co.jp/"
+    "officialUrl": "https://yugo.co.jp/",
+    "lat": 35.154616,
+    "lng": 138.923166,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-rapec",
@@ -12095,7 +12483,11 @@ export const SEED_FACILITIES = [
       "サウナ"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/6834"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/6834",
+    "lat": 34.969584,
+    "lng": 138.373581,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-kunozan",
@@ -12111,7 +12503,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://kunozan.jp/",
-    "officialUrl": "https://kunozan.jp/"
+    "officialUrl": "https://kunozan.jp/",
+    "lat": 34.96048,
+    "lng": 138.450477,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shizuoka-4888",
@@ -12197,7 +12593,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.tokinosumika.com/spa/kirakubo/",
-    "officialUrl": "https://www.tokinosumika.com/spa/kirakubo/"
+    "officialUrl": "https://www.tokinosumika.com/spa/kirakubo/",
+    "lat": 35.235211,
+    "lng": 138.92586,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-oasis-gotemba",
@@ -12212,7 +12612,11 @@ export const SEED_FACILITIES = [
       "宿泊"
     ],
     "source": "御殿場市観光協会",
-    "sourceUrl": "https://gotemba.jp/hotspring/"
+    "sourceUrl": "https://gotemba.jp/hotspring/",
+    "lat": 35.30059,
+    "lng": 138.934542,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-waraku",
@@ -12228,7 +12632,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/79476",
-    "status": "verify"
+    "status": "verify",
+    "lat": 34.955293,
+    "lng": 138.333455,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-sakurayu-sauna",
@@ -12244,7 +12652,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2763",
-    "status": "verify"
+    "status": "verify",
+    "lat": 34.968039,
+    "lng": 138.376911,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-suruga-kenko-land",
@@ -12261,7 +12673,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kur-hotel.co.jp/suruga/",
-    "officialUrl": "https://www.kur-hotel.co.jp/suruga/"
+    "officialUrl": "https://www.kur-hotel.co.jp/suruga/",
+    "lat": 35.056927,
+    "lng": 138.53322,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-manyo-numazu",
@@ -12278,7 +12694,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.manyo.co.jp/numazu/",
-    "officialUrl": "https://www.manyo.co.jp/numazu/"
+    "officialUrl": "https://www.manyo.co.jp/numazu/",
+    "lat": 35.134323,
+    "lng": 138.872021,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-seishin-toki",
@@ -12295,7 +12715,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://seisintotokinoheya.com/",
-    "officialUrl": "https://seisintotokinoheya.com/"
+    "officialUrl": "https://seisintotokinoheya.com/",
+    "lat": 34.972894,
+    "lng": 138.381047,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-castle-sanoharu",
@@ -12311,7 +12735,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://castleshizuoka.hotel-support.co.jp/",
-    "officialUrl": "https://castleshizuoka.hotel-support.co.jp/"
+    "officialUrl": "https://castleshizuoka.hotel-support.co.jp/",
+    "lat": 34.974892,
+    "lng": 138.379862,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-hotel-tokinosumika",
@@ -12327,7 +12755,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/9762",
-    "status": "verify"
+    "status": "verify",
+    "lat": 34.979648,
+    "lng": 138.409126,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-izumi-sauna",
@@ -12343,7 +12775,11 @@ export const SEED_FACILITIES = [
       "個室"
     ],
     "source": "予約ページ",
-    "sourceUrl": "https://izumi-sauna.stores.jp/reserve/izumi_sauna"
+    "sourceUrl": "https://izumi-sauna.stores.jp/reserve/izumi_sauna",
+    "lat": 34.968545,
+    "lng": 138.387789,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-daruma-sauna",
@@ -12359,7 +12795,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/82308",
-    "status": "verify"
+    "status": "verify",
+    "lat": 35.197771,
+    "lng": 138.652382,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-chame-yudono",
@@ -12375,7 +12815,11 @@ export const SEED_FACILITIES = [
       "御殿場"
     ],
     "source": "時之栖",
-    "sourceUrl": "https://www.tokinosumika.com/spa/"
+    "sourceUrl": "https://www.tokinosumika.com/spa/",
+    "lat": 35.235211,
+    "lng": 138.92586,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-yunoki-no-sato",
@@ -12391,7 +12835,11 @@ export const SEED_FACILITIES = [
       "岩盤浴"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2742"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2742",
+    "lat": 34.985561,
+    "lng": 138.41175,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-yufukei-shiori",
@@ -12407,7 +12855,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://yufukeishiori.com/",
-    "officialUrl": "https://yufukeishiori.com/"
+    "officialUrl": "https://yufukeishiori.com/",
+    "lat": 34.724549,
+    "lng": 137.73041,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shizuoka-4772",
@@ -12438,7 +12890,11 @@ export const SEED_FACILITIES = [
       "サウナ"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2525"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2525",
+    "lat": 35.152362,
+    "lng": 138.697864,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-fujinokokoroyu",
@@ -12453,7 +12909,11 @@ export const SEED_FACILITIES = [
       "立ち寄り湯"
     ],
     "source": "御殿場市観光協会",
-    "sourceUrl": "https://gotemba.jp/hotspring/"
+    "sourceUrl": "https://gotemba.jp/hotspring/",
+    "lat": 35.30059,
+    "lng": 138.934542,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-takanoyu",
@@ -12470,7 +12930,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://yuya-p.jp/",
-    "officialUrl": "https://yuya-p.jp/"
+    "officialUrl": "https://yuya-p.jp/",
+    "lat": 35.197771,
+    "lng": 138.652382,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-hananoyu",
@@ -12487,7 +12951,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.tokinosumika.com/hananoyu/",
-    "officialUrl": "https://www.tokinosumika.com/hananoyu/"
+    "officialUrl": "https://www.tokinosumika.com/hananoyu/",
+    "lat": 35.238318,
+    "lng": 138.61908,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-konohana-no-yu",
@@ -12504,7 +12972,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.gotemba-konohananoyu.jp/",
-    "officialUrl": "https://www.gotemba-konohananoyu.jp/"
+    "officialUrl": "https://www.gotemba-konohananoyu.jp/",
+    "lat": 35.307335,
+    "lng": 138.962774,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-minato-onsen",
@@ -12521,7 +12993,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://minato-onsen.jp/",
-    "officialUrl": "https://minato-onsen.jp/"
+    "officialUrl": "https://minato-onsen.jp/",
+    "lat": 34.922063,
+    "lng": 138.368218,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-wagou-no-yu",
@@ -12536,7 +13012,11 @@ export const SEED_FACILITIES = [
     "source": "スーパー銭湯全国検索",
     "sourceUrl": "https://www.supersento.com/chubu/shizuoka/1_hamamatu.html",
     "address": "静岡県浜松市中央区和合町1146",
-    "officialUrl": "https://wagou-yu.com/"
+    "officialUrl": "https://wagou-yu.com/",
+    "lat": 34.732086,
+    "lng": 137.705709,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-cred-spa-sauna",
@@ -12568,7 +13048,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://resauna.jp/aichi/",
-    "officialUrl": "https://resauna.jp/aichi/"
+    "officialUrl": "https://resauna.jp/aichi/",
+    "lat": 35.300103,
+    "lng": 136.793153,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "sc2025-kiwami-osu",
@@ -12614,7 +13098,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.loca-nagoya.com/",
-    "officialUrl": "https://www.loca-nagoya.com/"
+    "officialUrl": "https://www.loca-nagoya.com/",
+    "lat": 35.170865,
+    "lng": 136.901364,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-nagono-workbar-sauna",
@@ -12631,7 +13119,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://leopards.co.jp/service/workbarsauna/",
-    "officialUrl": "https://leopards.co.jp/service/workbarsauna/"
+    "officialUrl": "https://leopards.co.jp/service/workbarsauna/",
+    "lat": 35.176178,
+    "lng": 136.888086,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-tarumu",
@@ -12647,7 +13139,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/80448",
     "address": "愛知県 刈谷市 一色町3-7-10 ミキビル1F-A",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 34.996144,
+    "lng": 137.017571,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-raku-spa-garden-nagoya",
@@ -12663,7 +13159,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://rakuspa.com/nagoya/",
-    "officialUrl": "https://rakuspa.com/nagoya/"
+    "officialUrl": "https://rakuspa.com/nagoya/",
+    "lat": 35.178925,
+    "lng": 136.981844,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-aichi-4824",
@@ -12711,7 +13211,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sauna-m.com/",
-    "officialUrl": "https://sauna-m.com/"
+    "officialUrl": "https://sauna-m.com/",
+    "lat": 35.176558,
+    "lng": 136.883479,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-aichi-4936",
@@ -12727,7 +13231,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.sauna-monkey.com/",
-    "officialUrl": "https://www.sauna-monkey.com/"
+    "officialUrl": "https://www.sauna-monkey.com/",
+    "lat": 35.167732,
+    "lng": 136.887409,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-sauna-dot",
@@ -12743,7 +13251,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://saunadot.com/",
-    "officialUrl": "https://saunadot.com/"
+    "officialUrl": "https://saunadot.com/",
+    "lat": 35.165363,
+    "lng": 136.903096,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-sense-sauna",
@@ -12760,7 +13272,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sense-sauna.jp/",
-    "officialUrl": "https://sense-sauna.jp/"
+    "officialUrl": "https://sense-sauna.jp/",
+    "lat": 35.173932,
+    "lng": 136.887281,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-tenet-sauna",
@@ -12777,7 +13293,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tenetsauna.jp/",
-    "officialUrl": "https://tenetsauna.jp/"
+    "officialUrl": "https://tenetsauna.jp/",
+    "lat": 35.170288,
+    "lng": 136.906167,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-tobe-sauna",
@@ -12794,7 +13314,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tobesauna.com/",
-    "officialUrl": "https://tobesauna.com/"
+    "officialUrl": "https://tobesauna.com/",
+    "lat": 35.174529,
+    "lng": 136.897458,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-zakioka-sauna",
@@ -12810,7 +13334,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://zakiokasauna.com/",
-    "officialUrl": "https://zakiokasauna.com/"
+    "officialUrl": "https://zakiokasauna.com/",
+    "lat": 34.948143,
+    "lng": 137.31925,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-zicca-sauna",
@@ -12883,7 +13411,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.wellbe.co.jp/sakae/",
-    "officialUrl": "https://www.wellbe.co.jp/sakae/"
+    "officialUrl": "https://www.wellbe.co.jp/sakae/",
+    "lat": 35.166328,
+    "lng": 136.90537,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-wellbe-imaike",
@@ -12900,7 +13432,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.wellbe.co.jp/imaike/",
-    "officialUrl": "https://www.wellbe.co.jp/imaike/"
+    "officialUrl": "https://www.wellbe.co.jp/imaike/",
+    "lat": 35.166379,
+    "lng": 136.93825,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-wood-design-park-okazaki",
@@ -12917,7 +13453,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://wood-designpark.jp/okazaki/sauna/",
-    "officialUrl": "https://wood-designpark.jp/okazaki/sauna/"
+    "officialUrl": "https://wood-designpark.jp/okazaki/sauna/",
+    "lat": 34.986681,
+    "lng": 137.289885,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-okazaki-rakunoyu",
@@ -12934,7 +13474,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://rakunoyu.com/okazaki/",
-    "officialUrl": "https://rakunoyu.com/okazaki/"
+    "officialUrl": "https://rakunoyu.com/okazaki/",
+    "lat": 34.920681,
+    "lng": 137.168788,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-kanie-sauna",
@@ -12951,7 +13495,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://kaniesauna.com/",
-    "officialUrl": "https://kaniesauna.com/"
+    "officialUrl": "https://kaniesauna.com/",
+    "lat": 35.129751,
+    "lng": 136.79144,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-canal-resort",
@@ -12983,7 +13531,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://totonoiya.net/",
-    "officialUrl": "https://totonoiya.net/"
+    "officialUrl": "https://totonoiya.net/",
+    "lat": 35.233532,
+    "lng": 136.886786,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-sauna-pia",
@@ -13045,7 +13597,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sauna-eagle.jp/",
-    "officialUrl": "https://sauna-eagle.jp/"
+    "officialUrl": "https://sauna-eagle.jp/",
+    "lat": 35.008898,
+    "lng": 137.035988,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-saunalab-nagoya",
@@ -13063,7 +13619,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://saunalab.jp/nagoya/",
-    "officialUrl": "https://saunalab.jp/nagoya/"
+    "officialUrl": "https://saunalab.jp/nagoya/",
+    "lat": 35.167121,
+    "lng": 136.904108,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-super-sauna-ichinomiya",
@@ -13080,7 +13640,11 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://supersauna.jp/price",
     "status": "open",
-    "officialUrl": "https://supersauna.jp/price"
+    "officialUrl": "https://supersauna.jp/price",
+    "lat": 35.296621,
+    "lng": 136.782116,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-nagoya-sauna",
@@ -13097,7 +13661,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://nagoyasauna.com/",
-    "officialUrl": "https://nagoyasauna.com/"
+    "officialUrl": "https://nagoyasauna.com/",
+    "lat": 35.167876,
+    "lng": 136.863206,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-mikawaonsen-kaiyutei",
@@ -13114,7 +13682,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://mikawaonsen.co.jp/",
-    "officialUrl": "https://mikawaonsen.co.jp/"
+    "officialUrl": "https://mikawaonsen.co.jp/",
+    "lat": 34.787601,
+    "lng": 137.126006,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-mens-sauna-plaza",
@@ -13131,7 +13703,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.plaza85.co.jp/%E9%A4%A8%E5%86%85%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/%E3%83%A1%E3%83%B3%E3%82%BA%E3%82%B5%E3%82%A6%E3%83%8A%E3%83%97%E3%83%A9%E3%82%B6/",
-    "officialUrl": "https://www.plaza85.co.jp/%E9%A4%A8%E5%86%85%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/%E3%83%A1%E3%83%B3%E3%82%BA%E3%82%B5%E3%82%A6%E3%83%8A%E3%83%97%E3%83%A9%E3%82%B6/"
+    "officialUrl": "https://www.plaza85.co.jp/%E9%A4%A8%E5%86%85%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85/%E3%83%A1%E3%83%B3%E3%82%BA%E3%82%B5%E3%82%A6%E3%83%8A%E3%83%97%E3%83%A9%E3%82%B6/",
+    "lat": 35.051445,
+    "lng": 137.155736,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-yunoyu-toyohashi",
@@ -13148,7 +13724,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://yunoyu.jp/",
-    "officialUrl": "https://yunoyu.jp/"
+    "officialUrl": "https://yunoyu.jp/",
+    "lat": 34.744252,
+    "lng": 137.425324,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-aichi-4891",
@@ -13235,7 +13815,11 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://kamenoi-hotels.com/chitamihama/",
     "status": "verify",
-    "officialUrl": "https://kamenoi-hotels.com/chitamihama/"
+    "officialUrl": "https://kamenoi-hotels.com/chitamihama/",
+    "lat": 34.784672,
+    "lng": 136.851851,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-routine",
@@ -13252,7 +13836,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sauna-routine.com/",
-    "officialUrl": "https://sauna-routine.com/"
+    "officialUrl": "https://sauna-routine.com/",
+    "lat": 35.176963,
+    "lng": 136.897189,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-kanare-kitanoyu",
@@ -13270,7 +13858,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://super-sentou.com/shop-information/kanare-onsen/",
-    "officialUrl": "https://super-sentou.com/shop-information/kanare-onsen/"
+    "officialUrl": "https://super-sentou.com/shop-information/kanare-onsen/",
+    "lat": 35.193086,
+    "lng": 137.007946,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-ozone-yunoshiro",
@@ -13287,7 +13879,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.p-castle.co.jp/yunoshiro/",
-    "officialUrl": "https://www.p-castle.co.jp/yunoshiro/"
+    "officialUrl": "https://www.p-castle.co.jp/yunoshiro/",
+    "lat": 35.187885,
+    "lng": 136.934419,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-kakitsubata",
@@ -13304,7 +13900,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kakitsubata-spa.com/",
-    "officialUrl": "https://www.kakitsubata-spa.com/"
+    "officialUrl": "https://www.kakitsubata-spa.com/",
+    "lat": 35.041077,
+    "lng": 137.048902,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-midori-rakunoyu",
@@ -13321,7 +13921,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://rakunoyu.com/midori/",
-    "officialUrl": "https://rakunoyu.com/midori/"
+    "officialUrl": "https://rakunoyu.com/midori/",
+    "lat": 35.087961,
+    "lng": 137.005915,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-korona-anjo",
@@ -13338,7 +13942,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.korona.co.jp/onsen/anj/",
-    "officialUrl": "https://www.korona.co.jp/onsen/anj/"
+    "officialUrl": "https://www.korona.co.jp/onsen/anj/",
+    "lat": 34.95535,
+    "lng": 137.097298,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-yutopia-takara",
@@ -13355,7 +13963,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.yu-t.com/",
-    "officialUrl": "https://www.yu-t.com/"
+    "officialUrl": "https://www.yu-t.com/",
+    "lat": 35.092514,
+    "lng": 136.926863,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-toukichirou",
@@ -13372,7 +13984,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://toukichirou.com/",
-    "officialUrl": "https://toukichirou.com/"
+    "officialUrl": "https://toukichirou.com/",
+    "lat": 35.186165,
+    "lng": 136.850054,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-hotel-hoqa",
@@ -13406,7 +14022,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://kanayama-hotel.jp/",
-    "officialUrl": "https://kanayama-hotel.jp/"
+    "officialUrl": "https://kanayama-hotel.jp/",
+    "lat": 35.143399,
+    "lng": 136.903093,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-ryusenji-moriyama",
@@ -13438,7 +14058,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tatsukisauna.com/",
-    "officialUrl": "https://tatsukisauna.com/"
+    "officialUrl": "https://tatsukisauna.com/",
+    "lat": 34.959259,
+    "lng": 137.156804,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-mie-4794",
@@ -13473,7 +14097,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://leopards.co.jp/service/aounomori",
-    "officialUrl": "https://leopards.co.jp/service/aounomori"
+    "officialUrl": "https://leopards.co.jp/service/aounomori",
+    "lat": 35.058858,
+    "lng": 136.496896,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-cova-kakuda",
@@ -13490,7 +14118,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://cova-iseshima.jp/",
-    "officialUrl": "https://cova-iseshima.jp/"
+    "officialUrl": "https://cova-iseshima.jp/",
+    "lat": 34.260573,
+    "lng": 136.844467,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-free-and-easy-sauna",
@@ -13507,7 +14139,11 @@ export const SEED_FACILITIES = [
       "菰野"
     ],
     "source": "スーパー銭湯全国検索",
-    "sourceUrl": "https://www.supersento.com/chubu/mie/1_kashikiri_sauna.html"
+    "sourceUrl": "https://www.supersento.com/chubu/mie/1_kashikiri_sauna.html",
+    "lat": 35.008765,
+    "lng": 136.469361,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-tsu-center-palace",
@@ -13554,7 +14190,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://kabuku-co.jp/",
-    "officialUrl": "https://kabuku-co.jp/"
+    "officialUrl": "https://kabuku-co.jp/",
+    "lat": 34.308323,
+    "lng": 136.882835,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-kumano-sauna",
@@ -13582,7 +14222,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://sauna-ikitai.com/saunas/62848",
     "status": "verify",
     "address": "三重県 志摩市 志摩町和具4442",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 34.262365,
+    "lng": 136.811365,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-sauna152",
@@ -13598,7 +14242,11 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://sauna152.com/",
     "officialUrl": "https://sauna152.com/",
-    "address": "三重県津市乙部35-11"
+    "address": "三重県津市乙部35-11",
+    "lat": 34.7198,
+    "lng": 136.517925,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-secret-sauna-kaiho",
@@ -13615,7 +14263,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://kaiho-sauna.com/",
-    "officialUrl": "https://kaiho-sauna.com/"
+    "officialUrl": "https://kaiho-sauna.com/",
+    "lat": 34.778378,
+    "lng": 136.306104,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-sparkle",
@@ -13630,7 +14282,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://sauna-ikitai.com/saunas/65059",
     "status": "verify",
     "address": "三重県 いなべ市 大安町石榑南2999−26",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 35.105592,
+    "lng": 136.474479,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-aquaignis",
@@ -13647,7 +14303,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://aquaignis.jp/",
-    "officialUrl": "https://aquaignis.jp/"
+    "officialUrl": "https://aquaignis.jp/",
+    "lat": 35.013287,
+    "lng": 136.481898,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-asahinoyu",
@@ -13662,7 +14322,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2642",
     "address": "三重県 三重郡朝日町 大字小向181",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 35.030986,
+    "lng": 136.673572,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-ageki-onsen",
@@ -13679,7 +14343,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://inabe-ageki-base.com/",
-    "officialUrl": "https://inabe-ageki-base.com/"
+    "officialUrl": "https://inabe-ageki-base.com/",
+    "lat": 35.147357,
+    "lng": 136.517472,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-yumoriza",
@@ -13695,7 +14363,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://ofurocafe-yumoriza.com/",
-    "officialUrl": "https://ofurocafe-yumoriza.com/"
+    "officialUrl": "https://ofurocafe-yumoriza.com/",
+    "lat": 34.986764,
+    "lng": 136.602345,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-kurhaus-nagashima",
@@ -13710,7 +14382,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2606",
     "address": "三重県 桑名市 長島町福吉879-5",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 35.056436,
+    "lng": 136.722661,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-sauna-shinkai",
@@ -13725,7 +14401,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://sauna-ikitai.com/saunas/118729",
     "status": "verify",
     "address": "三重県 津市 久居一色町223-16",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 34.688368,
+    "lng": 136.400969,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-sun-urashima",
@@ -13774,7 +14454,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/6401",
     "address": "三重県 四日市市 堀木1-4-12",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 34.972469,
+    "lng": 136.612964,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-bl-kuwana",
@@ -13791,7 +14475,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://b-l.jp/",
-    "officialUrl": "https://b-l.jp/"
+    "officialUrl": "https://b-l.jp/",
+    "lat": 35.067009,
+    "lng": 136.639182,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-himorogien",
@@ -13806,7 +14494,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://sauna-ikitai.com/saunas/96489",
     "status": "verify",
     "address": "三重県 三重郡菰野町 杉谷2302−1",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 35.058858,
+    "lng": 136.496896,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-sunpia-iga",
@@ -13822,7 +14514,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.hh-sunpia-iga.co.jp/",
-    "officialUrl": "https://www.hh-sunpia-iga.co.jp/"
+    "officialUrl": "https://www.hh-sunpia-iga.co.jp/",
+    "lat": 34.756568,
+    "lng": 136.159037,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-hoshinoyu",
@@ -13837,7 +14533,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2596",
     "address": "三重県 桑名市 星川719",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 35.068309,
+    "lng": 136.628077,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-hot-space",
@@ -13852,7 +14552,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://sauna-ikitai.com/saunas/111570",
     "status": "verify",
     "address": "三重県 四日市市 馳出1045−1",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 34.938228,
+    "lng": 136.616766,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-mitasunoyu",
@@ -13868,7 +14572,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://mts-ise.com/",
-    "officialUrl": "https://mts-ise.com/"
+    "officialUrl": "https://mts-ise.com/",
+    "lat": 34.499808,
+    "lng": 136.71307,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-mie-486",
@@ -13883,7 +14591,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2739",
     "address": "三重県 四日市市 智積町3359",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 34.986016,
+    "lng": 136.544404,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-toyohama",
@@ -13900,7 +14612,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.toyohama.co.jp/",
-    "officialUrl": "https://www.toyohama.co.jp/"
+    "officialUrl": "https://www.toyohama.co.jp/",
+    "lat": 34.394882,
+    "lng": 136.901629,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-asahiyu-ise",
@@ -13915,7 +14631,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/4499",
     "address": "三重県 伊勢市 神久1-1-16",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 34.491434,
+    "lng": 136.717221,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-mie-4821",
@@ -13953,7 +14673,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nabetagawa.co.jp/",
-    "officialUrl": "https://www.nabetagawa.co.jp/"
+    "officialUrl": "https://www.nabetagawa.co.jp/",
+    "lat": 35.101579,
+    "lng": 136.721989,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-kameyama-zekcho-sauna",
@@ -13970,7 +14694,11 @@ export const SEED_FACILITIES = [
     "address": "三重県鈴鹿市小岐須町祓塚",
     "addressSource": "https://kameyama-sauna.com/",
     "addressCheckedAt": "2026-10-19",
-    "officialUrl": "https://kameyama-sauna.com/"
+    "officialUrl": "https://kameyama-sauna.com/",
+    "lat": 34.96303,
+    "lng": 136.422856,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-gokurakuyu-tsu",
@@ -13986,7 +14714,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.gokurakuyu.ne.jp/tempo/tsu/",
-    "officialUrl": "https://www.gokurakuyu.ne.jp/tempo/tsu/"
+    "officialUrl": "https://www.gokurakuyu.ne.jp/tempo/tsu/",
+    "lat": 34.766697,
+    "lng": 136.528118,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-tamanoyu",
@@ -14002,7 +14734,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/5184",
     "address": "三重県 四日市市 中部4-3 玉の湯2F",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 34.968305,
+    "lng": 136.624954,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-sorairo-tent-sauna",
@@ -14033,7 +14769,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.todaya.co.jp/",
-    "officialUrl": "https://www.todaya.co.jp/"
+    "officialUrl": "https://www.todaya.co.jp/",
+    "lat": 34.488372,
+    "lng": 136.840082,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-yunose",
@@ -14049,7 +14789,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/47371",
     "address": "三重県 津市 榊原町6103番地",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 34.706676,
+    "lng": 136.355809,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-mantennoyu",
@@ -14065,7 +14809,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2758",
     "address": "三重県 四日市市 末永町6-6",
-    "addressSource": "サウナイキタイ参照ページ"
+    "addressSource": "サウナイキタイ参照ページ",
+    "lat": 34.976237,
+    "lng": 136.621576,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-guruspa",
@@ -14081,7 +14829,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/94099",
     "address": "三重県松阪市大塚町220-1 イオンタウン松阪船江別棟",
-    "officialUrl": "https://guru-spa.jp/"
+    "officialUrl": "https://guru-spa.jp/",
+    "lat": 34.590741,
+    "lng": 136.528836,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-kumano-no-sato-matsusaka",
@@ -14098,7 +14850,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kumano-no-sato.com/matsusaka/",
-    "officialUrl": "https://www.kumano-no-sato.com/matsusaka/"
+    "officialUrl": "https://www.kumano-no-sato.com/matsusaka/",
+    "lat": 34.519444,
+    "lng": 136.545585,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-shinmenoyu",
@@ -14115,7 +14871,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shinmenoyu.jp/",
-    "officialUrl": "https://shinmenoyu.jp/"
+    "officialUrl": "https://shinmenoyu.jp/",
+    "lat": 35.123212,
+    "lng": 136.632155,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-magotaro-auto-camp",
@@ -14146,7 +14906,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.sarubino.com/",
-    "officialUrl": "https://www.sarubino.com/"
+    "officialUrl": "https://www.sarubino.com/",
+    "lat": 34.778378,
+    "lng": 136.306104,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-yuami-no-shima",
@@ -14192,7 +14956,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://hisetsu.jp/main/activity/tent-sauna/",
-    "officialUrl": "https://hisetsu.jp/main/activity/tent-sauna/"
+    "officialUrl": "https://hisetsu.jp/main/activity/tent-sauna/",
+    "lat": 33.768214,
+    "lng": 135.931014,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-honzoyu",
@@ -14208,7 +14976,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://vison.jp/shop/detail.php?id=74",
-    "officialUrl": "https://vison.jp/shop/detail.php?id=74"
+    "officialUrl": "https://vison.jp/shop/detail.php?id=74",
+    "lat": 34.459011,
+    "lng": 136.515175,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-yumekodo-no-yu",
@@ -14266,7 +15038,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://hanashobu.com/suzuka/",
-    "officialUrl": "https://hanashobu.com/suzuka/"
+    "officialUrl": "https://hanashobu.com/suzuka/",
+    "lat": 34.872167,
+    "lng": 136.527875,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1ag3xyd",
@@ -14277,7 +15053,11 @@ export const SEED_FACILITIES = [
     "city": "蒲生郡日野町",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/86344"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/86344",
+    "lat": 35.011064,
+    "lng": 136.261443,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1f8g7z5",
@@ -14288,7 +15068,11 @@ export const SEED_FACILITIES = [
     "city": "高島市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/90008"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/90008",
+    "lat": 35.381365,
+    "lng": 136.005041,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-17n6tox",
@@ -14299,7 +15083,11 @@ export const SEED_FACILITIES = [
     "city": "大津市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/80433"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/80433",
+    "lat": 35.083434,
+    "lng": 135.865275,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-165k21d",
@@ -14310,7 +15098,11 @@ export const SEED_FACILITIES = [
     "city": "高島市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/81563"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/81563",
+    "lat": 35.397569,
+    "lng": 136.030656,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-17bq8py",
@@ -14321,7 +15113,11 @@ export const SEED_FACILITIES = [
     "city": "大津市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/65917"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/65917",
+    "lat": 35.236809,
+    "lng": 135.960438,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-11znma6",
@@ -14336,7 +15132,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/82477"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/82477",
+    "lat": 35.125619,
+    "lng": 135.883055,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-nxsjvz",
@@ -14347,7 +15147,11 @@ export const SEED_FACILITIES = [
     "city": "高島市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/80140"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/80140",
+    "lat": 35.450273,
+    "lng": 136.025281,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-123ecqy",
@@ -14358,7 +15162,11 @@ export const SEED_FACILITIES = [
     "city": "高島市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/79924"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/79924",
+    "lat": 35.417722,
+    "lng": 136.043903,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-15kywts",
@@ -14369,7 +15177,11 @@ export const SEED_FACILITIES = [
     "city": "長浜市",
     "trait": "water",
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=RESORT+%C3%97+SPA+Future+RESORT&prefecture%5B%5D=shiga"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=RESORT+%C3%97+SPA+Future+RESORT&prefecture%5B%5D=shiga",
+    "lat": 35.360143,
+    "lng": 136.317515,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-11b4qo",
@@ -14380,7 +15192,11 @@ export const SEED_FACILITIES = [
     "city": "高島市",
     "trait": "water",
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=RS+GLAMPING&prefecture%5B%5D=shiga"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=RS+GLAMPING&prefecture%5B%5D=shiga",
+    "lat": 35.417722,
+    "lng": 136.043903,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1a3j9be",
@@ -14391,7 +15207,11 @@ export const SEED_FACILITIES = [
     "city": "大津市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/81476"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/81476",
+    "lat": 35.242514,
+    "lng": 135.946758,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1nbsrf5",
@@ -14402,7 +15222,11 @@ export const SEED_FACILITIES = [
     "city": "甲賀市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/85193"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/85193",
+    "lat": 34.869586,
+    "lng": 135.98231,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-26n73f",
@@ -14413,7 +15237,11 @@ export const SEED_FACILITIES = [
     "city": "栗東市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/78336"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/78336",
+    "lat": 35.031822,
+    "lng": 136.001228,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1tzv82a",
@@ -14438,7 +15266,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%81%8A%E3%81%94%E3%81%A8%E6%B8%A9%E6%B3%89+%E3%81%B3%E3%82%8F%E3%81%93%E7%B7%91%E6%B0%B4%E4%BA%AD&prefecture%5B%5D=shiga"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%81%8A%E3%81%94%E3%81%A8%E6%B8%A9%E6%B3%89+%E3%81%B3%E3%82%8F%E3%81%93%E7%B7%91%E6%B0%B4%E4%BA%AD&prefecture%5B%5D=shiga",
+    "lat": 35.087797,
+    "lng": 135.894304,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-wjp1yg",
@@ -14453,7 +15285,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%81%8A%E3%81%94%E3%81%A8%E6%B8%A9%E6%B3%89+%E6%B9%AF%E5%85%83%E8%88%98&prefecture%5B%5D=shiga"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%81%8A%E3%81%94%E3%81%A8%E6%B8%A9%E6%B3%89+%E6%B9%AF%E5%85%83%E8%88%98&prefecture%5B%5D=shiga",
+    "lat": 35.088215,
+    "lng": 135.892622,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-8e4ce4",
@@ -14467,7 +15303,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2351"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2351",
+    "lat": 35.33585,
+    "lng": 135.922654,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1plgjyn",
@@ -14481,7 +15321,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2325"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2325",
+    "lat": 35.374206,
+    "lng": 136.262085,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-g1h0se",
@@ -14495,7 +15339,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/11060"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/11060",
+    "lat": 35.375271,
+    "lng": 136.265772,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-wjucab",
@@ -14506,7 +15354,11 @@ export const SEED_FACILITIES = [
     "city": "長浜市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/107246"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/107246",
+    "lat": 35.371553,
+    "lng": 136.289988,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shiga-4436",
@@ -14520,7 +15372,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-04",
     "addressCheckedAt": "2026-11-04",
     "officialUrl": "http://www.adogawasportscenter.com/rest/index.html",
-    "officialUrlSource": "https://saunatime.jp/saunas/4436/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4436/",
+    "lat": 35.338,
+    "lng": 136.030388,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1a6n533",
@@ -14531,7 +15387,11 @@ export const SEED_FACILITIES = [
     "city": "大津市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2583"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2583",
+    "lat": 35.086428,
+    "lng": 135.893472,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shiga-4545",
@@ -14545,7 +15405,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-04",
     "addressCheckedAt": "2026-11-04",
     "officialUrl": "https://fujimi-pool.com/",
-    "officialUrlSource": "https://saunatime.jp/saunas/4545/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4545/",
+    "lat": 34.981992,
+    "lng": 135.884577,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-negeea",
@@ -14556,7 +15420,11 @@ export const SEED_FACILITIES = [
     "city": "犬上郡多賀町",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/81307"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/81307",
+    "lat": 35.180709,
+    "lng": 136.303778,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1foircl",
@@ -14570,7 +15438,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2182"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2182",
+    "lat": 35.497524,
+    "lng": 136.029048,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-bdr11j",
@@ -14581,7 +15453,11 @@ export const SEED_FACILITIES = [
     "city": "守山市",
     "trait": "water",
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%81%BF%E3%81%9A%E3%81%BB%E3%81%AE%E6%B9%AF&prefecture%5B%5D=shiga"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%81%BF%E3%81%9A%E3%81%BB%E3%81%AE%E6%B9%AF&prefecture%5B%5D=shiga",
+    "lat": 35.107148,
+    "lng": 135.955004,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shiga-4602",
@@ -14612,7 +15488,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%AF%E3%83%8B%E3%83%99%E3%83%BC%E3%82%B9+%E8%B2%B8%E5%88%87%E3%82%8A%E3%82%B5%E3%82%A6%E3%83%8A&prefecture%5B%5D=shiga"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%AF%E3%83%8B%E3%83%99%E3%83%BC%E3%82%B9+%E8%B2%B8%E5%88%87%E3%82%8A%E3%82%B5%E3%82%A6%E3%83%8A&prefecture%5B%5D=shiga",
+    "lat": 35.172321,
+    "lng": 135.919678,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-koynge",
@@ -14626,7 +15506,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2590"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2590",
+    "lat": 35.094108,
+    "lng": 136.323147,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1frphtk",
@@ -14637,7 +15521,11 @@ export const SEED_FACILITIES = [
     "city": "東近江市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2555"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2555",
+    "lat": 35.11209,
+    "lng": 136.194984,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-jdqhzu",
@@ -14648,7 +15536,11 @@ export const SEED_FACILITIES = [
     "city": "蒲生郡竜王町",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2619"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2619",
+    "lat": 35.040581,
+    "lng": 136.141383,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-elefe9",
@@ -14659,7 +15551,11 @@ export const SEED_FACILITIES = [
     "city": "彦根市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2421"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2421",
+    "lat": 35.259486,
+    "lng": 136.266849,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shiga-2809",
@@ -14690,7 +15586,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2800"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2800",
+    "lat": 34.932457,
+    "lng": 136.332128,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1ibupig",
@@ -14704,7 +15604,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2602"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2602",
+    "lat": 35.059927,
+    "lng": 136.001078,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shiga-4534",
@@ -14719,7 +15623,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-04",
     "addressCheckedAt": "2026-11-04",
     "officialUrl": "http://suisyun.jp/pieri-moriyama/",
-    "officialUrlSource": "https://saunatime.jp/saunas/4534/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4534/",
+    "lat": 35.122838,
+    "lng": 135.945675,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1ptudij",
@@ -14733,7 +15641,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%8D%81%E4%BA%8C%E5%9D%8A%E6%B8%A9%E6%B3%89%E3%82%86%E3%82%89%E3%82%89&prefecture%5B%5D=shiga"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%8D%81%E4%BA%8C%E5%9D%8A%E6%B8%A9%E6%B3%89%E3%82%86%E3%82%89%E3%82%89&prefecture%5B%5D=shiga",
+    "lat": 35.019777,
+    "lng": 136.117118,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-dz0wm7",
@@ -14747,7 +15659,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2765"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2765",
+    "lat": 34.965318,
+    "lng": 136.169863,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shiga-2795",
@@ -14775,7 +15691,11 @@ export const SEED_FACILITIES = [
     "city": "彦根市",
     "trait": "water",
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E8%92%BC%E3%81%AE%E6%B9%96%E9%82%B8+BIWAFRONT+HIKONE&prefecture%5B%5D=shiga"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E8%92%BC%E3%81%AE%E6%B9%96%E9%82%B8+BIWAFRONT+HIKONE&prefecture%5B%5D=shiga",
+    "lat": 35.299021,
+    "lng": 136.255311,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-4llpcp",
@@ -14790,7 +15710,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2727"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2727",
+    "lat": 34.99096,
+    "lng": 135.935639,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-c7snl7",
@@ -14804,7 +15728,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2519"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2519",
+    "lat": 35.163799,
+    "lng": 136.06227,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1e0rf80",
@@ -14818,7 +15746,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E6%AF%94%E8%89%AF%E3%81%A8%E3%81%B4%E3%81%82&prefecture%5B%5D=shiga"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E6%AF%94%E8%89%AF%E3%81%A8%E3%81%B4%E3%81%82&prefecture%5B%5D=shiga",
+    "lat": 35.233322,
+    "lng": 135.93903,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1m6zl2m",
@@ -14829,7 +15761,11 @@ export const SEED_FACILITIES = [
     "city": "大津市",
     "trait": "water",
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E9%83%BD%E6%B9%AF-ZEZE-&prefecture%5B%5D=shiga"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E9%83%BD%E6%B9%AF-ZEZE-&prefecture%5B%5D=shiga",
+    "lat": 34.998491,
+    "lng": 135.883775,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1dhrjdx",
@@ -14840,7 +15776,11 @@ export const SEED_FACILITIES = [
     "city": "大津市",
     "trait": "water",
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E6%B9%AF%E3%83%88%E3%83%94%E3%82%A2%E3%81%8D%E3%82%8A%E3%81%97%E3%81%BE&prefecture%5B%5D=shiga"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E6%B9%AF%E3%83%88%E3%83%94%E3%82%A2%E3%81%8D%E3%82%8A%E3%81%97%E3%81%BE&prefecture%5B%5D=shiga",
+    "lat": 35.009351,
+    "lng": 135.864076,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1y0fohl",
@@ -14854,7 +15794,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2687"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2687",
+    "lat": 35.010732,
+    "lng": 135.867349,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1hisq4o",
@@ -14868,7 +15812,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/4573"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/4573",
+    "lat": 35.115341,
+    "lng": 135.95811,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-qy4sgq",
@@ -14879,7 +15827,11 @@ export const SEED_FACILITIES = [
     "city": "長浜市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2314"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2314",
+    "lat": 35.384577,
+    "lng": 136.270764,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-pn41xy",
@@ -14907,7 +15859,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2191"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2191",
+    "lat": 35.48633,
+    "lng": 136.226098,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-6r05kp",
@@ -14921,7 +15877,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2575"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2575",
+    "lat": 35.091002,
+    "lng": 135.892021,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "shiga-user-1yhm5oa",
@@ -14932,7 +15892,11 @@ export const SEED_FACILITIES = [
     "city": "長浜市",
     "trait": "water",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/78470"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/78470",
+    "lat": 35.381577,
+    "lng": 136.272668,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-kyoto-4811",
@@ -14973,7 +15937,11 @@ export const SEED_FACILITIES = [
     "city": "京都市左京区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/90733"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/90733",
+    "lat": 35.051734,
+    "lng": 135.768242,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-1pvtyjx",
@@ -14999,7 +15967,11 @@ export const SEED_FACILITIES = [
     "city": "京都市南区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/83480"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/83480",
+    "lat": 34.982623,
+    "lng": 135.756849,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-j3dknm",
@@ -15010,7 +15982,11 @@ export const SEED_FACILITIES = [
     "city": "京都市中京区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/35326"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/35326",
+    "lat": 35.010391,
+    "lng": 135.755173,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-139djtj",
@@ -15022,7 +15998,11 @@ export const SEED_FACILITIES = [
     "city": "京都市左京区",
     "trait": "urban",
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=MOKSA%EF%BC%88%E3%83%A2%E3%82%AF%E3%82%B5%EF%BC%89&prefecture%5B%5D=kyoto"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=MOKSA%EF%BC%88%E3%83%A2%E3%82%AF%E3%82%B5%EF%BC%89&prefecture%5B%5D=kyoto",
+    "lat": 35.063356,
+    "lng": 135.80748,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-be4qvn",
@@ -15037,7 +16017,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=Private+City+Sauna+RE%3AZONE&prefecture%5B%5D=kyoto"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=Private+City+Sauna+RE%3AZONE&prefecture%5B%5D=kyoto",
+    "lat": 35.017427,
+    "lng": 135.752551,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-1m4gc6x",
@@ -15048,7 +16032,11 @@ export const SEED_FACILITIES = [
     "city": "京都市中京区",
     "trait": "urban",
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=SAUNA+%28OFURO+2%E5%8F%B7%E5%BA%97%29&prefecture%5B%5D=kyoto"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=SAUNA+%28OFURO+2%E5%8F%B7%E5%BA%97%29&prefecture%5B%5D=kyoto",
+    "lat": 35.009484,
+    "lng": 135.769715,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-1g20k0a",
@@ -15059,7 +16047,11 @@ export const SEED_FACILITIES = [
     "city": "京都市上京区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/78476"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/78476",
+    "lat": 35.03072,
+    "lng": 135.740481,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-1xehjlq",
@@ -15131,7 +16123,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2673"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2673",
+    "lat": 35.013741,
+    "lng": 135.693288,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-b2tgx",
@@ -15142,7 +16138,11 @@ export const SEED_FACILITIES = [
     "city": "京都市東山区",
     "trait": "urban",
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%82%B5%E3%82%B5%E3%82%A6%E3%83%8A+SASAUNA+Sakura+Sauna+%26+Spa+Kyoto&prefecture%5B%5D=kyoto"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%82%B5%E3%82%B5%E3%82%A6%E3%83%8A+SASAUNA+Sakura+Sauna+%26+Spa+Kyoto&prefecture%5B%5D=kyoto",
+    "lat": 34.995184,
+    "lng": 135.769425,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-hdhyis",
@@ -15156,7 +16156,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%82%B9%E3%83%91%EF%BC%86%E3%83%9B%E3%83%86%E3%83%AB%E6%B0%B4%E6%98%A5+%E6%9D%BE%E4%BA%95%E5%B1%B1%E6%89%8B&prefecture%5B%5D=kyoto"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%82%B9%E3%83%91%EF%BC%86%E3%83%9B%E3%83%86%E3%83%AB%E6%B0%B4%E6%98%A5+%E6%9D%BE%E4%BA%95%E5%B1%B1%E6%89%8B&prefecture%5B%5D=kyoto",
+    "lat": 34.833603,
+    "lng": 135.723136,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-11i3cdh",
@@ -15171,7 +16175,11 @@ export const SEED_FACILITIES = [
       "SAUNACHELIN 2023"
     ],
     "address": "京都府京丹後市峰山町杉谷941-1",
-    "officialUrl": "https://nuka-yuge.com/"
+    "officialUrl": "https://nuka-yuge.com/",
+    "lat": 35.625061,
+    "lng": 135.063606,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-vym1qx",
@@ -15185,7 +16193,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/5406"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/5406",
+    "lat": 34.983538,
+    "lng": 135.761634,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-ewlj5",
@@ -15213,7 +16225,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2399"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2399",
+    "lat": 35.292051,
+    "lng": 135.149626,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-adprgs",
@@ -15227,7 +16243,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%AA%E3%83%96%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E4%BA%AC%E4%B8%B9%E5%BE%8C%E3%82%B7%E3%83%BC%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88&prefecture%5B%5D=kyoto"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%AA%E3%83%96%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E4%BA%AC%E4%B8%B9%E5%BE%8C%E3%82%B7%E3%83%BC%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88&prefecture%5B%5D=kyoto",
+    "lat": 35.692609,
+    "lng": 135.043655,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-kyoto-4913",
@@ -15287,7 +16307,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2651"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2651",
+    "lat": 35.025078,
+    "lng": 135.727388,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-k0uymp",
@@ -15319,7 +16343,11 @@ export const SEED_FACILITIES = [
     "city": "京都市右京区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2731"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2731",
+    "lat": 34.988999,
+    "lng": 135.718434,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-1ubgh8r",
@@ -15345,7 +16373,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/91757"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/91757",
+    "lat": 35.00285,
+    "lng": 135.770115,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-6lj07l",
@@ -15359,7 +16391,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E4%BA%AC%E9%83%BD%E3%82%8B%E3%82%8A%E6%B8%93%E6%B8%A9%E6%B3%89+for+REST+RESORT&prefecture%5B%5D=kyoto"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E4%BA%AC%E9%83%BD%E3%82%8B%E3%82%8A%E6%B8%93%E6%B8%A9%E6%B3%89+for+REST+RESORT&prefecture%5B%5D=kyoto",
+    "lat": 35.042004,
+    "lng": 135.404554,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-10mu8nw",
@@ -15373,7 +16409,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2756"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2756",
+    "lat": 34.975486,
+    "lng": 135.68761,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-bf0z8j",
@@ -15384,7 +16424,11 @@ export const SEED_FACILITIES = [
     "city": "京都市上京区",
     "trait": "urban",
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E6%BA%90%E6%B9%AF&prefecture%5B%5D=kyoto"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E6%BA%90%E6%B9%AF&prefecture%5B%5D=kyoto",
+    "lat": 35.023056,
+    "lng": 135.733467,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-rnv4pe",
@@ -15416,7 +16460,11 @@ export const SEED_FACILITIES = [
     "city": "京都市上京区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2664"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2664",
+    "lat": 35.018022,
+    "lng": 135.769574,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-16dgcll",
@@ -15441,7 +16489,11 @@ export const SEED_FACILITIES = [
     "city": "京都市東山区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2695"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2695",
+    "lat": 35.007197,
+    "lng": 135.776658,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-1a97bp3",
@@ -15455,7 +16507,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2710"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2710",
+    "lat": 34.99947,
+    "lng": 135.742275,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-1mkggjh",
@@ -15466,7 +16522,11 @@ export const SEED_FACILITIES = [
     "city": "京都市下京区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2725"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2725",
+    "lat": 34.992302,
+    "lng": 135.744221,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-ok4zny",
@@ -15480,7 +16540,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2631"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2631",
+    "lat": 35.036969,
+    "lng": 135.744634,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-11cb2lw",
@@ -15494,7 +16558,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E8%B2%B8%E5%88%87%E3%83%AB%E3%83%BC%E3%83%95%E3%83%88%E3%83%83%E3%83%97%E3%82%B5%E3%82%A6%E3%83%8A%EF%BC%86BBQ+Ciel%E4%BA%AC%E9%83%BD&prefecture%5B%5D=kyoto"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E8%B2%B8%E5%88%87%E3%83%AB%E3%83%BC%E3%83%95%E3%83%88%E3%83%83%E3%83%97%E3%82%B5%E3%82%A6%E3%83%8A%EF%BC%86BBQ+Ciel%E4%BA%AC%E9%83%BD&prefecture%5B%5D=kyoto",
+    "lat": 35.01605,
+    "lng": 135.778135,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-19bgwxs",
@@ -15505,7 +16573,11 @@ export const SEED_FACILITIES = [
     "city": "京都市東山区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/98109"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/98109",
+    "lat": 34.997539,
+    "lng": 135.771021,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-928m8d",
@@ -15519,7 +16591,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/5532"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/5532",
+    "lat": 34.862039,
+    "lng": 135.70139,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-kyoto-2998",
@@ -15549,7 +16625,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2097"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2097",
+    "lat": 35.558655,
+    "lng": 135.183359,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-ec5yho",
@@ -15563,7 +16643,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E6%9D%B1%E5%AE%87%E6%B2%BB%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E6%BA%90%E6%B0%8F%E3%81%AE%E6%B9%AF&prefecture%5B%5D=kyoto"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E6%9D%B1%E5%AE%87%E6%B2%BB%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E6%BA%90%E6%B0%8F%E3%81%AE%E6%B9%AF&prefecture%5B%5D=kyoto",
+    "lat": 34.869482,
+    "lng": 135.778091,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-1sxahtu",
@@ -15574,7 +16658,11 @@ export const SEED_FACILITIES = [
     "city": "京都市南区",
     "trait": "urban",
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E6%97%A5%E3%81%AE%E5%87%BA%E6%B9%AF&prefecture%5B%5D=kyoto"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E6%97%A5%E3%81%AE%E5%87%BA%E6%B9%AF&prefecture%5B%5D=kyoto",
+    "lat": 34.980863,
+    "lng": 135.751415,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-19hoo6l",
@@ -15585,7 +16673,11 @@ export const SEED_FACILITIES = [
     "city": "京都市下京区",
     "trait": "award",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2711"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2711",
+    "lat": 34.999442,
+    "lng": 135.754259,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-msitah",
@@ -15596,7 +16688,11 @@ export const SEED_FACILITIES = [
     "city": "京都市西京区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2680"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2680",
+    "lat": 35.011545,
+    "lng": 135.679614,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "kyoto-user-15k4tfq",
@@ -15607,7 +16703,11 @@ export const SEED_FACILITIES = [
     "city": "京都市中京区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/100613"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/100613",
+    "lat": 35.007205,
+    "lng": 135.752997,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-13126t4",
@@ -15618,7 +16718,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市中央区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/86807"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/86807",
+    "lat": 34.677954,
+    "lng": 135.511214,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1su5wnw",
@@ -15632,7 +16736,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=Hotel+atarayo+Osaka&prefecture%5B%5D=osaka"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=Hotel+atarayo+Osaka&prefecture%5B%5D=osaka",
+    "lat": 34.678988,
+    "lng": 135.502941,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-u57sgy",
@@ -15646,7 +16754,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=HOTEL+Cargo+Shinsaibashi&prefecture%5B%5D=osaka"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=HOTEL+Cargo+Shinsaibashi&prefecture%5B%5D=osaka",
+    "lat": 34.678192,
+    "lng": 135.503928,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-23pvm0",
@@ -15660,7 +16772,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=HOTEL+THE+ROCK&prefecture%5B%5D=osaka"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=HOTEL+THE+ROCK&prefecture%5B%5D=osaka",
+    "lat": 34.679305,
+    "lng": 135.495028,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-u0b57v",
@@ -15675,7 +16791,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/82206"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/82206",
+    "lat": 34.672344,
+    "lng": 135.503825,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1ek1v75",
@@ -15686,7 +16806,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市北区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/79823"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/79823",
+    "lat": 34.698049,
+    "lng": 135.498879,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1su3rxw",
@@ -15701,7 +16825,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/80212"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/80212",
+    "lat": 34.694454,
+    "lng": 135.485585,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-7xb7zf",
@@ -15716,7 +16844,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/13876"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/13876",
+    "lat": 34.707839,
+    "lng": 135.498867,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1j28a4y",
@@ -15727,7 +16859,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市中央区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/79148"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/79148",
+    "lat": 34.671524,
+    "lng": 135.499859,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1b160lq",
@@ -15738,7 +16874,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市西区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/82371"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/82371",
+    "lat": 34.679754,
+    "lng": 135.483879,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1065z3t",
@@ -15753,7 +16893,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3260"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3260",
+    "lat": 34.650152,
+    "lng": 135.505123,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1g93dki",
@@ -15767,7 +16911,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/82355"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/82355",
+    "lat": 34.704761,
+    "lng": 135.494368,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-31rg0y",
@@ -15781,7 +16929,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB+J%E3%83%BBgarden%E6%96%B0%E5%A4%A7%E9%98%AA&prefecture%5B%5D=osaka"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB+J%E3%83%BBgarden%E6%96%B0%E5%A4%A7%E9%98%AA&prefecture%5B%5D=osaka",
+    "lat": 34.74113,
+    "lng": 135.498037,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1o8217c",
@@ -15795,7 +16947,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%82%AD%E3%83%A3%E3%83%93%E3%83%B3%EF%BC%86%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB+J-SHIP%E5%A4%A7%E9%98%AA%E9%9B%A3%E6%B3%A2&prefecture%5B%5D=osaka"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%82%AD%E3%83%A3%E3%83%93%E3%83%B3%EF%BC%86%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB+J-SHIP%E5%A4%A7%E9%98%AA%E9%9B%A3%E6%B3%A2&prefecture%5B%5D=osaka",
+    "lat": 34.663983,
+    "lng": 135.494265,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-120inyk",
@@ -15809,7 +16965,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://sauna-ikitai.com/saunas/3200",
     "tags": [
       "男性専用"
-    ]
+    ],
+    "lat": 34.670041,
+    "lng": 135.498702,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1w01akt",
@@ -15823,7 +16983,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3211"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3211",
+    "lat": 34.66668,
+    "lng": 135.503743,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1vhar4s",
@@ -15837,7 +17001,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%82%B5%E3%82%A6%E3%83%8A%EF%BC%86%E3%82%B9%E3%83%91+%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB+DAITOYO+LADIES&prefecture%5B%5D=osaka"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%82%B5%E3%82%A6%E3%83%8A%EF%BC%86%E3%82%B9%E3%83%91+%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB+DAITOYO+LADIES&prefecture%5B%5D=osaka",
+    "lat": 34.705429,
+    "lng": 135.502991,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1uoehl6",
@@ -15851,7 +17019,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/4393"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/4393",
+    "lat": 34.705429,
+    "lng": 135.502991,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1c8nzmu",
@@ -15865,7 +17037,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3219"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3219",
+    "lat": 34.664647,
+    "lng": 135.568615,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-d9b62s",
@@ -15879,7 +17055,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E6%A2%85%E7%94%B0+%28%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%82%A4%E3%83%B3%E5%A4%A7%E9%98%AA%29&prefecture%5B%5D=osaka"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E6%A2%85%E7%94%B0+%28%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%82%A4%E3%83%B3%E5%A4%A7%E9%98%AA%29&prefecture%5B%5D=osaka",
+    "lat": 34.703353,
+    "lng": 135.503803,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-17du82o",
@@ -15894,7 +17074,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%EF%BC%86%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB+%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AC%E3%82%A4%E3%83%B3%E9%95%B7%E5%A0%80&prefecture%5B%5D=osaka"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%EF%BC%86%E3%82%AB%E3%83%97%E3%82%BB%E3%83%AB%E3%83%9B%E3%83%86%E3%83%AB+%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AC%E3%82%A4%E3%83%B3%E9%95%B7%E5%A0%80&prefecture%5B%5D=osaka",
+    "lat": 34.674963,
+    "lng": 135.504848,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-z0wkgr",
@@ -15908,7 +17092,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3221"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3221",
+    "lat": 34.663932,
+    "lng": 135.489008,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-18sjb5w",
@@ -15922,7 +17110,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3121"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3121",
+    "lat": 34.698557,
+    "lng": 135.539115,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-cwbbqx",
@@ -15936,7 +17128,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/7262"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/7262",
+    "lat": 34.662524,
+    "lng": 135.434814,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-osaka-4914",
@@ -16043,7 +17239,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市福島区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/80267"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/80267",
+    "lat": 34.693439,
+    "lng": 135.474326,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1m1sc4u",
@@ -16057,7 +17257,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://sauna-ikitai.com/saunas/114275",
     "tags": [
       "男性専用"
-    ]
+    ],
+    "lat": 34.648666,
+    "lng": 135.523335,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-11wr484",
@@ -16068,7 +17272,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市中央区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/64795"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/64795",
+    "lat": 34.674782,
+    "lng": 135.511608,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-3fiqq5",
@@ -16083,7 +17291,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E4%BC%9A%E5%93%A1%E5%88%B6%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%82%B5%E3%82%A6%E3%83%8AHAAAVE.&prefecture%5B%5D=osaka"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E4%BC%9A%E5%93%A1%E5%88%B6%E3%83%97%E3%83%A9%E3%82%A4%E3%83%99%E3%83%BC%E3%83%88%E3%82%B5%E3%82%A6%E3%83%8AHAAAVE.&prefecture%5B%5D=osaka",
+    "lat": 34.670883,
+    "lng": 135.492985,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-vayout",
@@ -16097,7 +17309,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/5482"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/5482",
+    "lat": 34.669882,
+    "lng": 135.460343,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1lg1t19",
@@ -16111,7 +17327,11 @@ export const SEED_FACILITIES = [
       "個室"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/103681"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/103681",
+    "lat": 34.699315,
+    "lng": 135.504371,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1eyy5qr",
@@ -16125,7 +17345,11 @@ export const SEED_FACILITIES = [
       "個室"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/78807"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/78807",
+    "lat": 34.676365,
+    "lng": 135.50488,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1p6138r",
@@ -16139,7 +17363,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%85%89%E3%81%AE%E6%B8%A9%E6%B3%89%E3%83%A1%E3%83%87%E3%82%A3%E3%82%AB%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%8A&prefecture%5B%5D=osaka"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%85%89%E3%81%AE%E6%B8%A9%E6%B3%89%E3%83%A1%E3%83%87%E3%82%A3%E3%82%AB%E3%83%AB%E3%82%B5%E3%82%A6%E3%83%8A&prefecture%5B%5D=osaka",
+    "lat": 34.666763,
+    "lng": 135.517388,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-bc4jgf",
@@ -16150,7 +17378,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市中央区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/83245"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/83245",
+    "lat": 34.674128,
+    "lng": 135.497736,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-whq1vo",
@@ -16164,7 +17396,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://sauna-ikitai.com/saunas/78172",
     "tags": [
       "SAUNACHELIN 2024"
-    ]
+    ],
+    "lat": 34.676351,
+    "lng": 135.501904,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-xqq5cz",
@@ -16178,7 +17414,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/6488"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/6488",
+    "lat": 34.611865,
+    "lng": 135.505773,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-73bcpd",
@@ -16189,7 +17429,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市鶴見区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3090"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3090",
+    "lat": 34.708936,
+    "lng": 135.579095,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-fhxa4o",
@@ -16203,7 +17447,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3075"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3075",
+    "lat": 34.714758,
+    "lng": 135.513842,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1ggz25r",
@@ -16217,7 +17465,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E3%81%B2%E3%81%AA%E3%81%9F%E3%81%AE%E6%B9%AF+%E6%96%B0%E5%A4%A7%E9%98%AA%E5%BA%97&prefecture%5B%5D=osaka"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E3%81%B2%E3%81%AA%E3%81%9F%E3%81%AE%E6%B9%AF+%E6%96%B0%E5%A4%A7%E9%98%AA%E5%BA%97&prefecture%5B%5D=osaka",
+    "lat": 34.731326,
+    "lng": 135.489677,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1n2rhb7",
@@ -16231,7 +17483,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3214"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3214",
+    "lat": 34.6658,
+    "lng": 135.536704,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1llt0xt",
@@ -16245,7 +17501,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E5%BB%B6%E7%BE%BD%E3%81%AE%E6%B9%AF+%E6%9C%AC%E5%BA%97+%28%E7%BE%BD%E6%9B%B3%E9%87%8E%E5%BA%97%29&prefecture%5B%5D=osaka"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E5%BB%B6%E7%BE%BD%E3%81%AE%E6%B9%AF+%E6%9C%AC%E5%BA%97+%28%E7%BE%BD%E6%9B%B3%E9%87%8E%E5%BA%97%29&prefecture%5B%5D=osaka",
+    "lat": 34.532971,
+    "lng": 135.615973,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-ti6zcg",
@@ -16259,7 +17519,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/87499"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/87499",
+    "lat": 34.675384,
+    "lng": 135.448499,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-11wzcxk",
@@ -16273,7 +17537,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3324"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3324",
+    "lat": 34.612847,
+    "lng": 135.468105,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-88phe5",
@@ -16284,7 +17552,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市北区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/86410"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/86410",
+    "lat": 34.711308,
+    "lng": 135.497577,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1tzg1zl",
@@ -16295,7 +17567,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市浪速区",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3238"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3238",
+    "lat": 34.6571,
+    "lng": 135.499985,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1wcyont",
@@ -16320,7 +17596,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/40771"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/40771",
+    "lat": 34.648828,
+    "lng": 135.502096,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-4wodts",
@@ -16334,7 +17614,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3322"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3322",
+    "lat": 34.61331,
+    "lng": 135.61371,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "osaka-user-1jmp4os",
@@ -16345,7 +17629,11 @@ export const SEED_FACILITIES = [
     "city": "豊中市",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2992"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2992",
+    "lat": 34.747,
+    "lng": 135.464808,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1myv6gj",
@@ -16356,7 +17644,11 @@ export const SEED_FACILITIES = [
     "city": "西宮市",
     "trait": "urban",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/53841"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/53841",
+    "lat": 34.72364,
+    "lng": 135.349535,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-hyogo-4813",
@@ -16405,7 +17697,11 @@ export const SEED_FACILITIES = [
       "外気あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/80542"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/80542",
+    "lat": 34.831121,
+    "lng": 135.397035,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-dkpa17",
@@ -16420,7 +17716,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/80627"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/80627",
+    "lat": 34.843232,
+    "lng": 134.712148,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1u5a0n5",
@@ -16435,7 +17735,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=private+sauna%E8%8B%A6%E6%A5%BD%E5%9C%92&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=private+sauna%E8%8B%A6%E6%A5%BD%E5%9C%92&prefecture%5B%5D=hyogo",
+    "lat": 34.749387,
+    "lng": 135.330528,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1rz9ggw",
@@ -16450,7 +17754,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/106222"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/106222",
+    "lat": 34.825793,
+    "lng": 134.66967,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1gm9be0",
@@ -16466,7 +17774,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=SAUNA+%26+SPA+%E8%8A%B1%E3%81%AE%E6%B9%AF+HANAKITA&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=SAUNA+%26+SPA+%E8%8A%B1%E3%81%AE%E6%B9%AF+HANAKITA&prefecture%5B%5D=hyogo",
+    "lat": 34.855985,
+    "lng": 134.709461,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-toefox",
@@ -16482,7 +17794,11 @@ export const SEED_FACILITIES = [
       "外気あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/12190"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/12190",
+    "lat": 34.898252,
+    "lng": 135.33687,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-3000pe",
@@ -16499,7 +17815,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=SETRE+SAUNA%EF%BC%88%E3%82%BB%E3%83%88%E3%83%AC%E3%82%B5%E3%82%A6%E3%83%8A%EF%BC%89&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=SETRE+SAUNA%EF%BC%88%E3%82%BB%E3%83%88%E3%83%AC%E3%82%B5%E3%82%A6%E3%83%8A%EF%BC%89&prefecture%5B%5D=hyogo",
+    "lat": 34.872692,
+    "lng": 134.704682,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-hyogo-4822",
@@ -16532,7 +17852,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3308"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3308",
+    "lat": 34.627192,
+    "lng": 135.045554,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1r99kvc",
@@ -16549,7 +17873,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/57634"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/57634",
+    "lat": 34.560662,
+    "lng": 135.008368,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1w5g7q9",
@@ -16579,7 +17907,11 @@ export const SEED_FACILITIES = [
       "貸切可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/80719"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/80719",
+    "lat": 34.687408,
+    "lng": 135.184499,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1ou3tfn",
@@ -16595,7 +17927,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/9055"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/9055",
+    "lat": 34.672281,
+    "lng": 135.203584,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-j7o6wd",
@@ -16611,7 +17947,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3277"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3277",
+    "lat": 34.645938,
+    "lng": 135.071198,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1kn9ytm",
@@ -16643,7 +17983,11 @@ export const SEED_FACILITIES = [
       "外気あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3155"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3155",
+    "lat": 34.685846,
+    "lng": 135.179937,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-17owoba",
@@ -16658,7 +18002,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%81%A8%E3%81%8D%E3%82%8F%E6%B9%AF&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%81%A8%E3%81%8D%E3%82%8F%E6%B9%AF&prefecture%5B%5D=hyogo",
+    "lat": 34.712738,
+    "lng": 135.254029,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-46nfyf",
@@ -16675,7 +18023,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%8D%E3%82%B9%E3%82%BF%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E7%A5%9E%E6%88%B8+%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E5%8D%81%E7%95%8C%E3%81%AE%E6%B9%AF&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%8D%E3%82%B9%E3%82%BF%E3%83%AA%E3%82%BE%E3%83%BC%E3%83%88%E7%A5%9E%E6%88%B8+%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E5%8D%81%E7%95%8C%E3%81%AE%E6%B9%AF&prefecture%5B%5D=hyogo",
+    "lat": 34.81295,
+    "lng": 135.041446,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1tlx8b4",
@@ -16691,7 +18043,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%91%E3%83%AB%E3%82%B7%E3%82%A7%E9%A6%99%E3%82%8A%E3%81%AE%E9%A4%A8%E3%83%BB%E9%A6%99%E3%82%8A%E3%81%AE%E6%B9%AF&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%83%91%E3%83%AB%E3%82%B7%E3%82%A7%E9%A6%99%E3%82%8A%E3%81%AE%E9%A4%A8%E3%83%BB%E9%A6%99%E3%82%8A%E3%81%AE%E6%B9%AF&prefecture%5B%5D=hyogo",
+    "lat": 34.493687,
+    "lng": 134.868932,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-15h08za",
@@ -16705,7 +18061,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/5219"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/5219",
+    "lat": 34.677272,
+    "lng": 135.179138,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-n0qmv5",
@@ -16722,7 +18082,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%81%BF%E3%81%AE%E3%81%9F%E3%81%AB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%9B%E3%83%86%E3%83%AB+%E9%8A%80%E6%B2%B3%E3%81%AE%E6%B9%AF&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E3%81%BF%E3%81%AE%E3%81%9F%E3%81%AB%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%83%9B%E3%83%86%E3%83%AB+%E9%8A%80%E6%B2%B3%E3%81%AE%E6%B9%AF&prefecture%5B%5D=hyogo",
+    "lat": 34.764646,
+    "lng": 135.149404,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-hyogo-4912",
@@ -16794,7 +18158,11 @@ export const SEED_FACILITIES = [
       "外気あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/98237"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/98237",
+    "lat": 34.695808,
+    "lng": 135.153311,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1m40n7t",
@@ -16811,7 +18179,11 @@ export const SEED_FACILITIES = [
       "外気あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/7153"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/7153",
+    "lat": 34.670068,
+    "lng": 135.156964,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-jp9ytn",
@@ -16827,7 +18199,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E6%A5%B5%E6%A5%BD%E6%B9%AF+%E5%B7%9D%E8%A5%BF%E5%BA%97&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E6%A5%B5%E6%A5%BD%E6%B9%AF+%E5%B7%9D%E8%A5%BF%E5%BA%97&prefecture%5B%5D=hyogo",
+    "lat": 34.831083,
+    "lng": 135.415974,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1790s0s",
@@ -16843,7 +18219,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2920"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2920",
+    "lat": 34.78881,
+    "lng": 135.243936,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-fvv4rv",
@@ -16859,7 +18239,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/8088"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/8088",
+    "lat": 34.89249,
+    "lng": 135.200547,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-jtgohw",
@@ -16874,7 +18258,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/5851"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/5851",
+    "lat": 34.799633,
+    "lng": 134.6353,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-iezsww",
@@ -16889,7 +18277,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2884"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2884",
+    "lat": 34.824369,
+    "lng": 134.693638,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1r3y3aw",
@@ -16905,7 +18297,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/3119",
-    "status": "verify"
+    "status": "verify",
+    "lat": 34.699683,
+    "lng": 135.196346,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-yru0ya",
@@ -16924,7 +18320,11 @@ export const SEED_FACILITIES = [
       "SAUNACHELIN 2022"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3140"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3140",
+    "lat": 34.69287,
+    "lng": 135.190313,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1il2ira",
@@ -16940,7 +18340,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3173"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3173",
+    "lat": 34.677272,
+    "lng": 135.179138,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-10dqxag",
@@ -16957,7 +18361,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3164"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3164",
+    "lat": 34.682224,
+    "lng": 135.192985,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-14m6zk6",
@@ -16975,7 +18383,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3139"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3139",
+    "lat": 34.69287,
+    "lng": 135.190313,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1dy2c1k",
@@ -16992,7 +18404,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3133"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3133",
+    "lat": 34.695442,
+    "lng": 135.063399,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1j3sjca",
@@ -17011,7 +18427,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E7%AC%AC%E4%B8%80%E5%B9%B3%E5%92%8C%E6%B8%A9%E6%B3%89+%E9%BE%8D%E3%81%AE%E6%B9%AF&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E7%AC%AC%E4%B8%80%E5%B9%B3%E5%92%8C%E6%B8%A9%E6%B3%89+%E9%BE%8D%E3%81%AE%E6%B9%AF&prefecture%5B%5D=hyogo",
+    "lat": 34.672217,
+    "lng": 135.157627,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-ffu317",
@@ -17027,7 +18447,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3087"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3087",
+    "lat": 34.712421,
+    "lng": 135.31839,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1ejkw5g",
@@ -17043,7 +18467,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3255"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3255",
+    "lat": 34.648569,
+    "lng": 135.150855,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-fxh8ab",
@@ -17059,7 +18487,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E5%8F%8C%E8%91%89%E6%B8%A9%E6%B3%89&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%A4%A9%E7%84%B6%E6%B8%A9%E6%B3%89+%E5%8F%8C%E8%91%89%E6%B8%A9%E6%B3%89&prefecture%5B%5D=hyogo",
+    "lat": 34.742078,
+    "lng": 135.338621,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1s3mclq",
@@ -17075,7 +18507,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2924"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2924",
+    "lat": 34.790185,
+    "lng": 134.953386,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1ryh2b6",
@@ -17091,7 +18527,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/4655"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/4655",
+    "lat": 34.717157,
+    "lng": 135.398543,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1mmz5l4",
@@ -17107,7 +18547,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3006"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3006",
+    "lat": 34.740125,
+    "lng": 135.396102,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1c0ebbj",
@@ -17123,7 +18567,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3037"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3037",
+    "lat": 34.730134,
+    "lng": 135.293088,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-19g7bpz",
@@ -17139,7 +18587,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/4522"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/4522",
+    "lat": 34.761582,
+    "lng": 135.417934,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1ce529a",
@@ -17155,7 +18607,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E9%81%93%E3%81%AE%E9%A7%85%E3%82%88%E3%81%8B%E3%82%8F%EF%BC%88%E5%90%89%E5%B7%9D%E6%B8%A9%E6%B3%89%E3%82%88%E3%81%8B%E3%81%9F%E3%82%93%EF%BC%89&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E9%81%93%E3%81%AE%E9%A7%85%E3%82%88%E3%81%8B%E3%82%8F%EF%BC%88%E5%90%89%E5%B7%9D%E6%B8%A9%E6%B3%89%E3%82%88%E3%81%8B%E3%81%9F%E3%82%93%EF%BC%89&prefecture%5B%5D=hyogo",
+    "lat": 34.871498,
+    "lng": 135.110986,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1lou3ff",
@@ -17171,7 +18627,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E7%BE%8E%E5%81%A5SPA+%E6%B9%AF%E6%AB%BB%EF%BC%88SPA%E3%82%AD%E3%82%BB%E3%83%A9%E5%B7%9D%E8%A5%BF%EF%BC%89&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E7%BE%8E%E5%81%A5SPA+%E6%B9%AF%E6%AB%BB%EF%BC%88SPA%E3%82%AD%E3%82%BB%E3%83%A9%E5%B7%9D%E8%A5%BF%EF%BC%89&prefecture%5B%5D=hyogo",
+    "lat": 34.836189,
+    "lng": 135.419689,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1uphg1v",
@@ -17187,7 +18647,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2888"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2888",
+    "lat": 34.818692,
+    "lng": 134.688667,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-16k6kzu",
@@ -17203,7 +18667,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/9191"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/9191",
+    "lat": 34.799039,
+    "lng": 135.248809,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-cz5z9x",
@@ -17219,7 +18687,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3061"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3061",
+    "lat": 34.719809,
+    "lng": 135.397239,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-cz61n0",
@@ -17235,7 +18707,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ検索",
-    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%90%8D%E6%B9%AF+%E5%AE%9D%E4%B9%83%E6%B9%AF&prefecture%5B%5D=hyogo"
+    "sourceUrl": "https://sauna-ikitai.com/search?keyword=%E5%90%8D%E6%B9%AF+%E5%AE%9D%E4%B9%83%E6%B9%AF&prefecture%5B%5D=hyogo",
+    "lat": 34.81792,
+    "lng": 135.378035,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-ttbeet",
@@ -17251,7 +18727,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2916"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2916",
+    "lat": 34.789695,
+    "lng": 135.255299,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-1n3wo72",
@@ -17267,7 +18747,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/27571"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/27571",
+    "lat": 34.733477,
+    "lng": 135.162202,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-16v9p1",
@@ -17283,7 +18767,11 @@ export const SEED_FACILITIES = [
       "サ飯あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/5041"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/5041",
+    "lat": 34.718445,
+    "lng": 135.263911,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "hyogo-user-7i92nv",
@@ -17298,7 +18786,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/4614"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/4614",
+    "lat": 34.655477,
+    "lng": 135.147574,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-nara-2835",
@@ -17479,7 +18971,11 @@ export const SEED_FACILITIES = [
     "city": "吉野郡下北山村",
     "sourceCheckedAt": "2026-11-04",
     "address": "奈良県吉野郡下北山村大字上池原1026番地",
-    "officialUrl": "https://kinarinosato.net/archives/1230"
+    "officialUrl": "https://kinarinosato.net/archives/1230",
+    "lat": 34.069104,
+    "lng": 135.943629,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-nara-2838",
@@ -17497,7 +18993,11 @@ export const SEED_FACILITIES = [
     "city": "橿原市",
     "sourceCheckedAt": "2026-11-04",
     "address": "奈良県橿原市新堂町210番地1",
-    "officialUrl": "https://kashipoka.com/"
+    "officialUrl": "https://kashipoka.com/",
+    "lat": 34.50212,
+    "lng": 135.761821,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-nara-2826",
@@ -17532,7 +19032,11 @@ export const SEED_FACILITIES = [
     "city": "五條市",
     "sourceCheckedAt": "2026-11-04",
     "address": "奈良県五條市新町2-1-33",
-    "officialUrl": "http://www.riversidehotel.co.jp/"
+    "officialUrl": "http://www.riversidehotel.co.jp/",
+    "lat": 34.347603,
+    "lng": 135.688113,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "ikitai-nara-gose-takarayu",
@@ -17588,7 +19092,11 @@ export const SEED_FACILITIES = [
     "city": "生駒市",
     "sourceCheckedAt": "2026-11-04",
     "address": "奈良県生駒市俵口町2088",
-    "officialUrl": "https://ikoma36.jp/fureai"
+    "officialUrl": "https://ikoma36.jp/fureai",
+    "lat": 34.701575,
+    "lng": 135.678867,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-nara-2827",
@@ -17650,7 +19158,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-04",
     "addressCheckedAt": "2026-11-04",
     "officialUrl": "http://www.asahionsen.com/index.html",
-    "officialUrlSource": "https://saunatime.jp/saunas/4515/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4515/",
+    "lat": 34.672198,
+    "lng": 135.826998,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-nara-2828",
@@ -17927,7 +19439,11 @@ export const SEED_FACILITIES = [
     "city": "和歌山市",
     "sourceCheckedAt": "2026-11-08",
     "address": "和歌山県和歌山市湊20番地",
-    "officialUrl": "https://yu-bath.com/w-bath"
+    "officialUrl": "https://yu-bath.com/w-bath",
+    "lat": 34.213418,
+    "lng": 135.157574,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-wakayama-2858",
@@ -17954,7 +19470,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/2877/",
     "sourceCheckedAt": "2026-11-08",
     "address": "和歌山県新宮市蜂伏13-36",
-    "officialUrl": "http://pupshingu.web.fc2.com/"
+    "officialUrl": "http://pupshingu.web.fc2.com/",
+    "lat": 33.685211,
+    "lng": 135.960776,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-wakayama-2851",
@@ -18009,7 +19529,11 @@ export const SEED_FACILITIES = [
     "city": "西牟婁郡白浜町",
     "sourceCheckedAt": "2026-11-08",
     "address": "和歌山県西牟婁郡白浜町日置1013-25",
-    "officialUrl": "https://www.rivage-spa-hikigawa.jp/"
+    "officialUrl": "https://www.rivage-spa-hikigawa.jp/",
+    "lat": 33.570896,
+    "lng": 135.43026,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-wakayama-2850",
@@ -18046,7 +19570,11 @@ export const SEED_FACILITIES = [
     "source": "SaunaTime",
     "sourceUrl": "https://saunatime.jp/saunas/4547/",
     "sourceCheckedAt": "2026-11-08",
-    "addressCheckedAt": "2026-11-08"
+    "addressCheckedAt": "2026-11-08",
+    "lat": 34.231476,
+    "lng": 135.179211,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-wakayama-580",
@@ -18461,7 +19989,11 @@ export const SEED_FACILITIES = [
     "city": "境港市",
     "sourceCheckedAt": "2026-11-08",
     "address": "鳥取県境港市竹内団地255-5",
-    "officialUrl": "http://honokami.com/"
+    "officialUrl": "http://honokami.com/",
+    "lat": 35.518344,
+    "lng": 133.25548,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-tottori-3598",
@@ -18647,7 +20179,11 @@ export const SEED_FACILITIES = [
     "city": "米子市 宿泊者限定",
     "sourceCheckedAt": "2026-11-08",
     "address": "鳥取県米子市皆生温泉3-12-33",
-    "officialUrl": "https://www.yukibou-hakusen.jp/"
+    "officialUrl": "https://www.yukibou-hakusen.jp/",
+    "lat": 35.458364,
+    "lng": 133.364282,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "ikitai-tottori-yutani-so",
@@ -18666,7 +20202,11 @@ export const SEED_FACILITIES = [
     ],
     "trait": "onsen",
     "address": "鳥取県鳥取市河原町湯谷249番地",
-    "officialUrl": "https://www.nkt-tv.co.jp/plan/entry/01061.html"
+    "officialUrl": "https://www.nkt-tv.co.jp/plan/entry/01061.html",
+    "lat": 35.38327,
+    "lng": 134.153653,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-tottori-719",
@@ -18928,7 +20468,11 @@ export const SEED_FACILITIES = [
     "city": "江津市",
     "sourceCheckedAt": "2026-11-08",
     "address": "島根県江津市桜江町長谷2696番地",
-    "officialUrl": "https://www.kazenokuni.jp/"
+    "officialUrl": "https://www.kazenokuni.jp/",
+    "lat": 34.92608,
+    "lng": 132.27014,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shimane-3607",
@@ -18939,7 +20483,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/3607/",
     "sourceCheckedAt": "2026-11-08",
     "address": "島根県松江市玉湯町玉造1218-8",
-    "officialUrl": "https://www.kasuien-minami.jp/"
+    "officialUrl": "https://www.kasuien-minami.jp/",
+    "lat": 35.41917,
+    "lng": 133.00847,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shimane-3608",
@@ -18957,7 +20505,11 @@ export const SEED_FACILITIES = [
     "city": "飯石郡飯南町",
     "sourceCheckedAt": "2026-11-08",
     "address": "島根県飯石郡飯南町下来島707-2",
-    "officialUrl": "https://kadanoyu.amebaownd.com/"
+    "officialUrl": "https://kadanoyu.amebaownd.com/",
+    "lat": 35.059511,
+    "lng": 132.726465,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shimane-756",
@@ -18992,7 +20544,11 @@ export const SEED_FACILITIES = [
     "city": "仁多郡奥出雲町",
     "sourceCheckedAt": "2026-11-08",
     "address": "島根県仁多郡奥出雲町亀嵩3609-1",
-    "officialUrl": "http://tamamine.jp/"
+    "officialUrl": "http://tamamine.jp/",
+    "lat": 35.225025,
+    "lng": 133.081482,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-shimane-3617",
@@ -19411,7 +20967,11 @@ export const SEED_FACILITIES = [
     "city": "新見市",
     "sourceCheckedAt": "2026-11-08",
     "address": "岡山県新見市千屋花見1336-5",
-    "officialUrl": "https://www.ibukinosato.co.jp/"
+    "officialUrl": "https://www.ibukinosato.co.jp/",
+    "lat": 35.161877,
+    "lng": 133.418088,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-okayama-3643",
@@ -19428,7 +20988,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/3643/",
     "sourceCheckedAt": "2026-11-08",
     "address": "岡山県新見市神郷高瀬3188-1",
-    "officialUrl": "https://shingo-onsen.com/"
+    "officialUrl": "https://shingo-onsen.com/",
+    "lat": 35.085231,
+    "lng": 133.325714,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-okayama-3642",
@@ -19485,7 +21049,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/3640/",
     "sourceCheckedAt": "2026-11-08",
     "address": "岡山県岡山市北区久米197-1",
-    "officialUrl": "https://www.daikazokunoyu.jp/"
+    "officialUrl": "https://www.daikazokunoyu.jp/",
+    "lat": 34.648739,
+    "lng": 133.872091,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-okayama-2926",
@@ -19525,7 +21093,11 @@ export const SEED_FACILITIES = [
     "city": "倉敷市",
     "sourceCheckedAt": "2026-11-08",
     "address": "岡山県倉敷市玉島爪崎981-1",
-    "officialUrl": "https://www.manten-kurashiki.com/"
+    "officialUrl": "https://www.manten-kurashiki.com/",
+    "lat": 34.561492,
+    "lng": 133.684446,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-okayama-3623",
@@ -19667,7 +21239,11 @@ export const SEED_FACILITIES = [
     "city": "和気郡和気町",
     "sourceCheckedAt": "2026-11-08",
     "address": "岡山県和気郡和気町益原666-1",
-    "officialUrl": "https://ugaidani.jp/onsen/"
+    "officialUrl": "https://ugaidani.jp/onsen/",
+    "lat": 34.814111,
+    "lng": 134.144798,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-okayama-3632",
@@ -19891,7 +21467,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "http://tidoriyu.com/",
-    "officialUrlSource": "https://saunatime.jp/saunas/4483/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4483/",
+    "lat": 34.386075,
+    "lng": 132.429553,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-hiroshima-761",
@@ -21009,7 +22589,11 @@ export const SEED_FACILITIES = [
     "city": "美馬市",
     "sourceCheckedAt": "2026-11-08",
     "address": "徳島県美馬市木屋平川井270",
-    "officialUrl": "https://glampark.co.jp/accommodation/glampark-tsuruginoyu-3"
+    "officialUrl": "https://glampark.co.jp/accommodation/glampark-tsuruginoyu-3",
+    "lat": 33.921308,
+    "lng": 134.174296,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-tokushima-3691",
@@ -21066,7 +22650,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/3679/",
     "sourceCheckedAt": "2026-11-08",
     "address": "阿波市阿波町北正広205-1",
-    "officialUrl": "https://dochunoyu.com/"
+    "officialUrl": "https://dochunoyu.com/",
+    "lat": 34.102891,
+    "lng": 134.21893,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-tokushima-3689",
@@ -21084,7 +22672,11 @@ export const SEED_FACILITIES = [
     "city": "吉野川市",
     "sourceCheckedAt": "2026-11-08",
     "address": "徳島県吉野川市鴨島町飯尾415番地の1",
-    "officialUrl": "https://www.tcu.or.jp/jimu/onsen/kamojima"
+    "officialUrl": "https://www.tcu.or.jp/jimu/onsen/kamojima",
+    "lat": 34.064037,
+    "lng": 134.360886,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-tokushima-3690",
@@ -21135,7 +22727,11 @@ export const SEED_FACILITIES = [
     "city": "美馬郡つるぎ町",
     "sourceCheckedAt": "2026-11-08",
     "address": "徳島県美馬郡つるぎ町貞光字長瀬127-2",
-    "officialUrl": "https://www.town.tokushima-tsurugi.lg.jp/docs/3467.html"
+    "officialUrl": "https://www.town.tokushima-tsurugi.lg.jp/docs/3467.html",
+    "lat": 34.008746,
+    "lng": 134.087055,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-tokushima-3697",
@@ -22098,7 +23694,11 @@ export const SEED_FACILITIES = [
     "city": "大洲市",
     "sourceCheckedAt": "2026-11-08",
     "address": "愛媛県大洲市柚木388番地1",
-    "officialUrl": "https://www.garyunoyu.com/"
+    "officialUrl": "https://www.garyunoyu.com/",
+    "lat": 33.502865,
+    "lng": 132.550977,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-ehime-3746",
@@ -22116,7 +23716,11 @@ export const SEED_FACILITIES = [
     "city": "新居浜市",
     "sourceCheckedAt": "2026-11-08",
     "address": "愛媛県新居浜市篠場町11番60号",
-    "officialUrl": "http://www.panas-kaja.com/"
+    "officialUrl": "http://www.panas-kaja.com/",
+    "lat": 33.922453,
+    "lng": 133.29386,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-ehime-4294",
@@ -22348,7 +23952,11 @@ export const SEED_FACILITIES = [
     "city": "西条市",
     "sourceCheckedAt": "2026-11-08",
     "address": "愛媛県西条市河之内甲494",
-    "officialUrl": "https://www.hondani-onsen.com/"
+    "officialUrl": "https://www.hondani-onsen.com/",
+    "lat": 33.9232,
+    "lng": 133.000189,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-kochi-3791",
@@ -22545,7 +24153,11 @@ export const SEED_FACILITIES = [
     "city": "高知市",
     "sourceCheckedAt": "2026-11-08",
     "address": "高知県高知市廿代町5-16",
-    "officialUrl": "http://kochi-annexhotel.com/"
+    "officialUrl": "http://kochi-annexhotel.com/",
+    "lat": 33.562787,
+    "lng": 133.540758,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-kochi-3567",
@@ -22927,7 +24539,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "https://www.kanponoyado.japanpost.jp/yanagawa/index.html",
-    "officialUrlSource": "https://saunatime.jp/saunas/4487/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4487/",
+    "lat": 33.15671,
+    "lng": 130.400513,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-fukuoka-792",
@@ -23210,7 +24826,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/4493/",
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
-    "officialUrlSource": "https://saunatime.jp/saunas/4493/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4493/",
+    "lat": 33.475491,
+    "lng": 130.895717,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-fukuoka-783",
@@ -23299,7 +24919,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "http://www.genjii.com/spa/spa_1.htm",
-    "officialUrlSource": "https://saunatime.jp/saunas/4490/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4490/",
+    "lat": 33.599348,
+    "lng": 130.887557,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-fukuoka-4468",
@@ -23527,7 +25151,11 @@ export const SEED_FACILITIES = [
     "city": "伊万里市",
     "sourceCheckedAt": "2026-11-08",
     "address": "佐賀県伊万里市立花町2402-1",
-    "officialUrl": "https://yutokuonsen.com/imari.html"
+    "officialUrl": "https://yutokuonsen.com/imari.html",
+    "lat": 33.259864,
+    "lng": 129.8898,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-saga-4478",
@@ -23542,7 +25170,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "http://www.taishoya.com/",
-    "officialUrlSource": "https://saunatime.jp/saunas/4478/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4478/",
+    "lat": 33.104412,
+    "lng": 129.977478,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-saga-3929",
@@ -23588,7 +25220,11 @@ export const SEED_FACILITIES = [
     "city": "三養基郡上峰町",
     "sourceCheckedAt": "2026-11-08",
     "address": "佐賀県三養基郡上峰町大字坊所1523-1",
-    "officialUrl": "https://yutokuonsen.com/yoshinogari.html"
+    "officialUrl": "https://yutokuonsen.com/yoshinogari.html",
+    "lat": 33.331065,
+    "lng": 130.415388,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-saga-4473",
@@ -23603,7 +25239,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "https://www.karatsu-kankou.jp/gourmet/detail/11/Gourmet",
-    "officialUrlSource": "https://saunatime.jp/saunas/4473/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4473/",
+    "lat": 33.436586,
+    "lng": 130.016607,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-saga-3934",
@@ -23641,7 +25281,11 @@ export const SEED_FACILITIES = [
     "city": "東松浦郡玄海町",
     "sourceCheckedAt": "2026-11-08",
     "address": "佐賀県東松浦郡玄海町大字石田1369番地3",
-    "officialUrl": "https://www.genkai-parea.com/"
+    "officialUrl": "https://www.genkai-parea.com/",
+    "lat": 33.479133,
+    "lng": 129.861665,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-saga-3939",
@@ -23690,7 +25334,11 @@ export const SEED_FACILITIES = [
       "SAUNACHELIN 2021"
     ],
     "trait": "wood",
-    "officialUrl": "https://www.mifuneyama.co.jp/rakan.html"
+    "officialUrl": "https://www.mifuneyama.co.jp/rakan.html",
+    "lat": 33.186101,
+    "lng": 130.017753,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-saga-3571",
@@ -23764,7 +25412,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/3462/",
     "sourceCheckedAt": "2026-11-08",
     "address": "佐賀県唐津市東唐津4丁目9番20号",
-    "officialUrl": "https://mercure-sagakaratsu-resort.jp/"
+    "officialUrl": "https://mercure-sagakaratsu-resort.jp/",
+    "lat": 33.447236,
+    "lng": 129.988451,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-saga-3932",
@@ -23813,7 +25465,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "http://www.takeo-kk.net/spa/001333.php",
-    "officialUrlSource": "https://saunatime.jp/saunas/4477/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4477/",
+    "lat": 33.196574,
+    "lng": 130.014047,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-saga-4389",
@@ -23971,7 +25627,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/805/",
     "sourceCheckedAt": "2026-11-08",
     "address": "長崎県諫早市福田町1184",
-    "officialUrl": "https://nonnoco-onsui.com/"
+    "officialUrl": "https://nonnoco-onsui.com/",
+    "lat": 32.870706,
+    "lng": 130.061214,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-nagasaki-3980",
@@ -24165,7 +25825,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/3978/",
     "sourceCheckedAt": "2026-11-08",
     "address": "長崎県南島原市深江町甲5292-2",
-    "officialUrl": "https://www.unzen-mikado.net/"
+    "officialUrl": "https://www.unzen-mikado.net/",
+    "lat": 32.722015,
+    "lng": 130.320167,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-nagasaki-3954",
@@ -24198,7 +25862,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/800/",
     "sourceCheckedAt": "2026-11-08",
     "address": "長崎県佐世保市鹿子前町1129",
-    "officialUrl": "https://www.saspa99.jp/"
+    "officialUrl": "https://www.saspa99.jp/",
+    "lat": 33.165712,
+    "lng": 129.681994,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-nagasaki-3972",
@@ -24416,7 +26084,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "https://kuma1010.com/custom/400",
-    "officialUrlSource": "https://saunatime.jp/saunas/4528/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4528/",
+    "lat": 32.775623,
+    "lng": 130.760044,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-kumamoto-4590",
@@ -24665,7 +26337,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "https://ruri.aso-hakusui.com/",
-    "officialUrlSource": "https://saunatime.jp/saunas/4521/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4521/",
+    "lat": 32.848353,
+    "lng": 131.075079,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-kumamoto-863",
@@ -24749,7 +26425,11 @@ export const SEED_FACILITIES = [
     "source": "SaunaTime",
     "sourceUrl": "https://saunatime.jp/saunas/4546/",
     "sourceCheckedAt": "2026-11-08",
-    "addressCheckedAt": "2026-11-08"
+    "addressCheckedAt": "2026-11-08",
+    "lat": 32.993549,
+    "lng": 130.809981,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-kumamoto-4006",
@@ -24836,7 +26516,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/4519/",
     "city": "菊池市",
     "sourceCheckedAt": "2026-11-08",
-    "addressCheckedAt": "2026-11-08"
+    "addressCheckedAt": "2026-11-08",
+    "lat": 32.915826,
+    "lng": 130.805578,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-kumamoto-839",
@@ -25339,7 +27023,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "https://breezbay-group.com/tsurusaki-h/bath/index.html",
-    "officialUrlSource": "https://saunatime.jp/saunas/4512/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4512/",
+    "lat": 33.235095,
+    "lng": 131.683582,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-oita-3856",
@@ -25487,7 +27175,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "http://hoyoland.webcrow.jp/",
-    "officialUrlSource": "https://saunatime.jp/saunas/4454/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4454/",
+    "lat": 33.316019,
+    "lng": 131.458064,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-oita-816",
@@ -25862,7 +27554,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/4094/",
     "sourceCheckedAt": "2026-11-08",
     "address": "宮崎県都城市山田町中霧島1913",
-    "officialUrl": "https://yamada-spa.com/"
+    "officialUrl": "https://yamada-spa.com/",
+    "lat": 31.802895,
+    "lng": 131.007522,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-miyazaki-4074",
@@ -25893,7 +27589,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/858/",
     "sourceCheckedAt": "2026-11-08",
     "address": "宮崎県児湯郡西米良村大字村所260-6",
-    "officialUrl": "https://meranosho.co.jp/spa"
+    "officialUrl": "https://meranosho.co.jp/spa",
+    "lat": 32.192345,
+    "lng": 131.131805,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-miyazaki-4073",
@@ -25904,7 +27604,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/4073/",
     "sourceCheckedAt": "2026-11-08",
     "address": "宮崎県都城市山之口町山之口2123",
-    "officialUrl": "https://aoidake.com/"
+    "officialUrl": "https://aoidake.com/",
+    "lat": 31.822139,
+    "lng": 131.18965,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-miyazaki-4077",
@@ -25916,7 +27620,11 @@ export const SEED_FACILITIES = [
     "city": "宮崎市",
     "sourceCheckedAt": "2026-11-08",
     "address": "宮崎県宮崎市大字折生迫7408",
-    "officialUrl": "https://www.cinqmale.co.jp/"
+    "officialUrl": "https://www.cinqmale.co.jp/",
+    "lat": 31.786119,
+    "lng": 131.462285,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-miyazaki-829",
@@ -26380,7 +28088,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/915/",
     "sourceCheckedAt": "2026-11-08",
     "address": "日置市吹上町中原763",
-    "officialUrl": "https://www.city.hioki.kagoshima.jp/kanko/kankou/tomaru-onsen/tomaru-onsen/yupuru.html"
+    "officialUrl": "https://www.city.hioki.kagoshima.jp/kanko/kankou/tomaru-onsen/tomaru-onsen/yupuru.html",
+    "lat": 31.517684,
+    "lng": 130.340268,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-kagoshima-4556",
@@ -26494,7 +28206,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "http://www.kagoshima-onsen1010.net/sento-map/post-53.php",
-    "officialUrlSource": "https://saunatime.jp/saunas/4536/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4536/",
+    "lat": 31.51622,
+    "lng": 130.509169,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-kagoshima-876",
@@ -26554,7 +28270,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "http://takezako-onsen.com/",
-    "officialUrlSource": "https://saunatime.jp/saunas/4518/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4518/",
+    "lat": 31.570533,
+    "lng": 130.555174,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-kagoshima-4130",
@@ -26723,7 +28443,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/4356/",
     "sourceCheckedAt": "2026-10-18",
     "address": "沖縄県石垣市新川舟蔵2481-1",
-    "officialUrl": "https://www.grandvrio-hotelresort.com/ishigaki/villagarden"
+    "officialUrl": "https://www.grandvrio-hotelresort.com/ishigaki/villagarden",
+    "lat": 24.364752,
+    "lng": 124.128604,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-okinawa-4317",
@@ -26852,7 +28576,11 @@ export const SEED_FACILITIES = [
     "city": "国頭郡本部町",
     "sourceCheckedAt": "2026-10-18",
     "address": "沖縄県国頭郡本部町備瀬148番地1",
-    "officialUrl": "https://www.okinawaresort-orion.com/"
+    "officialUrl": "https://www.okinawaresort-orion.com/",
+    "lat": 26.701693,
+    "lng": 127.884452,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-okinawa-4311",
@@ -26886,7 +28614,11 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/3988/",
     "sourceCheckedAt": "2026-10-18",
     "address": "沖縄県国頭郡恩納村字冨着1550番地1",
-    "officialUrl": "https://www.hotelmonterey.co.jp/okinawa"
+    "officialUrl": "https://www.hotelmonterey.co.jp/okinawa",
+    "lat": 26.454068,
+    "lng": 127.819568,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-okinawa-940",
@@ -27305,7 +29037,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/174",
     "address": "札幌市中央区南7条西3丁目",
-    "officialUrl": "https://www.toukakyo.jp/"
+    "officialUrl": "https://www.toukakyo.jp/",
+    "lat": 43.052192,
+    "lng": 141.354995,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-hokkaido-97",
@@ -27325,7 +29061,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/97",
     "address": "北海道釧路市阿寒町阿寒湖温泉2丁目8-8",
-    "officialUrl": "https://www.newakanhotel.co.jp/room/ss/"
+    "officialUrl": "https://www.newakanhotel.co.jp/room/ss/",
+    "lat": 43.432795,
+    "lng": 144.097031,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-hokkaido-11181",
@@ -27347,7 +29087,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/11181",
     "address": "北海道川上郡標茶町字塘路原野北7線49番43",
-    "officialUrl": "https://thegeek.jp/"
+    "officialUrl": "https://thegeek.jp/",
+    "lat": 43.155452,
+    "lng": 144.575415,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-hokkaido-205",
@@ -27367,7 +29111,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/205",
     "address": "北海道札幌市南区小金湯25",
-    "officialUrl": "http://koganeyu.jp/"
+    "officialUrl": "http://koganeyu.jp/",
+    "lat": 42.965536,
+    "lng": 141.221693,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-hokkaido-85",
@@ -27389,7 +29137,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/85",
     "address": "北海道芦別市旭町油谷1番地",
-    "officialUrl": "https://ofurocafe-seiyukan.com/"
+    "officialUrl": "https://ofurocafe-seiyukan.com/",
+    "lat": 43.549812,
+    "lng": 142.237615,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-hokkaido-210",
@@ -28199,7 +29951,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/640",
     "address": "宮城県仙台市泉区大沢2丁目5-9",
-    "officialUrl": "https://ryusenjinoyu.com/spametsasendai/"
+    "officialUrl": "https://ryusenjinoyu.com/spametsasendai/",
+    "lat": 38.352921,
+    "lng": 140.876311,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-miyagi-654",
@@ -28238,7 +29994,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/79074",
     "address": "宮城県仙台市青葉区錦ケ丘1丁目2番88",
-    "officialUrl": "https://www.soyoginomori.site/"
+    "officialUrl": "https://www.soyoginomori.site/",
+    "lat": 38.258108,
+    "lng": 140.766548,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-miyagi-4376",
@@ -28594,7 +30354,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/85091",
     "address": "秋田県男鹿市船川港船川栄町82",
-    "officialUrl": "https://morichoryokan.com/"
+    "officialUrl": "https://morichoryokan.com/",
+    "lat": 39.883428,
+    "lng": 139.847025,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-akita-554",
@@ -28632,7 +30396,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/507",
     "address": "秋田県秋田市中通5-2-1",
-    "officialUrl": "https://www.hotel-grantia.co.jp/akita/spa"
+    "officialUrl": "https://www.hotel-grantia.co.jp/akita/spa",
+    "lat": 39.713225,
+    "lng": 140.117441,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-akita-530",
@@ -28652,7 +30420,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/530",
     "address": "秋田県大仙市太田町中里字新屋敷114",
-    "officialUrl": "https://www.city.daisen.lg.jp/docs/2021061100018/"
+    "officialUrl": "https://www.city.daisen.lg.jp/docs/2021061100018/",
+    "lat": 39.501385,
+    "lng": 140.582914,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-akita-82457",
@@ -28751,7 +30523,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/78339",
     "address": "秋田県横手市十文字町字大道東88-1-2",
-    "officialUrl": "https://www.chillnn.com/ja/1835aed0dfc134"
+    "officialUrl": "https://www.chillnn.com/ja/1835aed0dfc134",
+    "lat": 39.2247,
+    "lng": 140.52234,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-akita-506",
@@ -28957,7 +30733,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/11030",
     "address": "山形県鶴岡市北京田字下鳥ノ巣23-1",
-    "officialUrl": "https://suiden-terrasse.com/"
+    "officialUrl": "https://suiden-terrasse.com/",
+    "lat": 38.750441,
+    "lng": 139.815703,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-yamagata-8956",
@@ -28977,7 +30757,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/8956",
     "address": "山形県上山市蔵王坊平国有林241林班",
-    "officialUrl": "https://kogenyu.com/"
+    "officialUrl": "https://kogenyu.com/",
+    "lat": 38.133159,
+    "lng": 140.400497,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-yamagata-628",
@@ -28998,7 +30782,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/628",
     "address": "山形県西村山郡西川町大字水沢2304",
-    "officialUrl": "https://www.gassan.co.jp/facility/02_mizusawa"
+    "officialUrl": "https://www.gassan.co.jp/facility/02_mizusawa",
+    "lat": 38.436276,
+    "lng": 140.097771,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-yamagata-59449",
@@ -29336,7 +31124,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/9550",
     "address": "福島県耶麻郡猪苗代町翁沢長浜870",
-    "officialUrl": "https://www.h-minatoya.com/sauna/"
+    "officialUrl": "https://www.h-minatoya.com/sauna/",
+    "lat": 37.526445,
+    "lng": 140.045596,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-fukushima-12419",
@@ -29359,7 +31151,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/12419",
     "address": "福島県南相馬市原町区本町３丁目２１",
-    "officialUrl": "https://hattatsu.jp/"
+    "officialUrl": "https://hattatsu.jp/",
+    "lat": 37.644178,
+    "lng": 140.958252,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-fukushima-814",
@@ -29380,7 +31176,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/814",
     "address": "福島県須賀川市滑川字関ノ上22-2",
-    "officialUrl": "http://www.hibari-land.jp/"
+    "officialUrl": "http://www.hibari-land.jp/",
+    "lat": 37.330452,
+    "lng": 140.366593,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-fukushima-78226",
@@ -29420,7 +31220,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/78165",
     "address": "福島県福島市栄町6-7 フロンティアビル5F",
-    "officialUrl": "https://f-tuuli.jp/"
+    "officialUrl": "https://f-tuuli.jp/",
+    "lat": 37.754546,
+    "lng": 140.461497,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-fukushima-66148",
@@ -29718,7 +31522,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/79238",
     "address": "茨城県水戸市小吹町2624-1",
-    "officialUrl": "https://yuluumu.co.jp/"
+    "officialUrl": "https://yuluumu.co.jp/",
+    "lat": 36.340214,
+    "lng": 140.434977,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-ibaraki-81944",
@@ -29738,7 +31546,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/81944",
     "address": "茨城県常総市むすびまち3番地",
-    "officialUrl": "https://www.oyumusubi.com/"
+    "officialUrl": "https://www.oyumusubi.com/",
+    "lat": 36.080726,
+    "lng": 139.987589,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-ibaraki-11135",
@@ -29761,7 +31573,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/11135",
     "address": "茨城県結城市結城183",
-    "officialUrl": "https://harta-sauna.soun.co.jp/"
+    "officialUrl": "https://harta-sauna.soun.co.jp/",
+    "lat": 36.302643,
+    "lng": 139.874773,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-ibaraki-42883",
@@ -29784,7 +31600,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/42883",
     "address": "茨城県日立市田尻町1-45-8 1階",
-    "officialUrl": "https://3un-sauna.com/"
+    "officialUrl": "https://3un-sauna.com/",
+    "lat": 36.629206,
+    "lng": 140.671209,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-ibaraki-12262",
@@ -30884,7 +32704,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/79480",
     "address": "埼玉県朝霞市本町3丁目1−53",
-    "officialUrl": "https://asaka-sauna-nagomi.com/"
+    "officialUrl": "https://asaka-sauna-nagomi.com/",
+    "lat": 35.795191,
+    "lng": 139.599045,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-saitama-1579",
@@ -30905,7 +32729,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1579",
     "address": "埼玉県所沢市くすのき台1丁目13-1 ガーデンシティ所沢3F・4F",
-    "officialUrl": "https://badengarden.com/"
+    "officialUrl": "https://badengarden.com/",
+    "lat": 35.785677,
+    "lng": 139.473833,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-saitama-1545",
@@ -30980,7 +32808,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/8370",
     "address": "埼玉県入間郡越生町上野3083-1 オーパークおごせ",
-    "officialUrl": "https://opark.jp/saunasweetcabin/"
+    "officialUrl": "https://opark.jp/saunasweetcabin/",
+    "lat": 35.946787,
+    "lng": 139.295461,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-saitama-1346",
@@ -31000,7 +32832,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1346",
     "address": "埼玉県熊谷市久保島939",
-    "officialUrl": "https://ofurocafe-hareniwanoyu.com/"
+    "officialUrl": "https://ofurocafe-hareniwanoyu.com/",
+    "lat": 36.170754,
+    "lng": 139.344812,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-saitama-83642",
@@ -31020,7 +32856,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/83642",
     "address": "埼玉県越谷市東越谷3丁目3-1",
-    "officialUrl": "https://everyday-sauna.com/stores/%e8%b6%8a%e8%b0%b7%e5%ba%97/"
+    "officialUrl": "https://everyday-sauna.com/stores/%e8%b6%8a%e8%b0%b7%e5%ba%97/",
+    "lat": 35.892977,
+    "lng": 139.798372,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-saitama-12586",
@@ -31041,7 +32881,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/12586",
     "address": "埼玉県川越市松郷1313-1",
-    "officialUrl": "https://kashiba-onsen.jp/"
+    "officialUrl": "https://kashiba-onsen.jp/",
+    "lat": 35.92577,
+    "lng": 139.511221,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-saitama-172",
@@ -31096,7 +32940,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/9290",
     "address": "埼玉県比企郡ときがわ町大字本郷930番地1",
-    "officialUrl": "https://comoriver.com/"
+    "officialUrl": "https://comoriver.com/",
+    "lat": 36.009021,
+    "lng": 139.274374,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-saitama-1413",
@@ -31282,7 +33130,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1708",
     "address": "千葉県市川市南八幡4-1-12 パインズビル2F",
-    "officialUrl": "https://hpdsp.jp/rainbow-motoyawata/"
+    "officialUrl": "https://hpdsp.jp/rainbow-motoyawata/",
+    "lat": 35.720517,
+    "lng": 139.927264,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-chiba-1471",
@@ -31302,7 +33154,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1471",
     "address": "千葉県野田市山崎貝塚町5-2",
-    "officialUrl": "https://yuno310.com/"
+    "officialUrl": "https://yuno310.com/",
+    "lat": 35.92334,
+    "lng": 139.894387,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-chiba-1712",
@@ -31357,7 +33213,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1571",
     "address": "千葉県香取市西田部1-1",
-    "officialUrl": "https://www.thefarm.jp/karinnoyu/"
+    "officialUrl": "https://www.thefarm.jp/karinnoyu/",
+    "lat": 35.793391,
+    "lng": 140.509956,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-chiba-1666",
@@ -31378,7 +33238,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1666",
     "address": "千葉県市川市柏井町1-1520",
-    "officialUrl": "https://rakutenchi-oasis.com/hoten/"
+    "officialUrl": "https://rakutenchi-oasis.com/hoten/",
+    "lat": 35.735757,
+    "lng": 139.964109,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-chiba-1996",
@@ -31398,7 +33262,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1996",
     "address": "千葉県千葉市稲毛区轟町1-8-5",
-    "officialUrl": "https://www.bivouacland.com/"
+    "officialUrl": "https://www.bivouacland.com/",
+    "lat": 35.626812,
+    "lng": 140.108723,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-chiba-114510",
@@ -31444,7 +33312,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/41068",
     "address": "千葉県勝浦市吉尾272 勝浦海中公園内",
-    "officialUrl": "https://eden-katsuura.com/"
+    "officialUrl": "https://eden-katsuura.com/",
+    "lat": 35.138209,
+    "lng": 140.284682,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-chiba-8464",
@@ -31465,7 +33337,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/8464",
     "address": "千葉県八街市吉倉379-2",
-    "officialUrl": "https://yachimata-villa.com/"
+    "officialUrl": "https://yachimata-villa.com/",
+    "lat": 35.635779,
+    "lng": 140.293539,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-chiba-1850",
@@ -31654,7 +33530,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1934",
     "address": "東京都渋谷区東2-19-9",
-    "officialUrl": "https://kairyou-yu.com/"
+    "officialUrl": "https://kairyou-yu.com/",
+    "lat": 35.653263,
+    "lng": 139.709565,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-tokyo-65093",
@@ -31675,7 +33555,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/65093",
     "address": "東京都渋谷区桜丘町18-9",
-    "officialUrl": "https://saunas-saunas.com/shibuya/"
+    "officialUrl": "https://saunas-saunas.com/shibuya/",
+    "lat": 35.655885,
+    "lng": 139.700978,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-tokyo-67270",
@@ -31698,7 +33582,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/67270",
     "address": "東京都港区赤坂3丁目13-4",
-    "officialUrl": "https://sauna-tokyo.jp/"
+    "officialUrl": "https://sauna-tokyo.jp/",
+    "lat": 35.673474,
+    "lng": 139.737356,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-tokyo-4416",
@@ -31717,7 +33605,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/4416",
     "address": "東京都中野区東中野5-29-12",
-    "officialUrl": "https://www.matsumoto-yu.com/"
+    "officialUrl": "https://www.matsumoto-yu.com/",
+    "lat": 35.710598,
+    "lng": 139.689627,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-tokyo-1873",
@@ -31738,7 +33630,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1873",
     "address": "東京都渋谷区笹塚1-58-6 マルシンビル10F",
-    "officialUrl": "https://marushinspa.jp/"
+    "officialUrl": "https://marushinspa.jp/",
+    "lat": 35.673771,
+    "lng": 139.666073,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-tokyo-12818",
@@ -31758,7 +33654,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/12818",
     "address": "東京都杉並区西荻南3-14-7 4F",
-    "officialUrl": "https://rooftopsauna.jp/"
+    "officialUrl": "https://rooftopsauna.jp/",
+    "lat": 35.703416,
+    "lng": 139.600795,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-tokyo-1757",
@@ -31799,7 +33699,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1687",
     "address": "東京都豊島区東池袋4-25-9 タイムズステーション池袋10階～12階",
-    "officialUrl": "http://www.timesspa-resta.jp/access.html"
+    "officialUrl": "http://www.timesspa-resta.jp/access.html",
+    "lat": 35.728858,
+    "lng": 139.717544,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-tokyo-1599",
@@ -32079,7 +33983,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/82473",
     "address": "神奈川県川崎市川崎区小川町5-1",
-    "officialUrl": "https://nus-saunahouse.com/"
+    "officialUrl": "https://nus-saunahouse.com/",
+    "lat": 35.527742,
+    "lng": 139.697215,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kanagawa-2187",
@@ -32133,7 +34041,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2150",
     "address": "神奈川県横浜市鶴見区下末吉2-21-21",
-    "officialUrl": "http://www.yu-land.com/"
+    "officialUrl": "http://www.yu-land.com/",
+    "lat": 35.522261,
+    "lng": 139.673567,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kanagawa-2212",
@@ -32154,7 +34066,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2212",
     "address": "神奈川県横浜市西区北幸2-2-1 ハマボールビルディング 5階・6階",
-    "officialUrl": "https://spa-eas.com/"
+    "officialUrl": "https://spa-eas.com/",
+    "lat": 35.465926,
+    "lng": 139.617206,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kanagawa-9852",
@@ -32232,7 +34148,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2147",
     "address": "神奈川県横浜市鶴見区元宮2-1-39",
-    "officialUrl": "https://rakuspa.com/tsurumi/"
+    "officialUrl": "https://rakuspa.com/tsurumi/",
+    "lat": 35.522479,
+    "lng": 139.677867,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kanagawa-80330",
@@ -32862,7 +34782,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/80165",
     "address": "富山県南砺市岩屋16-1",
-    "officialUrl": "https://37base.jp/price"
+    "officialUrl": "https://37base.jp/price",
+    "lat": 36.580358,
+    "lng": 136.960738,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-toyama-80882",
@@ -33142,7 +35066,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/59285",
     "address": "石川県金沢市長町1丁目5番56号",
-    "officialUrl": "https://msento.com/"
+    "officialUrl": "https://msento.com/",
+    "lat": 36.565326,
+    "lng": 136.65058,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-ishikawa-1150",
@@ -33220,7 +35148,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/10936",
     "address": "石川県金沢市尾張町1-2-8",
-    "officialUrl": "https://www.linnashotels.com/"
+    "officialUrl": "https://www.linnashotels.com/",
+    "lat": 36.570409,
+    "lng": 136.660476,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-ishikawa-793",
@@ -33239,7 +35171,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/793",
     "address": "石川県珠洲市野々江町ナ部5番地3",
-    "officialUrl": "https://www.amidayu-suzu.com/"
+    "officialUrl": "https://www.amidayu-suzu.com/",
+    "lat": 37.447177,
+    "lng": 137.273776,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-ishikawa-77997",
@@ -33261,7 +35197,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/77997",
     "address": "石川県白山市河内町内尾ニ2番17 ペンシオーネセイモア内",
-    "officialUrl": "https://sauna-hakusan.com/"
+    "officialUrl": "https://sauna-hakusan.com/",
+    "lat": 36.334261,
+    "lng": 136.70946,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-ishikawa-1132",
@@ -33281,7 +35221,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1132",
     "address": "石川県金沢市中村町5-52",
-    "officialUrl": "http://www.manten-yu.co.jp/kanazawa/"
+    "officialUrl": "http://www.manten-yu.co.jp/kanazawa/",
+    "lat": 36.55974,
+    "lng": 136.64485,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-ishikawa-5256",
@@ -33873,7 +35817,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/8094",
     "address": "山梨県南都留郡山中湖村山中1360-83",
-    "officialUrl": "https://www.mtfuji-hotel.com/"
+    "officialUrl": "https://www.mtfuji-hotel.com/",
+    "lat": 35.434234,
+    "lng": 138.855836,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-yamanashi-80715",
@@ -34636,7 +36584,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2303",
     "address": "岐阜県各務原市鵜沼各務原町2-68",
-    "officialUrl": "https://www.meguminoyu.jp/"
+    "officialUrl": "https://www.meguminoyu.jp/",
+    "lat": 35.399788,
+    "lng": 136.897283,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-gifu-2376",
@@ -34656,7 +36608,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2376",
     "address": "岐阜県多治見市大畑町6-105-1",
-    "officialUrl": "http://www.tenko-spa.jp/"
+    "officialUrl": "http://www.tenko-spa.jp/",
+    "lat": 35.316295,
+    "lng": 137.135099,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-gifu-92846",
@@ -34676,7 +36632,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/92846",
     "address": "岐阜県山県市片原字大フブセ611-1",
-    "officialUrl": "https://sangasauna.com/"
+    "officialUrl": "https://sangasauna.com/",
+    "lat": 35.626613,
+    "lng": 136.737879,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-gifu-28499",
@@ -34697,7 +36657,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/28499",
     "address": "岐阜県土岐市泉町定林寺962番地1",
-    "officialUrl": "https://tokino-hotel.jp"
+    "officialUrl": "https://tokino-hotel.jp",
+    "lat": 35.382586,
+    "lng": 137.192886,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-gifu-1374",
@@ -34717,7 +36681,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1374",
     "address": "岐阜県高山市一之宮町5525",
-    "officialUrl": "https://www.livemax-resort.com/gifu/hidatakayama/"
+    "officialUrl": "https://www.livemax-resort.com/gifu/hidatakayama/",
+    "lat": 36.052398,
+    "lng": 137.201261,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-gifu-43675",
@@ -35026,7 +36994,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/65820",
     "address": "奈良市川上町728",
-    "officialUrl": "https://andohotelnara.com/sauna/"
+    "officialUrl": "https://andohotelnara.com/sauna/",
+    "lat": 34.698227,
+    "lng": 135.844278,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-nara-7990",
@@ -35638,7 +37610,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/27307",
     "address": "鳥取県西伯郡伯耆町小林706",
-    "officialUrl": "https://fbi-camping.com/daisen/fees/"
+    "officialUrl": "https://fbi-camping.com/daisen/fees/",
+    "lat": 35.381375,
+    "lng": 133.494442,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-tottori-7778",
@@ -36630,7 +38606,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/3461",
     "address": "広島県広島市中区薬研堀8-8",
-    "officialUrl": "https://www.sauna-nj.com/"
+    "officialUrl": "https://www.sauna-nj.com/",
+    "lat": 34.390018,
+    "lng": 132.465553,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-hiroshima-10780",
@@ -36669,7 +38649,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/79789",
     "address": "広島県広島市中区猫屋町8-17",
-    "officialUrl": "https://www.nekoya-cho.jp/5f/"
+    "officialUrl": "https://www.nekoya-cho.jp/5f/",
+    "lat": 34.394899,
+    "lng": 132.448017,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-hiroshima-41763",
@@ -36690,7 +38674,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/41763",
     "address": "広島県広島市中区鉄砲町6-1",
-    "officialUrl": "https://resauna.jp/hiroshima"
+    "officialUrl": "https://resauna.jp/hiroshima",
+    "lat": 34.395568,
+    "lng": 132.464782,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-hiroshima-6019",
@@ -36730,7 +38718,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/7976",
     "address": "広島県廿日市市宮浜温泉2-13-10",
-    "officialUrl": "https://www.livemax-resort.com/hiroshima/miyahamaonsen-ocean"
+    "officialUrl": "https://www.livemax-resort.com/hiroshima/miyahamaonsen-ocean",
+    "lat": 34.271473,
+    "lng": 132.252407,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-hiroshima-78678",
@@ -38264,7 +40256,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/38065",
     "address": "愛媛県東温市河之内2098",
-    "officialUrl": "https://sauna.yours-llc.net/"
+    "officialUrl": "https://sauna.yours-llc.net/",
+    "lat": 33.790609,
+    "lng": 132.973892,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-ehime-8443",
@@ -38870,7 +40866,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/80161",
     "address": "福岡市中央区天神3丁目2-22 天神河村壮ビル",
-    "officialUrl": "https://shiagaru-sauna.com/"
+    "officialUrl": "https://shiagaru-sauna.com/",
+    "lat": 33.592651,
+    "lng": 130.39705,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-fukuoka-9171",
@@ -38889,7 +40889,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/9171",
     "address": "福岡市博多区祇園町8-12 ロータリー大和2F",
-    "officialUrl": "https://sln-wfw-change.studio.site/"
+    "officialUrl": "https://sln-wfw-change.studio.site/",
+    "lat": 33.591184,
+    "lng": 130.411165,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-fukuoka-3874",
@@ -38948,7 +40952,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/78824",
     "address": "福岡県福岡市博多区中洲5丁目2-5 サフィール許斐6F",
-    "officialUrl": "https://ooo-sauna.com/fukuoka.html"
+    "officialUrl": "https://ooo-sauna.com/fukuoka.html",
+    "lat": 33.593727,
+    "lng": 130.404748,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-fukuoka-3777",
@@ -38968,7 +40976,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/3777",
     "address": "福岡県糸島市泊765番地",
-    "officialUrl": "https://genki-ito.jp"
+    "officialUrl": "https://genki-ito.jp",
+    "lat": 33.585562,
+    "lng": 130.213387,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-fukuoka-81567",
@@ -38987,7 +40999,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/81567",
     "address": "福岡県糟屋郡久山町大字久原1822",
-    "officialUrl": "https://www.nayuta.earth/pages/furo-sauna-the-vanish"
+    "officialUrl": "https://www.nayuta.earth/pages/furo-sauna-the-vanish",
+    "lat": 33.641547,
+    "lng": 130.518171,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-fukuoka-5848",
@@ -39007,7 +41023,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/5848",
     "address": "福岡県糟屋郡新宮町三代西2丁目14番1号",
-    "officialUrl": "https://www.fukunoyu.com/shingu"
+    "officialUrl": "https://www.fukunoyu.com/shingu",
+    "lat": 33.697076,
+    "lng": 130.449552,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-fukuoka-10698",
@@ -39027,7 +41047,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/10698",
     "address": "福岡県北九州市小倉北区鍛冶町1丁目6-17 鍛冶町第一ビル3F",
-    "officialUrl": "https://www.totonoikokura.com/"
+    "officialUrl": "https://www.totonoikokura.com/",
+    "lat": 33.882843,
+    "lng": 130.883059,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-fukuoka-5490",
@@ -39269,7 +41293,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/80159",
     "address": "佐賀県武雄市武雄町大字永島18091",
-    "officialUrl": "https://www.ondhotel.jp/day_use/"
+    "officialUrl": "https://www.ondhotel.jp/day_use/",
+    "lat": 33.174521,
+    "lng": 130.032533,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-saga-81912",
@@ -39290,7 +41318,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/81912",
     "address": "佐賀県武雄市武雄町大字永島18293番地",
-    "officialUrl": "https://www.ondsauna.jp/"
+    "officialUrl": "https://www.ondsauna.jp/",
+    "lat": 33.186191,
+    "lng": 130.035823,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-saga-104474",
@@ -40018,7 +42050,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/4020",
     "address": "熊本県熊本市北区鶴羽田3丁目10番1号",
-    "officialUrl": "https://www.agannasse-spa.jp/"
+    "officialUrl": "https://www.agannasse-spa.jp/",
+    "lat": 32.860132,
+    "lng": 130.727563,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kumamoto-14173",
@@ -40041,7 +42077,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/14173",
     "address": "熊本県菊池市七城町山崎589",
-    "officialUrl": "https://www.totonoubai.com/"
+    "officialUrl": "https://www.totonoubai.com/",
+    "lat": 32.985164,
+    "lng": 130.789446,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kumamoto-78344",
@@ -40061,7 +42101,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/78344",
     "address": "熊本市中央区水前寺5丁目5-1 松屋別館2F",
-    "officialUrl": "https://www.matsuyahonkan.com/suizen/"
+    "officialUrl": "https://www.matsuyahonkan.com/suizen/",
+    "lat": 32.792871,
+    "lng": 130.737236,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kumamoto-61594",
@@ -40115,7 +42159,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/36877",
     "address": "熊本県熊本市中央区新市街8-7",
-    "officialUrl": "https://www.candeohotels.com/ja/kumamoto-shinshigai/"
+    "officialUrl": "https://www.candeohotels.com/ja/kumamoto-shinshigai/",
+    "lat": 32.798747,
+    "lng": 130.706108,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kumamoto-4061",
@@ -40135,7 +42183,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/4061",
     "address": "熊本県上益城郡嘉島町大字上島字長池2232 イオンモール熊本内",
-    "officialUrl": "https://suisyun.jp/kumamoto"
+    "officialUrl": "https://suisyun.jp/kumamoto",
+    "lat": 32.738423,
+    "lng": 130.753633,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kumamoto-10968",
@@ -40405,7 +42457,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/4426",
     "address": "大分県玖珠郡九重町田野257番地",
-    "officialUrl": "http://kannojigoku.jp/"
+    "officialUrl": "http://kannojigoku.jp/",
+    "lat": 33.152756,
+    "lng": 131.235002,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-oita-9118",
@@ -40580,7 +42636,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/78923",
     "address": "大分県別府市上人ケ浜町6-24",
-    "officialUrl": "https://www.seikai.co.jp/onsen/index.html"
+    "officialUrl": "https://www.seikai.co.jp/onsen/index.html",
+    "lat": 33.31954,
+    "lng": 131.499619,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-oita-8036",
@@ -41070,7 +43130,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/78381",
     "address": "宮崎県宮崎市青島2丁目241番1号",
-    "officialUrl": "https://aoshimabeachvillage.com/sauna"
+    "officialUrl": "https://aoshimabeachvillage.com/sauna",
+    "lat": 31.801144,
+    "lng": 131.467885,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-miyazaki-6719",
@@ -41144,7 +43208,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/4371",
     "address": "鹿児島県鹿児島市千日町13-24",
-    "officialUrl": "http://new-nishino.co.jp/"
+    "officialUrl": "http://new-nishino.co.jp/",
+    "lat": 31.588875,
+    "lng": 130.556666,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kagoshima-4134",
@@ -41165,7 +43233,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/4134",
     "address": "鹿児島県出水市明神町1744-1",
-    "officialUrl": "http://nukumorino-yu.com/"
+    "officialUrl": "http://nukumorino-yu.com/",
+    "lat": 32.110064,
+    "lng": 130.328744,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kagoshima-11440",
@@ -41205,7 +43277,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/4234",
     "address": "鹿児島県鹿児島市薬師1-22-36",
-    "officialUrl": "http://yakushionsen.com/"
+    "officialUrl": "http://yakushionsen.com/",
+    "lat": 31.593233,
+    "lng": 130.538977,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kagoshima-78259",
@@ -41245,7 +43321,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/8770",
     "address": "鹿児島県鹿児島市田上6丁目1-6",
-    "officialUrl": "https://takoju.jp/tokinosumika/"
+    "officialUrl": "https://takoju.jp/tokinosumika/",
+    "lat": 31.578128,
+    "lng": 130.528056,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kagoshima-78103",
@@ -41267,7 +43347,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/78103",
     "address": "鹿児島県霧島市牧園町宿窪田1954",
-    "officialUrl": "https://www.sumusauna.com/"
+    "officialUrl": "https://www.sumusauna.com/",
+    "lat": 31.844576,
+    "lng": 130.756918,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kagoshima-81268",
@@ -41287,7 +43371,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/81268",
     "address": "鹿児島県鹿児島市与次郎1丁目8-5",
-    "officialUrl": "https://thebarrel.jp/"
+    "officialUrl": "https://thebarrel.jp/",
+    "lat": 31.567838,
+    "lng": 130.563115,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-kagoshima-4195",
@@ -41909,7 +43997,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/12822",
     "address": "群馬県前橋市粕川町中之沢249-126",
-    "officialUrl": "https://akagi-loginn.com/sauna/"
+    "officialUrl": "https://akagi-loginn.com/sauna/",
+    "lat": 36.476715,
+    "lng": 139.197413,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-nagano-11723",
@@ -42253,7 +44345,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/1995"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/1995",
+    "lat": 35.625957,
+    "lng": 139.894965,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-1382",
@@ -42272,7 +44368,11 @@ export const SEED_FACILITIES = [
       "温泉付き"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/1382"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/1382",
+    "lat": 36.086295,
+    "lng": 136.244356,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-1377",
@@ -42285,7 +44385,11 @@ export const SEED_FACILITIES = [
     "facilityType": "温浴施設（スーパー銭湯・サウナ・スパ施設）",
     "trait": "onsen",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/1377"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/1377",
+    "lat": 36.092636,
+    "lng": 136.237215,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-2388",
@@ -42298,7 +44402,11 @@ export const SEED_FACILITIES = [
     "facilityType": "温浴施設（スーパー銭湯・サウナ・スパ施設）",
     "trait": "onsen",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/2388"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/2388",
+    "lat": 35.2987,
+    "lng": 138.945234,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-3128",
@@ -42315,7 +44423,11 @@ export const SEED_FACILITIES = [
       "宿泊可"
     ],
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/3128"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/3128",
+    "lat": 34.698216,
+    "lng": 138.939164,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-7422",
@@ -42328,7 +44440,11 @@ export const SEED_FACILITIES = [
     "facilityType": "温浴施設（スーパー銭湯・サウナ・スパ施設）",
     "trait": "onsen",
     "source": "サウナイキタイ",
-    "sourceUrl": "https://sauna-ikitai.com/saunas/7422"
+    "sourceUrl": "https://sauna-ikitai.com/saunas/7422",
+    "lat": 35.307335,
+    "lng": 138.962774,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-2541",
@@ -42342,7 +44458,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2541",
     "address": "静岡県沼津市原町中2-14-8",
-    "officialUrl": "https://www.joyland.jp/contents/spa"
+    "officialUrl": "https://www.joyland.jp/contents/spa",
+    "lat": 35.129636,
+    "lng": 138.800626,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-2844",
@@ -42449,7 +44569,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/78532",
     "address": "愛知県知多郡南知多町日間賀島浪太56",
-    "officialUrl": "https://kinosuke-himaka.com/"
+    "officialUrl": "https://kinosuke-himaka.com/",
+    "lat": 34.70515,
+    "lng": 137.005609,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-2473",
@@ -42463,7 +44587,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2473",
     "address": "愛知県名古屋市守山区鳥羽見2-10-10",
-    "officialUrl": "https://pokapoka1126.jp/"
+    "officialUrl": "https://pokapoka1126.jp/",
+    "lat": 35.202775,
+    "lng": 136.95016,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-4380",
@@ -42489,7 +44617,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2734",
     "address": "三重県四日市市生桑町311番地",
-    "officialUrl": "http://ofurocafe-yumoriza.com/"
+    "officialUrl": "http://ofurocafe-yumoriza.com/",
+    "lat": 34.986764,
+    "lng": 136.602345,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-80942",
@@ -42503,7 +44635,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/80942",
     "address": "三重県いなべ市北勢町阿下喜788",
-    "officialUrl": "https://inabe-ageki-base.com/"
+    "officialUrl": "https://inabe-ageki-base.com/",
+    "lat": 35.147357,
+    "lng": 136.517472,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-80402",
@@ -42565,7 +44701,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/5098",
     "address": "滋賀県大津市馬場3-12-21",
-    "officialUrl": "https://miyakoyu.jp/"
+    "officialUrl": "https://miyakoyu.jp/",
+    "lat": 34.998491,
+    "lng": 135.883775,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-4566",
@@ -42585,7 +44725,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/56382",
     "address": "滋賀県大津市和邇北浜390",
-    "officialUrl": "https://wanibase.com/biwako-sauna/"
+    "officialUrl": "https://wanibase.com/biwako-sauna/",
+    "lat": 35.172321,
+    "lng": 135.919678,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-79729",
@@ -42599,7 +44743,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/79729",
     "address": "滋賀県高島市安曇川町下小川2248-2",
-    "officialUrl": "https://www.takarabune-sauna.com/"
+    "officialUrl": "https://www.takarabune-sauna.com/",
+    "lat": 35.305558,
+    "lng": 136.033021,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-79453",
@@ -42670,7 +44818,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/79410",
     "address": "京都府京都市東山区鞘町一丁目396-1 サクラクロスホテル京都清水 1F",
-    "officialUrl": "https://sasauna.com/"
+    "officialUrl": "https://sasauna.com/",
+    "lat": 34.995184,
+    "lng": 135.769425,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-63409",
@@ -42759,7 +44911,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/80001",
     "address": "大阪府大阪市平野区平野南1丁目9-25",
-    "officialUrl": "https://cocofuro.com/oomineyu/"
+    "officialUrl": "https://cocofuro.com/oomineyu/",
+    "lat": 34.618925,
+    "lng": 135.556696,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-3012",
@@ -42796,7 +44952,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/80641",
     "address": "兵庫県川西市火打1丁目16番6号 オアシスタウンキセラ川西内",
-    "officialUrl": "https://spa-kisela-kawanishi.jp/"
+    "officialUrl": "https://spa-kisela-kawanishi.jp/",
+    "lat": 34.836189,
+    "lng": 135.419689,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-95454",
@@ -42813,7 +44973,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/95454",
     "address": "兵庫県神戸市垂水区東舞子町18-11 シーサイドホテル舞子ビラ神戸 別館「SPAタワー」内",
-    "officialUrl": "https://safi-spa.com/maiko/"
+    "officialUrl": "https://safi-spa.com/maiko/",
+    "lat": 34.631485,
+    "lng": 135.038786,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-4697",
@@ -44479,7 +46643,11 @@ export const SEED_FACILITIES = [
       "SAUNACHELIN 2020"
     ],
     "address": "埼玉県入間郡越生町上野3083-1",
-    "officialUrl": "https://opark.jp/ofuropark/"
+    "officialUrl": "https://opark.jp/ofuropark/",
+    "lat": 35.946787,
+    "lng": 139.295461,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-78527",
@@ -44760,7 +46928,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/4612",
     "address": "東京都大田区仲六郷2丁目27-12",
-    "officialUrl": "https://cocofuro.com/takanoyu/"
+    "officialUrl": "https://cocofuro.com/takanoyu/",
+    "lat": 35.550315,
+    "lng": 139.713621,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-1763",
@@ -44813,7 +46985,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/78719",
     "address": "東京都北区王子本町2丁目23-9",
-    "officialUrl": "https://cocofuro.com/kagayokujo/"
+    "officialUrl": "https://cocofuro.com/kagayokujo/",
+    "lat": 35.754911,
+    "lng": 139.731847,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-79783",
@@ -45453,7 +47629,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/78704",
     "address": "福井県坂井市三国町安島58-31-8",
-    "officialUrl": "https://mrt.villas/"
+    "officialUrl": "https://mrt.villas/",
+    "lat": 36.238696,
+    "lng": 136.134571,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-2105",
@@ -46033,7 +48213,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/29089",
     "address": "静岡県駿東郡長泉町元長窪字芹沢566番5",
-    "officialUrl": "https://www.garage-secret-base.com/sauna-booking"
+    "officialUrl": "https://www.garage-secret-base.com/sauna-booking",
+    "lat": 35.165473,
+    "lng": 138.865351,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-33610",
@@ -46056,7 +48240,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/4469",
     "address": "名古屋市西区枇杷島1-2-20",
-    "officialUrl": "http://www.hakusan-onsen.com/"
+    "officialUrl": "http://www.hakusan-onsen.com/",
+    "lat": 35.188977,
+    "lng": 136.873089,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-2595",
@@ -46070,7 +48258,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2595",
     "address": "愛知県豊田市司町1-1-1",
-    "officialUrl": "http://www.oiden.info/"
+    "officialUrl": "http://www.oiden.info/",
+    "lat": 35.071753,
+    "lng": 137.151045,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-5578",
@@ -46114,7 +48306,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/4790",
     "address": "愛知県春日井市松河戸町2-5-4",
-    "officialUrl": "https://yugokoro-yururi.jp/"
+    "officialUrl": "https://yugokoro-yururi.jp/",
+    "lat": 35.223716,
+    "lng": 136.963741,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-2848",
@@ -47771,7 +49967,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/78568",
     "address": "福岡市中央区薬院1丁目2-5 リアンプレミアム薬院ステーション1F",
-    "officialUrl": "https://base-sauna.jp/price/"
+    "officialUrl": "https://base-sauna.jp/price/",
+    "lat": 33.583253,
+    "lng": 130.400931,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-4778",
@@ -47870,7 +50070,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/5436",
     "address": "佐賀県唐津市東唐津4-182",
-    "officialUrl": "https://www.seaside.karatsu.saga.jp/"
+    "officialUrl": "https://www.seaside.karatsu.saga.jp/",
+    "lat": 33.45083,
+    "lng": 129.986938,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-3952",
@@ -47948,7 +50152,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/80439",
     "address": "長崎県長崎市松が枝町3-10",
-    "officialUrl": "https://fav-hotels.com/hotels/lux/nagasaki/"
+    "officialUrl": "https://fav-hotels.com/hotels/lux/nagasaki/",
+    "lat": 32.735341,
+    "lng": 129.870954,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-10147",
@@ -48499,7 +50707,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/4181",
     "address": "宮崎県宮崎市青島1丁目16番1号",
-    "officialUrl": "https://www.anahirmiyazaki.com/hotspa"
+    "officialUrl": "https://www.anahirmiyazaki.com/hotspa",
+    "lat": 31.805858,
+    "lng": 131.461794,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-78173",
@@ -48543,7 +50755,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/82391",
     "address": "鹿児島県鹿児島市山之口町7-30",
-    "officialUrl": "https://fav-hotels.com/hotels/lux/kagoshimatenmonkan/"
+    "officialUrl": "https://fav-hotels.com/hotels/lux/kagoshimatenmonkan/",
+    "lat": 31.587748,
+    "lng": 130.554598,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-4220",
@@ -48778,7 +50994,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/79161",
     "address": "沖縄県国頭郡金武町字金武10907",
-    "officialUrl": "https://www.asbostayhotel.com/"
+    "officialUrl": "https://www.asbostayhotel.com/",
+    "lat": 26.46773,
+    "lng": 127.916969,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-61133",
@@ -48962,7 +51182,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/70108",
     "address": "北海道帯広市西17条南6丁目1-5",
-    "officialUrl": "https://5737.jp/"
+    "officialUrl": "https://5737.jp/",
+    "lat": 42.901589,
+    "lng": 143.168692,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-28429",
@@ -51192,7 +53416,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/2063",
     "address": "東京都大田区南久が原2-1-23",
-    "officialUrl": "https://cocofuro.com/masunoyu/"
+    "officialUrl": "https://cocofuro.com/masunoyu/",
+    "lat": 35.579728,
+    "lng": 139.686152,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-12186",
@@ -51619,7 +53847,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/81050",
     "address": "富山県富山市桜町1-4-10 パティオさくら 2F",
-    "officialUrl": "https://i3u7.com/"
+    "officialUrl": "https://i3u7.com/",
+    "lat": 36.699909,
+    "lng": 137.213287,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-1079",
@@ -51895,7 +54127,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/82158",
     "address": "石川県金沢市入江2丁目34番地",
-    "officialUrl": "https://waspa-kanazawa.com/"
+    "officialUrl": "https://waspa-kanazawa.com/",
+    "lat": 36.565683,
+    "lng": 136.623651,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-5203",
@@ -52604,7 +54840,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/79542",
     "address": "岐阜県高山市花里町6丁目101番",
-    "officialUrl": "https://www.fav-lux.com/hotel/hidatakayama/"
+    "officialUrl": "https://www.fav-lux.com/hotel/hidatakayama/",
+    "lat": 36.142155,
+    "lng": 137.252298,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-1994",
@@ -53355,7 +55595,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/38626",
     "address": "京都府亀岡市大井町並河2丁目737",
-    "officialUrl": "https://6ishiki.jp/en/"
+    "officialUrl": "https://6ishiki.jp/en/",
+    "lat": 35.028206,
+    "lng": 135.556631,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-2404",
@@ -53411,7 +55655,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/81694",
     "address": "京都府南丹市美山町板橋堂ケ谷7",
-    "officialUrl": "https://earthing-miyama.jp/"
+    "officialUrl": "https://earthing-miyama.jp/",
+    "lat": 35.237884,
+    "lng": 135.553423,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-2622",
@@ -54632,7 +56880,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/79825",
     "address": "岡山県美作市小房562",
-    "officialUrl": "https://jp-house.site/"
+    "officialUrl": "https://jp-house.site/",
+    "lat": 35.095856,
+    "lng": 134.249077,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-2603",
@@ -54733,7 +56985,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/81083",
     "address": "岡山県岡山市北区駅前町1-8-18 イコットニコット5F",
-    "officialUrl": "https://www.ilovemybody.jp/portal/ekimae/"
+    "officialUrl": "https://www.ilovemybody.jp/portal/ekimae/",
+    "lat": 34.665972,
+    "lng": 133.921388,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-3463",
@@ -54871,7 +57127,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/55423",
     "address": "広島県安芸高田市八千代町勝田2281-3",
-    "officialUrl": "https://www.hiroshima-aki-glamping.com/"
+    "officialUrl": "https://www.hiroshima-aki-glamping.com/",
+    "lat": 34.618559,
+    "lng": 132.627566,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-88326",
@@ -56065,7 +58325,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/9479",
     "address": "佐賀県唐津市東唐津4-182",
-    "officialUrl": "https://www.seaside.karatsu.saga.jp/"
+    "officialUrl": "https://www.seaside.karatsu.saga.jp/",
+    "lat": 33.45083,
+    "lng": 129.986938,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-105004",
@@ -56203,7 +58467,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/100746",
     "address": "佐賀県唐津市浜玉町浜崎1669-55",
-    "officialUrl": "https://oncri-karatsu.com/spa/"
+    "officialUrl": "https://oncri-karatsu.com/spa/",
+    "lat": 33.450947,
+    "lng": 130.036938,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-5364",
@@ -56566,7 +58834,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/80399",
     "address": "熊本県阿蘇郡南小国町満願寺5985-4",
-    "officialUrl": "https://deepspot.select-shop.xyz/"
+    "officialUrl": "https://deepspot.select-shop.xyz/",
+    "lat": 33.070189,
+    "lng": 131.141961,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-81624",
@@ -57557,7 +59829,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/416",
     "address": "青森県弘前市大開2丁目9番",
-    "officialUrl": "https://takashige-group.jp/oobiraki/"
+    "officialUrl": "https://takashige-group.jp/oobiraki/",
+    "lat": 40.575746,
+    "lng": 140.445819,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-393",
@@ -58114,7 +60390,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/12213",
     "address": "宮城県仙台市青葉区立町14-16",
-    "officialUrl": "https://fairy-group.jp/blast/"
+    "officialUrl": "https://fairy-group.jp/blast/",
+    "lat": 38.26314,
+    "lng": 140.867104,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-82050",
@@ -59585,7 +61865,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1845",
     "address": "千葉県市川市上妙典1554",
-    "officialUrl": "https://www.central.co.jp/club/p-ichikawashi/"
+    "officialUrl": "https://www.central.co.jp/club/p-ichikawashi/",
+    "lat": 35.686354,
+    "lng": 139.943797,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-1967",
@@ -60769,7 +63053,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/90372",
     "address": "福井県大野市南六呂師169 字東上谷野47-1",
-    "officialUrl": "https://soratodaichi.villageinc.jp/"
+    "officialUrl": "https://soratodaichi.villageinc.jp/",
+    "lat": 36.022434,
+    "lng": 136.598015,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-86415",
@@ -61057,7 +63345,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/79900",
     "address": "山梨県富士吉田市上吉田東9-6-25",
-    "officialUrl": "https://blanc-fuji.com/"
+    "officialUrl": "https://blanc-fuji.com/",
+    "lat": 35.464209,
+    "lng": 138.810232,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-5003",
@@ -61398,7 +63690,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/80603",
     "address": "岐阜県中津川市付知町下浦349",
-    "officialUrl": "https://forestdome-tsukechi.com/sauna/"
+    "officialUrl": "https://forestdome-tsukechi.com/sauna/",
+    "lat": 35.664541,
+    "lng": 137.439574,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-1561",
@@ -61436,7 +63732,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/78386",
     "address": "岐阜県高山市天満町6丁目22",
-    "officialUrl": "https://gift-takayama.com/"
+    "officialUrl": "https://gift-takayama.com/",
+    "lat": 36.142015,
+    "lng": 137.25365,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-5542",
@@ -61552,7 +63852,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/66115",
     "address": "静岡県浜松市中央区白鳥町1377",
-    "officialUrl": "https://chill-box.jp/"
+    "officialUrl": "https://chill-box.jp/",
+    "lat": 34.742875,
+    "lng": 137.803671,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-13811",
@@ -61751,7 +64055,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/81308",
     "address": "愛知県名古屋市中区錦3-17-3",
-    "officialUrl": "https://hotrockin-sauna.com/"
+    "officialUrl": "https://hotrockin-sauna.com/",
+    "lat": 35.170288,
+    "lng": 136.906167,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-2684",
@@ -62455,7 +64763,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/38230",
     "address": "大阪府大阪市都島区網島町4-12 東文ビル",
-    "officialUrl": "https://go2iza.com/sauna/"
+    "officialUrl": "https://go2iza.com/sauna/",
+    "lat": 34.692976,
+    "lng": 135.522916,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-8988",
@@ -62469,7 +64781,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/8988",
     "address": "大阪府泉南市りんくう南浜2番201 泉南りんくう公園内SORA RINKU",
-    "officialUrl": "https://sora-rinku.com/facility/stay/"
+    "officialUrl": "https://sora-rinku.com/facility/stay/",
+    "lat": 34.378246,
+    "lng": 135.255949,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-2937",
@@ -62824,7 +65140,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/11387",
     "address": "奈良県北葛城郡河合町高塚台1-8-1 「奈良ニッセイエデンの園」内",
-    "officialUrl": "https://www.central.co.jp/club/arc_nishiyamato/"
+    "officialUrl": "https://www.central.co.jp/club/arc_nishiyamato/",
+    "lat": 34.579729,
+    "lng": 135.723581,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-10582",
@@ -62955,7 +65275,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/37971",
     "address": "和歌山県西牟婁郡白浜町堅田2368-3",
-    "officialUrl": "https://www.wakayama-glamping.com/facility"
+    "officialUrl": "https://www.wakayama-glamping.com/facility",
+    "lat": 33.676653,
+    "lng": 135.382181,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-49351",
@@ -63317,7 +65641,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/82181",
     "address": "島根県松江市八束町波入字渡島2732",
-    "officialUrl": "https://www.motoshima-glamping.jp/"
+    "officialUrl": "https://www.motoshima-glamping.jp/",
+    "lat": 35.492075,
+    "lng": 133.174085,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-78746",
@@ -63448,7 +65776,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/81596",
     "address": "岡山県瀬戸内市牛窓町鹿忍7195-1",
-    "officialUrl": "https://covo-ushimado.com/"
+    "officialUrl": "https://covo-ushimado.com/",
+    "lat": 34.61429,
+    "lng": 134.133803,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-12450",
@@ -63480,7 +65812,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/11302",
     "address": "岡山県倉敷市三田295-1",
-    "officialUrl": "http://mmmy.jp/knob/"
+    "officialUrl": "http://mmmy.jp/knob/",
+    "lat": 34.63291,
+    "lng": 133.796516,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-6585",
@@ -64005,7 +66341,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/11393",
     "address": "徳島県板野郡松茂町中喜来字群恵15-1",
-    "officialUrl": "http://hotel-myth.jp/777/index.html"
+    "officialUrl": "http://hotel-myth.jp/777/index.html",
+    "lat": 34.14667,
+    "lng": 134.580544,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-119967",
@@ -64055,7 +66395,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/26119",
     "address": "徳島県徳島市川内町上別宮東83-3",
-    "officialUrl": "http://hotel-anra.com/"
+    "officialUrl": "http://hotel-anra.com/",
+    "lat": 34.106079,
+    "lng": 134.57436,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-61528",
@@ -64861,7 +67205,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/109426",
     "address": "佐賀県三養基郡みやき町白壁4049-34",
-    "officialUrl": "https://www.yura-kuan.jp/"
+    "officialUrl": "https://www.yura-kuan.jp/",
+    "lat": 33.349543,
+    "lng": 130.462691,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-101800",
@@ -64958,7 +67306,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/9530",
     "address": "佐賀県唐津市鎮西町波戸1082",
-    "officialUrl": "http://www.chinzei-hadomisaki.com/"
+    "officialUrl": "http://www.chinzei-hadomisaki.com/",
+    "lat": 33.549143,
+    "lng": 129.853818,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-80573",
@@ -66222,7 +68574,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/6114",
     "address": "北海道函館市大手町22番13号",
-    "officialUrl": "https://www.centurymarina.com/"
+    "officialUrl": "https://www.centurymarina.com/",
+    "lat": 41.770989,
+    "lng": 140.723471,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-326",
@@ -67380,7 +69736,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/101108",
     "address": "山形県山形市馬見ケ崎3丁目22-15",
-    "officialUrl": "https://shops.fiteasy.jp/shop241"
+    "officialUrl": "https://shops.fiteasy.jp/shop241",
+    "lat": 38.283169,
+    "lng": 140.327583,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-602",
@@ -68126,7 +70486,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/1195",
     "address": "群馬県吾妻郡長野原町北軽井沢2032-16",
-    "officialUrl": "https://karuizawa.holidayinnresorts.com/facilities/onsen/"
+    "officialUrl": "https://karuizawa.holidayinnresorts.com/facilities/onsen/",
+    "lat": 36.457585,
+    "lng": 138.569366,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-1300",
@@ -68498,7 +70862,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/85857",
     "address": "千葉県安房郡鋸南町元名435",
-    "officialUrl": "https://www.umi-saunacafe.com/"
+    "officialUrl": "https://www.umi-saunacafe.com/",
+    "lat": 35.153008,
+    "lng": 139.837217,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-12726",
@@ -69871,7 +72239,11 @@ export const SEED_FACILITIES = [
     "source": "サウナイキタイ",
     "sourceUrl": "https://sauna-ikitai.com/saunas/81825",
     "address": "山梨県南アルプス市上宮地708-32",
-    "officialUrl": "https://www.minamialps-saunaglamping.com/sauna/"
+    "officialUrl": "https://www.minamialps-saunaglamping.com/sauna/",
+    "lat": 35.615802,
+    "lng": 138.450383,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "si-4755",
@@ -70185,7 +72557,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://8sauna.jp/",
-    "officialUrl": "https://8sauna.jp/"
+    "officialUrl": "https://8sauna.jp/",
+    "lat": 35.242514,
+    "lng": 135.946758,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-shinoki-mantenbo",
@@ -70199,7 +72575,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://kasugai-mantenbo.com/",
-    "officialUrl": "https://kasugai-mantenbo.com/"
+    "officialUrl": "https://kasugai-mantenbo.com/",
+    "lat": 35.259363,
+    "lng": 136.998534,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-fukunoyu-kasugai",
@@ -70213,7 +72593,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.fukunoyu.co.jp/",
-    "officialUrl": "https://www.fukunoyu.co.jp/"
+    "officialUrl": "https://www.fukunoyu.co.jp/",
+    "lat": 35.271712,
+    "lng": 137.004195,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-keio-takaosan",
@@ -70227,7 +72611,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.takaosan-onsen.jp/",
-    "officialUrl": "https://www.takaosan-onsen.jp/"
+    "officialUrl": "https://www.takaosan-onsen.jp/",
+    "lat": 35.633017,
+    "lng": 139.257985,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-gokurakuyu-tama",
@@ -70241,7 +72629,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.rakuspa.com/",
-    "officialUrl": "https://www.rakuspa.com/"
+    "officialUrl": "https://www.rakuspa.com/",
+    "lat": 35.623375,
+    "lng": 139.429155,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-rakuspa-fuchu",
@@ -70255,7 +72647,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://rakuspa.com/fuchu/",
-    "officialUrl": "https://rakuspa.com/fuchu/"
+    "officialUrl": "https://rakuspa.com/fuchu/",
+    "lat": 35.671483,
+    "lng": 139.478877,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-rakuspa-musashikoganei",
@@ -70269,7 +72665,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://rakuspa.com/musashi/",
-    "officialUrl": "https://rakuspa.com/musashi/"
+    "officialUrl": "https://rakuspa.com/musashi/",
+    "lat": 35.701246,
+    "lng": 139.50831,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-gokurakuyu-toyohashi",
@@ -70283,7 +72683,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.rakuspa.com/",
-    "officialUrl": "https://www.rakuspa.com/"
+    "officialUrl": "https://www.rakuspa.com/",
+    "lat": 34.788276,
+    "lng": 137.380013,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-gokurakuyu-hirakata",
@@ -70297,7 +72701,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.gokurakuyu.com/hirakata/hirakata.html",
-    "officialUrl": "https://www.gokurakuyu.com/hirakata/hirakata.html"
+    "officialUrl": "https://www.gokurakuyu.com/hirakata/hirakata.html",
+    "lat": 34.847108,
+    "lng": 135.694405,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-gokurakuyu-ibaraki",
@@ -70311,7 +72719,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.rakuspa.com/",
-    "officialUrl": "https://www.rakuspa.com/"
+    "officialUrl": "https://www.rakuspa.com/",
+    "lat": 34.827378,
+    "lng": 135.57274,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-gokurakuyu-sakai",
@@ -70325,7 +72737,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.rakuspa.com/",
-    "officialUrl": "https://www.rakuspa.com/"
+    "officialUrl": "https://www.rakuspa.com/",
+    "lat": 34.496953,
+    "lng": 135.493612,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-saunametsa-oimachi",
@@ -70355,7 +72771,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.manyo.co.jp/machida/",
-    "officialUrl": "https://www.manyo.co.jp/machida/"
+    "officialUrl": "https://www.manyo.co.jp/machida/",
+    "lat": 35.50735,
+    "lng": 139.477574,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-manyo-toyosu",
@@ -70369,7 +72789,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.toyosu-senkyakubanrai.jp/",
-    "officialUrl": "https://www.toyosu-senkyakubanrai.jp/"
+    "officialUrl": "https://www.toyosu-senkyakubanrai.jp/",
+    "lat": 35.643156,
+    "lng": 139.780134,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-manyo-futomi",
@@ -70383,7 +72807,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.manyo.co.jp/futomi/",
-    "officialUrl": "https://www.manyo.co.jp/futomi/"
+    "officialUrl": "https://www.manyo.co.jp/futomi/",
+    "lat": 43.189559,
+    "lng": 141.443084,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-manyo-asahikawa",
@@ -70397,7 +72825,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.manyo.co.jp/asahikawa/",
-    "officialUrl": "https://www.manyo.co.jp/asahikawa/"
+    "officialUrl": "https://www.manyo.co.jp/asahikawa/",
+    "lat": 43.769049,
+    "lng": 142.310079,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-chiba-ooedo-kimitsu",
@@ -70411,7 +72843,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.ooedoonsen.jp/kimitsu/day_trip/",
-    "officialUrl": "https://www.ooedoonsen.jp/kimitsu/day_trip/"
+    "officialUrl": "https://www.ooedoonsen.jp/kimitsu/day_trip/",
+    "lat": 35.299887,
+    "lng": 140.007588,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yurakunosato-akishima",
@@ -70425,7 +72861,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.yurakirari.com/akishima/",
-    "officialUrl": "https://www.yurakirari.com/akishima/"
+    "officialUrl": "https://www.yurakirari.com/akishima/",
+    "lat": 35.721863,
+    "lng": 139.354352,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yurakunosato-kunitachi",
@@ -70439,7 +72879,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.yurakirari.com/kunitachi/",
-    "officialUrl": "https://www.yurakirari.com/kunitachi/"
+    "officialUrl": "https://www.yurakirari.com/kunitachi/",
+    "lat": 35.676778,
+    "lng": 139.427087,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-ofuronosama-tama",
@@ -70453,7 +72897,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.ousama2603.com/tamamogusa/",
-    "officialUrl": "https://www.ousama2603.com/tamamogusa/"
+    "officialUrl": "https://www.ousama2603.com/tamamogusa/",
+    "lat": 35.64459,
+    "lng": 139.421686,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-ofuronosama-hanakoganei",
@@ -70467,7 +72915,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.ousama2603.com/hanakoganei/",
-    "officialUrl": "https://www.ousama2603.com/hanakoganei/"
+    "officialUrl": "https://www.ousama2603.com/hanakoganei/",
+    "lat": 35.721356,
+    "lng": 139.521874,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-corona-handa",
@@ -70481,7 +72933,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.korona.co.jp/onsen/han/",
-    "officialUrl": "https://www.korona.co.jp/onsen/han/"
+    "officialUrl": "https://www.korona.co.jp/onsen/han/",
+    "lat": 34.875048,
+    "lng": 136.921752,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nara-ume-sauna",
@@ -70495,7 +72951,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.ume-yamazoe.com/sauna",
-    "officialUrl": "https://www.ume-yamazoe.com/sauna"
+    "officialUrl": "https://www.ume-yamazoe.com/sauna",
+    "lat": 34.666914,
+    "lng": 136.064854,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-steams",
@@ -70509,7 +72969,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://steams-tokyo.com/",
-    "officialUrl": "https://steams-tokyo.com/"
+    "officialUrl": "https://steams-tokyo.com/",
+    "lat": 35.667302,
+    "lng": 139.729356,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-apa-01",
@@ -70521,7 +72985,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.apahotel.com/hotel/tokai/aichi/nagoyamarunouchi-ekimae/",
-    "officialUrl": "https://www.apahotel.com/hotel/tokai/aichi/nagoyamarunouchi-ekimae/"
+    "officialUrl": "https://www.apahotel.com/hotel/tokai/aichi/nagoyamarunouchi-ekimae/",
+    "lat": 35.173563,
+    "lng": 136.89756,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-apa-02",
@@ -70545,7 +73013,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.apahotel.com/hotel/tokai/mie/suzuka-chuou/",
-    "officialUrl": "https://www.apahotel.com/hotel/tokai/mie/suzuka-chuou/"
+    "officialUrl": "https://www.apahotel.com/hotel/tokai/mie/suzuka-chuou/",
+    "lat": 34.868832,
+    "lng": 136.53547,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-apa-04",
@@ -70569,7 +73041,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.apahotel.com/hotel/hokuriku/ishikawa/kagadaisyouji-ekimae/",
-    "officialUrl": "https://www.apahotel.com/hotel/hokuriku/ishikawa/kagadaisyouji-ekimae/"
+    "officialUrl": "https://www.apahotel.com/hotel/hokuriku/ishikawa/kagadaisyouji-ekimae/",
+    "lat": 36.27431,
+    "lng": 136.295804,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-apa-06",
@@ -70581,7 +73057,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.apahotel.com/hotel/syutoken/chiba/chibayachiyo/",
-    "officialUrl": "https://www.apahotel.com/hotel/syutoken/chiba/chibayachiyo/"
+    "officialUrl": "https://www.apahotel.com/hotel/syutoken/chiba/chibayachiyo/",
+    "lat": 35.730336,
+    "lng": 140.073793,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-apa-07",
@@ -70593,7 +73073,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.apahotel.com/hotel/kansai/osaka/osakatanimachi-4choume/",
-    "officialUrl": "https://www.apahotel.com/hotel/kansai/osaka/osakatanimachi-4choume/"
+    "officialUrl": "https://www.apahotel.com/hotel/kansai/osaka/osakatanimachi-4choume/",
+    "lat": 34.680806,
+    "lng": 135.516194,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-apa-08",
@@ -70605,7 +73089,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.apahotel.com/hotel/kansai/osaka/osakatenma/",
-    "officialUrl": "https://www.apahotel.com/hotel/kansai/osaka/osakatenma/"
+    "officialUrl": "https://www.apahotel.com/hotel/kansai/osaka/osakatenma/",
+    "lat": 34.70352,
+    "lng": 135.51682,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-apa-09",
@@ -70617,7 +73105,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.apahotel.com/hotel/kansai/osaka/yodoyabashi-ekimae/",
-    "officialUrl": "https://www.apahotel.com/hotel/kansai/osaka/yodoyabashi-ekimae/"
+    "officialUrl": "https://www.apahotel.com/hotel/kansai/osaka/yodoyabashi-ekimae/",
+    "lat": 34.689316,
+    "lng": 135.503162,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-apa-10",
@@ -70629,7 +73121,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.apahotel.com/resort/osaka-namba-ekimae-tower/spa/",
-    "officialUrl": "https://www.apahotel.com/resort/osaka-namba-ekimae-tower/spa/"
+    "officialUrl": "https://www.apahotel.com/resort/osaka-namba-ekimae-tower/spa/",
+    "lat": 34.666441,
+    "lng": 135.495946,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-apa-11",
@@ -70641,7 +73137,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.apahotel.com/resort/sapporo/",
-    "officialUrl": "https://www.apahotel.com/resort/sapporo/"
+    "officialUrl": "https://www.apahotel.com/resort/sapporo/",
+    "lat": 42.994807,
+    "lng": 141.33462,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-candeo-01",
@@ -70653,7 +73153,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.candeohotels.com/ja/aichi-handa/",
-    "officialUrl": "https://www.candeohotels.com/ja/aichi-handa/"
+    "officialUrl": "https://www.candeohotels.com/ja/aichi-handa/",
+    "lat": 34.896819,
+    "lng": 136.926658,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-candeo-02",
@@ -70677,7 +73181,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.candeohotels.com/ja/kumamoto-kikuyo/",
-    "officialUrl": "https://www.candeohotels.com/ja/kumamoto-kikuyo/"
+    "officialUrl": "https://www.candeohotels.com/ja/kumamoto-kikuyo/",
+    "lat": 32.859084,
+    "lng": 130.798844,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-candeo-04",
@@ -70689,7 +73197,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.candeohotels.com/ja/kumamoto-ozu/",
-    "officialUrl": "https://www.candeohotels.com/ja/kumamoto-ozu/"
+    "officialUrl": "https://www.candeohotels.com/ja/kumamoto-ozu/",
+    "lat": 32.874925,
+    "lng": 130.858164,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-candeo-05",
@@ -70701,7 +73213,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.candeohotels.com/ja/shizuoka-shimada/",
-    "officialUrl": "https://www.candeohotels.com/ja/shizuoka-shimada/"
+    "officialUrl": "https://www.candeohotels.com/ja/shizuoka-shimada/",
+    "lat": 34.793055,
+    "lng": 138.237099,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-candeo-06",
@@ -70713,7 +73229,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.candeohotels.com/ja/osaka-tower/",
-    "officialUrl": "https://www.candeohotels.com/ja/osaka-tower/"
+    "officialUrl": "https://www.candeohotels.com/ja/osaka-tower/",
+    "lat": 34.695192,
+    "lng": 135.499888,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-candeo-07",
@@ -70725,7 +73245,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.candeohotels.com/ja/osaka-namba/",
-    "officialUrl": "https://www.candeohotels.com/ja/osaka-namba/"
+    "officialUrl": "https://www.candeohotels.com/ja/osaka-namba/",
+    "lat": 34.670689,
+    "lng": 135.505722,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-candeo-08",
@@ -70737,7 +73261,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.candeohotels.com/ja/osaka-kishibe/",
-    "officialUrl": "https://www.candeohotels.com/ja/osaka-kishibe/"
+    "officialUrl": "https://www.candeohotels.com/ja/osaka-kishibe/",
+    "lat": 34.77626,
+    "lng": 135.537356,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-candeo-09",
@@ -70749,7 +73277,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.candeohotels.com/ja/osaka-shinsaibashi/",
-    "officialUrl": "https://www.candeohotels.com/ja/osaka-shinsaibashi/"
+    "officialUrl": "https://www.candeohotels.com/ja/osaka-shinsaibashi/",
+    "lat": 34.670738,
+    "lng": 135.50081,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-candeo-10",
@@ -70761,7 +73293,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.candeohotels.com/ja/osaka-hirakata/",
-    "officialUrl": "https://www.candeohotels.com/ja/osaka-hirakata/"
+    "officialUrl": "https://www.candeohotels.com/ja/osaka-hirakata/",
+    "lat": 34.814619,
+    "lng": 135.646185,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-candeo-11",
@@ -70773,7 +73309,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.candeohotels.com/ja/singulari/",
-    "officialUrl": "https://www.candeohotels.com/ja/singulari/"
+    "officialUrl": "https://www.candeohotels.com/ja/singulari/",
+    "lat": 34.668819,
+    "lng": 135.438457,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-candeo-12",
@@ -70797,7 +73337,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.candeohotels.com/ja/tokyo-shimbashi/",
-    "officialUrl": "https://www.candeohotels.com/ja/tokyo-shimbashi/"
+    "officialUrl": "https://www.candeohotels.com/ja/tokyo-shimbashi/",
+    "lat": 35.666023,
+    "lng": 139.755224,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-candeo-14",
@@ -70809,7 +73353,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.candeohotels.com/ja/tokyo-roppongi/",
-    "officialUrl": "https://www.candeohotels.com/ja/tokyo-roppongi/"
+    "officialUrl": "https://www.candeohotels.com/ja/tokyo-roppongi/",
+    "lat": 35.662003,
+    "lng": 139.732347,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-roynet-01",
@@ -70821,7 +73369,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.daiwaroynet.jp/matsue-ekimae/",
-    "officialUrl": "https://www.daiwaroynet.jp/matsue-ekimae/"
+    "officialUrl": "https://www.daiwaroynet.jp/matsue-ekimae/",
+    "lat": 35.465175,
+    "lng": 133.064413,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-01",
@@ -70833,7 +73385,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/toyohashi/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/toyohashi/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/toyohashi/",
+    "lat": 34.765996,
+    "lng": 137.39076,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-02",
@@ -70845,7 +73401,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/mikawaanjo/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/mikawaanjo/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/mikawaanjo/",
+    "lat": 34.968881,
+    "lng": 137.059264,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-03",
@@ -70857,7 +73417,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/kawasaki/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/kawasaki/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/kawasaki/",
+    "lat": 35.52879,
+    "lng": 139.703429,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-04",
@@ -70869,7 +73433,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/kakegawa/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/kakegawa/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/kakegawa/",
+    "lat": 34.773244,
+    "lng": 138.018009,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-05",
@@ -70881,7 +73449,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/mishima/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/mishima/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/mishima/",
+    "lat": 35.127144,
+    "lng": 138.9155,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-06",
@@ -70893,7 +73465,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/komatsu/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/komatsu/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/komatsu/",
+    "lat": 36.397944,
+    "lng": 136.455479,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-07",
@@ -70905,7 +73481,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/soga/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/soga/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/soga/",
+    "lat": 35.581048,
+    "lng": 140.132824,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-08",
@@ -70917,7 +73497,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/osakakitahama/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/osakakitahama/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/osakakitahama/",
+    "lat": 34.689288,
+    "lng": 135.508049,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-09",
@@ -70929,7 +73513,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/nanba_ax/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/nanba_ax/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/nanba_ax/",
+    "lat": 34.671508,
+    "lng": 135.505738,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-10",
@@ -70941,7 +73529,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/premium_nanba/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/premium_nanba/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/premium_nanba/",
+    "lat": 34.670671,
+    "lng": 135.506714,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-11",
@@ -70953,7 +73545,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/akihabara/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/akihabara/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/akihabara/",
+    "lat": 35.702534,
+    "lng": 139.773297,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-12",
@@ -70965,7 +73561,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/meguro/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/meguro/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/meguro/",
+    "lat": 35.649351,
+    "lng": 139.692026,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-13",
@@ -70977,7 +73577,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/shibuya/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/shibuya/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/shibuya/",
+    "lat": 35.665967,
+    "lng": 139.701988,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-14",
@@ -70989,7 +73593,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/tokyohatchobori/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/tokyohatchobori/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/tokyohatchobori/",
+    "lat": 35.673927,
+    "lng": 139.781233,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-15",
@@ -71001,7 +73609,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/korakuen/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/korakuen/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/korakuen/",
+    "lat": 35.710329,
+    "lng": 139.753703,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-16",
@@ -71013,7 +73625,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/ginza/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/ginza/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/ginza/",
+    "lat": 35.667683,
+    "lng": 139.765892,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-17",
@@ -71025,7 +73641,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/ikebukuro/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/ikebukuro/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/ikebukuro/",
+    "lat": 35.732026,
+    "lng": 139.718967,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-18",
@@ -71037,7 +73657,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/asakusa/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/asakusa/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/asakusa/",
+    "lat": 35.711955,
+    "lng": 139.798957,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-19",
@@ -71049,7 +73673,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/tokyokodenmacho/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/tokyokodenmacho/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/tokyokodenmacho/",
+    "lat": 35.690428,
+    "lng": 139.778324,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-20",
@@ -71061,7 +73689,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/ueno/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/ueno/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/ueno/",
+    "lat": 35.709503,
+    "lng": 139.776083,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-21",
@@ -71073,7 +73705,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/kanda/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/kanda/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/kanda/",
+    "lat": 35.695325,
+    "lng": 139.770595,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-22",
@@ -71085,7 +73721,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/himeji/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/himeji/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/himeji/",
+    "lat": 34.824757,
+    "lng": 134.690193,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-23",
@@ -71097,7 +73737,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/premium_sapporo",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/premium_sapporo"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/premium_sapporo",
+    "lat": 43.057023,
+    "lng": 141.348943,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-24",
@@ -71109,7 +73753,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/sapporo_ax",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/sapporo_ax"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/sapporo_ax",
+    "lat": 43.05645,
+    "lng": 141.349084,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-25",
@@ -71121,7 +73769,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/higashimuroran/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/higashimuroran/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/higashimuroran/",
+    "lat": 42.352809,
+    "lng": 141.021176,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-26",
@@ -71133,7 +73785,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/kitami/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/kitami/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/kitami/",
+    "lat": 43.805391,
+    "lng": 143.892834,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-27",
@@ -71145,7 +73801,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/asahikawa/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/asahikawa/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/asahikawa/",
+    "lat": 43.770927,
+    "lng": 142.359483,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-28",
@@ -71157,7 +73817,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/tomakomai/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/tomakomai/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/tomakomai/",
+    "lat": 42.633648,
+    "lng": 141.599136,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-29",
@@ -71169,7 +73833,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/chitose",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/chitose"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/chitose",
+    "lat": 42.824753,
+    "lng": 141.648542,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-30",
@@ -71181,7 +73849,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/abashiri/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/abashiri/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/abashiri/",
+    "lat": 44.021956,
+    "lng": 144.264011,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-31",
@@ -71193,7 +73865,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/wakkanai/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/wakkanai/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/wakkanai/",
+    "lat": 45.418505,
+    "lng": 141.674822,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-32",
@@ -71205,7 +73881,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/otaru/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/otaru/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/otaru/",
+    "lat": 43.198434,
+    "lng": 140.994792,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-33",
@@ -71217,7 +73897,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/obihiro/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/obihiro/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/obihiro/",
+    "lat": 42.92192,
+    "lng": 143.201752,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-dormy-34",
@@ -71229,7 +73913,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/kushiro/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/kushiro/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/kushiro/",
+    "lat": 42.982421,
+    "lng": 144.385529,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-mystays-01",
@@ -71241,7 +73929,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://iconia.co.jp/hotel-mystays-premier-narita-chiba/",
-    "officialUrl": "https://iconia.co.jp/hotel-mystays-premier-narita-chiba/"
+    "officialUrl": "https://iconia.co.jp/hotel-mystays-premier-narita-chiba/",
+    "lat": 35.786617,
+    "lng": 140.350876,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-mystays-02",
@@ -71253,7 +73945,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://iconia.co.jp/hotel-mystays-premier-sapporo-park-hokkaido/",
-    "officialUrl": "https://iconia.co.jp/hotel-mystays-premier-sapporo-park-hokkaido/"
+    "officialUrl": "https://iconia.co.jp/hotel-mystays-premier-sapporo-park-hokkaido/",
+    "lat": 43.049644,
+    "lng": 141.356837,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-01",
@@ -71265,7 +73961,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.hotel-grantia.co.jp/tokai/",
-    "officialUrl": "https://www.hotel-grantia.co.jp/tokai/"
+    "officialUrl": "https://www.hotel-grantia.co.jp/tokai/",
+    "lat": 35.034974,
+    "lng": 136.917496,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-02",
@@ -71277,7 +73977,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/ehime/index_hotel_id_782/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/ehime/index_hotel_id_782/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/ehime/index_hotel_id_782/",
+    "lat": 33.871538,
+    "lng": 132.752059,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-03",
@@ -71289,7 +73993,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/ibaraki/index_hotel_id_735/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/ibaraki/index_hotel_id_735/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/ibaraki/index_hotel_id_735/",
+    "lat": 35.951881,
+    "lng": 139.992187,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-04",
@@ -71301,7 +74009,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/gifu/index_hotel_id_33/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/gifu/index_hotel_id_33/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/gifu/index_hotel_id_33/",
+    "lat": 35.44547,
+    "lng": 137.016488,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-05",
@@ -71313,7 +74025,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/miyagi/index_hotel_id_664/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/miyagi/index_hotel_id_664/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/miyagi/index_hotel_id_664/",
+    "lat": 38.252385,
+    "lng": 140.931381,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-06",
@@ -71325,7 +74041,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/kyoto/index_hotel_id_737/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/kyoto/index_hotel_id_737/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/kyoto/index_hotel_id_737/",
+    "lat": 34.890529,
+    "lng": 135.74841,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-07",
@@ -71337,7 +74057,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/gunma/index_hotel_id_746/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/gunma/index_hotel_id_746/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/gunma/index_hotel_id_746/",
+    "lat": 36.3864,
+    "lng": 139.046337,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-08",
@@ -71349,7 +74073,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/gunma/index_hotel_id_680/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/gunma/index_hotel_id_680/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/gunma/index_hotel_id_680/",
+    "lat": 36.293673,
+    "lng": 139.379518,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-09",
@@ -71361,7 +74089,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/saitama/index_hotel_id_714/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/saitama/index_hotel_id_714/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/saitama/index_hotel_id_714/",
+    "lat": 35.973341,
+    "lng": 139.085329,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-10",
@@ -71373,7 +74105,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.hotel-grantia.co.jp/hanyu/",
-    "officialUrl": "https://www.hotel-grantia.co.jp/hanyu/"
+    "officialUrl": "https://www.hotel-grantia.co.jp/hanyu/",
+    "lat": 36.168962,
+    "lng": 139.530112,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-11",
@@ -71385,7 +74121,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/aomori/index_hotel_id_741/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/aomori/index_hotel_id_741/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/aomori/index_hotel_id_741/",
+    "lat": 40.686218,
+    "lng": 141.367473,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-12",
@@ -71397,7 +74137,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/shizuoka/index_hotel_id_26/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/shizuoka/index_hotel_id_26/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/shizuoka/index_hotel_id_26/",
+    "lat": 34.79482,
+    "lng": 138.233868,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-13",
@@ -71409,7 +74153,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/chiba/index_hotel_id_674/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/chiba/index_hotel_id_674/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/chiba/index_hotel_id_674/",
+    "lat": 35.554622,
+    "lng": 140.13092,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-14",
@@ -71445,7 +74193,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/fukuoka/index_hotel_id_745/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/fukuoka/index_hotel_id_745/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/fukuoka/index_hotel_id_745/",
+    "lat": 33.031853,
+    "lng": 130.424013,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-17",
@@ -71457,7 +74209,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.hotel-grantia.co.jp/wakamiya/",
-    "officialUrl": "https://www.hotel-grantia.co.jp/wakamiya/"
+    "officialUrl": "https://www.hotel-grantia.co.jp/wakamiya/",
+    "lat": 33.685482,
+    "lng": 130.57569,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-18",
@@ -71469,7 +74225,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/hokkaido/index_hotel_id_635/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/hokkaido/index_hotel_id_635/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/hokkaido/index_hotel_id_635/",
+    "lat": 43.764418,
+    "lng": 142.359804,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-19",
@@ -71481,7 +74241,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/hokkaido/index_hotel_id_666/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/hokkaido/index_hotel_id_666/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/hokkaido/index_hotel_id_666/",
+    "lat": 42.351632,
+    "lng": 141.018715,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-20",
@@ -71493,7 +74257,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/hokkaido/index_hotel_id_644/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/hokkaido/index_hotel_id_644/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/hokkaido/index_hotel_id_644/",
+    "lat": 43.805071,
+    "lng": 143.895991,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-21",
@@ -71505,7 +74273,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.route-inn.co.jp/hotel_list/hokkaido/index_hotel_id_68/",
-    "officialUrl": "https://www.route-inn.co.jp/hotel_list/hokkaido/index_hotel_id_68/"
+    "officialUrl": "https://www.route-inn.co.jp/hotel_list/hokkaido/index_hotel_id_68/",
+    "lat": 42.919558,
+    "lng": 143.201233,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-routeinn-22",
@@ -71517,7 +74289,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.hotel-grantia.co.jp/hakodate-st/",
-    "officialUrl": "https://www.hotel-grantia.co.jp/hakodate-st/"
+    "officialUrl": "https://www.hotel-grantia.co.jp/hakodate-st/",
+    "lat": 41.773612,
+    "lng": 140.727642,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-nono-01",
@@ -71529,7 +74305,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_yodoyabashi/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_yodoyabashi/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_yodoyabashi/",
+    "lat": 34.691665,
+    "lng": 135.505171,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-nono-02",
@@ -71541,7 +74321,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_nanba/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_nanba/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_nanba/",
+    "lat": 34.667905,
+    "lng": 135.506629,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-nono-03",
@@ -71553,7 +74337,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_asakusa/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_asakusa/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_asakusa/",
+    "lat": 35.715108,
+    "lng": 139.794113,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-nono-04",
@@ -71565,7 +74353,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_asakusabettei/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_asakusabettei/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_asakusabettei/",
+    "lat": 35.715108,
+    "lng": 139.794113,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hotel-mitsuigarden-01",
@@ -71577,7 +74369,11 @@ export const SEED_FACILITIES = [
     "tags": [],
     "source": "公式",
     "sourceUrl": "https://www.gardenhotels.co.jp/fukuoka-gion/",
-    "officialUrl": "https://www.gardenhotels.co.jp/fukuoka-gion/"
+    "officialUrl": "https://www.gardenhotels.co.jp/fukuoka-gion/",
+    "lat": 33.59038,
+    "lng": 130.41381,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-suehiroyu",
@@ -71597,7 +74393,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://suehiroyu.tokyo/",
-    "officialUrl": "https://suehiroyu.tokyo/"
+    "officialUrl": "https://suehiroyu.tokyo/",
+    "lat": 35.603976,
+    "lng": 139.732135,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukuoka-totopa-hakata",
@@ -71708,7 +74508,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://misato.cocofuro.com/",
-    "officialUrl": "https://misato.cocofuro.com/"
+    "officialUrl": "https://misato.cocofuro.com/",
+    "lat": 36.386176,
+    "lng": 138.959111,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-okinawa-haimurubushi",
@@ -71728,7 +74532,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.haimurubushi.co.jp/",
-    "officialUrl": "https://www.haimurubushi.co.jp/"
+    "officialUrl": "https://www.haimurubushi.co.jp/",
+    "lat": 24.339076,
+    "lng": 123.980159,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kocoowa-hiroo",
@@ -71748,7 +74556,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://kocoowa.com",
-    "officialUrl": "https://kocoowa.com"
+    "officialUrl": "https://kocoowa.com",
+    "lat": 35.648283,
+    "lng": 139.721217,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-renaissance-kamiooka",
@@ -71770,7 +74582,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.sportsoasis.co.jp/sh81/",
-    "officialUrl": "https://www.sportsoasis.co.jp/sh81/"
+    "officialUrl": "https://www.sportsoasis.co.jp/sh81/",
+    "lat": 35.403911,
+    "lng": 139.596801,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-anytime-sauna",
@@ -71789,7 +74605,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://anytime-sauna.com/",
-    "officialUrl": "https://anytime-sauna.com/"
+    "officialUrl": "https://anytime-sauna.com/",
+    "lat": 37.832757,
+    "lng": 140.453749,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nagano-beb5-karuizawa",
@@ -71833,7 +74653,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.city.hamada.shimane.jp/www/contents/1786521854127/simple/bosyuuyoukou.pdf",
-    "officialUrl": "https://www.city.hamada.shimane.jp/"
+    "officialUrl": "https://www.city.hamada.shimane.jp/",
+    "lat": 34.914253,
+    "lng": 132.248809,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-saga-okuureshino-mumeidaki",
@@ -71889,7 +74713,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://aigran-solution.jp/sauna/",
-    "officialUrl": "https://aigran-solution.jp/sauna/"
+    "officialUrl": "https://aigran-solution.jp/sauna/",
+    "lat": 34.390592,
+    "lng": 132.456906,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-saitama-tamagawa-onsen",
@@ -71906,7 +74734,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tamagawa-onsen.com/",
-    "officialUrl": "https://tamagawa-onsen.com/"
+    "officialUrl": "https://tamagawa-onsen.com/",
+    "lat": 36.015957,
+    "lng": 139.286772,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-saitama-hakujyu",
@@ -71923,7 +74755,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://ofurocafe-hakujyu.com/",
-    "officialUrl": "https://ofurocafe-hakujyu.com/"
+    "officialUrl": "https://ofurocafe-hakujyu.com/",
+    "lat": 36.177376,
+    "lng": 139.060788,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-okinawa-dormy-inn-naha",
@@ -71943,7 +74779,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/naha/",
-    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/naha/"
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/naha/",
+    "lat": 26.214032,
+    "lng": 127.677388,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-baba-sauna",
@@ -71964,7 +74804,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://baba-sauna.com/",
-    "officialUrl": "https://baba-sauna.com/"
+    "officialUrl": "https://baba-sauna.com/",
+    "lat": 35.711756,
+    "lng": 139.709824,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-miyagi-capsule-spa-replus",
@@ -71984,7 +74828,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://capsulespa-replus.com/",
-    "officialUrl": "https://capsulespa-replus.com/"
+    "officialUrl": "https://capsulespa-replus.com/",
+    "lat": 38.264032,
+    "lng": 140.86872,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-centurion-edo-tokyo",
@@ -72005,7 +74853,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.centurion-hotel.com/edo_tokyo/",
-    "officialUrl": "https://www.centurion-hotel.com/edo_tokyo/"
+    "officialUrl": "https://www.centurion-hotel.com/edo_tokyo/",
+    "lat": 35.709725,
+    "lng": 139.775291,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-fit-easy-tonarie-kurihama",
@@ -72024,7 +74876,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://lp.fiteasy.jp/lp-kanagawa-tonariekurihama/",
-    "officialUrl": "https://lp.fiteasy.jp/lp-kanagawa-tonariekurihama/"
+    "officialUrl": "https://lp.fiteasy.jp/lp-kanagawa-tonariekurihama/",
+    "lat": 35.223794,
+    "lng": 139.704876,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-fit-easy-okazakiminami",
@@ -72041,7 +74897,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://lp.fiteasy.jp/lp-aichi-okazakiminami/",
-    "officialUrl": "https://lp.fiteasy.jp/lp-aichi-okazakiminami/"
+    "officialUrl": "https://lp.fiteasy.jp/lp-aichi-okazakiminami/",
+    "lat": 34.92436,
+    "lng": 137.140004,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-be-wanderlust-hotel",
@@ -72062,7 +74922,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://hotel-wanderlust.jp",
-    "officialUrl": "https://hotel-wanderlust.jp"
+    "officialUrl": "https://hotel-wanderlust.jp",
+    "lat": 34.211621,
+    "lng": 134.728105,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-sengenyu-ekoda",
@@ -72081,7 +74945,11 @@ export const SEED_FACILITIES = [
       "セルフロウリュ"
     ],
     "source": "公式",
-    "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000001.000193047.html"
+    "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000001.000193047.html",
+    "lat": 35.739117,
+    "lng": 139.672018,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-yamanashi-saden",
@@ -72103,7 +74971,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://saden.jp/",
-    "officialUrl": "https://saden.jp/"
+    "officialUrl": "https://saden.jp/",
+    "lat": 35.497958,
+    "lng": 138.804074,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp004",
@@ -72120,7 +74992,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP004/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP004/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP004/",
+    "lat": 35.70203,
+    "lng": 139.58064,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp007",
@@ -72138,7 +75014,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP007/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP007/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP007/",
+    "lat": 35.704611,
+    "lng": 139.666871,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp008",
@@ -72156,7 +75036,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP008/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP008/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP008/",
+    "lat": 35.661769,
+    "lng": 139.731444,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp013",
@@ -72173,7 +75057,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP013/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP013/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP013/",
+    "lat": 35.338369,
+    "lng": 139.484296,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp015",
@@ -72190,7 +75078,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP015/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP015/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP015/",
+    "lat": 34.697175,
+    "lng": 135.532161,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp019",
@@ -72208,7 +75100,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP019/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP019/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP019/",
+    "lat": 34.644751,
+    "lng": 135.51762,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp023",
@@ -72225,7 +75121,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP023/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP023/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP023/",
+    "lat": 35.651472,
+    "lng": 139.557825,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp024",
@@ -72242,7 +75142,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP024/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP024/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP024/",
+    "lat": 34.810055,
+    "lng": 135.44437,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp025",
@@ -72260,7 +75164,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP025/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP025/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP025/",
+    "lat": 35.767555,
+    "lng": 139.661611,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp026",
@@ -72278,7 +75186,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP026/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP026/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP026/",
+    "lat": 35.587169,
+    "lng": 139.591385,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp027",
@@ -72295,7 +75207,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP027/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP027/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP027/",
+    "lat": 35.704224,
+    "lng": 139.986806,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp028",
@@ -72312,7 +75228,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP028/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP028/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP028/",
+    "lat": 35.750075,
+    "lng": 139.588646,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp029",
@@ -72330,7 +75250,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP029/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP029/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP029/",
+    "lat": 35.723464,
+    "lng": 139.624821,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp030",
@@ -72348,7 +75272,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP030/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP030/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP030/",
+    "lat": 34.752194,
+    "lng": 135.414391,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp031",
@@ -72366,7 +75294,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP031/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP031/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP031/",
+    "lat": 35.70135,
+    "lng": 139.478521,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp032",
@@ -72384,7 +75316,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP032/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP032/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP032/",
+    "lat": 35.728729,
+    "lng": 139.539458,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp034",
@@ -72401,7 +75337,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP034/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP034/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP034/",
+    "lat": 35.638167,
+    "lng": 139.589103,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp035",
@@ -72419,7 +75359,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP035/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP035/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP035/",
+    "lat": 35.603121,
+    "lng": 139.509328,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp036",
@@ -72434,7 +75378,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP036/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP036/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP036/",
+    "lat": 35.6655,
+    "lng": 139.803215,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp037",
@@ -72451,7 +75399,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP037/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP037/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP037/",
+    "lat": 35.717355,
+    "lng": 139.857397,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp038",
@@ -72468,7 +75420,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP038/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP038/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP038/",
+    "lat": 35.200166,
+    "lng": 136.924045,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp039",
@@ -72486,7 +75442,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP039/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP039/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP039/",
+    "lat": 34.750486,
+    "lng": 135.395974,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp041",
@@ -72503,7 +75463,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP041/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP041/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP041/",
+    "lat": 35.561805,
+    "lng": 139.720322,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp042",
@@ -72521,7 +75485,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP042/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP042/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP042/",
+    "lat": 34.761426,
+    "lng": 137.721584,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp045",
@@ -72539,7 +75507,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP045/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP045/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP045/",
+    "lat": 35.342606,
+    "lng": 136.855445,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp046",
@@ -72557,7 +75529,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP046/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP046/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP046/",
+    "lat": 35.820276,
+    "lng": 139.413736,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp047",
@@ -72575,7 +75551,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP047/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP047/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP047/",
+    "lat": 34.808743,
+    "lng": 135.346191,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp048",
@@ -72592,7 +75572,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP048/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP048/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP048/",
+    "lat": 35.802343,
+    "lng": 139.719067,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp049",
@@ -72610,7 +75594,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP049/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP049/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP049/",
+    "lat": 35.764192,
+    "lng": 139.827203,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp051",
@@ -72627,7 +75615,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP051/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP051/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP051/",
+    "lat": 35.643939,
+    "lng": 139.671507,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp052",
@@ -72645,7 +75637,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP052/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP052/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP052/",
+    "lat": 35.463182,
+    "lng": 139.530884,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp056",
@@ -72662,7 +75658,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP056/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP056/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP056/",
+    "lat": 35.530154,
+    "lng": 139.701505,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp059",
@@ -72679,7 +75679,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP059/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP059/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP059/",
+    "lat": 36.291194,
+    "lng": 139.403449,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp060",
@@ -72697,7 +75701,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP060/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP060/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP060/",
+    "lat": 35.673321,
+    "lng": 139.900842,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp062",
@@ -72714,7 +75722,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP062/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP062/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP062/",
+    "lat": 35.66917,
+    "lng": 139.650126,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp063",
@@ -72732,7 +75744,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP063/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP063/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP063/",
+    "lat": 35.747031,
+    "lng": 139.666063,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp065",
@@ -72749,7 +75765,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP065/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP065/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP065/",
+    "lat": 35.592568,
+    "lng": 140.119642,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp067",
@@ -72766,7 +75786,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP067/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP067/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP067/",
+    "lat": 35.516301,
+    "lng": 139.564026,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp069",
@@ -72785,7 +75809,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP069/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP069/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP069/",
+    "lat": 35.737398,
+    "lng": 139.653323,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp070",
@@ -72804,7 +75832,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP070/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP070/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP070/",
+    "lat": 35.465926,
+    "lng": 139.617206,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp074",
@@ -72823,7 +75855,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP074/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP074/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP074/",
+    "lat": 35.58463,
+    "lng": 139.583114,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp075",
@@ -72841,7 +75877,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP075/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP075/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP075/",
+    "lat": 34.848704,
+    "lng": 138.251888,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp076",
@@ -72860,7 +75900,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP076/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP076/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP076/",
+    "lat": 35.692548,
+    "lng": 139.896121,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp082",
@@ -72879,7 +75923,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP082/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP082/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP082/",
+    "lat": 35.696514,
+    "lng": 139.708663,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp084",
@@ -72898,7 +75946,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP084/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP084/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP084/",
+    "lat": 35.508287,
+    "lng": 139.67765,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp099",
@@ -72916,7 +75968,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP099/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP099/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP099/",
+    "lat": 35.843731,
+    "lng": 139.718087,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tipness-shp100",
@@ -72933,7 +75989,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tip.tipness.co.jp/shop_info/SHP100/",
-    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP100/"
+    "officialUrl": "https://tip.tipness.co.jp/shop_info/SHP100/",
+    "lat": 35.633447,
+    "lng": 139.6625,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-001-mikawaanjo",
@@ -72950,7 +76010,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/001-mikawaanjo/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/001-mikawaanjo/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/001-mikawaanjo/",
+    "lat": 34.964305,
+    "lng": 137.06279,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-002-kariyachiryu",
@@ -72967,7 +76031,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/002-kariyachiryu/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/002-kariyachiryu/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/002-kariyachiryu/",
+    "lat": 35.00067,
+    "lng": 137.023558,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-003-ichinomiya",
@@ -72984,7 +76052,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/003-ichinomiya/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/003-ichinomiya/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/003-ichinomiya/",
+    "lat": 35.298033,
+    "lng": 136.805978,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-004-toyohashi",
@@ -73001,7 +76073,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/004-toyohashi/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/004-toyohashi/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/004-toyohashi/",
+    "lat": 34.738399,
+    "lng": 137.377885,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-007-suzuka",
@@ -73018,7 +76094,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/007-suzuka/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/007-suzuka/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/007-suzuka/",
+    "lat": 34.867068,
+    "lng": 136.587091,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-008-matsuyama",
@@ -73036,7 +76116,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/008-matsuyama/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/008-matsuyama/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/008-matsuyama/",
+    "lat": 33.832712,
+    "lng": 132.784868,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-009-numazu",
@@ -73054,7 +76138,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/009-numazu/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/009-numazu/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/009-numazu/",
+    "lat": 35.107379,
+    "lng": 138.86703,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-010-yokkaichi",
@@ -73072,7 +76160,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/010-yokkaichi/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/010-yokkaichi/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/010-yokkaichi/",
+    "lat": 34.968247,
+    "lng": 136.600005,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-011-matsumoto",
@@ -73108,7 +76200,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/012-hamamatsu/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/012-hamamatsu/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/012-hamamatsu/",
+    "lat": 34.73621,
+    "lng": 137.735963,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-013-saga",
@@ -73126,7 +76222,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/013-saga/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/013-saga/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/013-saga/",
+    "lat": 33.269416,
+    "lng": 130.27236,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-014-isesaki",
@@ -73144,7 +76244,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/014-isesaki/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/014-isesaki/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/014-isesaki/",
+    "lat": 36.323498,
+    "lng": 139.201849,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-015-toyama",
@@ -73162,7 +76266,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/015-toyama/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/015-toyama/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/015-toyama/",
+    "lat": 36.664376,
+    "lng": 137.227792,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-016-kofu",
@@ -73180,7 +76288,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/016-kofu/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/016-kofu/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/016-kofu/",
+    "lat": 35.665898,
+    "lng": 138.558276,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-017-fukuyama",
@@ -73198,7 +76310,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/017-fukuyama/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/017-fukuyama/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/017-fukuyama/",
+    "lat": 34.478527,
+    "lng": 133.381131,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-019-kanazawa",
@@ -73216,7 +76332,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/019-kanazawa/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/019-kanazawa/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/019-kanazawa/",
+    "lat": 36.548109,
+    "lng": 136.633198,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-020-takaoka",
@@ -73233,7 +76353,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/020-takaoka/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/020-takaoka/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/020-takaoka/",
+    "lat": 36.753505,
+    "lng": 137.002258,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-021-izumiotsu",
@@ -73251,7 +76375,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/021-izumiotsu/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/021-izumiotsu/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/021-izumiotsu/",
+    "lat": 34.499279,
+    "lng": 135.405756,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-022-umebayashi",
@@ -73269,7 +76397,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/022-umebayashi/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/022-umebayashi/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/022-umebayashi/",
+    "lat": 33.545028,
+    "lng": 130.355526,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-023-takasaki",
@@ -73287,7 +76419,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/023-takasaki/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/023-takasaki/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/023-takasaki/",
+    "lat": 36.341882,
+    "lng": 139.00684,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-024-bentenbashi",
@@ -73323,7 +76459,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/026-kumamotokita/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/026-kumamotokita/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/026-kumamotokita/",
+    "lat": 32.820516,
+    "lng": 130.718142,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-027-oita",
@@ -73341,7 +76481,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/027-oita/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/027-oita/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/027-oita/",
+    "lat": 33.244757,
+    "lng": 131.596194,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-030-yahatanishi",
@@ -73359,7 +76503,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/030-yahatanishi/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/030-yahatanishi/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/030-yahatanishi/",
+    "lat": 33.828424,
+    "lng": 130.752526,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-031-hakodate",
@@ -73377,7 +76525,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/031-hakodate/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/031-hakodate/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/031-hakodate/",
+    "lat": 41.786114,
+    "lng": 140.764322,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-032-maebashi",
@@ -73395,7 +76547,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/032-maebashi/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/032-maebashi/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/032-maebashi/",
+    "lat": 36.381001,
+    "lng": 139.081448,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-034-omuta",
@@ -73413,7 +76569,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/034-omuta/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/034-omuta/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/034-omuta/",
+    "lat": 33.036035,
+    "lng": 130.452219,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-036-utsunomiya",
@@ -73467,7 +76627,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/038-asahikawa/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/038-asahikawa/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/038-asahikawa/",
+    "lat": 43.752446,
+    "lng": 142.37306,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-039-kiyota",
@@ -73485,7 +76649,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/039-kiyota/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/039-kiyota/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/039-kiyota/",
+    "lat": 43.010271,
+    "lng": 141.448015,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-040-akita",
@@ -73503,7 +76671,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/040-akita/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/040-akita/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/040-akita/",
+    "lat": 39.714705,
+    "lng": 140.131104,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-041-narumi",
@@ -73521,7 +76693,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/041-narumi/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/041-narumi/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/041-narumi/",
+    "lat": 35.086478,
+    "lng": 136.953366,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-042-nagaoka",
@@ -73556,7 +76732,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/043-ota/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/043-ota/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/043-ota/",
+    "lat": 36.27848,
+    "lng": 139.385161,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-044-kita24",
@@ -73574,7 +76754,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/044-kita24/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/044-kita24/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/044-kita24/",
+    "lat": 43.091594,
+    "lng": 141.348835,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-045-tomakomai",
@@ -73592,7 +76776,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/045-tomakomai/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/045-tomakomai/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/045-tomakomai/",
+    "lat": 42.63428,
+    "lng": 141.57359,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-046-izumo",
@@ -73610,7 +76798,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/046-izumo/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/046-izumo/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/046-izumo/",
+    "lat": 35.377356,
+    "lng": 132.752502,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-047-ueda",
@@ -73646,7 +76838,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/049-funabashi/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/049-funabashi/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/049-funabashi/",
+    "lat": 35.722613,
+    "lng": 140.062507,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-050-nisshin",
@@ -73664,7 +76860,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/050-nisshin/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/050-nisshin/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/050-nisshin/",
+    "lat": 35.153433,
+    "lng": 137.032425,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-052-ebina",
@@ -73682,7 +76882,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/052-ebina/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/052-ebina/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/052-ebina/",
+    "lat": 35.463725,
+    "lng": 139.414214,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-053-kodaira",
@@ -73700,7 +76904,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/053-kodaira/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/053-kodaira/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/053-kodaira/",
+    "lat": 35.730393,
+    "lng": 139.504427,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-054-higashiosaka",
@@ -73718,7 +76926,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/054-higashiosaka/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/054-higashiosaka/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/054-higashiosaka/",
+    "lat": 34.693128,
+    "lng": 135.587922,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-055-morioka",
@@ -73736,7 +76948,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/055-morioka/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/055-morioka/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/055-morioka/",
+    "lat": 39.731071,
+    "lng": 141.107213,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-056-ichiharagoi",
@@ -73754,7 +76970,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/056-ichiharagoi/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/056-ichiharagoi/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/056-ichiharagoi/",
+    "lat": 35.507562,
+    "lng": 140.097495,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-057-neyagawa",
@@ -73772,7 +76992,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/057-neyagawa/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/057-neyagawa/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/057-neyagawa/",
+    "lat": 34.757189,
+    "lng": 135.598216,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-058-okegawa",
@@ -73790,7 +77014,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/058-okegawa/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/058-okegawa/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/058-okegawa/",
+    "lat": 36.000574,
+    "lng": 139.553424,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-059-kusatsu",
@@ -73808,7 +77036,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/059-kusatsu/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/059-kusatsu/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/059-kusatsu/",
+    "lat": 35.026689,
+    "lng": 135.948821,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-060-shimizu",
@@ -73826,7 +77058,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/060-shimizu/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/060-shimizu/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/060-shimizu/",
+    "lat": 35.023771,
+    "lng": 138.47382,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-061-fukaya",
@@ -73844,7 +77080,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/061-fukaya/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/061-fukaya/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/061-fukaya/",
+    "lat": 36.192948,
+    "lng": 139.281259,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-062-fuji",
@@ -73862,7 +77102,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/062-fuji/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/062-fuji/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/062-fuji/",
+    "lat": 35.151666,
+    "lng": 138.649146,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-063-hirano",
@@ -73879,7 +77123,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/063-hirano/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/063-hirano/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/063-hirano/",
+    "lat": 34.612909,
+    "lng": 135.558641,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-064-sagamihara",
@@ -73896,7 +77144,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/064-sagamihara/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/064-sagamihara/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/064-sagamihara/",
+    "lat": 35.553456,
+    "lng": 139.420398,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-065-ogaki",
@@ -73913,7 +77165,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/065-ogaki/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/065-ogaki/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/065-ogaki/",
+    "lat": 35.369883,
+    "lng": 136.617234,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-066-toyokawa",
@@ -73930,7 +77186,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/066-toyokawa/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/066-toyokawa/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/066-toyokawa/",
+    "lat": 34.827167,
+    "lng": 137.365274,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-067-himeji",
@@ -73947,7 +77207,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/067-himeji/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/067-himeji/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/067-himeji/",
+    "lat": 34.826383,
+    "lng": 134.684069,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-068-mukonoso",
@@ -73964,7 +77228,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/068-mukonoso/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/068-mukonoso/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/068-mukonoso/",
+    "lat": 34.756665,
+    "lng": 135.393246,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-069-soka",
@@ -73981,7 +77249,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/069-soka/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/069-soka/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/069-soka/",
+    "lat": 35.85061,
+    "lng": 139.775384,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-070-fujinomiya",
@@ -73999,7 +77271,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/070-fujinomiya/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/070-fujinomiya/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/070-fujinomiya/",
+    "lat": 35.223252,
+    "lng": 138.63628,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-071-owariasahi",
@@ -74016,7 +77292,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/071-owariasahi/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/071-owariasahi/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/071-owariasahi/",
+    "lat": 35.217199,
+    "lng": 137.058072,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-073-miyazaki",
@@ -74033,7 +77313,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/073-miyazaki/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/073-miyazaki/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/073-miyazaki/",
+    "lat": 31.892297,
+    "lng": 131.417496,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-074-chibachuo",
@@ -74050,7 +77334,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/074-chibachuo/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/074-chibachuo/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/074-chibachuo/",
+    "lat": 35.60786,
+    "lng": 140.145327,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-075-yaizu",
@@ -74067,7 +77355,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/075-yaizu/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/075-yaizu/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/075-yaizu/",
+    "lat": 34.861206,
+    "lng": 138.31567,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-076-kisarazu",
@@ -74084,7 +77376,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/076-kisarazu/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/076-kisarazu/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/076-kisarazu/",
+    "lat": 35.385409,
+    "lng": 139.933282,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-078-wakayama",
@@ -74101,7 +77397,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/078-wakayama/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/078-wakayama/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/078-wakayama/",
+    "lat": 34.218081,
+    "lng": 135.157125,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-079-gifu",
@@ -74118,7 +77418,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/079-gifu/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/079-gifu/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/079-gifu/",
+    "lat": 35.409529,
+    "lng": 136.721526,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-080-fukuokakoga",
@@ -74135,7 +77439,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/080-fukuokakoga/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/080-fukuokakoga/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/080-fukuokakoga/",
+    "lat": 33.742011,
+    "lng": 130.484748,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-081-shinhassamu",
@@ -74152,7 +77460,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/081-shinhassamu/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/081-shinhassamu/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/081-shinhassamu/",
+    "lat": 43.106485,
+    "lng": 141.273369,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-082-higashisapporo",
@@ -74169,7 +77481,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/082-higashisapporo/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/082-higashisapporo/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/082-higashisapporo/",
+    "lat": 43.050443,
+    "lng": 141.383437,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-083-okazaki",
@@ -74186,7 +77502,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/083-okazaki/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/083-okazaki/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/083-okazaki/",
+    "lat": 34.913981,
+    "lng": 137.160659,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-085-kokuraminami",
@@ -74203,7 +77523,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/085-kokuraminami/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/085-kokuraminami/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/085-kokuraminami/",
+    "lat": 33.841389,
+    "lng": 130.910925,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-086-koga",
@@ -74220,7 +77544,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/086-koga/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/086-koga/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/086-koga/",
+    "lat": 36.196641,
+    "lng": 139.722474,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-088-shimonoseki",
@@ -74254,7 +77582,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/089-fukuokahigashi/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/089-fukuokahigashi/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/089-fukuokahigashi/",
+    "lat": 33.608796,
+    "lng": 130.450746,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-090-miyakonojo",
@@ -74271,7 +77603,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/090-miyakonojo/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/090-miyakonojo/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/090-miyakonojo/",
+    "lat": 31.734182,
+    "lng": 131.078088,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-091-nagoyanakagawa",
@@ -74288,7 +77624,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/091-nagoyanakagawa/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/091-nagoyanakagawa/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/091-nagoyanakagawa/",
+    "lat": 35.128698,
+    "lng": 136.863212,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-093-iwata",
@@ -74305,7 +77645,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/093-iwata/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/093-iwata/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/093-iwata/",
+    "lat": 34.697521,
+    "lng": 137.849041,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-095-aomori",
@@ -74322,7 +77666,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/095-aomori/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/095-aomori/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/095-aomori/",
+    "lat": 40.821588,
+    "lng": 140.687816,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-096-kirishima",
@@ -74339,7 +77687,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/096-kirishima/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/096-kirishima/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/096-kirishima/",
+    "lat": 31.737878,
+    "lng": 130.741285,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-097-okayama",
@@ -74356,7 +77708,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/097-okayama/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/097-okayama/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/097-okayama/",
+    "lat": 34.634023,
+    "lng": 133.921317,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-098-kamagaya",
@@ -74390,7 +77746,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/099-komaki/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/099-komaki/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/099-komaki/",
+    "lat": 35.284932,
+    "lng": 136.94046,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-100-hofu",
@@ -74424,7 +77784,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/101-kyoto/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/101-kyoto/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/101-kyoto/",
+    "lat": 34.993385,
+    "lng": 135.723468,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-102-ube",
@@ -74458,7 +77822,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/103-handa/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/103-handa/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/103-handa/",
+    "lat": 34.906757,
+    "lng": 136.9315,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-104-higashihiroshima",
@@ -74475,7 +77843,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/104-higashihiroshima/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/104-higashihiroshima/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/104-higashihiroshima/",
+    "lat": 34.415847,
+    "lng": 132.770949,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-holiday-105-higashikishiwada",
@@ -74492,7 +77864,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.holiday-sc.jp/shops/105-higashikishiwada/",
-    "officialUrl": "https://www.holiday-sc.jp/shops/105-higashikishiwada/"
+    "officialUrl": "https://www.holiday-sc.jp/shops/105-higashikishiwada/",
+    "lat": 34.447617,
+    "lng": 135.38149,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004061",
@@ -74510,7 +77886,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004061/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004061/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004061/",
+    "lat": 43.037035,
+    "lng": 141.467663,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004058",
@@ -74527,7 +77907,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004058/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004058/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004058/",
+    "lat": 42.999401,
+    "lng": 141.338722,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004416",
@@ -74542,7 +77926,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004416/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004416/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004416/",
+    "lat": 43.065941,
+    "lng": 141.346691,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004407",
@@ -74557,7 +77945,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004407/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004407/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004407/",
+    "lat": 43.054966,
+    "lng": 141.317278,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004101",
@@ -74572,7 +77964,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004101/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004101/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004101/",
+    "lat": 38.225822,
+    "lng": 140.876864,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004060",
@@ -74590,7 +77986,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004060/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004060/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004060/",
+    "lat": 35.804665,
+    "lng": 139.698144,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004081",
@@ -74608,7 +78008,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004081/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004081/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004081/",
+    "lat": 35.847315,
+    "lng": 139.649678,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004447",
@@ -74625,7 +78029,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004447/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004447/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004447/",
+    "lat": 35.935178,
+    "lng": 139.421901,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004498",
@@ -74640,7 +78048,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004498/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004498/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004498/",
+    "lat": 35.840421,
+    "lng": 139.387604,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-007879",
@@ -74657,7 +78069,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/007879/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/007879/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/007879/",
+    "lat": 35.988475,
+    "lng": 139.578966,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004462",
@@ -74674,7 +78090,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004462/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004462/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004462/",
+    "lat": 35.635711,
+    "lng": 140.096037,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004483",
@@ -74691,7 +78111,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004483/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004483/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004483/",
+    "lat": 35.63524,
+    "lng": 140.150713,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004475",
@@ -74708,7 +78132,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004475/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004475/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004475/",
+    "lat": 35.829227,
+    "lng": 139.929566,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004089",
@@ -74723,7 +78151,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004089/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004089/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004089/",
+    "lat": 35.797151,
+    "lng": 139.965781,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-000401",
@@ -74740,7 +78172,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/000401/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/000401/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/000401/",
+    "lat": 35.715032,
+    "lng": 139.932666,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004067",
@@ -74757,7 +78193,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004067/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004067/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004067/",
+    "lat": 35.69187,
+    "lng": 139.92714,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004404",
@@ -74774,7 +78214,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004404/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004404/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004404/",
+    "lat": 35.694975,
+    "lng": 139.980832,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004423",
@@ -74792,7 +78236,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004423/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004423/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004423/",
+    "lat": 35.706209,
+    "lng": 139.959329,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004442",
@@ -74810,7 +78258,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004442/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004442/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004442/",
+    "lat": 35.714153,
+    "lng": 139.9443,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004411",
@@ -74825,7 +78277,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004411/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004411/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004411/",
+    "lat": 35.688186,
+    "lng": 140.025925,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004039",
@@ -74843,7 +78299,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004039/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004039/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004039/",
+    "lat": 35.519863,
+    "lng": 140.088348,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-003964",
@@ -74858,7 +78318,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/003964/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/003964/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/003964/",
+    "lat": 35.682367,
+    "lng": 139.864836,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-000589",
@@ -74875,7 +78339,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/000589/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/000589/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/000589/",
+    "lat": 35.691149,
+    "lng": 139.84224,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004501",
@@ -74890,7 +78358,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004501/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004501/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004501/",
+    "lat": 35.607557,
+    "lng": 139.746154,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-003930",
@@ -74907,7 +78379,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/003930/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/003930/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/003930/",
+    "lat": 35.625932,
+    "lng": 139.726972,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-007877",
@@ -74925,7 +78401,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/007877/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/007877/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/007877/",
+    "lat": 35.574571,
+    "lng": 139.733273,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-007876",
@@ -74942,7 +78422,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/007876/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/007876/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/007876/",
+    "lat": 35.55963,
+    "lng": 139.716125,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-006023",
@@ -74960,7 +78444,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/006023/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/006023/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/006023/",
+    "lat": 35.649934,
+    "lng": 139.712716,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-007871",
@@ -74975,7 +78463,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/007871/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/007871/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/007871/",
+    "lat": 35.657676,
+    "lng": 139.691317,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-006034",
@@ -74992,7 +78484,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/006034/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/006034/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/006034/",
+    "lat": 35.62492,
+    "lng": 139.688838,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-006029",
@@ -75011,7 +78507,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/006029/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/006029/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/006029/",
+    "lat": 35.607025,
+    "lng": 139.667328,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004446",
@@ -75028,7 +78528,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004446/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004446/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004446/",
+    "lat": 35.648849,
+    "lng": 139.692885,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-006022",
@@ -75045,7 +78549,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/006022/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/006022/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/006022/",
+    "lat": 35.631628,
+    "lng": 139.713813,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004461",
@@ -75062,7 +78570,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004461/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004461/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004461/",
+    "lat": 35.615365,
+    "lng": 139.627896,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004414",
@@ -75080,7 +78592,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004414/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004414/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004414/",
+    "lat": 35.702286,
+    "lng": 139.742704,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-006024",
@@ -75097,7 +78613,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/006024/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/006024/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/006024/",
+    "lat": 35.704053,
+    "lng": 139.621831,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-007833",
@@ -75114,7 +78634,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/007833/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/007833/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/007833/",
+    "lat": 35.780997,
+    "lng": 139.629484,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-003932",
@@ -75129,7 +78653,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/003932/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/003932/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/003932/",
+    "lat": 35.705309,
+    "lng": 139.561077,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-006028",
@@ -75146,7 +78674,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/006028/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/006028/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/006028/",
+    "lat": 35.701982,
+    "lng": 139.544262,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004469",
@@ -75163,7 +78695,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004469/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004469/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004469/",
+    "lat": 35.671252,
+    "lng": 139.476747,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004054",
@@ -75181,7 +78717,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004054/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004054/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004054/",
+    "lat": 35.715917,
+    "lng": 139.478067,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004085",
@@ -75198,7 +78738,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004085/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004085/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004085/",
+    "lat": 35.636536,
+    "lng": 139.501068,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004070",
@@ -75213,7 +78757,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004070/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004070/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004070/",
+    "lat": 35.574747,
+    "lng": 139.660706,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004479",
@@ -75230,7 +78778,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004479/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004479/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004479/",
+    "lat": 35.531396,
+    "lng": 139.695805,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004079",
@@ -75247,7 +78799,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004079/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004079/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004079/",
+    "lat": 35.470966,
+    "lng": 139.617155,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-006026",
@@ -75264,7 +78820,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/006026/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/006026/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/006026/",
+    "lat": 35.579866,
+    "lng": 139.555602,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004409",
@@ -75279,7 +78839,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004409/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004409/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004409/",
+    "lat": 35.407303,
+    "lng": 139.594936,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-006033",
@@ -75296,7 +78860,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/006033/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/006033/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/006033/",
+    "lat": 35.398534,
+    "lng": 139.615887,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004048",
@@ -75311,7 +78879,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004048/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004048/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004048/",
+    "lat": 35.379045,
+    "lng": 139.594765,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-006027",
@@ -75329,7 +78901,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/006027/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/006027/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/006027/",
+    "lat": 35.461486,
+    "lng": 139.515196,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004464",
@@ -75344,7 +78920,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004464/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004464/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004464/",
+    "lat": 35.509564,
+    "lng": 139.446644,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-000643",
@@ -75361,7 +78941,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/000643/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/000643/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/000643/",
+    "lat": 35.448648,
+    "lng": 139.343337,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004071",
@@ -75376,7 +78960,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004071/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004071/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004071/",
+    "lat": 35.466577,
+    "lng": 139.504165,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-000584",
@@ -75393,7 +78981,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/000584/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/000584/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/000584/",
+    "lat": 35.597232,
+    "lng": 139.337532,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004456",
@@ -75410,7 +79002,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004456/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004456/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004456/",
+    "lat": 35.40968,
+    "lng": 136.754923,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004052",
@@ -75429,7 +79025,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004052/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004052/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004052/",
+    "lat": 35.365768,
+    "lng": 136.627611,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-007858",
@@ -75446,7 +79046,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/007858/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/007858/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/007858/",
+    "lat": 34.975833,
+    "lng": 137.161844,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004050",
@@ -75464,7 +79068,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004050/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004050/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004050/",
+    "lat": 35.086478,
+    "lng": 136.953366,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004092",
@@ -75494,7 +79102,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004047/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004047/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004047/",
+    "lat": 35.144584,
+    "lng": 136.958112,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-007857",
@@ -75511,7 +79123,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/007857/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/007857/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/007857/",
+    "lat": 34.875562,
+    "lng": 136.586132,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004477",
@@ -75528,7 +79144,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004477/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004477/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004477/",
+    "lat": 35.044804,
+    "lng": 135.758093,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004427",
@@ -75545,7 +79165,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004427/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004427/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004427/",
+    "lat": 35.012449,
+    "lng": 135.732274,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004023",
@@ -75560,7 +79184,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004023/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004023/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004023/",
+    "lat": 34.93029,
+    "lng": 135.76385,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004105",
@@ -75577,7 +79205,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004105/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004105/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004105/",
+    "lat": 34.701883,
+    "lng": 135.496339,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004421",
@@ -75594,7 +79226,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004421/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004421/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004421/",
+    "lat": 34.734619,
+    "lng": 135.493908,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004098",
@@ -75611,7 +79247,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004098/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004098/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004098/",
+    "lat": 34.747563,
+    "lng": 135.532999,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004415",
@@ -75626,7 +79266,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004415/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004415/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004415/",
+    "lat": 34.689372,
+    "lng": 135.507061,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004445",
@@ -75641,7 +79285,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004445/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004445/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004445/",
+    "lat": 34.675641,
+    "lng": 135.50289,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-003929",
@@ -75658,7 +79306,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/003929/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/003929/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/003929/",
+    "lat": 34.786295,
+    "lng": 135.52498,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004476",
@@ -75673,7 +79325,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004476/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004476/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004476/",
+    "lat": 34.820385,
+    "lng": 135.509126,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004055",
@@ -75690,7 +79346,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004055/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004055/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004055/",
+    "lat": 34.810593,
+    "lng": 135.557047,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004076",
@@ -75707,7 +79367,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004076/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004076/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004076/",
+    "lat": 34.733643,
+    "lng": 135.556228,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004484",
@@ -75722,7 +79386,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004484/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004484/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004484/",
+    "lat": 34.765665,
+    "lng": 135.626168,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004087",
@@ -75737,7 +79405,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004087/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004087/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004087/",
+    "lat": 34.791058,
+    "lng": 135.658282,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004091",
@@ -75754,7 +79426,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004091/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004091/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004091/",
+    "lat": 34.682231,
+    "lng": 135.635611,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004038",
@@ -75786,7 +79462,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004072/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004072/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004072/",
+    "lat": 34.461052,
+    "lng": 135.45892,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004032",
@@ -75803,7 +79483,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004032/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004032/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004032/",
+    "lat": 34.451784,
+    "lng": 135.390283,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-003937",
@@ -75820,7 +79504,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/003937/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/003937/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/003937/",
+    "lat": 34.679521,
+    "lng": 135.182602,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004090",
@@ -75837,7 +79525,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004090/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004090/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004090/",
+    "lat": 34.693186,
+    "lng": 135.198669,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004489",
@@ -75855,7 +79547,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004489/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004489/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004489/",
+    "lat": 34.646253,
+    "lng": 135.075936,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004471",
@@ -75870,7 +79566,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004471/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004471/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004471/",
+    "lat": 34.72067,
+    "lng": 135.283339,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004064",
@@ -75885,7 +79585,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004064/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004064/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004064/",
+    "lat": 34.744219,
+    "lng": 135.350642,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004021",
@@ -75900,7 +79604,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004021/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004021/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004021/",
+    "lat": 34.744981,
+    "lng": 135.355787,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004097",
@@ -75917,7 +79625,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004097/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004097/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004097/",
+    "lat": 34.828259,
+    "lng": 135.415589,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004074",
@@ -75932,7 +79644,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004074/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004074/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004074/",
+    "lat": 34.889398,
+    "lng": 135.228734,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004036",
@@ -75950,7 +79666,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004036/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004036/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004036/",
+    "lat": 34.648439,
+    "lng": 134.987863,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004485",
@@ -75969,7 +79689,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004485/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004485/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004485/",
+    "lat": 34.680435,
+    "lng": 134.935053,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004044",
@@ -75987,7 +79711,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004044/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004044/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004044/",
+    "lat": 34.75449,
+    "lng": 134.854572,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-000361",
@@ -76004,7 +79732,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/000361/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/000361/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/000361/",
+    "lat": 34.770833,
+    "lng": 134.8346,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004025",
@@ -76019,7 +79751,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004025/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004025/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004025/",
+    "lat": 34.695072,
+    "lng": 135.701581,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004075",
@@ -76034,7 +79770,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004075/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004075/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004075/",
+    "lat": 33.557081,
+    "lng": 133.547565,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004084",
@@ -76053,7 +79793,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004084/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004084/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004084/",
+    "lat": 33.574901,
+    "lng": 130.370157,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004452",
@@ -76073,7 +79817,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004452/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004452/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004452/",
+    "lat": 32.748116,
+    "lng": 129.872904,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-003968",
@@ -76088,7 +79836,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/003968/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/003968/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/003968/",
+    "lat": 32.458908,
+    "lng": 130.187322,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004065",
@@ -76103,7 +79855,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004065/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004065/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004065/",
+    "lat": 26.234951,
+    "lng": 127.685705,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-003967",
@@ -76118,7 +79874,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/003967/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/003967/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/003967/",
+    "lat": 39.288666,
+    "lng": 141.114461,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-konami-004028",
@@ -76135,7 +79895,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://information.konamisportsclub.jp/ksc/004028/",
-    "officialUrl": "https://information.konamisportsclub.jp/ksc/004028/"
+    "officialUrl": "https://information.konamisportsclub.jp/ksc/004028/",
+    "lat": 34.660757,
+    "lng": 133.921516,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-hibiya",
@@ -76153,7 +79917,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/hibiya/",
-    "officialUrl": "https://www.megalos.co.jp/hibiya/"
+    "officialUrl": "https://www.megalos.co.jp/hibiya/",
+    "lat": 35.672914,
+    "lng": 139.75997,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-koiwa",
@@ -76172,7 +79940,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/koiwa/",
-    "officialUrl": "https://www.megalos.co.jp/koiwa/"
+    "officialUrl": "https://www.megalos.co.jp/koiwa/",
+    "lat": 35.73307,
+    "lng": 139.88159,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-minamisunamachi",
@@ -76189,7 +79961,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/minamisunamachi/",
-    "officialUrl": "https://www.megalos.co.jp/minamisunamachi/"
+    "officialUrl": "https://www.megalos.co.jp/minamisunamachi/",
+    "lat": 35.664613,
+    "lng": 139.835609,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-mitaka",
@@ -76207,7 +79983,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/mitaka/",
-    "officialUrl": "https://www.megalos.co.jp/mitaka/"
+    "officialUrl": "https://www.megalos.co.jp/mitaka/",
+    "lat": 35.704553,
+    "lng": 139.560918,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-kichijoji",
@@ -76225,7 +80005,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/kichijoji/",
-    "officialUrl": "https://www.megalos.co.jp/kichijoji/"
+    "officialUrl": "https://www.megalos.co.jp/kichijoji/",
+    "lat": 35.703788,
+    "lng": 139.585947,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-musashi",
@@ -76242,7 +80026,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/musashi/",
-    "officialUrl": "https://www.megalos.co.jp/musashi/"
+    "officialUrl": "https://www.megalos.co.jp/musashi/",
+    "lat": 35.701578,
+    "lng": 139.513676,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-hachiouji",
@@ -76260,7 +80048,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/hachiouji/",
-    "officialUrl": "https://www.megalos.co.jp/hachiouji/"
+    "officialUrl": "https://www.megalos.co.jp/hachiouji/",
+    "lat": 35.653948,
+    "lng": 139.343298,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-chofu",
@@ -76278,7 +80070,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/chofu/",
-    "officialUrl": "https://www.megalos.co.jp/chofu/"
+    "officialUrl": "https://www.megalos.co.jp/chofu/",
+    "lat": 35.654728,
+    "lng": 139.544237,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-machida",
@@ -76296,7 +80092,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/machida/",
-    "officialUrl": "https://www.megalos.co.jp/machida/"
+    "officialUrl": "https://www.megalos.co.jp/machida/",
+    "lat": 35.54658,
+    "lng": 139.438906,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-katsushika",
@@ -76314,7 +80114,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/katsushika/",
-    "officialUrl": "https://www.megalos.co.jp/katsushika/"
+    "officialUrl": "https://www.megalos.co.jp/katsushika/",
+    "lat": 35.736715,
+    "lng": 139.839387,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-nakanobu",
@@ -76333,7 +80137,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/nakanobu/",
-    "officialUrl": "https://www.megalos.co.jp/nakanobu/"
+    "officialUrl": "https://www.megalos.co.jp/nakanobu/",
+    "lat": 35.606332,
+    "lng": 139.714298,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-kaminagaya",
@@ -76351,7 +80159,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/kaminagaya/",
-    "officialUrl": "https://www.megalos.co.jp/kaminagaya/"
+    "officialUrl": "https://www.megalos.co.jp/kaminagaya/",
+    "lat": 35.398975,
+    "lng": 139.572006,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-kanagawa",
@@ -76369,7 +80181,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/kanagawa/",
-    "officialUrl": "https://www.megalos.co.jp/kanagawa/"
+    "officialUrl": "https://www.megalos.co.jp/kanagawa/",
+    "lat": 35.489178,
+    "lng": 139.648988,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-tsunashima",
@@ -76387,7 +80203,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/tsunashima/",
-    "officialUrl": "https://www.megalos.co.jp/tsunashima/"
+    "officialUrl": "https://www.megalos.co.jp/tsunashima/",
+    "lat": 35.536866,
+    "lng": 139.629905,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-ichigao",
@@ -76423,7 +80243,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/saginuma/",
-    "officialUrl": "https://www.megalos.co.jp/saginuma/"
+    "officialUrl": "https://www.megalos.co.jp/saginuma/",
+    "lat": 35.576788,
+    "lng": 139.576804,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-sagamiono",
@@ -76440,7 +80264,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/sagamiono/",
-    "officialUrl": "https://www.megalos.co.jp/sagamiono/"
+    "officialUrl": "https://www.megalos.co.jp/sagamiono/",
+    "lat": 35.531068,
+    "lng": 139.434904,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-motoyawata",
@@ -76459,7 +80287,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/motoyawata/",
-    "officialUrl": "https://www.megalos.co.jp/motoyawata/"
+    "officialUrl": "https://www.megalos.co.jp/motoyawata/",
+    "lat": 35.718496,
+    "lng": 139.926678,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-kashiwa",
@@ -76477,7 +80309,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/kashiwa/",
-    "officialUrl": "https://www.megalos.co.jp/kashiwa/"
+    "officialUrl": "https://www.megalos.co.jp/kashiwa/",
+    "lat": 35.863196,
+    "lng": 139.978682,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-souka",
@@ -76495,7 +80331,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/souka/",
-    "officialUrl": "https://www.megalos.co.jp/souka/"
+    "officialUrl": "https://www.megalos.co.jp/souka/",
+    "lat": 35.83039,
+    "lng": 139.804947,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-hamamatsu",
@@ -76513,7 +80353,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/hamamatsu/",
-    "officialUrl": "https://www.megalos.co.jp/hamamatsu/"
+    "officialUrl": "https://www.megalos.co.jp/hamamatsu/",
+    "lat": 34.738379,
+    "lng": 137.760756,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-chikusa",
@@ -76531,7 +80375,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/chikusa/",
-    "officialUrl": "https://www.megalos.co.jp/chikusa/"
+    "officialUrl": "https://www.megalos.co.jp/chikusa/",
+    "lat": 35.162365,
+    "lng": 136.924775,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-yamato",
@@ -76549,7 +80397,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/yamato/",
-    "officialUrl": "https://www.megalos.co.jp/yamato/"
+    "officialUrl": "https://www.megalos.co.jp/yamato/",
+    "lat": 35.466808,
+    "lng": 139.459864,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-yokohama",
@@ -76584,7 +80436,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/tachikawa_kita/",
-    "officialUrl": "https://www.megalos.co.jp/tachikawa_kita/"
+    "officialUrl": "https://www.megalos.co.jp/tachikawa_kita/",
+    "lat": 35.701194,
+    "lng": 139.412,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-tachikawa_minami",
@@ -76601,7 +80457,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/tachikawa_kita/",
-    "officialUrl": "https://www.megalos.co.jp/tachikawa_kita/"
+    "officialUrl": "https://www.megalos.co.jp/tachikawa_kita/",
+    "lat": 35.696017,
+    "lng": 139.412968,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-kotoni",
@@ -76619,7 +80479,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/kotoni/",
-    "officialUrl": "https://www.central.co.jp/club/kotoni/"
+    "officialUrl": "https://www.central.co.jp/club/kotoni/",
+    "lat": 43.08169,
+    "lng": 141.30855,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-sapporo",
@@ -76636,7 +80500,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/sapporo/",
-    "officialUrl": "https://www.central.co.jp/club/sapporo/"
+    "officialUrl": "https://www.central.co.jp/club/sapporo/",
+    "lat": 43.054194,
+    "lng": 141.342958,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-higashinaebo",
@@ -76653,7 +80521,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/higashinaebo/",
-    "officialUrl": "https://www.central.co.jp/club/higashinaebo/"
+    "officialUrl": "https://www.central.co.jp/club/higashinaebo/",
+    "lat": 43.087064,
+    "lng": 141.4044,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-kg-yamahana",
@@ -76671,7 +80543,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/kg-yamahana/",
-    "officialUrl": "https://www.central.co.jp/club/kg-yamahana/"
+    "officialUrl": "https://www.central.co.jp/club/kg-yamahana/",
+    "lat": 43.030204,
+    "lng": 141.342516,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-morioka",
@@ -76689,7 +80565,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/morioka/",
-    "officialUrl": "https://www.central.co.jp/club/morioka/"
+    "officialUrl": "https://www.central.co.jp/club/morioka/",
+    "lat": 39.703779,
+    "lng": 141.135799,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-kitasendai",
@@ -76707,7 +80587,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/kitasendai/",
-    "officialUrl": "https://www.central.co.jp/club/kitasendai/"
+    "officialUrl": "https://www.central.co.jp/club/kitasendai/",
+    "lat": 38.279498,
+    "lng": 140.871348,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-izumi",
@@ -76724,7 +80608,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/izumi/",
-    "officialUrl": "https://www.central.co.jp/club/izumi/"
+    "officialUrl": "https://www.central.co.jp/club/izumi/",
+    "lat": 38.320487,
+    "lng": 140.881204,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-minamikoizumi",
@@ -76742,7 +80630,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/minamikoizumi/",
-    "officialUrl": "https://www.central.co.jp/club/minamikoizumi/"
+    "officialUrl": "https://www.central.co.jp/club/minamikoizumi/",
+    "lat": 38.242653,
+    "lng": 140.91583,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-natoriminamisendai",
@@ -76759,7 +80651,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/natoriminamisendai/",
-    "officialUrl": "https://www.central.co.jp/club/natoriminamisendai/"
+    "officialUrl": "https://www.central.co.jp/club/natoriminamisendai/",
+    "lat": 38.184384,
+    "lng": 140.888481,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-higashine",
@@ -76776,7 +80672,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/higashine/",
-    "officialUrl": "https://www.central.co.jp/club/higashine/"
+    "officialUrl": "https://www.central.co.jp/club/higashine/",
+    "lat": 38.433356,
+    "lng": 140.391557,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-fukushima",
@@ -76795,7 +80695,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/fukushima/",
-    "officialUrl": "https://www.central.co.jp/club/fukushima/"
+    "officialUrl": "https://www.central.co.jp/club/fukushima/",
+    "lat": 37.754859,
+    "lng": 140.460225,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-utsunomiya-f",
@@ -76831,7 +80735,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/takasaki/",
-    "officialUrl": "https://www.central.co.jp/club/takasaki/"
+    "officialUrl": "https://www.central.co.jp/club/takasaki/",
+    "lat": 36.325926,
+    "lng": 139.015871,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-maebashi",
@@ -76850,7 +80758,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/maebashi/",
-    "officialUrl": "https://www.central.co.jp/club/maebashi/"
+    "officialUrl": "https://www.central.co.jp/club/maebashi/",
+    "lat": 36.383545,
+    "lng": 139.093795,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-kitamoto",
@@ -76869,7 +80781,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/kitamoto/",
-    "officialUrl": "https://www.central.co.jp/club/kitamoto/"
+    "officialUrl": "https://www.central.co.jp/club/kitamoto/",
+    "lat": 36.010638,
+    "lng": 139.552909,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-koshigaya_lt",
@@ -76886,7 +80802,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/koshigaya_lt/",
-    "officialUrl": "https://www.central.co.jp/club/koshigaya_lt/"
+    "officialUrl": "https://www.central.co.jp/club/koshigaya_lt/",
+    "lat": 35.874364,
+    "lng": 139.816953,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-shiki",
@@ -76904,7 +80824,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/shiki/",
-    "officialUrl": "https://www.central.co.jp/club/shiki/"
+    "officialUrl": "https://www.central.co.jp/club/shiki/",
+    "lat": 35.825699,
+    "lng": 139.577548,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-misato",
@@ -76922,7 +80846,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/misato/",
-    "officialUrl": "https://www.central.co.jp/club/misato/"
+    "officialUrl": "https://www.central.co.jp/club/misato/",
+    "lat": 35.852755,
+    "lng": 139.864801,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-ichikawa",
@@ -76940,7 +80868,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/ichikawa/",
-    "officialUrl": "https://www.central.co.jp/club/ichikawa/"
+    "officialUrl": "https://www.central.co.jp/club/ichikawa/",
+    "lat": 35.729456,
+    "lng": 139.909881,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-kashiwa",
@@ -76959,7 +80891,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/kashiwa/",
-    "officialUrl": "https://www.central.co.jp/club/kashiwa/"
+    "officialUrl": "https://www.central.co.jp/club/kashiwa/",
+    "lat": 35.864426,
+    "lng": 139.969155,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-tokiwadai",
@@ -76978,7 +80914,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/tokiwadai/",
-    "officialUrl": "https://www.central.co.jp/club/tokiwadai/"
+    "officialUrl": "https://www.central.co.jp/club/tokiwadai/",
+    "lat": 35.76407,
+    "lng": 139.687118,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-kiyose",
@@ -76996,7 +80936,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/kiyose/",
-    "officialUrl": "https://www.central.co.jp/club/kiyose/"
+    "officialUrl": "https://www.central.co.jp/club/kiyose/",
+    "lat": 35.774455,
+    "lng": 139.51869,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-omori",
@@ -77015,7 +80959,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/omori/",
-    "officialUrl": "https://www.central.co.jp/club/omori/"
+    "officialUrl": "https://www.central.co.jp/club/omori/",
+    "lat": 35.586807,
+    "lng": 139.727601,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-higashijujo",
@@ -77034,7 +80982,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/higashijujo/",
-    "officialUrl": "https://www.central.co.jp/club/higashijujo/"
+    "officialUrl": "https://www.central.co.jp/club/higashijujo/",
+    "lat": 35.763065,
+    "lng": 139.731875,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-yoga",
@@ -77052,7 +81004,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/yoga/",
-    "officialUrl": "https://www.central.co.jp/club/yoga/"
+    "officialUrl": "https://www.central.co.jp/club/yoga/",
+    "lat": 35.625575,
+    "lng": 139.633867,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-minamiaoyama",
@@ -77069,7 +81025,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/minamiaoyama/",
-    "officialUrl": "https://www.central.co.jp/club/minamiaoyama/"
+    "officialUrl": "https://www.central.co.jp/club/minamiaoyama/",
+    "lat": 35.661966,
+    "lng": 139.716037,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-shinkawasaki",
@@ -77086,7 +81046,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/shinkawasaki/",
-    "officialUrl": "https://www.central.co.jp/club/shinkawasaki/"
+    "officialUrl": "https://www.central.co.jp/club/shinkawasaki/",
+    "lat": 35.546882,
+    "lng": 139.670104,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-mizonokuchi",
@@ -77104,7 +81068,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/mizonokuchi/",
-    "officialUrl": "https://www.central.co.jp/club/mizonokuchi/"
+    "officialUrl": "https://www.central.co.jp/club/mizonokuchi/",
+    "lat": 35.601223,
+    "lng": 139.610748,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-musashikosugi",
@@ -77122,7 +81090,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/musashikosugi/",
-    "officialUrl": "https://www.central.co.jp/club/musashikosugi/"
+    "officialUrl": "https://www.central.co.jp/club/musashikosugi/",
+    "lat": 35.57366,
+    "lng": 139.661898,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-hiratsuka",
@@ -77139,7 +81111,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/hiratsuka/",
-    "officialUrl": "https://www.central.co.jp/club/hiratsuka/"
+    "officialUrl": "https://www.central.co.jp/club/hiratsuka/",
+    "lat": 35.329564,
+    "lng": 139.350755,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-hachioji",
@@ -77157,7 +81133,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/hachioji/",
-    "officialUrl": "https://www.central.co.jp/club/hachioji/"
+    "officialUrl": "https://www.central.co.jp/club/hachioji/",
+    "lat": 35.660872,
+    "lng": 139.341145,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cw-hiyoshi",
@@ -77175,7 +81155,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cw-hiyoshi/",
-    "officialUrl": "https://www.central.co.jp/club/cw-hiyoshi/"
+    "officialUrl": "https://www.central.co.jp/club/cw-hiyoshi/",
+    "lat": 35.551671,
+    "lng": 139.650131,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-suminoe",
@@ -77192,7 +81176,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/suminoe/",
-    "officialUrl": "https://www.central.co.jp/club/suminoe/"
+    "officialUrl": "https://www.central.co.jp/club/suminoe/",
+    "lat": 34.605812,
+    "lng": 135.486636,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-miyakojima",
@@ -77209,7 +81197,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/miyakojima/",
-    "officialUrl": "https://www.central.co.jp/club/miyakojima/"
+    "officialUrl": "https://www.central.co.jp/club/miyakojima/",
+    "lat": 34.716235,
+    "lng": 135.526143,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-fuchu",
@@ -77226,7 +81218,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/fuchu/",
-    "officialUrl": "https://www.central.co.jp/club/fuchu/"
+    "officialUrl": "https://www.central.co.jp/club/fuchu/",
+    "lat": 35.669593,
+    "lng": 139.485513,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop109",
@@ -77243,7 +81239,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop109",
-    "officialUrl": "https://shops.fiteasy.jp/shop109"
+    "officialUrl": "https://shops.fiteasy.jp/shop109",
+    "lat": 35.157665,
+    "lng": 136.892329,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop117",
@@ -77260,7 +81260,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop117",
-    "officialUrl": "https://shops.fiteasy.jp/shop117"
+    "officialUrl": "https://shops.fiteasy.jp/shop117",
+    "lat": 34.875889,
+    "lng": 137.061836,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop118",
@@ -77277,7 +81281,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop118",
-    "officialUrl": "https://shops.fiteasy.jp/shop118"
+    "officialUrl": "https://shops.fiteasy.jp/shop118",
+    "lat": 35.168213,
+    "lng": 136.905198,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop120",
@@ -77294,7 +81302,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop120",
-    "officialUrl": "https://shops.fiteasy.jp/shop120"
+    "officialUrl": "https://shops.fiteasy.jp/shop120",
+    "lat": 34.746385,
+    "lng": 137.912342,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop121",
@@ -77311,7 +81323,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop121",
-    "officialUrl": "https://shops.fiteasy.jp/shop121"
+    "officialUrl": "https://shops.fiteasy.jp/shop121",
+    "lat": 35.156623,
+    "lng": 137.019002,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop122",
@@ -77328,7 +81344,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop122",
-    "officialUrl": "https://shops.fiteasy.jp/shop122"
+    "officialUrl": "https://shops.fiteasy.jp/shop122",
+    "lat": 35.308427,
+    "lng": 139.251331,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop123",
@@ -77345,7 +81365,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop123",
-    "officialUrl": "https://shops.fiteasy.jp/shop123"
+    "officialUrl": "https://shops.fiteasy.jp/shop123",
+    "lat": 35.377139,
+    "lng": 136.588378,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop125",
@@ -77362,7 +81386,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop125",
-    "officialUrl": "https://shops.fiteasy.jp/shop125"
+    "officialUrl": "https://shops.fiteasy.jp/shop125",
+    "lat": 43.001697,
+    "lng": 141.437799,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop126",
@@ -77379,7 +81407,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop126",
-    "officialUrl": "https://shops.fiteasy.jp/shop126"
+    "officialUrl": "https://shops.fiteasy.jp/shop126",
+    "lat": 36.031592,
+    "lng": 139.406887,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop127",
@@ -77396,7 +81428,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop127",
-    "officialUrl": "https://shops.fiteasy.jp/shop127"
+    "officialUrl": "https://shops.fiteasy.jp/shop127",
+    "lat": 35.012371,
+    "lng": 137.018979,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop128",
@@ -77413,7 +81449,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop128",
-    "officialUrl": "https://shops.fiteasy.jp/shop128"
+    "officialUrl": "https://shops.fiteasy.jp/shop128",
+    "lat": 35.129361,
+    "lng": 136.986397,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop129",
@@ -77447,7 +81487,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop131",
-    "officialUrl": "https://shops.fiteasy.jp/shop131"
+    "officialUrl": "https://shops.fiteasy.jp/shop131",
+    "lat": 35.316697,
+    "lng": 136.765814,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop132",
@@ -77464,7 +81508,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop132",
-    "officialUrl": "https://shops.fiteasy.jp/shop132"
+    "officialUrl": "https://shops.fiteasy.jp/shop132",
+    "lat": 34.979022,
+    "lng": 136.874065,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop133",
@@ -77481,7 +81529,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop133",
-    "officialUrl": "https://shops.fiteasy.jp/shop133"
+    "officialUrl": "https://shops.fiteasy.jp/shop133",
+    "lat": 35.128904,
+    "lng": 137.172192,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop134",
@@ -77498,7 +81550,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop134",
-    "officialUrl": "https://shops.fiteasy.jp/shop134"
+    "officialUrl": "https://shops.fiteasy.jp/shop134",
+    "lat": 31.633696,
+    "lng": 130.393265,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop135",
@@ -77515,7 +81571,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop135",
-    "officialUrl": "https://shops.fiteasy.jp/shop135"
+    "officialUrl": "https://shops.fiteasy.jp/shop135",
+    "lat": 34.689982,
+    "lng": 137.567176,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop136",
@@ -77532,7 +81592,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop136",
-    "officialUrl": "https://shops.fiteasy.jp/shop136"
+    "officialUrl": "https://shops.fiteasy.jp/shop136",
+    "lat": 34.95055,
+    "lng": 137.156774,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop137",
@@ -77549,7 +81613,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop137",
-    "officialUrl": "https://shops.fiteasy.jp/shop137"
+    "officialUrl": "https://shops.fiteasy.jp/shop137",
+    "lat": 34.977915,
+    "lng": 137.086887,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop138",
@@ -77566,7 +81634,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop138",
-    "officialUrl": "https://shops.fiteasy.jp/shop138"
+    "officialUrl": "https://shops.fiteasy.jp/shop138",
+    "lat": 43.105242,
+    "lng": 141.369856,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop139",
@@ -77583,7 +81655,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop139",
-    "officialUrl": "https://shops.fiteasy.jp/shop139"
+    "officialUrl": "https://shops.fiteasy.jp/shop139",
+    "lat": 35.37782,
+    "lng": 136.623029,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop140",
@@ -77600,7 +81676,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop140",
-    "officialUrl": "https://shops.fiteasy.jp/shop140"
+    "officialUrl": "https://shops.fiteasy.jp/shop140",
+    "lat": 35.736128,
+    "lng": 139.517627,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop141",
@@ -77651,7 +81731,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop143",
-    "officialUrl": "https://shops.fiteasy.jp/shop143"
+    "officialUrl": "https://shops.fiteasy.jp/shop143",
+    "lat": 35.167977,
+    "lng": 136.801593,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop144",
@@ -77668,7 +81752,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop144",
-    "officialUrl": "https://shops.fiteasy.jp/shop144"
+    "officialUrl": "https://shops.fiteasy.jp/shop144",
+    "lat": 35.772735,
+    "lng": 139.308211,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop145",
@@ -77685,7 +81773,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop145",
-    "officialUrl": "https://shops.fiteasy.jp/shop145"
+    "officialUrl": "https://shops.fiteasy.jp/shop145",
+    "lat": 36.070304,
+    "lng": 139.689362,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop146",
@@ -77702,7 +81794,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop146",
-    "officialUrl": "https://shops.fiteasy.jp/shop146"
+    "officialUrl": "https://shops.fiteasy.jp/shop146",
+    "lat": 35.067703,
+    "lng": 137.123775,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop147",
@@ -77719,7 +81815,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop147",
-    "officialUrl": "https://shops.fiteasy.jp/shop147"
+    "officialUrl": "https://shops.fiteasy.jp/shop147",
+    "lat": 35.086334,
+    "lng": 137.178827,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop148",
@@ -77736,7 +81836,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop148",
-    "officialUrl": "https://shops.fiteasy.jp/shop148"
+    "officialUrl": "https://shops.fiteasy.jp/shop148",
+    "lat": 35.087701,
+    "lng": 136.974172,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop149",
@@ -77753,7 +81857,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop149",
-    "officialUrl": "https://shops.fiteasy.jp/shop149"
+    "officialUrl": "https://shops.fiteasy.jp/shop149",
+    "lat": 35.179943,
+    "lng": 136.983055,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop150",
@@ -77770,7 +81878,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop150",
-    "officialUrl": "https://shops.fiteasy.jp/shop150"
+    "officialUrl": "https://shops.fiteasy.jp/shop150",
+    "lat": 35.334023,
+    "lng": 137.120988,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop151",
@@ -77787,7 +81899,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop151",
-    "officialUrl": "https://shops.fiteasy.jp/shop151"
+    "officialUrl": "https://shops.fiteasy.jp/shop151",
+    "lat": 39.721497,
+    "lng": 140.148252,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop152",
@@ -77804,7 +81920,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop152",
-    "officialUrl": "https://shops.fiteasy.jp/shop152"
+    "officialUrl": "https://shops.fiteasy.jp/shop152",
+    "lat": 35.007598,
+    "lng": 136.657549,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop153",
@@ -77821,7 +81941,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop153",
-    "officialUrl": "https://shops.fiteasy.jp/shop153"
+    "officialUrl": "https://shops.fiteasy.jp/shop153",
+    "lat": 34.717738,
+    "lng": 137.857784,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop155",
@@ -77838,7 +81962,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop155",
-    "officialUrl": "https://shops.fiteasy.jp/shop155"
+    "officialUrl": "https://shops.fiteasy.jp/shop155",
+    "lat": 34.973974,
+    "lng": 138.386846,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop156",
@@ -77855,7 +81983,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop156",
-    "officialUrl": "https://shops.fiteasy.jp/shop156"
+    "officialUrl": "https://shops.fiteasy.jp/shop156",
+    "lat": 35.164037,
+    "lng": 136.904685,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop157",
@@ -77872,7 +82004,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop157",
-    "officialUrl": "https://shops.fiteasy.jp/shop157"
+    "officialUrl": "https://shops.fiteasy.jp/shop157",
+    "lat": 34.475074,
+    "lng": 133.37016,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop159",
@@ -77889,7 +82025,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop159",
-    "officialUrl": "https://shops.fiteasy.jp/shop159"
+    "officialUrl": "https://shops.fiteasy.jp/shop159",
+    "lat": 35.121057,
+    "lng": 137.019692,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop160",
@@ -77906,7 +82046,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop160",
-    "officialUrl": "https://shops.fiteasy.jp/shop160"
+    "officialUrl": "https://shops.fiteasy.jp/shop160",
+    "lat": 34.752456,
+    "lng": 137.379921,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop161",
@@ -77923,7 +82067,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop161",
-    "officialUrl": "https://shops.fiteasy.jp/shop161"
+    "officialUrl": "https://shops.fiteasy.jp/shop161",
+    "lat": 35.281412,
+    "lng": 136.864735,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop162",
@@ -77940,7 +82088,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop162",
-    "officialUrl": "https://shops.fiteasy.jp/shop162"
+    "officialUrl": "https://shops.fiteasy.jp/shop162",
+    "lat": 36.341724,
+    "lng": 139.381215,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop163",
@@ -77957,7 +82109,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop163",
-    "officialUrl": "https://shops.fiteasy.jp/shop163"
+    "officialUrl": "https://shops.fiteasy.jp/shop163",
+    "lat": 36.306468,
+    "lng": 136.359042,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop164",
@@ -77974,7 +82130,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop164",
-    "officialUrl": "https://shops.fiteasy.jp/shop164"
+    "officialUrl": "https://shops.fiteasy.jp/shop164",
+    "lat": 32.932873,
+    "lng": 129.956105,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop165",
@@ -77991,7 +82151,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop165",
-    "officialUrl": "https://shops.fiteasy.jp/shop165"
+    "officialUrl": "https://shops.fiteasy.jp/shop165",
+    "lat": 34.816509,
+    "lng": 137.381483,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop167",
@@ -78008,7 +82172,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop167",
-    "officialUrl": "https://shops.fiteasy.jp/shop167"
+    "officialUrl": "https://shops.fiteasy.jp/shop167",
+    "lat": 35.174776,
+    "lng": 137.025868,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop169",
@@ -78025,7 +82193,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop169",
-    "officialUrl": "https://shops.fiteasy.jp/shop169"
+    "officialUrl": "https://shops.fiteasy.jp/shop169",
+    "lat": 34.87059,
+    "lng": 137.044274,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop170",
@@ -78042,7 +82214,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop170",
-    "officialUrl": "https://shops.fiteasy.jp/shop170"
+    "officialUrl": "https://shops.fiteasy.jp/shop170",
+    "lat": 33.658144,
+    "lng": 130.428044,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop171",
@@ -78059,7 +82235,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop171",
-    "officialUrl": "https://shops.fiteasy.jp/shop171"
+    "officialUrl": "https://shops.fiteasy.jp/shop171",
+    "lat": 35.225228,
+    "lng": 138.624705,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop172",
@@ -78076,7 +82256,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop172",
-    "officialUrl": "https://shops.fiteasy.jp/shop172"
+    "officialUrl": "https://shops.fiteasy.jp/shop172",
+    "lat": 35.28882,
+    "lng": 136.26092,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop173",
@@ -78093,7 +82277,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop173",
-    "officialUrl": "https://shops.fiteasy.jp/shop173"
+    "officialUrl": "https://shops.fiteasy.jp/shop173",
+    "lat": 35.368756,
+    "lng": 136.746635,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop174",
@@ -78110,7 +82298,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop174",
-    "officialUrl": "https://shops.fiteasy.jp/shop174"
+    "officialUrl": "https://shops.fiteasy.jp/shop174",
+    "lat": 34.896323,
+    "lng": 136.852577,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop175",
@@ -78127,7 +82319,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop175",
-    "officialUrl": "https://shops.fiteasy.jp/shop175"
+    "officialUrl": "https://shops.fiteasy.jp/shop175",
+    "lat": 35.144072,
+    "lng": 136.854042,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop176",
@@ -78144,7 +82340,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop176",
-    "officialUrl": "https://shops.fiteasy.jp/shop176"
+    "officialUrl": "https://shops.fiteasy.jp/shop176",
+    "lat": 35.290723,
+    "lng": 136.908331,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop177",
@@ -78161,7 +82361,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop177",
-    "officialUrl": "https://shops.fiteasy.jp/shop177"
+    "officialUrl": "https://shops.fiteasy.jp/shop177",
+    "lat": 31.636329,
+    "lng": 130.571291,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop178",
@@ -78178,7 +82382,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop178",
-    "officialUrl": "https://shops.fiteasy.jp/shop178"
+    "officialUrl": "https://shops.fiteasy.jp/shop178",
+    "lat": 35.117787,
+    "lng": 138.897347,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop179",
@@ -78195,7 +82403,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop179",
-    "officialUrl": "https://shops.fiteasy.jp/shop179"
+    "officialUrl": "https://shops.fiteasy.jp/shop179",
+    "lat": 35.738588,
+    "lng": 139.638993,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop180",
@@ -78212,7 +82424,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop180",
-    "officialUrl": "https://shops.fiteasy.jp/shop180"
+    "officialUrl": "https://shops.fiteasy.jp/shop180",
+    "lat": 39.773726,
+    "lng": 140.068692,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop182",
@@ -78229,7 +82445,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop182",
-    "officialUrl": "https://shops.fiteasy.jp/shop182"
+    "officialUrl": "https://shops.fiteasy.jp/shop182",
+    "lat": 35.250957,
+    "lng": 136.778955,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop183",
@@ -78246,7 +82466,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop183",
-    "officialUrl": "https://shops.fiteasy.jp/shop183"
+    "officialUrl": "https://shops.fiteasy.jp/shop183",
+    "lat": 40.600315,
+    "lng": 140.508299,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop185",
@@ -78263,7 +82487,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop185",
-    "officialUrl": "https://shops.fiteasy.jp/shop185"
+    "officialUrl": "https://shops.fiteasy.jp/shop185",
+    "lat": 36.338027,
+    "lng": 139.15421,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop186",
@@ -78280,7 +82508,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop186",
-    "officialUrl": "https://shops.fiteasy.jp/shop186"
+    "officialUrl": "https://shops.fiteasy.jp/shop186",
+    "lat": 35.197659,
+    "lng": 136.960692,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop189",
@@ -78297,7 +82529,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop189",
-    "officialUrl": "https://shops.fiteasy.jp/shop189"
+    "officialUrl": "https://shops.fiteasy.jp/shop189",
+    "lat": 33.570585,
+    "lng": 133.530247,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop190",
@@ -78314,7 +82550,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop190",
-    "officialUrl": "https://shops.fiteasy.jp/shop190"
+    "officialUrl": "https://shops.fiteasy.jp/shop190",
+    "lat": 35.166375,
+    "lng": 136.927019,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop191",
@@ -78331,7 +82571,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop191",
-    "officialUrl": "https://shops.fiteasy.jp/shop191"
+    "officialUrl": "https://shops.fiteasy.jp/shop191",
+    "lat": 36.192982,
+    "lng": 139.736647,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop192",
@@ -78348,7 +82592,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop192",
-    "officialUrl": "https://shops.fiteasy.jp/shop192"
+    "officialUrl": "https://shops.fiteasy.jp/shop192",
+    "lat": 33.768959,
+    "lng": 130.494535,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop193",
@@ -78365,7 +82613,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop193",
-    "officialUrl": "https://shops.fiteasy.jp/shop193"
+    "officialUrl": "https://shops.fiteasy.jp/shop193",
+    "lat": 35.374985,
+    "lng": 139.234704,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop194",
@@ -78382,7 +82634,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop194",
-    "officialUrl": "https://shops.fiteasy.jp/shop194"
+    "officialUrl": "https://shops.fiteasy.jp/shop194",
+    "lat": 33.552064,
+    "lng": 130.376129,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop195",
@@ -78399,7 +82655,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop195",
-    "officialUrl": "https://shops.fiteasy.jp/shop195"
+    "officialUrl": "https://shops.fiteasy.jp/shop195",
+    "lat": 35.308147,
+    "lng": 136.7127,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop196",
@@ -78416,7 +82676,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop196",
-    "officialUrl": "https://shops.fiteasy.jp/shop196"
+    "officialUrl": "https://shops.fiteasy.jp/shop196",
+    "lat": 34.85162,
+    "lng": 136.455272,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop197",
@@ -78433,7 +82697,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop197",
-    "officialUrl": "https://shops.fiteasy.jp/shop197"
+    "officialUrl": "https://shops.fiteasy.jp/shop197",
+    "lat": 26.228891,
+    "lng": 127.690102,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop198",
@@ -78467,7 +82735,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop199",
-    "officialUrl": "https://shops.fiteasy.jp/shop199"
+    "officialUrl": "https://shops.fiteasy.jp/shop199",
+    "lat": 32.832494,
+    "lng": 130.052533,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop201",
@@ -78484,7 +82756,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop201",
-    "officialUrl": "https://shops.fiteasy.jp/shop201"
+    "officialUrl": "https://shops.fiteasy.jp/shop201",
+    "lat": 31.520252,
+    "lng": 130.523313,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop202",
@@ -78501,7 +82777,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop202",
-    "officialUrl": "https://shops.fiteasy.jp/shop202"
+    "officialUrl": "https://shops.fiteasy.jp/shop202",
+    "lat": 34.444382,
+    "lng": 133.237215,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop203",
@@ -78535,7 +82815,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop204",
-    "officialUrl": "https://shops.fiteasy.jp/shop204"
+    "officialUrl": "https://shops.fiteasy.jp/shop204",
+    "lat": 34.814363,
+    "lng": 135.580341,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop205",
@@ -78552,7 +82836,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop205",
-    "officialUrl": "https://shops.fiteasy.jp/shop205"
+    "officialUrl": "https://shops.fiteasy.jp/shop205",
+    "lat": 34.814829,
+    "lng": 137.191507,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop206",
@@ -78569,7 +82857,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop206",
-    "officialUrl": "https://shops.fiteasy.jp/shop206"
+    "officialUrl": "https://shops.fiteasy.jp/shop206",
+    "lat": 35.481239,
+    "lng": 136.930955,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop207",
@@ -78603,7 +82895,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop208",
-    "officialUrl": "https://shops.fiteasy.jp/shop208"
+    "officialUrl": "https://shops.fiteasy.jp/shop208",
+    "lat": 35.845323,
+    "lng": 139.625187,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop209",
@@ -78620,7 +82916,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop209",
-    "officialUrl": "https://shops.fiteasy.jp/shop209"
+    "officialUrl": "https://shops.fiteasy.jp/shop209",
+    "lat": 35.345258,
+    "lng": 136.870569,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop210",
@@ -78654,7 +82954,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop213",
-    "officialUrl": "https://shops.fiteasy.jp/shop213"
+    "officialUrl": "https://shops.fiteasy.jp/shop213",
+    "lat": 33.579566,
+    "lng": 130.253315,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop214",
@@ -78671,7 +82975,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop214",
-    "officialUrl": "https://shops.fiteasy.jp/shop214"
+    "officialUrl": "https://shops.fiteasy.jp/shop214",
+    "lat": 34.734644,
+    "lng": 137.398458,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop215",
@@ -78688,7 +82996,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop215",
-    "officialUrl": "https://shops.fiteasy.jp/shop215"
+    "officialUrl": "https://shops.fiteasy.jp/shop215",
+    "lat": 34.859159,
+    "lng": 136.586885,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop216",
@@ -78705,7 +83017,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop216",
-    "officialUrl": "https://shops.fiteasy.jp/shop216"
+    "officialUrl": "https://shops.fiteasy.jp/shop216",
+    "lat": 34.98451,
+    "lng": 137.163432,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop217",
@@ -78722,7 +83038,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop217",
-    "officialUrl": "https://shops.fiteasy.jp/shop217"
+    "officialUrl": "https://shops.fiteasy.jp/shop217",
+    "lat": 34.928854,
+    "lng": 136.995207,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop218",
@@ -78756,7 +83076,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop219",
-    "officialUrl": "https://shops.fiteasy.jp/shop219"
+    "officialUrl": "https://shops.fiteasy.jp/shop219",
+    "lat": 34.903922,
+    "lng": 135.190523,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop221",
@@ -78773,7 +83097,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop221",
-    "officialUrl": "https://shops.fiteasy.jp/shop221"
+    "officialUrl": "https://shops.fiteasy.jp/shop221",
+    "lat": 35.210903,
+    "lng": 136.910516,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop222",
@@ -78790,7 +83118,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop222",
-    "officialUrl": "https://shops.fiteasy.jp/shop222"
+    "officialUrl": "https://shops.fiteasy.jp/shop222",
+    "lat": 31.738716,
+    "lng": 131.070989,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop223",
@@ -78807,7 +83139,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop223",
-    "officialUrl": "https://shops.fiteasy.jp/shop223"
+    "officialUrl": "https://shops.fiteasy.jp/shop223",
+    "lat": 35.100674,
+    "lng": 138.870899,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop224",
@@ -78824,7 +83160,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop224",
-    "officialUrl": "https://shops.fiteasy.jp/shop224"
+    "officialUrl": "https://shops.fiteasy.jp/shop224",
+    "lat": 35.657292,
+    "lng": 139.70177,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop225",
@@ -78841,7 +83181,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop225",
-    "officialUrl": "https://shops.fiteasy.jp/shop225"
+    "officialUrl": "https://shops.fiteasy.jp/shop225",
+    "lat": 35.501817,
+    "lng": 136.787841,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop226",
@@ -78858,7 +83202,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop226",
-    "officialUrl": "https://shops.fiteasy.jp/shop226"
+    "officialUrl": "https://shops.fiteasy.jp/shop226",
+    "lat": 35.355234,
+    "lng": 136.630992,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop227",
@@ -78875,7 +83223,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop227",
-    "officialUrl": "https://shops.fiteasy.jp/shop227"
+    "officialUrl": "https://shops.fiteasy.jp/shop227",
+    "lat": 35.622981,
+    "lng": 139.685258,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop228",
@@ -78892,7 +83244,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop228",
-    "officialUrl": "https://shops.fiteasy.jp/shop228"
+    "officialUrl": "https://shops.fiteasy.jp/shop228",
+    "lat": 35.22485,
+    "lng": 136.63261,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop230",
@@ -78909,7 +83265,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop230",
-    "officialUrl": "https://shops.fiteasy.jp/shop230"
+    "officialUrl": "https://shops.fiteasy.jp/shop230",
+    "lat": 35.777199,
+    "lng": 139.630979,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop231",
@@ -78926,7 +83286,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop231",
-    "officialUrl": "https://shops.fiteasy.jp/shop231"
+    "officialUrl": "https://shops.fiteasy.jp/shop231",
+    "lat": 34.559935,
+    "lng": 136.526743,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop232",
@@ -78943,7 +83307,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop232",
-    "officialUrl": "https://shops.fiteasy.jp/shop232"
+    "officialUrl": "https://shops.fiteasy.jp/shop232",
+    "lat": 35.698193,
+    "lng": 139.876149,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop233",
@@ -78960,7 +83328,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop233",
-    "officialUrl": "https://shops.fiteasy.jp/shop233"
+    "officialUrl": "https://shops.fiteasy.jp/shop233",
+    "lat": 34.875267,
+    "lng": 136.919793,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop234",
@@ -78977,7 +83349,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop234",
-    "officialUrl": "https://shops.fiteasy.jp/shop234"
+    "officialUrl": "https://shops.fiteasy.jp/shop234",
+    "lat": 33.514252,
+    "lng": 130.459779,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop235",
@@ -78994,7 +83370,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop235",
-    "officialUrl": "https://shops.fiteasy.jp/shop235"
+    "officialUrl": "https://shops.fiteasy.jp/shop235",
+    "lat": 35.094594,
+    "lng": 136.930399,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop236",
@@ -79011,7 +83391,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop236",
-    "officialUrl": "https://shops.fiteasy.jp/shop236"
+    "officialUrl": "https://shops.fiteasy.jp/shop236",
+    "lat": 35.176679,
+    "lng": 136.729692,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop238",
@@ -79028,7 +83412,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop238",
-    "officialUrl": "https://shops.fiteasy.jp/shop238"
+    "officialUrl": "https://shops.fiteasy.jp/shop238",
+    "lat": 35.731373,
+    "lng": 139.708967,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop239",
@@ -79045,7 +83433,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop239",
-    "officialUrl": "https://shops.fiteasy.jp/shop239"
+    "officialUrl": "https://shops.fiteasy.jp/shop239",
+    "lat": 35.431842,
+    "lng": 137.065006,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop240",
@@ -79079,7 +83471,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop242",
-    "officialUrl": "https://shops.fiteasy.jp/shop242"
+    "officialUrl": "https://shops.fiteasy.jp/shop242",
+    "lat": 34.769162,
+    "lng": 137.711811,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop243",
@@ -79096,7 +83492,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop243",
-    "officialUrl": "https://shops.fiteasy.jp/shop243"
+    "officialUrl": "https://shops.fiteasy.jp/shop243",
+    "lat": 35.20814,
+    "lng": 136.868831,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop244",
@@ -79113,7 +83513,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop244",
-    "officialUrl": "https://shops.fiteasy.jp/shop244"
+    "officialUrl": "https://shops.fiteasy.jp/shop244",
+    "lat": 34.026142,
+    "lng": 134.555503,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop245",
@@ -79130,7 +83534,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop245",
-    "officialUrl": "https://shops.fiteasy.jp/shop245"
+    "officialUrl": "https://shops.fiteasy.jp/shop245",
+    "lat": 34.609043,
+    "lng": 135.520935,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop246",
@@ -79147,7 +83555,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop246",
-    "officialUrl": "https://shops.fiteasy.jp/shop246"
+    "officialUrl": "https://shops.fiteasy.jp/shop246",
+    "lat": 34.696207,
+    "lng": 135.500088,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop247",
@@ -79181,7 +83593,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop248",
-    "officialUrl": "https://shops.fiteasy.jp/shop248"
+    "officialUrl": "https://shops.fiteasy.jp/shop248",
+    "lat": 39.693462,
+    "lng": 141.153143,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop249",
@@ -79198,7 +83614,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop249",
-    "officialUrl": "https://shops.fiteasy.jp/shop249"
+    "officialUrl": "https://shops.fiteasy.jp/shop249",
+    "lat": 35.627963,
+    "lng": 139.724478,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop250",
@@ -79215,7 +83635,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop250",
-    "officialUrl": "https://shops.fiteasy.jp/shop250"
+    "officialUrl": "https://shops.fiteasy.jp/shop250",
+    "lat": 35.168694,
+    "lng": 136.913745,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop251",
@@ -79232,7 +83656,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop251",
-    "officialUrl": "https://shops.fiteasy.jp/shop251"
+    "officialUrl": "https://shops.fiteasy.jp/shop251",
+    "lat": 33.531688,
+    "lng": 130.48477,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop252",
@@ -79249,7 +83677,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop252",
-    "officialUrl": "https://shops.fiteasy.jp/shop252"
+    "officialUrl": "https://shops.fiteasy.jp/shop252",
+    "lat": 35.109968,
+    "lng": 136.88485,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop253",
@@ -79266,7 +83698,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop253",
-    "officialUrl": "https://shops.fiteasy.jp/shop253"
+    "officialUrl": "https://shops.fiteasy.jp/shop253",
+    "lat": 35.610267,
+    "lng": 139.667041,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop254",
@@ -79283,7 +83719,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop254",
-    "officialUrl": "https://shops.fiteasy.jp/shop254"
+    "officialUrl": "https://shops.fiteasy.jp/shop254",
+    "lat": 34.451344,
+    "lng": 135.383702,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop255",
@@ -79300,7 +83740,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop255",
-    "officialUrl": "https://shops.fiteasy.jp/shop255"
+    "officialUrl": "https://shops.fiteasy.jp/shop255",
+    "lat": 34.730434,
+    "lng": 136.520156,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop256",
@@ -79317,7 +83761,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop256",
-    "officialUrl": "https://shops.fiteasy.jp/shop256"
+    "officialUrl": "https://shops.fiteasy.jp/shop256",
+    "lat": 34.923669,
+    "lng": 137.174796,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop257",
@@ -79334,7 +83782,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop257",
-    "officialUrl": "https://shops.fiteasy.jp/shop257"
+    "officialUrl": "https://shops.fiteasy.jp/shop257",
+    "lat": 35.19257,
+    "lng": 136.852868,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop258",
@@ -79351,7 +83803,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop258",
-    "officialUrl": "https://shops.fiteasy.jp/shop258"
+    "officialUrl": "https://shops.fiteasy.jp/shop258",
+    "lat": 34.475624,
+    "lng": 135.427351,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop259",
@@ -79368,7 +83824,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop259",
-    "officialUrl": "https://shops.fiteasy.jp/shop259"
+    "officialUrl": "https://shops.fiteasy.jp/shop259",
+    "lat": 34.543413,
+    "lng": 133.327158,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop261",
@@ -79385,7 +83845,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop261",
-    "officialUrl": "https://shops.fiteasy.jp/shop261"
+    "officialUrl": "https://shops.fiteasy.jp/shop261",
+    "lat": 33.271766,
+    "lng": 130.272334,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop262",
@@ -79402,7 +83866,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop262",
-    "officialUrl": "https://shops.fiteasy.jp/shop262"
+    "officialUrl": "https://shops.fiteasy.jp/shop262",
+    "lat": 35.17974,
+    "lng": 136.871666,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop263",
@@ -79419,7 +83887,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop263",
-    "officialUrl": "https://shops.fiteasy.jp/shop263"
+    "officialUrl": "https://shops.fiteasy.jp/shop263",
+    "lat": 39.708921,
+    "lng": 140.107488,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop264",
@@ -79436,7 +83908,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop264",
-    "officialUrl": "https://shops.fiteasy.jp/shop264"
+    "officialUrl": "https://shops.fiteasy.jp/shop264",
+    "lat": 34.836702,
+    "lng": 137.341627,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop265",
@@ -79453,7 +83929,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop265",
-    "officialUrl": "https://shops.fiteasy.jp/shop265"
+    "officialUrl": "https://shops.fiteasy.jp/shop265",
+    "lat": 35.392235,
+    "lng": 136.276911,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop266",
@@ -79470,7 +83950,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop266",
-    "officialUrl": "https://shops.fiteasy.jp/shop266"
+    "officialUrl": "https://shops.fiteasy.jp/shop266",
+    "lat": 34.599942,
+    "lng": 135.573295,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop267",
@@ -79487,7 +83971,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop267",
-    "officialUrl": "https://shops.fiteasy.jp/shop267"
+    "officialUrl": "https://shops.fiteasy.jp/shop267",
+    "lat": 35.412085,
+    "lng": 136.697195,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop268",
@@ -79504,7 +83992,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop268",
-    "officialUrl": "https://shops.fiteasy.jp/shop268"
+    "officialUrl": "https://shops.fiteasy.jp/shop268",
+    "lat": 35.757924,
+    "lng": 136.940395,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop271",
@@ -79521,7 +84013,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop271",
-    "officialUrl": "https://shops.fiteasy.jp/shop271"
+    "officialUrl": "https://shops.fiteasy.jp/shop271",
+    "lat": 35.339528,
+    "lng": 139.486455,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop272",
@@ -79555,7 +84051,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop273",
-    "officialUrl": "https://shops.fiteasy.jp/shop273"
+    "officialUrl": "https://shops.fiteasy.jp/shop273",
+    "lat": 34.743243,
+    "lng": 137.423976,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop274",
@@ -79572,7 +84072,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop274",
-    "officialUrl": "https://shops.fiteasy.jp/shop274"
+    "officialUrl": "https://shops.fiteasy.jp/shop274",
+    "lat": 35.549309,
+    "lng": 139.713168,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop275",
@@ -79589,7 +84093,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop275",
-    "officialUrl": "https://shops.fiteasy.jp/shop275"
+    "officialUrl": "https://shops.fiteasy.jp/shop275",
+    "lat": 34.967769,
+    "lng": 137.182376,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop276",
@@ -79606,7 +84114,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop276",
-    "officialUrl": "https://shops.fiteasy.jp/shop276"
+    "officialUrl": "https://shops.fiteasy.jp/shop276",
+    "lat": 35.318086,
+    "lng": 136.809094,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop277",
@@ -79623,7 +84135,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop277",
-    "officialUrl": "https://shops.fiteasy.jp/shop277"
+    "officialUrl": "https://shops.fiteasy.jp/shop277",
+    "lat": 35.055653,
+    "lng": 137.149101,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop278",
@@ -79640,7 +84156,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop278",
-    "officialUrl": "https://shops.fiteasy.jp/shop278"
+    "officialUrl": "https://shops.fiteasy.jp/shop278",
+    "lat": 34.620705,
+    "lng": 136.103913,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop279",
@@ -79657,7 +84177,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop279",
-    "officialUrl": "https://shops.fiteasy.jp/shop279"
+    "officialUrl": "https://shops.fiteasy.jp/shop279",
+    "lat": 34.724208,
+    "lng": 137.777519,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop280",
@@ -79674,7 +84198,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop280",
-    "officialUrl": "https://shops.fiteasy.jp/shop280"
+    "officialUrl": "https://shops.fiteasy.jp/shop280",
+    "lat": 38.197304,
+    "lng": 140.873478,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop281",
@@ -79691,7 +84219,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop281",
-    "officialUrl": "https://shops.fiteasy.jp/shop281"
+    "officialUrl": "https://shops.fiteasy.jp/shop281",
+    "lat": 35.033334,
+    "lng": 136.96962,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop282",
@@ -79708,7 +84240,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop282",
-    "officialUrl": "https://shops.fiteasy.jp/shop282"
+    "officialUrl": "https://shops.fiteasy.jp/shop282",
+    "lat": 35.838576,
+    "lng": 139.523813,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop283",
@@ -79725,7 +84261,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop283",
-    "officialUrl": "https://shops.fiteasy.jp/shop283"
+    "officialUrl": "https://shops.fiteasy.jp/shop283",
+    "lat": 35.158006,
+    "lng": 136.851506,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop284",
@@ -79742,7 +84282,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop284",
-    "officialUrl": "https://shops.fiteasy.jp/shop284"
+    "officialUrl": "https://shops.fiteasy.jp/shop284",
+    "lat": 35.875636,
+    "lng": 139.988547,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop285",
@@ -79759,7 +84303,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop285",
-    "officialUrl": "https://shops.fiteasy.jp/shop285"
+    "officialUrl": "https://shops.fiteasy.jp/shop285",
+    "lat": 35.91814,
+    "lng": 139.423936,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop286",
@@ -79776,7 +84324,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop286",
-    "officialUrl": "https://shops.fiteasy.jp/shop286"
+    "officialUrl": "https://shops.fiteasy.jp/shop286",
+    "lat": 36.100096,
+    "lng": 140.200975,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop288",
@@ -79793,7 +84345,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop288",
-    "officialUrl": "https://shops.fiteasy.jp/shop288"
+    "officialUrl": "https://shops.fiteasy.jp/shop288",
+    "lat": 35.229063,
+    "lng": 137.015254,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop289",
@@ -79810,7 +84366,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop289",
-    "officialUrl": "https://shops.fiteasy.jp/shop289"
+    "officialUrl": "https://shops.fiteasy.jp/shop289",
+    "lat": 35.436992,
+    "lng": 136.576623,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop290",
@@ -79844,7 +84404,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop291",
-    "officialUrl": "https://shops.fiteasy.jp/shop291"
+    "officialUrl": "https://shops.fiteasy.jp/shop291",
+    "lat": 34.698679,
+    "lng": 137.658709,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop292",
@@ -79861,7 +84425,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop292",
-    "officialUrl": "https://shops.fiteasy.jp/shop292"
+    "officialUrl": "https://shops.fiteasy.jp/shop292",
+    "lat": 35.690054,
+    "lng": 139.400584,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop293",
@@ -79895,7 +84463,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop294",
-    "officialUrl": "https://shops.fiteasy.jp/shop294"
+    "officialUrl": "https://shops.fiteasy.jp/shop294",
+    "lat": 34.600989,
+    "lng": 136.51946,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop295",
@@ -79912,7 +84484,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop295",
-    "officialUrl": "https://shops.fiteasy.jp/shop295"
+    "officialUrl": "https://shops.fiteasy.jp/shop295",
+    "lat": 35.039359,
+    "lng": 137.038009,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop296",
@@ -79929,7 +84505,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop296",
-    "officialUrl": "https://shops.fiteasy.jp/shop296"
+    "officialUrl": "https://shops.fiteasy.jp/shop296",
+    "lat": 34.7053,
+    "lng": 137.706608,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop297",
@@ -79946,7 +84526,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop297",
-    "officialUrl": "https://shops.fiteasy.jp/shop297"
+    "officialUrl": "https://shops.fiteasy.jp/shop297",
+    "lat": 36.112916,
+    "lng": 137.266277,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop298",
@@ -79963,7 +84547,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop298",
-    "officialUrl": "https://shops.fiteasy.jp/shop298"
+    "officialUrl": "https://shops.fiteasy.jp/shop298",
+    "lat": 35.493334,
+    "lng": 136.683018,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop299",
@@ -79980,7 +84568,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop299",
-    "officialUrl": "https://shops.fiteasy.jp/shop299"
+    "officialUrl": "https://shops.fiteasy.jp/shop299",
+    "lat": 34.886104,
+    "lng": 137.470756,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop302",
@@ -79997,7 +84589,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop302",
-    "officialUrl": "https://shops.fiteasy.jp/shop302"
+    "officialUrl": "https://shops.fiteasy.jp/shop302",
+    "lat": 34.053034,
+    "lng": 134.552153,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop303",
@@ -80014,7 +84610,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop303",
-    "officialUrl": "https://shops.fiteasy.jp/shop303"
+    "officialUrl": "https://shops.fiteasy.jp/shop303",
+    "lat": 35.247607,
+    "lng": 136.871449,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop305",
@@ -80031,7 +84631,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop305",
-    "officialUrl": "https://shops.fiteasy.jp/shop305"
+    "officialUrl": "https://shops.fiteasy.jp/shop305",
+    "lat": 35.696199,
+    "lng": 139.815724,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop306",
@@ -80048,7 +84652,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop306",
-    "officialUrl": "https://shops.fiteasy.jp/shop306"
+    "officialUrl": "https://shops.fiteasy.jp/shop306",
+    "lat": 35.119801,
+    "lng": 138.849185,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop307",
@@ -80065,7 +84673,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop307",
-    "officialUrl": "https://shops.fiteasy.jp/shop307"
+    "officialUrl": "https://shops.fiteasy.jp/shop307",
+    "lat": 35.363309,
+    "lng": 137.233098,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop308",
@@ -80082,7 +84694,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop308",
-    "officialUrl": "https://shops.fiteasy.jp/shop308"
+    "officialUrl": "https://shops.fiteasy.jp/shop308",
+    "lat": 35.133733,
+    "lng": 136.918578,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop309",
@@ -80099,7 +84715,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop309",
-    "officialUrl": "https://shops.fiteasy.jp/shop309"
+    "officialUrl": "https://shops.fiteasy.jp/shop309",
+    "lat": 26.195824,
+    "lng": 127.722041,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop310",
@@ -80116,7 +84736,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop310",
-    "officialUrl": "https://shops.fiteasy.jp/shop310"
+    "officialUrl": "https://shops.fiteasy.jp/shop310",
+    "lat": 36.384771,
+    "lng": 140.532138,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop312",
@@ -80133,7 +84757,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop312",
-    "officialUrl": "https://shops.fiteasy.jp/shop312"
+    "officialUrl": "https://shops.fiteasy.jp/shop312",
+    "lat": 35.096117,
+    "lng": 137.047741,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop313",
@@ -80167,7 +84795,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop314",
-    "officialUrl": "https://shops.fiteasy.jp/shop314"
+    "officialUrl": "https://shops.fiteasy.jp/shop314",
+    "lat": 35.230192,
+    "lng": 137.073228,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop315",
@@ -80184,7 +84816,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop315",
-    "officialUrl": "https://shops.fiteasy.jp/shop315"
+    "officialUrl": "https://shops.fiteasy.jp/shop315",
+    "lat": 34.834364,
+    "lng": 135.227478,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop316",
@@ -80201,7 +84837,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop316",
-    "officialUrl": "https://shops.fiteasy.jp/shop316"
+    "officialUrl": "https://shops.fiteasy.jp/shop316",
+    "lat": 35.174584,
+    "lng": 136.881223,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop318",
@@ -80218,7 +84858,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop318",
-    "officialUrl": "https://shops.fiteasy.jp/shop318"
+    "officialUrl": "https://shops.fiteasy.jp/shop318",
+    "lat": 34.977352,
+    "lng": 137.040953,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop319",
@@ -80235,7 +84879,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop319",
-    "officialUrl": "https://shops.fiteasy.jp/shop319"
+    "officialUrl": "https://shops.fiteasy.jp/shop319",
+    "lat": 34.351802,
+    "lng": 132.334282,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop320",
@@ -80252,7 +84900,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop320",
-    "officialUrl": "https://shops.fiteasy.jp/shop320"
+    "officialUrl": "https://shops.fiteasy.jp/shop320",
+    "lat": 35.448728,
+    "lng": 137.41591,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop321",
@@ -80269,7 +84921,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop321",
-    "officialUrl": "https://shops.fiteasy.jp/shop321"
+    "officialUrl": "https://shops.fiteasy.jp/shop321",
+    "lat": 36.534102,
+    "lng": 136.595092,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop322",
@@ -80286,7 +84942,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop322",
-    "officialUrl": "https://shops.fiteasy.jp/shop322"
+    "officialUrl": "https://shops.fiteasy.jp/shop322",
+    "lat": 34.517466,
+    "lng": 135.798163,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop323",
@@ -80303,7 +84963,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop323",
-    "officialUrl": "https://shops.fiteasy.jp/shop323"
+    "officialUrl": "https://shops.fiteasy.jp/shop323",
+    "lat": 35.017355,
+    "lng": 136.894338,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop324",
@@ -80320,7 +84984,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop324",
-    "officialUrl": "https://shops.fiteasy.jp/shop324"
+    "officialUrl": "https://shops.fiteasy.jp/shop324",
+    "lat": 34.517113,
+    "lng": 136.635653,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop325",
@@ -80337,7 +85005,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop325",
-    "officialUrl": "https://shops.fiteasy.jp/shop325"
+    "officialUrl": "https://shops.fiteasy.jp/shop325",
+    "lat": 36.07366,
+    "lng": 136.226076,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop326",
@@ -80354,7 +85026,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop326",
-    "officialUrl": "https://shops.fiteasy.jp/shop326"
+    "officialUrl": "https://shops.fiteasy.jp/shop326",
+    "lat": 34.812839,
+    "lng": 137.805016,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop327",
@@ -80388,7 +85064,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop329",
-    "officialUrl": "https://shops.fiteasy.jp/shop329"
+    "officialUrl": "https://shops.fiteasy.jp/shop329",
+    "lat": 34.500433,
+    "lng": 133.404112,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop330",
@@ -80422,7 +85102,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop331",
-    "officialUrl": "https://shops.fiteasy.jp/shop331"
+    "officialUrl": "https://shops.fiteasy.jp/shop331",
+    "lat": 35.123105,
+    "lng": 136.824709,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop332",
@@ -80439,7 +85123,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop332",
-    "officialUrl": "https://shops.fiteasy.jp/shop332"
+    "officialUrl": "https://shops.fiteasy.jp/shop332",
+    "lat": 34.630541,
+    "lng": 135.706548,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop333",
@@ -80456,7 +85144,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop333",
-    "officialUrl": "https://shops.fiteasy.jp/shop333"
+    "officialUrl": "https://shops.fiteasy.jp/shop333",
+    "lat": 31.91982,
+    "lng": 131.409096,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop334",
@@ -80473,7 +85165,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop334",
-    "officialUrl": "https://shops.fiteasy.jp/shop334"
+    "officialUrl": "https://shops.fiteasy.jp/shop334",
+    "lat": 31.811231,
+    "lng": 130.308703,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop335",
@@ -80490,7 +85186,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop335",
-    "officialUrl": "https://shops.fiteasy.jp/shop335"
+    "officialUrl": "https://shops.fiteasy.jp/shop335",
+    "lat": 36.282271,
+    "lng": 139.38718,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop336",
@@ -80507,7 +85207,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop336",
-    "officialUrl": "https://shops.fiteasy.jp/shop336"
+    "officialUrl": "https://shops.fiteasy.jp/shop336",
+    "lat": 34.891167,
+    "lng": 136.827514,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop337",
@@ -80524,7 +85228,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop337",
-    "officialUrl": "https://shops.fiteasy.jp/shop337"
+    "officialUrl": "https://shops.fiteasy.jp/shop337",
+    "lat": 34.759994,
+    "lng": 135.629911,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop338",
@@ -80541,7 +85249,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop338",
-    "officialUrl": "https://shops.fiteasy.jp/shop338"
+    "officialUrl": "https://shops.fiteasy.jp/shop338",
+    "lat": 35.616123,
+    "lng": 140.099762,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop339",
@@ -80558,7 +85270,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop339",
-    "officialUrl": "https://shops.fiteasy.jp/shop339"
+    "officialUrl": "https://shops.fiteasy.jp/shop339",
+    "lat": 33.297328,
+    "lng": 130.533378,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop340",
@@ -80575,7 +85291,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop340",
-    "officialUrl": "https://shops.fiteasy.jp/shop340"
+    "officialUrl": "https://shops.fiteasy.jp/shop340",
+    "lat": 35.368744,
+    "lng": 137.200806,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop341",
@@ -80592,7 +85312,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop341",
-    "officialUrl": "https://shops.fiteasy.jp/shop341"
+    "officialUrl": "https://shops.fiteasy.jp/shop341",
+    "lat": 33.694051,
+    "lng": 130.434704,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop342",
@@ -80609,7 +85333,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop342",
-    "officialUrl": "https://shops.fiteasy.jp/shop342"
+    "officialUrl": "https://shops.fiteasy.jp/shop342",
+    "lat": 34.77348,
+    "lng": 138.026208,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop343",
@@ -80626,7 +85354,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop343",
-    "officialUrl": "https://shops.fiteasy.jp/shop343"
+    "officialUrl": "https://shops.fiteasy.jp/shop343",
+    "lat": 36.662627,
+    "lng": 137.171314,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop344",
@@ -80643,7 +85375,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop344",
-    "officialUrl": "https://shops.fiteasy.jp/shop344"
+    "officialUrl": "https://shops.fiteasy.jp/shop344",
+    "lat": 36.345216,
+    "lng": 139.009686,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop345",
@@ -80660,7 +85396,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop345",
-    "officialUrl": "https://shops.fiteasy.jp/shop345"
+    "officialUrl": "https://shops.fiteasy.jp/shop345",
+    "lat": 36.563924,
+    "lng": 136.623007,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop347",
@@ -80677,7 +85417,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop347",
-    "officialUrl": "https://shops.fiteasy.jp/shop347"
+    "officialUrl": "https://shops.fiteasy.jp/shop347",
+    "lat": 34.711091,
+    "lng": 134.8885,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop348",
@@ -80694,7 +85438,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop348",
-    "officialUrl": "https://shops.fiteasy.jp/shop348"
+    "officialUrl": "https://shops.fiteasy.jp/shop348",
+    "lat": 35.166522,
+    "lng": 136.897105,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop349",
@@ -80711,7 +85459,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop349",
-    "officialUrl": "https://shops.fiteasy.jp/shop349"
+    "officialUrl": "https://shops.fiteasy.jp/shop349",
+    "lat": 35.649409,
+    "lng": 136.058585,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop352",
@@ -80728,7 +85480,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop352",
-    "officialUrl": "https://shops.fiteasy.jp/shop352"
+    "officialUrl": "https://shops.fiteasy.jp/shop352",
+    "lat": 33.871538,
+    "lng": 132.752059,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop353",
@@ -80745,7 +85501,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop353",
-    "officialUrl": "https://shops.fiteasy.jp/shop353"
+    "officialUrl": "https://shops.fiteasy.jp/shop353",
+    "lat": 26.299474,
+    "lng": 127.759463,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop354",
@@ -80762,7 +85522,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop354",
-    "officialUrl": "https://shops.fiteasy.jp/shop354"
+    "officialUrl": "https://shops.fiteasy.jp/shop354",
+    "lat": 36.073355,
+    "lng": 139.605389,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fiteasy-shop355",
@@ -80779,7 +85543,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://shops.fiteasy.jp/shop355",
-    "officialUrl": "https://shops.fiteasy.jp/shop355"
+    "officialUrl": "https://shops.fiteasy.jp/shop355",
+    "lat": 35.689856,
+    "lng": 139.734955,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-akita",
@@ -80796,7 +85564,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/akita/",
-    "officialUrl": "https://www.central.co.jp/club/akita/"
+    "officialUrl": "https://www.central.co.jp/club/akita/",
+    "lat": 39.726901,
+    "lng": 140.149544,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-alpark",
@@ -80814,7 +85586,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/alpark/",
-    "officialUrl": "https://www.central.co.jp/club/alpark/"
+    "officialUrl": "https://www.central.co.jp/club/alpark/",
+    "lat": 34.373731,
+    "lng": 132.394523,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-aoto",
@@ -80831,7 +85607,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/aoto/",
-    "officialUrl": "https://www.central.co.jp/club/aoto/"
+    "officialUrl": "https://www.central.co.jp/club/aoto/",
+    "lat": 35.74459,
+    "lng": 139.854972,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-ashiya",
@@ -80848,7 +85628,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/ashiya/",
-    "officialUrl": "https://www.central.co.jp/club/ashiya/"
+    "officialUrl": "https://www.central.co.jp/club/ashiya/",
+    "lat": 34.735314,
+    "lng": 135.306516,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-centerminami",
@@ -80882,7 +85666,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cf-fukui/",
-    "officialUrl": "https://www.central.co.jp/club/cf-fukui/"
+    "officialUrl": "https://www.central.co.jp/club/cf-fukui/",
+    "lat": 36.062205,
+    "lng": 136.220915,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cf-iidabashi",
@@ -80899,7 +85687,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cf-iidabashi/",
-    "officialUrl": "https://www.central.co.jp/club/cf-iidabashi/"
+    "officialUrl": "https://www.central.co.jp/club/cf-iidabashi/",
+    "lat": 35.698812,
+    "lng": 139.743576,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cf-kiyosu",
@@ -80916,7 +85708,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cf-kiyosu/",
-    "officialUrl": "https://www.central.co.jp/club/cf-kiyosu/"
+    "officialUrl": "https://www.central.co.jp/club/cf-kiyosu/",
+    "lat": 35.221265,
+    "lng": 136.825301,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cf-komaki",
@@ -80933,7 +85729,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cf-komaki/",
-    "officialUrl": "https://www.central.co.jp/club/cf-komaki/"
+    "officialUrl": "https://www.central.co.jp/club/cf-komaki/",
+    "lat": 35.289228,
+    "lng": 136.927996,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cf-kotesashi",
@@ -80951,7 +85751,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cf-kotesashi/",
-    "officialUrl": "https://www.central.co.jp/club/cf-kotesashi/"
+    "officialUrl": "https://www.central.co.jp/club/cf-kotesashi/",
+    "lat": 35.801819,
+    "lng": 139.437912,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cf-megumino",
@@ -80968,7 +85772,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cf-megumino/",
-    "officialUrl": "https://www.central.co.jp/club/cf-megumino/"
+    "officialUrl": "https://www.central.co.jp/club/cf-megumino/",
+    "lat": 42.902769,
+    "lng": 141.57306,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cf-motoyawata",
@@ -80986,7 +85794,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cf-motoyawata/",
-    "officialUrl": "https://www.central.co.jp/club/cf-motoyawata/"
+    "officialUrl": "https://www.central.co.jp/club/cf-motoyawata/",
+    "lat": 35.723374,
+    "lng": 139.926255,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cf-ozone",
@@ -81003,7 +85815,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cf-ozone/",
-    "officialUrl": "https://www.central.co.jp/club/cf-ozone/"
+    "officialUrl": "https://www.central.co.jp/club/cf-ozone/",
+    "lat": 35.189618,
+    "lng": 136.936696,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cf-yatsu",
@@ -81020,7 +85836,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cf-yatsu/",
-    "officialUrl": "https://www.central.co.jp/club/cf-yatsu/"
+    "officialUrl": "https://www.central.co.jp/club/cf-yatsu/",
+    "lat": 35.68041,
+    "lng": 140.004808,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-chiba-f",
@@ -81037,7 +85857,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/chiba-f/",
-    "officialUrl": "https://www.central.co.jp/club/chiba-f/"
+    "officialUrl": "https://www.central.co.jp/club/chiba-f/",
+    "lat": 35.610101,
+    "lng": 140.113121,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-chiba-newtown",
@@ -81055,7 +85879,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/chiba_newtown/",
-    "officialUrl": "https://www.central.co.jp/club/chiba_newtown/"
+    "officialUrl": "https://www.central.co.jp/club/chiba_newtown/",
+    "lat": 35.802213,
+    "lng": 140.112175,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cs-shonandai",
@@ -81072,7 +85900,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cs-shonandai/",
-    "officialUrl": "https://www.central.co.jp/club/cs-shonandai/"
+    "officialUrl": "https://www.central.co.jp/club/cs-shonandai/",
+    "lat": 35.397083,
+    "lng": 139.464102,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-csp-delta",
@@ -81090,7 +85922,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/csp-delta/",
-    "officialUrl": "https://www.central.co.jp/club/csp-delta/"
+    "officialUrl": "https://www.central.co.jp/club/csp-delta/",
+    "lat": 34.843385,
+    "lng": 135.599798,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-csp-fujigaoka",
@@ -81107,7 +85943,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/csp-fujigaoka/",
-    "officialUrl": "https://www.central.co.jp/club/csp-fujigaoka/"
+    "officialUrl": "https://www.central.co.jp/club/csp-fujigaoka/",
+    "lat": 35.543215,
+    "lng": 139.528715,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-csp-hakkei",
@@ -81124,7 +85964,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/csp-hakkei/",
-    "officialUrl": "https://www.central.co.jp/club/csp-hakkei/"
+    "officialUrl": "https://www.central.co.jp/club/csp-hakkei/",
+    "lat": 35.323394,
+    "lng": 139.619651,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-csp-shinmatsudo",
@@ -81142,7 +85986,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/csp-shinmatsudo/",
-    "officialUrl": "https://www.central.co.jp/club/csp-shinmatsudo/"
+    "officialUrl": "https://www.central.co.jp/club/csp-shinmatsudo/",
+    "lat": 35.827185,
+    "lng": 139.919218,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-csp-wako",
@@ -81160,7 +86008,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/csp-wako/",
-    "officialUrl": "https://www.central.co.jp/club/csp-wako/"
+    "officialUrl": "https://www.central.co.jp/club/csp-wako/",
+    "lat": 35.787455,
+    "lng": 139.613541,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cw-kasai",
@@ -81177,7 +86029,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cw-kasai/",
-    "officialUrl": "https://www.central.co.jp/club/cw-kasai/"
+    "officialUrl": "https://www.central.co.jp/club/cw-kasai/",
+    "lat": 35.664686,
+    "lng": 139.871526,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cw-keiseikoiwa",
@@ -81194,7 +86050,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cw-keiseikoiwa/",
-    "officialUrl": "https://www.central.co.jp/club/cw-keiseikoiwa/"
+    "officialUrl": "https://www.central.co.jp/club/cw-keiseikoiwa/",
+    "lat": 35.744079,
+    "lng": 139.881697,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-cw-kuki",
@@ -81211,7 +86071,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/cw-kuki/",
-    "officialUrl": "https://www.central.co.jp/club/cw-kuki/"
+    "officialUrl": "https://www.central.co.jp/club/cw-kuki/",
+    "lat": 36.069052,
+    "lng": 139.673013,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-fujigaoka",
@@ -81228,7 +86092,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/fujigaoka/",
-    "officialUrl": "https://www.central.co.jp/club/fujigaoka/"
+    "officialUrl": "https://www.central.co.jp/club/fujigaoka/",
+    "lat": 35.182355,
+    "lng": 137.019914,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-fujisawa",
@@ -81245,7 +86113,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/fujisawa/",
-    "officialUrl": "https://www.central.co.jp/club/fujisawa/"
+    "officialUrl": "https://www.central.co.jp/club/fujisawa/",
+    "lat": 35.335472,
+    "lng": 139.49069,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-fukuyama",
@@ -81262,7 +86134,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/fukuyama/",
-    "officialUrl": "https://www.central.co.jp/club/fukuyama/"
+    "officialUrl": "https://www.central.co.jp/club/fukuyama/",
+    "lat": 34.487111,
+    "lng": 133.362564,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-fussa",
@@ -81279,7 +86155,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/fussa/",
-    "officialUrl": "https://www.central.co.jp/club/fussa/"
+    "officialUrl": "https://www.central.co.jp/club/fussa/",
+    "lat": 35.740757,
+    "lng": 139.329798,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-futamatagawa",
@@ -81296,7 +86176,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/futamatagawa/",
-    "officialUrl": "https://www.central.co.jp/club/futamatagawa/"
+    "officialUrl": "https://www.central.co.jp/club/futamatagawa/",
+    "lat": 35.461963,
+    "lng": 139.533463,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-gamo",
@@ -81313,7 +86197,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/gamo/",
-    "officialUrl": "https://www.central.co.jp/club/gamo/"
+    "officialUrl": "https://www.central.co.jp/club/gamo/",
+    "lat": 34.700565,
+    "lng": 135.544711,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-hachinohe",
@@ -81330,7 +86218,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/hachinohe/",
-    "officialUrl": "https://www.central.co.jp/club/hachinohe/"
+    "officialUrl": "https://www.central.co.jp/club/hachinohe/",
+    "lat": 40.509248,
+    "lng": 141.519817,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-higashitotsuka-f",
@@ -81348,7 +86240,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/higashitotsuka-f/",
-    "officialUrl": "https://www.central.co.jp/club/higashitotsuka-f/"
+    "officialUrl": "https://www.central.co.jp/club/higashitotsuka-f/",
+    "lat": 35.430889,
+    "lng": 139.553134,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-higashitotsuka-s",
@@ -81365,7 +86261,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/higashitotsuka-s/",
-    "officialUrl": "https://www.central.co.jp/club/higashitotsuka-s/"
+    "officialUrl": "https://www.central.co.jp/club/higashitotsuka-s/",
+    "lat": 35.427826,
+    "lng": 139.54748,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-himeji-csp",
@@ -81382,7 +86282,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/himeji-csp/",
-    "officialUrl": "https://www.central.co.jp/club/himeji-csp/"
+    "officialUrl": "https://www.central.co.jp/club/himeji-csp/",
+    "lat": 34.828101,
+    "lng": 134.691438,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-hirano",
@@ -81399,7 +86303,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/hirano/",
-    "officialUrl": "https://www.central.co.jp/club/hirano/"
+    "officialUrl": "https://www.central.co.jp/club/hirano/",
+    "lat": 34.622046,
+    "lng": 135.549369,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-hirosaki",
@@ -81416,7 +86324,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/hirosaki/",
-    "officialUrl": "https://www.central.co.jp/club/hirosaki/"
+    "officialUrl": "https://www.central.co.jp/club/hirosaki/",
+    "lat": 40.598141,
+    "lng": 140.484218,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-hitachi",
@@ -81433,7 +86345,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/hitachi/",
-    "officialUrl": "https://www.central.co.jp/club/hitachi/"
+    "officialUrl": "https://www.central.co.jp/club/hitachi/",
+    "lat": 36.589945,
+    "lng": 140.660595,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-hongodai",
@@ -81486,7 +86402,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/inagekaigan/",
-    "officialUrl": "https://www.central.co.jp/club/inagekaigan/"
+    "officialUrl": "https://www.central.co.jp/club/inagekaigan/",
+    "lat": 35.629089,
+    "lng": 140.074489,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-issha",
@@ -81503,7 +86423,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/issha/",
-    "officialUrl": "https://www.central.co.jp/club/issha/"
+    "officialUrl": "https://www.central.co.jp/club/issha/",
+    "lat": 35.168,
+    "lng": 136.993572,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-iwatsuki",
@@ -81520,7 +86444,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/iwatsuki/",
-    "officialUrl": "https://www.central.co.jp/club/iwatsuki/"
+    "officialUrl": "https://www.central.co.jp/club/iwatsuki/",
+    "lat": 35.948033,
+    "lng": 139.690768,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-jiyugaoka",
@@ -81538,7 +86466,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/jiyugaoka/",
-    "officialUrl": "https://www.central.co.jp/club/jiyugaoka/"
+    "officialUrl": "https://www.central.co.jp/club/jiyugaoka/",
+    "lat": 35.615362,
+    "lng": 139.67133,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-kameari",
@@ -81555,7 +86487,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/kameari/",
-    "officialUrl": "https://www.central.co.jp/club/kameari/"
+    "officialUrl": "https://www.central.co.jp/club/kameari/",
+    "lat": 35.766525,
+    "lng": 139.848755,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-kanazawa",
@@ -81573,7 +86509,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/kanazawa/",
-    "officialUrl": "https://www.central.co.jp/club/kanazawa/"
+    "officialUrl": "https://www.central.co.jp/club/kanazawa/",
+    "lat": 36.576385,
+    "lng": 136.64935,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-kenkyujo",
@@ -81590,7 +86530,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/kenkyujo/",
-    "officialUrl": "https://www.central.co.jp/club/kenkyujo/"
+    "officialUrl": "https://www.central.co.jp/club/kenkyujo/",
+    "lat": 35.681108,
+    "lng": 139.897343,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-kumamoto-csp",
@@ -81607,7 +86551,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/kumamoto-csp/",
-    "officialUrl": "https://www.central.co.jp/club/kumamoto-csp/"
+    "officialUrl": "https://www.central.co.jp/club/kumamoto-csp/",
+    "lat": 32.778374,
+    "lng": 130.702392,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-lavie-kamata",
@@ -81624,7 +86572,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/lavie-kamata/",
-    "officialUrl": "https://www.central.co.jp/club/lavie-kamata/"
+    "officialUrl": "https://www.central.co.jp/club/lavie-kamata/",
+    "lat": 35.55573,
+    "lng": 139.712197,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-matsumoto",
@@ -81659,7 +86611,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/meguro/",
-    "officialUrl": "https://www.central.co.jp/club/meguro/"
+    "officialUrl": "https://www.central.co.jp/club/meguro/",
+    "lat": 35.629891,
+    "lng": 139.69028,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-minamioizumi",
@@ -81677,7 +86633,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/minamioizumi/",
-    "officialUrl": "https://www.central.co.jp/club/minamioizumi/"
+    "officialUrl": "https://www.central.co.jp/club/minamioizumi/",
+    "lat": 35.747287,
+    "lng": 139.569185,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-minamisenjyu",
@@ -81695,7 +86655,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/minamisenjyu/",
-    "officialUrl": "https://www.central.co.jp/club/minamisenjyu/"
+    "officialUrl": "https://www.central.co.jp/club/minamisenjyu/",
+    "lat": 35.735827,
+    "lng": 139.801927,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-minamiutsunomiya",
@@ -81729,7 +86693,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/miyagi-m/",
-    "officialUrl": "https://www.central.co.jp/club/miyagi-m/"
+    "officialUrl": "https://www.central.co.jp/club/miyagi-m/",
+    "lat": 38.388278,
+    "lng": 141.060342,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-miyagi-o",
@@ -81746,7 +86714,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/miyagi-o/",
-    "officialUrl": "https://www.central.co.jp/club/miyagi-o/"
+    "officialUrl": "https://www.central.co.jp/club/miyagi-o/",
+    "lat": 38.583686,
+    "lng": 140.975321,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-nagareyama",
@@ -81763,7 +86735,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/nagareyama/",
-    "officialUrl": "https://www.central.co.jp/club/nagareyama/"
+    "officialUrl": "https://www.central.co.jp/club/nagareyama/",
+    "lat": 35.851647,
+    "lng": 139.90325,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-next21",
@@ -81798,7 +86774,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/nonoichi/",
-    "officialUrl": "https://www.central.co.jp/club/nonoichi/"
+    "officialUrl": "https://www.central.co.jp/club/nonoichi/",
+    "lat": 36.535406,
+    "lng": 136.608078,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-noukendai",
@@ -81816,7 +86796,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/noukendai/",
-    "officialUrl": "https://www.central.co.jp/club/noukendai/"
+    "officialUrl": "https://www.central.co.jp/club/noukendai/",
+    "lat": 35.357797,
+    "lng": 139.624396,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-oita-csp",
@@ -81833,7 +86817,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/oita-csp/",
-    "officialUrl": "https://www.central.co.jp/club/oita-csp/"
+    "officialUrl": "https://www.central.co.jp/club/oita-csp/",
+    "lat": 33.216571,
+    "lng": 131.606276,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-okayama-csp",
@@ -81850,7 +86838,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/okayama-csp/",
-    "officialUrl": "https://www.central.co.jp/club/okayama-csp/"
+    "officialUrl": "https://www.central.co.jp/club/okayama-csp/",
+    "lat": 34.657527,
+    "lng": 133.907609,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-omiyamiyahara",
@@ -81869,7 +86861,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/omiyamiyahara/",
-    "officialUrl": "https://www.central.co.jp/club/omiyamiyahara/"
+    "officialUrl": "https://www.central.co.jp/club/omiyamiyahara/",
+    "lat": 35.933847,
+    "lng": 139.624451,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-ootakanomori",
@@ -81888,7 +86884,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/ootakanomori/",
-    "officialUrl": "https://www.central.co.jp/club/ootakanomori/"
+    "officialUrl": "https://www.central.co.jp/club/ootakanomori/",
+    "lat": 35.870469,
+    "lng": 139.926274,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-premier",
@@ -81906,7 +86906,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/premier/",
-    "officialUrl": "https://www.central.co.jp/club/premier/"
+    "officialUrl": "https://www.central.co.jp/club/premier/",
+    "lat": 35.664399,
+    "lng": 139.743905,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-rokkomichi",
@@ -81924,7 +86928,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/rokkomichi/",
-    "officialUrl": "https://www.central.co.jp/club/rokkomichi/"
+    "officialUrl": "https://www.central.co.jp/club/rokkomichi/",
+    "lat": 34.712036,
+    "lng": 135.238723,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-ryokuentoshi",
@@ -81941,7 +86949,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/ryokuentoshi/",
-    "officialUrl": "https://www.central.co.jp/club/ryokuentoshi/"
+    "officialUrl": "https://www.central.co.jp/club/ryokuentoshi/",
+    "lat": 35.441013,
+    "lng": 139.52298,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-sano",
@@ -81975,7 +86987,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/sapporo-ish/",
-    "officialUrl": "https://www.central.co.jp/club/sapporo-ish/"
+    "officialUrl": "https://www.central.co.jp/club/sapporo-ish/",
+    "lat": 43.035432,
+    "lng": 141.431717,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-seijo",
@@ -81993,7 +87009,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/seijo/",
-    "officialUrl": "https://www.central.co.jp/club/seijo/"
+    "officialUrl": "https://www.central.co.jp/club/seijo/",
+    "lat": 35.653828,
+    "lng": 139.615507,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-sendai",
@@ -82010,7 +87030,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/sendai/",
-    "officialUrl": "https://www.central.co.jp/club/sendai/"
+    "officialUrl": "https://www.central.co.jp/club/sendai/",
+    "lat": 38.256574,
+    "lng": 140.878003,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-setagaya-rec",
@@ -82027,7 +87051,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/setagaya-rec/",
-    "officialUrl": "https://www.central.co.jp/club/setagaya-rec/"
+    "officialUrl": "https://www.central.co.jp/club/setagaya-rec/",
+    "lat": 35.619542,
+    "lng": 139.610824,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-shinosaka",
@@ -82044,7 +87072,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/shinosaka/",
-    "officialUrl": "https://www.central.co.jp/club/shinosaka/"
+    "officialUrl": "https://www.central.co.jp/club/shinosaka/",
+    "lat": 34.730543,
+    "lng": 135.500143,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-shintoshin-saitama",
@@ -82063,7 +87095,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/shintoshin-saitama/",
-    "officialUrl": "https://www.central.co.jp/club/shintoshin-saitama/"
+    "officialUrl": "https://www.central.co.jp/club/shintoshin-saitama/",
+    "lat": 35.889659,
+    "lng": 139.635261,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-shinurayasu",
@@ -82081,7 +87117,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/shinurayasu/",
-    "officialUrl": "https://www.central.co.jp/club/shinurayasu/"
+    "officialUrl": "https://www.central.co.jp/club/shinurayasu/",
+    "lat": 35.649057,
+    "lng": 139.914961,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-shonanlt",
@@ -82098,7 +87138,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/shonanlt/",
-    "officialUrl": "https://www.central.co.jp/club/shonanlt/"
+    "officialUrl": "https://www.central.co.jp/club/shonanlt/",
+    "lat": 35.360176,
+    "lng": 139.447933,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-solaria",
@@ -82115,7 +87159,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/solaria/",
-    "officialUrl": "https://www.central.co.jp/club/solaria/"
+    "officialUrl": "https://www.central.co.jp/club/solaria/",
+    "lat": 33.589062,
+    "lng": 130.398829,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-soya",
@@ -82132,7 +87180,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/soya/",
-    "officialUrl": "https://www.central.co.jp/club/soya/"
+    "officialUrl": "https://www.central.co.jp/club/soya/",
+    "lat": 35.744916,
+    "lng": 139.931754,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-takamatsu-csp",
@@ -82166,7 +87218,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/takenotsuka/",
-    "officialUrl": "https://www.central.co.jp/club/takenotsuka/"
+    "officialUrl": "https://www.central.co.jp/club/takenotsuka/",
+    "lat": 35.794632,
+    "lng": 139.794899,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-tateyama",
@@ -82183,7 +87239,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/tateyama/",
-    "officialUrl": "https://www.central.co.jp/club/tateyama/"
+    "officialUrl": "https://www.central.co.jp/club/tateyama/",
+    "lat": 34.986069,
+    "lng": 139.852585,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-tennozu",
@@ -82200,7 +87260,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/tennozu/",
-    "officialUrl": "https://www.central.co.jp/club/tennozu/"
+    "officialUrl": "https://www.central.co.jp/club/tennozu/",
+    "lat": 35.621749,
+    "lng": 139.749189,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-toa-asagaya",
@@ -82217,7 +87281,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/toa-asagaya/",
-    "officialUrl": "https://www.central.co.jp/club/toa-asagaya/"
+    "officialUrl": "https://www.central.co.jp/club/toa-asagaya/",
+    "lat": 35.705585,
+    "lng": 139.63481,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-totsuka",
@@ -82234,7 +87302,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/totsuka/",
-    "officialUrl": "https://www.central.co.jp/club/totsuka/"
+    "officialUrl": "https://www.central.co.jp/club/totsuka/",
+    "lat": 35.403696,
+    "lng": 139.505525,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-tsuchizaki",
@@ -82251,7 +87323,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/tsuchizaki/",
-    "officialUrl": "https://www.central.co.jp/club/tsuchizaki/"
+    "officialUrl": "https://www.central.co.jp/club/tsuchizaki/",
+    "lat": 39.759062,
+    "lng": 140.073038,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-tsukuda",
@@ -82269,7 +87345,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/tsukuda/",
-    "officialUrl": "https://www.central.co.jp/club/tsukuda/"
+    "officialUrl": "https://www.central.co.jp/club/tsukuda/",
+    "lat": 35.669272,
+    "lng": 139.783406,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-utsunomiya-s",
@@ -82303,7 +87383,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/uzumasa/",
-    "officialUrl": "https://www.central.co.jp/club/uzumasa/"
+    "officialUrl": "https://www.central.co.jp/club/uzumasa/",
+    "lat": 35.01335,
+    "lng": 135.698714,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-w-naruse",
@@ -82320,7 +87404,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/w-naruse/",
-    "officialUrl": "https://www.central.co.jp/club/w-naruse/"
+    "officialUrl": "https://www.central.co.jp/club/w-naruse/",
+    "lat": 35.535455,
+    "lng": 139.471411,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-w-abiko",
@@ -82337,7 +87425,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/w_abiko/",
-    "officialUrl": "https://www.central.co.jp/club/w_abiko/"
+    "officialUrl": "https://www.central.co.jp/club/w_abiko/",
+    "lat": 35.873823,
+    "lng": 140.011226,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-w-amagasaki",
@@ -82354,7 +87446,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/w_amagasaki/",
-    "officialUrl": "https://www.central.co.jp/club/w_amagasaki/"
+    "officialUrl": "https://www.central.co.jp/club/w_amagasaki/",
+    "lat": 34.733914,
+    "lng": 135.432025,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-w-kamiikebukuro",
@@ -82372,7 +87468,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/w_kamiikebukuro/",
-    "officialUrl": "https://www.central.co.jp/club/w_kamiikebukuro/"
+    "officialUrl": "https://www.central.co.jp/club/w_kamiikebukuro/",
+    "lat": 35.736807,
+    "lng": 139.723217,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-w-koshigaya",
@@ -82391,7 +87491,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/w_koshigaya/",
-    "officialUrl": "https://www.central.co.jp/club/w_koshigaya/"
+    "officialUrl": "https://www.central.co.jp/club/w_koshigaya/",
+    "lat": 35.885069,
+    "lng": 139.788612,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-w-nagatsuta",
@@ -82408,7 +87512,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/w_nagatsuta/",
-    "officialUrl": "https://www.central.co.jp/club/w_nagatsuta/"
+    "officialUrl": "https://www.central.co.jp/club/w_nagatsuta/",
+    "lat": 35.522142,
+    "lng": 139.498026,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-w-nishiarai",
@@ -82426,7 +87534,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/w_nishiarai/",
-    "officialUrl": "https://www.central.co.jp/club/w_nishiarai/"
+    "officialUrl": "https://www.central.co.jp/club/w_nishiarai/",
+    "lat": 35.774783,
+    "lng": 139.789595,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-w-nomaoike",
@@ -82444,7 +87556,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/w_nomaoike/",
-    "officialUrl": "https://www.central.co.jp/club/w_nomaoike/"
+    "officialUrl": "https://www.central.co.jp/club/w_nomaoike/",
+    "lat": 33.552759,
+    "lng": 130.404784,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-w-ookurayama",
@@ -82463,7 +87579,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/w_ookurayama/",
-    "officialUrl": "https://www.central.co.jp/club/w_ookurayama/"
+    "officialUrl": "https://www.central.co.jp/club/w_ookurayama/",
+    "lat": 35.521715,
+    "lng": 139.637375,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-yachiyodai",
@@ -82481,7 +87601,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/yachiyodai/",
-    "officialUrl": "https://www.central.co.jp/club/yachiyodai/"
+    "officialUrl": "https://www.central.co.jp/club/yachiyodai/",
+    "lat": 35.700851,
+    "lng": 140.09246,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-yokohama",
@@ -82498,7 +87622,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/yokohama/",
-    "officialUrl": "https://www.central.co.jp/club/yokohama/"
+    "officialUrl": "https://www.central.co.jp/club/yokohama/",
+    "lat": 35.488649,
+    "lng": 139.606782,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-central-yokote",
@@ -82515,7 +87643,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.central.co.jp/club/yokote/",
-    "officialUrl": "https://www.central.co.jp/club/yokote/"
+    "officialUrl": "https://www.central.co.jp/club/yokote/",
+    "lat": 39.308335,
+    "lng": 140.561543,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-tabata",
@@ -82533,7 +87665,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/tabata/",
-    "officialUrl": "https://www.megalos.co.jp/tabata/"
+    "officialUrl": "https://www.megalos.co.jp/tabata/",
+    "lat": 35.736523,
+    "lng": 139.762125,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-megalos-tabata-reflet",
@@ -82551,7 +87687,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.megalos.co.jp/tabata_reflet/",
-    "officialUrl": "https://www.megalos.co.jp/tabata_reflet/"
+    "officialUrl": "https://www.megalos.co.jp/tabata_reflet/",
+    "lat": 35.736523,
+    "lng": 139.762125,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-ryogoku",
@@ -82568,7 +87708,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/ryogoku/",
-    "officialUrl": "https://www.s-re.jp/ryogoku/"
+    "officialUrl": "https://www.s-re.jp/ryogoku/",
+    "lat": 35.693906,
+    "lng": 139.79155,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-musashikoyama",
@@ -82587,7 +87731,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/musashikoyama/",
-    "officialUrl": "https://www.s-re.jp/musashikoyama/"
+    "officialUrl": "https://www.s-re.jp/musashikoyama/",
+    "lat": 35.620649,
+    "lng": 139.704375,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-himonya",
@@ -82606,7 +87754,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/himonya/",
-    "officialUrl": "https://www.s-re.jp/himonya/"
+    "officialUrl": "https://www.s-re.jp/himonya/",
+    "lat": 35.622815,
+    "lng": 139.682368,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-futakotamagawa",
@@ -82623,7 +87775,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/futakotamagawa/",
-    "officialUrl": "https://www.s-re.jp/futakotamagawa/"
+    "officialUrl": "https://www.s-re.jp/futakotamagawa/",
+    "lat": 35.610677,
+    "lng": 139.629789,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-waseda",
@@ -82640,7 +87796,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/waseda/",
-    "officialUrl": "https://www.s-re.jp/waseda/"
+    "officialUrl": "https://www.s-re.jp/waseda/",
+    "lat": 35.714504,
+    "lng": 139.715243,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-shintokorozawa",
@@ -82657,7 +87817,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/shintokorozawa/",
-    "officialUrl": "https://www.s-re.jp/shintokorozawa/"
+    "officialUrl": "https://www.s-re.jp/shintokorozawa/",
+    "lat": 35.811053,
+    "lng": 139.461121,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-aeontown-yoshikawaminami",
@@ -82675,7 +87839,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/aeontown-yoshikawaminami/",
-    "officialUrl": "https://www.s-re.jp/aeontown-yoshikawaminami/"
+    "officialUrl": "https://www.s-re.jp/aeontown-yoshikawaminami/",
+    "lat": 35.86596,
+    "lng": 139.859507,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-makuhari",
@@ -82694,7 +87862,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/makuhari/",
-    "officialUrl": "https://www.s-re.jp/makuhari/"
+    "officialUrl": "https://www.s-re.jp/makuhari/",
+    "lat": 35.655859,
+    "lng": 140.048813,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-takanodai",
@@ -82709,7 +87881,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/takanodai/",
-    "officialUrl": "https://www.s-re.jp/takanodai/"
+    "officialUrl": "https://www.s-re.jp/takanodai/",
+    "lat": 35.690497,
+    "lng": 140.125392,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-urayasu",
@@ -82728,7 +87904,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/urayasu/",
-    "officialUrl": "https://www.s-re.jp/urayasu/"
+    "officialUrl": "https://www.s-re.jp/urayasu/",
+    "lat": 35.668488,
+    "lng": 139.894462,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-aobadai",
@@ -82745,7 +87925,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/aobadai/",
-    "officialUrl": "https://www.s-re.jp/aobadai/"
+    "officialUrl": "https://www.s-re.jp/aobadai/",
+    "lat": 35.542921,
+    "lng": 139.519178,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-tamaplaza",
@@ -82764,7 +87948,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/tamaplaza/",
-    "officialUrl": "https://www.s-re.jp/tamaplaza/"
+    "officialUrl": "https://www.s-re.jp/tamaplaza/",
+    "lat": 35.575955,
+    "lng": 139.558682,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-yokohama",
@@ -82782,7 +87970,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/yokohama/",
-    "officialUrl": "https://www.s-re.jp/yokohama/"
+    "officialUrl": "https://www.s-re.jp/yokohama/",
+    "lat": 35.462383,
+    "lng": 139.612784,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-himeji",
@@ -82799,7 +87991,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/himeji/",
-    "officialUrl": "https://www.s-re.jp/himeji/"
+    "officialUrl": "https://www.s-re.jp/himeji/",
+    "lat": 34.827133,
+    "lng": 134.715466,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-higashihiroshima",
@@ -82816,7 +88012,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/higashihiroshima/",
-    "officialUrl": "https://www.s-re.jp/higashihiroshima/"
+    "officialUrl": "https://www.s-re.jp/higashihiroshima/",
+    "lat": 34.408063,
+    "lng": 132.755798,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-rycom",
@@ -82834,7 +88034,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/rycom/",
-    "officialUrl": "https://www.s-re.jp/rycom/"
+    "officialUrl": "https://www.s-re.jp/rycom/",
+    "lat": 26.314577,
+    "lng": 127.798867,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-sapporo-hiragishi",
@@ -82849,7 +88053,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/sapporo-hiragishi/",
-    "officialUrl": "https://www.s-re.jp/sapporo-hiragishi/"
+    "officialUrl": "https://www.s-re.jp/sapporo-hiragishi/",
+    "lat": 43.029272,
+    "lng": 141.367848,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-higashisapporo",
@@ -82867,7 +88075,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/higashisapporo/",
-    "officialUrl": "https://www.s-re.jp/higashisapporo/"
+    "officialUrl": "https://www.s-re.jp/higashisapporo/",
+    "lat": 43.055257,
+    "lng": 141.384648,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-hakodate",
@@ -82882,7 +88094,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/hakodate/",
-    "officialUrl": "https://www.s-re.jp/hakodate/"
+    "officialUrl": "https://www.s-re.jp/hakodate/",
+    "lat": 41.80393,
+    "lng": 140.772457,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-renaissance-sendai-nagamachiminami",
@@ -82899,7 +88115,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/sendai-nagamachiminami/",
-    "officialUrl": "https://www.s-re.jp/sendai-nagamachiminami/"
+    "officialUrl": "https://www.s-re.jp/sendai-nagamachiminami/",
+    "lat": 38.228634,
+    "lng": 140.878005,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-abeno",
@@ -82917,7 +88137,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/abeno/",
-    "officialUrl": "https://www.nas-club.co.jp/abeno/"
+    "officialUrl": "https://www.nas-club.co.jp/abeno/",
+    "lat": 34.643944,
+    "lng": 135.514726,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-fujisawa",
@@ -82936,7 +88160,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/fujisawa/",
-    "officialUrl": "https://www.nas-club.co.jp/fujisawa/"
+    "officialUrl": "https://www.nas-club.co.jp/fujisawa/",
+    "lat": 35.342269,
+    "lng": 139.486124,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-fushimimomoyama",
@@ -82954,7 +88182,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/fushimimomoyama/",
-    "officialUrl": "https://www.nas-club.co.jp/fushimimomoyama/"
+    "officialUrl": "https://www.nas-club.co.jp/fushimimomoyama/",
+    "lat": 34.936958,
+    "lng": 135.762523,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-hakata",
@@ -82969,7 +88201,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/hakata/",
-    "officialUrl": "https://www.nas-club.co.jp/hakata/"
+    "officialUrl": "https://www.nas-club.co.jp/hakata/",
+    "lat": 33.57439,
+    "lng": 130.439798,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-hikarigaoka",
@@ -82984,7 +88220,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/hikarigaoka/",
-    "officialUrl": "https://www.nas-club.co.jp/hikarigaoka/"
+    "officialUrl": "https://www.nas-club.co.jp/hikarigaoka/",
+    "lat": 35.76001,
+    "lng": 139.628373,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-inazawa",
@@ -83003,7 +88243,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/inazawa/",
-    "officialUrl": "https://www.nas-club.co.jp/inazawa/"
+    "officialUrl": "https://www.nas-club.co.jp/inazawa/",
+    "lat": 35.250683,
+    "lng": 136.782768,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-kichijoji",
@@ -83018,7 +88262,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/kichijoji/",
-    "officialUrl": "https://www.nas-club.co.jp/kichijoji/"
+    "officialUrl": "https://www.nas-club.co.jp/kichijoji/",
+    "lat": 35.70113,
+    "lng": 139.58141,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-machiya",
@@ -83033,7 +88281,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/machiya/",
-    "officialUrl": "https://www.nas-club.co.jp/machiya/"
+    "officialUrl": "https://www.nas-club.co.jp/machiya/",
+    "lat": 35.741687,
+    "lng": 139.779489,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-matsudo",
@@ -83050,7 +88302,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/matsudo/",
-    "officialUrl": "https://www.nas-club.co.jp/matsudo/"
+    "officialUrl": "https://www.nas-club.co.jp/matsudo/",
+    "lat": 35.784426,
+    "lng": 139.899122,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-meinohama",
@@ -83065,7 +88321,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/meinohama/",
-    "officialUrl": "https://www.nas-club.co.jp/meinohama/"
+    "officialUrl": "https://www.nas-club.co.jp/meinohama/",
+    "lat": 33.583598,
+    "lng": 130.3208,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-minamirinkan",
@@ -83080,7 +88340,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/minamirinkan/",
-    "officialUrl": "https://www.nas-club.co.jp/minamirinkan/"
+    "officialUrl": "https://www.nas-club.co.jp/minamirinkan/",
+    "lat": 35.493224,
+    "lng": 139.448406,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-mizonokuchi",
@@ -83097,7 +88361,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/mizonokuchi/",
-    "officialUrl": "https://www.nas-club.co.jp/mizonokuchi/"
+    "officialUrl": "https://www.nas-club.co.jp/mizonokuchi/",
+    "lat": 35.600491,
+    "lng": 139.612723,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-musashiurawa",
@@ -83115,7 +88383,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/musashiurawa/",
-    "officialUrl": "https://www.nas-club.co.jp/musashiurawa/"
+    "officialUrl": "https://www.nas-club.co.jp/musashiurawa/",
+    "lat": 35.845644,
+    "lng": 139.648238,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-nagasaki",
@@ -83132,7 +88404,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/nagasaki/",
-    "officialUrl": "https://www.nas-club.co.jp/nagasaki/"
+    "officialUrl": "https://www.nas-club.co.jp/nagasaki/",
+    "lat": 32.803691,
+    "lng": 129.850625,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-nagayama",
@@ -83149,7 +88425,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/nagayama/",
-    "officialUrl": "https://www.nas-club.co.jp/nagayama/"
+    "officialUrl": "https://www.nas-club.co.jp/nagayama/",
+    "lat": 35.628055,
+    "lng": 139.449669,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-nakayama",
@@ -83167,7 +88447,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/nakayama/",
-    "officialUrl": "https://www.nas-club.co.jp/nakayama/"
+    "officialUrl": "https://www.nas-club.co.jp/nakayama/",
+    "lat": 35.515597,
+    "lng": 139.536107,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-niigata",
@@ -83202,7 +88486,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/nishinippori/",
-    "officialUrl": "https://www.nas-club.co.jp/nishinippori/"
+    "officialUrl": "https://www.nas-club.co.jp/nishinippori/",
+    "lat": 35.731373,
+    "lng": 139.768131,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-odaka",
@@ -83219,7 +88507,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/odaka/",
-    "officialUrl": "https://www.nas-club.co.jp/odaka/"
+    "officialUrl": "https://www.nas-club.co.jp/odaka/",
+    "lat": 35.046181,
+    "lng": 136.946117,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-oita",
@@ -83234,7 +88526,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/oita/",
-    "officialUrl": "https://www.nas-club.co.jp/oita/"
+    "officialUrl": "https://www.nas-club.co.jp/oita/",
+    "lat": 33.191763,
+    "lng": 131.652642,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-osakadome",
@@ -83249,7 +88545,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/osakadome/",
-    "officialUrl": "https://www.nas-club.co.jp/osakadome/"
+    "officialUrl": "https://www.nas-club.co.jp/osakadome/",
+    "lat": 34.669462,
+    "lng": 135.474037,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-osaki",
@@ -83264,7 +88564,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/osaki/",
-    "officialUrl": "https://www.nas-club.co.jp/osaki/"
+    "officialUrl": "https://www.nas-club.co.jp/osaki/",
+    "lat": 35.618371,
+    "lng": 139.727361,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-otsu",
@@ -83281,7 +88585,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/otsu/",
-    "officialUrl": "https://www.nas-club.co.jp/otsu/"
+    "officialUrl": "https://www.nas-club.co.jp/otsu/",
+    "lat": 34.974094,
+    "lng": 135.933635,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-oyumino",
@@ -83296,7 +88604,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/oyumino/",
-    "officialUrl": "https://www.nas-club.co.jp/oyumino/"
+    "officialUrl": "https://www.nas-club.co.jp/oyumino/",
+    "lat": 35.552598,
+    "lng": 140.185684,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-rivercity21",
@@ -83313,7 +88625,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/rivercity21/",
-    "officialUrl": "https://www.nas-club.co.jp/rivercity21/"
+    "officialUrl": "https://www.nas-club.co.jp/rivercity21/",
+    "lat": 35.66964,
+    "lng": 139.786321,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-rokakoen",
@@ -83330,7 +88646,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/rokakoen/",
-    "officialUrl": "https://www.nas-club.co.jp/rokakoen/"
+    "officialUrl": "https://www.nas-club.co.jp/rokakoen/",
+    "lat": 35.667217,
+    "lng": 139.608748,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-ropponmatsu",
@@ -83348,7 +88668,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/ropponmatsu/",
-    "officialUrl": "https://www.nas-club.co.jp/ropponmatsu/"
+    "officialUrl": "https://www.nas-club.co.jp/ropponmatsu/",
+    "lat": 33.5793,
+    "lng": 130.379746,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-sapporo",
@@ -83363,7 +88687,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/sapporo/",
-    "officialUrl": "https://www.nas-club.co.jp/sapporo/"
+    "officialUrl": "https://www.nas-club.co.jp/sapporo/",
+    "lat": 43.078107,
+    "lng": 141.28887,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-seisekisakuragaoka",
@@ -83380,7 +88708,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/seisekisakuragaoka/",
-    "officialUrl": "https://www.nas-club.co.jp/seisekisakuragaoka/"
+    "officialUrl": "https://www.nas-club.co.jp/seisekisakuragaoka/",
+    "lat": 35.652205,
+    "lng": 139.447911,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-seya",
@@ -83397,7 +88729,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/seya/",
-    "officialUrl": "https://www.nas-club.co.jp/seya/"
+    "officialUrl": "https://www.nas-club.co.jp/seya/",
+    "lat": 35.469474,
+    "lng": 139.484142,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-shinkamagaya",
@@ -83432,7 +88768,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/shinkawasaki/",
-    "officialUrl": "https://www.nas-club.co.jp/shinkawasaki/"
+    "officialUrl": "https://www.nas-club.co.jp/shinkawasaki/",
+    "lat": 35.550671,
+    "lng": 139.670134,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-shonandai",
@@ -83449,7 +88789,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/shonandai/",
-    "officialUrl": "https://www.nas-club.co.jp/shonandai/"
+    "officialUrl": "https://www.nas-club.co.jp/shonandai/",
+    "lat": 35.398143,
+    "lng": 139.468574,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-sunmarche",
@@ -83466,7 +88810,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/sunmarche/",
-    "officialUrl": "https://www.nas-club.co.jp/sunmarche/"
+    "officialUrl": "https://www.nas-club.co.jp/sunmarche/",
+    "lat": 35.284951,
+    "lng": 137.047839,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-takao",
@@ -83483,7 +88831,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/takao/",
-    "officialUrl": "https://www.nas-club.co.jp/takao/"
+    "officialUrl": "https://www.nas-club.co.jp/takao/",
+    "lat": 35.643542,
+    "lng": 139.289179,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-totsuka",
@@ -83500,7 +88852,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/totsuka/",
-    "officialUrl": "https://www.nas-club.co.jp/totsuka/"
+    "officialUrl": "https://www.nas-club.co.jp/totsuka/",
+    "lat": 35.404398,
+    "lng": 139.54215,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-vitparksapporo",
@@ -83515,7 +88871,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/vitparksapporo/",
-    "officialUrl": "https://www.nas-club.co.jp/vitparksapporo/"
+    "officialUrl": "https://www.nas-club.co.jp/vitparksapporo/",
+    "lat": 43.068044,
+    "lng": 141.366031,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-woodytown",
@@ -83532,7 +88892,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.nas-club.co.jp/woodytown/",
-    "officialUrl": "https://www.nas-club.co.jp/woodytown/"
+    "officialUrl": "https://www.nas-club.co.jp/woodytown/",
+    "lat": 34.90256,
+    "lng": 135.191251,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nas-nakamozu",
@@ -83566,7 +88930,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/akashiookura/",
-    "officialUrl": "https://sc1.axtos.com/shop/akashiookura/"
+    "officialUrl": "https://sc1.axtos.com/shop/akashiookura/",
+    "lat": 34.643356,
+    "lng": 135.01439,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-akashiuozumi",
@@ -83583,7 +88951,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/akashiuozumi/",
-    "officialUrl": "https://sc1.axtos.com/shop/akashiuozumi/"
+    "officialUrl": "https://sc1.axtos.com/shop/akashiuozumi/",
+    "lat": 34.712146,
+    "lng": 134.905459,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-amagasaki",
@@ -83600,7 +88972,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/amagasaki/",
-    "officialUrl": "https://sc1.axtos.com/shop/amagasaki/"
+    "officialUrl": "https://sc1.axtos.com/shop/amagasaki/",
+    "lat": 34.712389,
+    "lng": 135.398248,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-ashiya",
@@ -83617,7 +88993,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/ashiya/",
-    "officialUrl": "https://sc1.axtos.com/shop/ashiya/"
+    "officialUrl": "https://sc1.axtos.com/shop/ashiya/",
+    "lat": 34.712421,
+    "lng": 135.31839,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-fujiwaradai",
@@ -83634,7 +89014,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/fujiwaradai/",
-    "officialUrl": "https://sc1.axtos.com/shop/fujiwaradai/"
+    "officialUrl": "https://sc1.axtos.com/shop/fujiwaradai/",
+    "lat": 34.822625,
+    "lng": 135.216998,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-hakozaki",
@@ -83651,7 +89035,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/hakozaki/",
-    "officialUrl": "https://sc1.axtos.com/shop/hakozaki/"
+    "officialUrl": "https://sc1.axtos.com/shop/hakozaki/",
+    "lat": 33.619972,
+    "lng": 130.417079,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-hamamatsu",
@@ -83668,7 +89056,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/hamamatsu/",
-    "officialUrl": "https://sc1.axtos.com/shop/hamamatsu/"
+    "officialUrl": "https://sc1.axtos.com/shop/hamamatsu/",
+    "lat": 34.694587,
+    "lng": 137.717429,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-imabari",
@@ -83685,7 +89077,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/imabari/",
-    "officialUrl": "https://sc1.axtos.com/shop/imabari/"
+    "officialUrl": "https://sc1.axtos.com/shop/imabari/",
+    "lat": 34.048478,
+    "lng": 133.014873,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-ise",
@@ -83702,7 +89098,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/ise/",
-    "officialUrl": "https://sc1.axtos.com/shop/ise/"
+    "officialUrl": "https://sc1.axtos.com/shop/ise/",
+    "lat": 34.501353,
+    "lng": 136.711886,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-jyoetsu",
@@ -83736,7 +89136,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/kakogawa/",
-    "officialUrl": "https://sc1.axtos.com/shop/kakogawa/"
+    "officialUrl": "https://sc1.axtos.com/shop/kakogawa/",
+    "lat": 34.749543,
+    "lng": 134.842573,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-kanazawa",
@@ -83753,7 +89157,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/kanazawa/",
-    "officialUrl": "https://sc1.axtos.com/shop/kanazawa/"
+    "officialUrl": "https://sc1.axtos.com/shop/kanazawa/",
+    "lat": 36.532803,
+    "lng": 136.677768,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-kariya",
@@ -83770,7 +89178,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/kariya/",
-    "officialUrl": "https://sc1.axtos.com/shop/kariya/"
+    "officialUrl": "https://sc1.axtos.com/shop/kariya/",
+    "lat": 34.989271,
+    "lng": 137.008031,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-kurashiki",
@@ -83787,7 +89199,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/kurashiki/",
-    "officialUrl": "https://sc1.axtos.com/shop/kurashiki/"
+    "officialUrl": "https://sc1.axtos.com/shop/kurashiki/",
+    "lat": 34.562229,
+    "lng": 133.748368,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-morioka",
@@ -83804,7 +89220,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/morioka/",
-    "officialUrl": "https://sc1.axtos.com/shop/morioka/"
+    "officialUrl": "https://sc1.axtos.com/shop/morioka/",
+    "lat": 39.68616,
+    "lng": 141.146833,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-nabari",
@@ -83836,7 +89256,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/rinku/",
-    "officialUrl": "https://sc1.axtos.com/shop/rinku/"
+    "officialUrl": "https://sc1.axtos.com/shop/rinku/",
+    "lat": 34.882044,
+    "lng": 136.826659,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-senboku",
@@ -83870,7 +89294,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/suzuran/",
-    "officialUrl": "https://sc1.axtos.com/shop/suzuran/"
+    "officialUrl": "https://sc1.axtos.com/shop/suzuran/",
+    "lat": 34.738179,
+    "lng": 135.144995,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-toyohashi",
@@ -83887,7 +89315,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://sc1.axtos.com/shop/toyohashi/",
-    "officialUrl": "https://sc1.axtos.com/shop/toyohashi/"
+    "officialUrl": "https://sc1.axtos.com/shop/toyohashi/",
+    "lat": 34.754032,
+    "lng": 137.393075,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-axtos-yagoto",
@@ -83919,7 +89351,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/fujiidera/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/fujiidera/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/fujiidera/",
+    "lat": 34.5722,
+    "lng": 135.594216,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-fukai",
@@ -83934,7 +89370,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/fukai/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/fukai/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/fukai/",
+    "lat": 34.532477,
+    "lng": 135.497631,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-kongo",
@@ -83949,7 +89389,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/kongo/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/kongo/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/kongo/",
+    "lat": 34.498112,
+    "lng": 135.556143,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-krp",
@@ -83964,7 +89408,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/krp/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/krp/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/krp/",
+    "lat": 34.995056,
+    "lng": 135.737601,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-matsubara",
@@ -83979,7 +89427,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/matsubara/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/matsubara/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/matsubara/",
+    "lat": 35.845196,
+    "lng": 139.797671,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-matsuiyamate",
@@ -83994,7 +89446,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/matsuiyamate/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/matsuiyamate/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/matsuiyamate/",
+    "lat": 34.833236,
+    "lng": 135.726505,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-minoh",
@@ -84009,7 +89465,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/minoh/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/minoh/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/minoh/",
+    "lat": 34.832034,
+    "lng": 135.488173,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-momoyamarokujizo",
@@ -84024,7 +89484,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/momoyamarokujizo/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/momoyamarokujizo/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/momoyamarokujizo/",
+    "lat": 34.937057,
+    "lng": 135.794806,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-nagaokakyo",
@@ -84039,7 +89503,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/nagaokakyo/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/nagaokakyo/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/nagaokakyo/",
+    "lat": 34.922801,
+    "lng": 135.699028,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-nijo",
@@ -84054,7 +89522,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/nijo/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/nijo/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/nijo/",
+    "lat": 35.012864,
+    "lng": 135.742243,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-otori",
@@ -84084,7 +89556,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/sakai/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/sakai/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/sakai/",
+    "lat": 34.577535,
+    "lng": 135.496076,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-seishinchuo",
@@ -84099,7 +89575,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/seishinchuo/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/seishinchuo/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/seishinchuo/",
+    "lat": 34.721349,
+    "lng": 135.017865,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-suita",
@@ -84114,7 +89594,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/suita/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/suita/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/suita/",
+    "lat": 34.76771,
+    "lng": 135.528211,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-suminodo",
@@ -84129,7 +89613,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/suminodo/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/suminodo/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/suminodo/",
+    "lat": 34.70892,
+    "lng": 135.61999,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-toyonakashoji",
@@ -84144,7 +89632,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/toyonakashoji/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/toyonakashoji/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/toyonakashoji/",
+    "lat": 34.805047,
+    "lng": 135.474679,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-tsurumiryokuchi",
@@ -84159,7 +89651,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/tsurumiryokuchi/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/tsurumiryokuchi/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/tsurumiryokuchi/",
+    "lat": 34.706059,
+    "lng": 135.567629,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-cospa-yao",
@@ -84174,7 +89670,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.cospa-wellness.co.jp/cospa/yao/",
-    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/yao/"
+    "officialUrl": "https://www.cospa-wellness.co.jp/cospa/yao/",
+    "lat": 34.632072,
+    "lng": 135.603898,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-aeon-mall-atsuta-annex",
@@ -84189,7 +89689,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/aeon-mall-atsuta-annex/",
-    "officialUrl": "https://www.goldsgym.jp/shop/aeon-mall-atsuta-annex/"
+    "officialUrl": "https://www.goldsgym.jp/shop/aeon-mall-atsuta-annex/",
+    "lat": 35.136628,
+    "lng": 136.911408,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-aeonmall-miyazaki",
@@ -84208,7 +89712,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/aeonmall-miyazaki/",
-    "officialUrl": "https://www.goldsgym.jp/shop/aeonmall-miyazaki/"
+    "officialUrl": "https://www.goldsgym.jp/shop/aeonmall-miyazaki/",
+    "lat": 31.921418,
+    "lng": 131.455892,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-aeonmall-toki",
@@ -84225,7 +89733,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/aeonmall-toki/",
-    "officialUrl": "https://www.goldsgym.jp/shop/aeonmall-toki/"
+    "officialUrl": "https://www.goldsgym.jp/shop/aeonmall-toki/",
+    "lat": 35.348498,
+    "lng": 137.153835,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-atsugi-kanagawa",
@@ -84240,7 +89752,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/atsugi-kanagawa/",
-    "officialUrl": "https://www.goldsgym.jp/shop/atsugi-kanagawa/"
+    "officialUrl": "https://www.goldsgym.jp/shop/atsugi-kanagawa/",
+    "lat": 35.440487,
+    "lng": 139.365129,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-beppu-suginoi-hotel",
@@ -84255,7 +89771,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/beppu-suginoi-hotel/",
-    "officialUrl": "https://www.goldsgym.jp/shop/beppu-suginoi-hotel/"
+    "officialUrl": "https://www.goldsgym.jp/shop/beppu-suginoi-hotel/",
+    "lat": 33.280833,
+    "lng": 131.474771,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-chiba-newtown",
@@ -84272,7 +89792,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/chiba-newtown/",
-    "officialUrl": "https://www.goldsgym.jp/shop/chiba-newtown/"
+    "officialUrl": "https://www.goldsgym.jp/shop/chiba-newtown/",
+    "lat": 35.798597,
+    "lng": 140.117129,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-chiba-newtown-joyful-athletic-club-2",
@@ -84291,7 +89815,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/chiba-newtown-joyful-athletic-club-2/",
-    "officialUrl": "https://www.goldsgym.jp/shop/chiba-newtown-joyful-athletic-club-2/"
+    "officialUrl": "https://www.goldsgym.jp/shop/chiba-newtown-joyful-athletic-club-2/",
+    "lat": 35.807,
+    "lng": 140.155776,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-chikushino-fukuoka",
@@ -84306,7 +89834,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/chikushino-fukuoka/",
-    "officialUrl": "https://www.goldsgym.jp/shop/chikushino-fukuoka/"
+    "officialUrl": "https://www.goldsgym.jp/shop/chikushino-fukuoka/",
+    "lat": 33.445821,
+    "lng": 130.541539,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-east-tokyo",
@@ -84321,7 +89853,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/east-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/east-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/east-tokyo/",
+    "lat": 35.671671,
+    "lng": 139.827636,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-fuchu-tokyo",
@@ -84336,7 +89872,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/fuchu-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/fuchu-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/fuchu-tokyo/",
+    "lat": 35.671704,
+    "lng": 139.478619,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-ginza-tokyo",
@@ -84353,7 +89893,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/ginza-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/ginza-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/ginza-tokyo/",
+    "lat": 35.675078,
+    "lng": 139.768292,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-gotenba-shizuoka",
@@ -84368,7 +89912,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/gotenba-shizuoka/",
-    "officialUrl": "https://www.goldsgym.jp/shop/gotenba-shizuoka/"
+    "officialUrl": "https://www.goldsgym.jp/shop/gotenba-shizuoka/",
+    "lat": 35.311039,
+    "lng": 138.928176,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-gyotoku-chiba-fitness-center",
@@ -84383,7 +89931,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/gyotoku-chiba-fitness-center/",
-    "officialUrl": "https://www.goldsgym.jp/shop/gyotoku-chiba-fitness-center/"
+    "officialUrl": "https://www.goldsgym.jp/shop/gyotoku-chiba-fitness-center/",
+    "lat": 35.68285,
+    "lng": 139.913867,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-hakata-riverain",
@@ -84398,7 +89950,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/hakata-riverain/",
-    "officialUrl": "https://www.goldsgym.jp/shop/hakata-riverain/"
+    "officialUrl": "https://www.goldsgym.jp/shop/hakata-riverain/",
+    "lat": 33.595295,
+    "lng": 130.405489,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-hakodate-hokkaido",
@@ -84413,7 +89969,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/hakodate-hokkaido/",
-    "officialUrl": "https://www.goldsgym.jp/shop/hakodate-hokkaido/"
+    "officialUrl": "https://www.goldsgym.jp/shop/hakodate-hokkaido/",
+    "lat": 41.772897,
+    "lng": 140.722895,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-hamamatsu-sizuoka",
@@ -84430,7 +89990,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/hamamatsu-sizuoka/",
-    "officialUrl": "https://www.goldsgym.jp/shop/hamamatsu-sizuoka/"
+    "officialUrl": "https://www.goldsgym.jp/shop/hamamatsu-sizuoka/",
+    "lat": 34.705247,
+    "lng": 137.730271,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-hamamatsucho-tokyo",
@@ -84445,7 +90009,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/hamamatsucho-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/hamamatsucho-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/hamamatsucho-tokyo/",
+    "lat": 35.65685,
+    "lng": 139.759188,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-harajuku-annex-tokyo",
@@ -84460,7 +90028,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/harajuku-annex-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/harajuku-annex-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/harajuku-annex-tokyo/",
+    "lat": 35.671571,
+    "lng": 139.706245,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-harajuku-tokyo",
@@ -84475,7 +90047,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/harajuku-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/harajuku-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/harajuku-tokyo/",
+    "lat": 35.668537,
+    "lng": 139.704471,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-higashi-nakano-tokyo",
@@ -84490,7 +90066,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/higashi-nakano-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/higashi-nakano-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/higashi-nakano-tokyo/",
+    "lat": 35.706593,
+    "lng": 139.68743,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-higashi-urawa-saitama",
@@ -84505,7 +90085,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/higashi-urawa-saitama%EF%BC%88fc%EF%BC%89/",
-    "officialUrl": "https://www.goldsgym.jp/shop/higashi-urawa-saitama%EF%BC%88fc%EF%BC%89/"
+    "officialUrl": "https://www.goldsgym.jp/shop/higashi-urawa-saitama%EF%BC%88fc%EF%BC%89/",
+    "lat": 35.872157,
+    "lng": 139.684591,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-hikifune-tokyo",
@@ -84520,7 +90104,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/hikifune-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/hikifune-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/hikifune-tokyo/",
+    "lat": 35.718394,
+    "lng": 139.82176,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-hiroshima-pasela",
@@ -84537,7 +90125,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/hiroshima-pasela/",
-    "officialUrl": "https://www.goldsgym.jp/shop/hiroshima-pasela/"
+    "officialUrl": "https://www.goldsgym.jp/shop/hiroshima-pasela/",
+    "lat": 34.396686,
+    "lng": 132.457015,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-hyogo-takarazuka",
@@ -84554,7 +90146,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/hyogo-takarazuka/",
-    "officialUrl": "https://www.goldsgym.jp/shop/hyogo-takarazuka/"
+    "officialUrl": "https://www.goldsgym.jp/shop/hyogo-takarazuka/",
+    "lat": 34.798386,
+    "lng": 135.352288,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-iizuka-fukuoka",
@@ -84571,7 +90167,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/iizuka-fukuoka/",
-    "officialUrl": "https://www.goldsgym.jp/shop/iizuka-fukuoka/"
+    "officialUrl": "https://www.goldsgym.jp/shop/iizuka-fukuoka/",
+    "lat": 33.645924,
+    "lng": 130.707991,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-juso-in-plaza-osaka",
@@ -84586,7 +90186,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/juso-in-plaza-osaka/",
-    "officialUrl": "https://www.goldsgym.jp/shop/juso-in-plaza-osaka/"
+    "officialUrl": "https://www.goldsgym.jp/shop/juso-in-plaza-osaka/",
+    "lat": 34.717047,
+    "lng": 135.48075,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-kashihara-nara",
@@ -84601,7 +90205,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/kashihara-nara/",
-    "officialUrl": "https://www.goldsgym.jp/shop/kashihara-nara/"
+    "officialUrl": "https://www.goldsgym.jp/shop/kashihara-nara/",
+    "lat": 34.529276,
+    "lng": 135.796544,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-kashiwa-chiba",
@@ -84616,7 +90224,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/kashiwa-chiba/",
-    "officialUrl": "https://www.goldsgym.jp/shop/kashiwa-chiba/"
+    "officialUrl": "https://www.goldsgym.jp/shop/kashiwa-chiba/",
+    "lat": 35.866503,
+    "lng": 139.935385,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-kitasenju-tokyo",
@@ -84631,7 +90243,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/kitasenju-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/kitasenju-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/kitasenju-tokyo/",
+    "lat": 35.746938,
+    "lng": 139.800734,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-kobe-motomachi",
@@ -84646,7 +90262,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/kobe-motomachi/",
-    "officialUrl": "https://www.goldsgym.jp/shop/kobe-motomachi/"
+    "officialUrl": "https://www.goldsgym.jp/shop/kobe-motomachi/",
+    "lat": 34.688772,
+    "lng": 135.191286,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-kuki-saitama",
@@ -84664,7 +90284,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/kuki-saitama/",
-    "officialUrl": "https://www.goldsgym.jp/shop/kuki-saitama/"
+    "officialUrl": "https://www.goldsgym.jp/shop/kuki-saitama/",
+    "lat": 36.066187,
+    "lng": 139.677411,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-kumamoto-east",
@@ -84681,7 +90305,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/kumamoto-east/",
-    "officialUrl": "https://www.goldsgym.jp/shop/kumamoto-east/"
+    "officialUrl": "https://www.goldsgym.jp/shop/kumamoto-east/",
+    "lat": 32.830772,
+    "lng": 130.770826,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-kunitachi-tokyo",
@@ -84698,7 +90326,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/kunitachi-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/kunitachi-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/kunitachi-tokyo/",
+    "lat": 35.697727,
+    "lng": 139.445427,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-kusatsu-shiga",
@@ -84713,7 +90345,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/kusatsu-shiga/",
-    "officialUrl": "https://www.goldsgym.jp/shop/kusatsu-shiga/"
+    "officialUrl": "https://www.goldsgym.jp/shop/kusatsu-shiga/",
+    "lat": 35.023859,
+    "lng": 135.959583,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-kyoto-imadegawa",
@@ -84760,7 +90396,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/kyoto-nijo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/kyoto-nijo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/kyoto-nijo/",
+    "lat": 35.01017,
+    "lng": 135.74209,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-machida-tokyo",
@@ -84775,7 +90415,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/machida-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/machida-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/machida-tokyo/",
+    "lat": 35.541373,
+    "lng": 139.447595,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-maebashi-inter",
@@ -84792,7 +90436,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/maebashi-inter/",
-    "officialUrl": "https://www.goldsgym.jp/shop/maebashi-inter/"
+    "officialUrl": "https://www.goldsgym.jp/shop/maebashi-inter/",
+    "lat": 36.375068,
+    "lng": 139.033211,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-maebashi-lirica",
@@ -84809,7 +90457,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/maebashi-lirica/",
-    "officialUrl": "https://www.goldsgym.jp/shop/maebashi-lirica/"
+    "officialUrl": "https://www.goldsgym.jp/shop/maebashi-lirica/",
+    "lat": 36.404985,
+    "lng": 139.069187,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-makuhari-baypark-arena",
@@ -84824,7 +90476,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/makuhari-baypark-arena/",
-    "officialUrl": "https://www.goldsgym.jp/shop/makuhari-baypark-arena/"
+    "officialUrl": "https://www.goldsgym.jp/shop/makuhari-baypark-arena/",
+    "lat": 35.649915,
+    "lng": 140.049448,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-makuhari-chiba-annex",
@@ -84839,7 +90495,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/makuhari-chiba-annex/",
-    "officialUrl": "https://www.goldsgym.jp/shop/makuhari-chiba-annex/"
+    "officialUrl": "https://www.goldsgym.jp/shop/makuhari-chiba-annex/",
+    "lat": 35.647891,
+    "lng": 140.040399,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-makuhari-chiba-wbg",
@@ -84854,7 +90514,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/makuhari-chiba-wbg/",
-    "officialUrl": "https://www.goldsgym.jp/shop/makuhari-chiba-wbg/"
+    "officialUrl": "https://www.goldsgym.jp/shop/makuhari-chiba-wbg/",
+    "lat": 35.64804,
+    "lng": 140.03883,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-minamifunabashi-chiba",
@@ -84872,7 +90536,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/minamifunabashi-chiba/",
-    "officialUrl": "https://www.goldsgym.jp/shop/minamifunabashi-chiba/"
+    "officialUrl": "https://www.goldsgym.jp/shop/minamifunabashi-chiba/",
+    "lat": 35.687624,
+    "lng": 139.992221,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-mizonokuchi-kanagawa",
@@ -84887,7 +90555,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/mizonokuchi-kanagawa/",
-    "officialUrl": "https://www.goldsgym.jp/shop/mizonokuchi-kanagawa/"
+    "officialUrl": "https://www.goldsgym.jp/shop/mizonokuchi-kanagawa/",
+    "lat": 35.599087,
+    "lng": 139.611195,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-moriya-ibaraki-joyful-athletic-club",
@@ -84917,7 +90589,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/motoyawata-chiba/",
-    "officialUrl": "https://www.goldsgym.jp/shop/motoyawata-chiba/"
+    "officialUrl": "https://www.goldsgym.jp/shop/motoyawata-chiba/",
+    "lat": 35.721502,
+    "lng": 139.92751,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-nagoya-kanayama",
@@ -84934,7 +90610,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/nagoya-kanayama/",
-    "officialUrl": "https://www.goldsgym.jp/shop/nagoya-kanayama/"
+    "officialUrl": "https://www.goldsgym.jp/shop/nagoya-kanayama/",
+    "lat": 35.14244,
+    "lng": 136.903065,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-nagoya-sakae",
@@ -84951,7 +90631,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/nagoya-sakae/",
-    "officialUrl": "https://www.goldsgym.jp/shop/nagoya-sakae/"
+    "officialUrl": "https://www.goldsgym.jp/shop/nagoya-sakae/",
+    "lat": 35.171266,
+    "lng": 136.907295,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-narita-chiba",
@@ -84966,7 +90650,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/narita-chiba/",
-    "officialUrl": "https://www.goldsgym.jp/shop/narita-chiba/"
+    "officialUrl": "https://www.goldsgym.jp/shop/narita-chiba/",
+    "lat": 35.778236,
+    "lng": 140.290728,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-nerima-takanodai-tokyo",
@@ -84981,7 +90669,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/nerima-takanodai-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/nerima-takanodai-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/nerima-takanodai-tokyo/",
+    "lat": 35.741193,
+    "lng": 139.615682,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-niihama-ehime",
@@ -84996,7 +90688,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/niihama-ehime/",
-    "officialUrl": "https://www.goldsgym.jp/shop/niihama-ehime/"
+    "officialUrl": "https://www.goldsgym.jp/shop/niihama-ehime/",
+    "lat": 33.95777,
+    "lng": 133.301878,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-nishikasai-tokyo",
@@ -85013,7 +90709,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/nishikasai-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/nishikasai-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/nishikasai-tokyo/",
+    "lat": 35.663698,
+    "lng": 139.86008,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-north-tokyo",
@@ -85028,7 +90728,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/north-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/north-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/north-tokyo/",
+    "lat": 35.734047,
+    "lng": 139.728473,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-omiya-saitama",
@@ -85043,7 +90747,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/omiya-saitama/",
-    "officialUrl": "https://www.goldsgym.jp/shop/omiya-saitama/"
+    "officialUrl": "https://www.goldsgym.jp/shop/omiya-saitama/",
+    "lat": 35.906165,
+    "lng": 139.622153,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-omotesando-tokyo",
@@ -85058,7 +90766,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/omotesando-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/omotesando-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/omotesando-tokyo/",
+    "lat": 35.666771,
+    "lng": 139.710626,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-osaka-nakanoshima",
@@ -85075,7 +90787,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/osaka-nakanoshima/",
-    "officialUrl": "https://www.goldsgym.jp/shop/osaka-nakanoshima/"
+    "officialUrl": "https://www.goldsgym.jp/shop/osaka-nakanoshima/",
+    "lat": 34.694307,
+    "lng": 135.489356,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-ritto-shiga",
@@ -85090,7 +90806,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/ritto-shiga/",
-    "officialUrl": "https://www.goldsgym.jp/shop/ritto-shiga/"
+    "officialUrl": "https://www.goldsgym.jp/shop/ritto-shiga/",
+    "lat": 35.037571,
+    "lng": 135.98191,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-saitama-super-arena",
@@ -85105,7 +90825,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/saitama-super-arena/",
-    "officialUrl": "https://www.goldsgym.jp/shop/saitama-super-arena/"
+    "officialUrl": "https://www.goldsgym.jp/shop/saitama-super-arena/",
+    "lat": 35.896194,
+    "lng": 139.630672,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-sasazuka-tokyo",
@@ -85120,7 +90844,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/sasazuka-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/sasazuka-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/sasazuka-tokyo/",
+    "lat": 35.672919,
+    "lng": 139.663465,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-sasebo-nagasaki",
@@ -85137,7 +90865,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/sasebo-nagasaki/",
-    "officialUrl": "https://www.goldsgym.jp/shop/sasebo-nagasaki/"
+    "officialUrl": "https://www.goldsgym.jp/shop/sasebo-nagasaki/",
+    "lat": 33.147246,
+    "lng": 129.781942,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-seamall-shimonoseki",
@@ -85172,7 +90904,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/seiseki-sakuragaoka-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/seiseki-sakuragaoka-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/seiseki-sakuragaoka-tokyo/",
+    "lat": 35.649632,
+    "lng": 139.447053,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-sendai-sunplaza",
@@ -85187,7 +90923,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/sendai-sunplaza/",
-    "officialUrl": "https://www.goldsgym.jp/shop/sendai-sunplaza/"
+    "officialUrl": "https://www.goldsgym.jp/shop/sendai-sunplaza/",
+    "lat": 38.258,
+    "lng": 140.894226,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-shinkobe-hyogo",
@@ -85202,7 +90942,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/shinkobe-hyogo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/shinkobe-hyogo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/shinkobe-hyogo/",
+    "lat": 34.704122,
+    "lng": 135.198089,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-shinsaibashi-osaka",
@@ -85219,7 +90963,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/shinsaibashi-osaka/",
-    "officialUrl": "https://www.goldsgym.jp/shop/shinsaibashi-osaka/"
+    "officialUrl": "https://www.goldsgym.jp/shop/shinsaibashi-osaka/",
+    "lat": 34.672326,
+    "lng": 135.498848,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-shintokorozawa-saitama",
@@ -85234,7 +90982,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/shintokorozawa-saitama/",
-    "officialUrl": "https://www.goldsgym.jp/shop/shintokorozawa-saitama/"
+    "officialUrl": "https://www.goldsgym.jp/shop/shintokorozawa-saitama/",
+    "lat": 35.806018,
+    "lng": 139.455812,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-shonan-kanagawa",
@@ -85249,7 +91001,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/shonan-kanagawa/",
-    "officialUrl": "https://www.goldsgym.jp/shop/shonan-kanagawa/"
+    "officialUrl": "https://www.goldsgym.jp/shop/shonan-kanagawa/",
+    "lat": 35.336302,
+    "lng": 139.446278,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-south-tokyo",
@@ -85264,7 +91020,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/south-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/south-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/south-tokyo/",
+    "lat": 35.607867,
+    "lng": 139.735798,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-south-tokyo-annex",
@@ -85279,7 +91039,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/south-tokyo-annex/",
-    "officialUrl": "https://www.goldsgym.jp/shop/south-tokyo-annex/"
+    "officialUrl": "https://www.goldsgym.jp/shop/south-tokyo-annex/",
+    "lat": 35.588707,
+    "lng": 139.727309,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-sparea-ashikaga",
@@ -85326,7 +91090,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/tachikawa-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/tachikawa-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/tachikawa-tokyo/",
+    "lat": 35.700847,
+    "lng": 139.413153,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-takasaki-gunma",
@@ -85341,7 +91109,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/takasaki-gunma/",
-    "officialUrl": "https://www.goldsgym.jp/shop/takasaki-gunma/"
+    "officialUrl": "https://www.goldsgym.jp/shop/takasaki-gunma/",
+    "lat": 36.343123,
+    "lng": 139.006577,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-takatsuki-osaka",
@@ -85359,7 +91131,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/takatsuki-osaka/",
-    "officialUrl": "https://www.goldsgym.jp/shop/takatsuki-osaka/"
+    "officialUrl": "https://www.goldsgym.jp/shop/takatsuki-osaka/",
+    "lat": 34.852187,
+    "lng": 135.619583,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-totsuka-kanagawa",
@@ -85377,7 +91153,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/totsuka-kanagawa/",
-    "officialUrl": "https://www.goldsgym.jp/shop/totsuka-kanagawa/"
+    "officialUrl": "https://www.goldsgym.jp/shop/totsuka-kanagawa/",
+    "lat": 35.400504,
+    "lng": 139.534559,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-toyama-kansui-park",
@@ -85394,7 +91174,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/toyama-kansui-park/",
-    "officialUrl": "https://www.goldsgym.jp/shop/toyama-kansui-park/"
+    "officialUrl": "https://www.goldsgym.jp/shop/toyama-kansui-park/",
+    "lat": 36.70702,
+    "lng": 137.215481,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-toyocho-super-center",
@@ -85409,7 +91193,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/toyocho-super-center/",
-    "officialUrl": "https://www.goldsgym.jp/shop/toyocho-super-center/"
+    "officialUrl": "https://www.goldsgym.jp/shop/toyocho-super-center/",
+    "lat": 35.666463,
+    "lng": 139.816021,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-tsuchiura-ibaraki-joyful-athletic-club",
@@ -85426,7 +91214,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/tsuchiura-ibaraki-joyful-athletic-club/",
-    "officialUrl": "https://www.goldsgym.jp/shop/tsuchiura-ibaraki-joyful-athletic-club/"
+    "officialUrl": "https://www.goldsgym.jp/shop/tsuchiura-ibaraki-joyful-athletic-club/",
+    "lat": 36.039915,
+    "lng": 140.163729,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-tsudanuma-chiba",
@@ -85443,7 +91235,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/tsudanuma-chiba/",
-    "officialUrl": "https://www.goldsgym.jp/shop/tsudanuma-chiba/"
+    "officialUrl": "https://www.goldsgym.jp/shop/tsudanuma-chiba/",
+    "lat": 35.683017,
+    "lng": 140.023989,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-umeda-osaka",
@@ -85458,7 +91254,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/umeda-osaka/",
-    "officialUrl": "https://www.goldsgym.jp/shop/umeda-osaka/"
+    "officialUrl": "https://www.goldsgym.jp/shop/umeda-osaka/",
+    "lat": 34.707839,
+    "lng": 135.498867,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-urayasu-chiba",
@@ -85473,7 +91273,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/urayasu-chiba/",
-    "officialUrl": "https://www.goldsgym.jp/shop/urayasu-chiba/"
+    "officialUrl": "https://www.goldsgym.jp/shop/urayasu-chiba/",
+    "lat": 35.666105,
+    "lng": 139.893087,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-ushiku-ibaraki",
@@ -85488,7 +91292,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/ushiku-ibaraki/",
-    "officialUrl": "https://www.goldsgym.jp/shop/ushiku-ibaraki/"
+    "officialUrl": "https://www.goldsgym.jp/shop/ushiku-ibaraki/",
+    "lat": 35.975476,
+    "lng": 140.139913,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-v10-fukui",
@@ -85505,7 +91313,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/v10-fukui/",
-    "officialUrl": "https://www.goldsgym.jp/shop/v10-fukui/"
+    "officialUrl": "https://www.goldsgym.jp/shop/v10-fukui/",
+    "lat": 36.065368,
+    "lng": 136.235775,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-v10-nonoichi",
@@ -85520,7 +91332,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/v10-nonoichi/",
-    "officialUrl": "https://www.goldsgym.jp/shop/v10-nonoichi/"
+    "officialUrl": "https://www.goldsgym.jp/shop/v10-nonoichi/",
+    "lat": 36.535893,
+    "lng": 136.616924,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-west-tokyo",
@@ -85535,7 +91351,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/west-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/west-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/west-tokyo/",
+    "lat": 35.708857,
+    "lng": 139.664513,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-yokohama-bashamichi",
@@ -85567,7 +91387,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/yokosuka-kanagawa/",
-    "officialUrl": "https://www.goldsgym.jp/shop/yokosuka-kanagawa/"
+    "officialUrl": "https://www.goldsgym.jp/shop/yokosuka-kanagawa/",
+    "lat": 35.279612,
+    "lng": 139.669977,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-yoshikawa-saitama",
@@ -85582,7 +91406,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/yoshikawa-saitama-%EF%BC%88fc%EF%BC%89/",
-    "officialUrl": "https://www.goldsgym.jp/shop/yoshikawa-saitama-%EF%BC%88fc%EF%BC%89/"
+    "officialUrl": "https://www.goldsgym.jp/shop/yoshikawa-saitama-%EF%BC%88fc%EF%BC%89/",
+    "lat": 35.878368,
+    "lng": 139.844201,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-yotsuya-tokyo",
@@ -85597,7 +91425,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/yotsuya-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/yotsuya-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/yotsuya-tokyo/",
+    "lat": 35.686193,
+    "lng": 139.732376,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-goldsgym-yoyogi-uehara-tokyo",
@@ -85612,7 +91444,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.goldsgym.jp/shop/yoyogi-uehara-tokyo/",
-    "officialUrl": "https://www.goldsgym.jp/shop/yoyogi-uehara-tokyo/"
+    "officialUrl": "https://www.goldsgym.jp/shop/yoyogi-uehara-tokyo/",
+    "lat": 35.66904,
+    "lng": 139.679829,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-sendai",
@@ -85627,7 +91463,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/sendai/",
-    "officialUrl": "https://www.itoman-w.com/sendai/"
+    "officialUrl": "https://www.itoman-w.com/sendai/",
+    "lat": 38.267494,
+    "lng": 140.893646,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-tsukuba",
@@ -85644,7 +91484,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/tsukuba/",
-    "officialUrl": "https://www.itoman-w.com/tsukuba/"
+    "officialUrl": "https://www.itoman-w.com/tsukuba/",
+    "lat": 36.034595,
+    "lng": 140.13272,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-mito",
@@ -85663,7 +91507,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/mito/",
-    "officialUrl": "https://www.itoman-w.com/mito/"
+    "officialUrl": "https://www.itoman-w.com/mito/",
+    "lat": 36.340679,
+    "lng": 140.444082,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-kitamatsudo",
@@ -85680,7 +91528,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/kitamatsudo/",
-    "officialUrl": "https://www.itoman-w.com/kitamatsudo/"
+    "officialUrl": "https://www.itoman-w.com/kitamatsudo/",
+    "lat": 35.797643,
+    "lng": 139.909449,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-minamikashiwa",
@@ -85697,7 +91549,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/minamikashiwa/",
-    "officialUrl": "https://www.itoman-w.com/minamikashiwa/"
+    "officialUrl": "https://www.itoman-w.com/minamikashiwa/",
+    "lat": 35.843601,
+    "lng": 139.954024,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-kozunomori",
@@ -85714,7 +91570,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/kozunomori/",
-    "officialUrl": "https://www.itoman-w.com/kozunomori/"
+    "officialUrl": "https://www.itoman-w.com/kozunomori/",
+    "lat": 35.761583,
+    "lng": 140.292703,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-nagareyama",
@@ -85731,7 +91591,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/nagareyama/",
-    "officialUrl": "https://www.itoman-w.com/nagareyama/"
+    "officialUrl": "https://www.itoman-w.com/nagareyama/",
+    "lat": 35.872621,
+    "lng": 139.926461,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-urayasu",
@@ -85748,7 +91612,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/urayasu/",
-    "officialUrl": "https://www.itoman-w.com/urayasu/"
+    "officialUrl": "https://www.itoman-w.com/urayasu/",
+    "lat": 35.642687,
+    "lng": 139.904834,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-hiratsuka",
@@ -85765,7 +91633,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/hiratsuka/",
-    "officialUrl": "https://www.itoman-w.com/hiratsuka/"
+    "officialUrl": "https://www.itoman-w.com/hiratsuka/",
+    "lat": 35.327787,
+    "lng": 139.351518,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-fujisawa",
@@ -85782,7 +91654,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/fujisawa/",
-    "officialUrl": "https://www.itoman-w.com/fujisawa/"
+    "officialUrl": "https://www.itoman-w.com/fujisawa/",
+    "lat": 35.339655,
+    "lng": 139.489325,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-kanazawabunko",
@@ -85799,7 +91675,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/kanazawabunko/",
-    "officialUrl": "https://www.itoman-w.com/kanazawabunko/"
+    "officialUrl": "https://www.itoman-w.com/kanazawabunko/",
+    "lat": 35.342896,
+    "lng": 139.617966,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-minamifuruya",
@@ -85817,7 +91697,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/minamifuruya/",
-    "officialUrl": "https://www.itoman-w.com/minamifuruya/"
+    "officialUrl": "https://www.itoman-w.com/minamifuruya/",
+    "lat": 35.905622,
+    "lng": 139.513017,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-nisshin",
@@ -85836,7 +91720,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/nisshin/",
-    "officialUrl": "https://www.itoman-w.com/nisshin/"
+    "officialUrl": "https://www.itoman-w.com/nisshin/",
+    "lat": 35.93517,
+    "lng": 139.608899,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-kawaguchi",
@@ -85855,7 +91743,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/kawaguchi/",
-    "officialUrl": "https://www.itoman-w.com/kawaguchi/"
+    "officialUrl": "https://www.itoman-w.com/kawaguchi/",
+    "lat": 35.808852,
+    "lng": 139.713752,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-kawaguchimotogou",
@@ -85873,7 +91765,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/kawaguchimotogou/",
-    "officialUrl": "https://www.itoman-w.com/kawaguchimotogou/"
+    "officialUrl": "https://www.itoman-w.com/kawaguchimotogou/",
+    "lat": 35.797111,
+    "lng": 139.730281,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-kasukabe",
@@ -85890,7 +91786,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/kasukabe/",
-    "officialUrl": "https://www.itoman-w.com/kasukabe/"
+    "officialUrl": "https://www.itoman-w.com/kasukabe/",
+    "lat": 35.987577,
+    "lng": 139.788605,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-itoman-esaka",
@@ -85908,7 +91808,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.itoman-w.com/esaka/",
-    "officialUrl": "https://www.itoman-w.com/esaka/"
+    "officialUrl": "https://www.itoman-w.com/esaka/",
+    "lat": 34.768552,
+    "lng": 135.498019,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-jexer-akabane",
@@ -85923,7 +91827,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.jexer.jp/fitness/akabane/",
-    "officialUrl": "https://www.jexer.jp/fitness/akabane/"
+    "officialUrl": "https://www.jexer.jp/fitness/akabane/",
+    "lat": 35.774643,
+    "lng": 139.722142,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-jexer-itabashi",
@@ -85938,7 +91846,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.jexer.jp/fitness/itabashi/",
-    "officialUrl": "https://www.jexer.jp/fitness/itabashi/"
+    "officialUrl": "https://www.jexer.jp/fitness/itabashi/",
+    "lat": 35.745389,
+    "lng": 139.719772,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-jexer-kameido",
@@ -85953,7 +91865,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.jexer.jp/fitness/kameido/",
-    "officialUrl": "https://www.jexer.jp/fitness/kameido/"
+    "officialUrl": "https://www.jexer.jp/fitness/kameido/",
+    "lat": 35.697627,
+    "lng": 139.827068,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-jexer-oi",
@@ -85968,7 +91884,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.jexer.jp/fitness/oi/",
-    "officialUrl": "https://www.jexer.jp/fitness/oi/"
+    "officialUrl": "https://www.jexer.jp/fitness/oi/",
+    "lat": 35.606619,
+    "lng": 139.734855,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-jexer-otsuka",
@@ -85983,7 +91903,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.jexer.jp/fitness/otsuka/",
-    "officialUrl": "https://www.jexer.jp/fitness/otsuka/"
+    "officialUrl": "https://www.jexer.jp/fitness/otsuka/",
+    "lat": 35.731734,
+    "lng": 139.727608,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-jexer-shinjuku",
@@ -85998,7 +91922,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.jexer.jp/fitness/shinjuku/",
-    "officialUrl": "https://www.jexer.jp/fitness/shinjuku/"
+    "officialUrl": "https://www.jexer.jp/fitness/shinjuku/",
+    "lat": 35.685911,
+    "lng": 139.699568,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-jexer-shinkoiwa",
@@ -86013,7 +91941,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.jexer.jp/fitness/shinkoiwa/",
-    "officialUrl": "https://www.jexer.jp/fitness/shinkoiwa/"
+    "officialUrl": "https://www.jexer.jp/fitness/shinkoiwa/",
+    "lat": 35.717089,
+    "lng": 139.858229,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-jexer-ueno",
@@ -86028,7 +91960,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.jexer.jp/fitness/ueno/",
-    "officialUrl": "https://www.jexer.jp/fitness/ueno/"
+    "officialUrl": "https://www.jexer.jp/fitness/ueno/",
+    "lat": 35.713696,
+    "lng": 139.776913,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-jexer-yotsuya",
@@ -86043,7 +91979,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.jexer.jp/fitness/yotsuya/",
-    "officialUrl": "https://www.jexer.jp/fitness/yotsuya/"
+    "officialUrl": "https://www.jexer.jp/fitness/yotsuya/",
+    "lat": 35.685919,
+    "lng": 139.72861,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-aeon-kenou",
@@ -86073,7 +92013,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/aizu/store-information/",
-    "officialUrl": "https://joyfit.jp/aizu/store-information/"
+    "officialUrl": "https://joyfit.jp/aizu/store-information/",
+    "lat": 37.484038,
+    "lng": 139.90445,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-aizuapio",
@@ -86088,7 +92032,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/aizuapio/store-information/",
-    "officialUrl": "https://joyfit.jp/aizuapio/store-information/"
+    "officialUrl": "https://joyfit.jp/aizuapio/store-information/",
+    "lat": 37.520251,
+    "lng": 139.915775,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-akitakomachi",
@@ -86103,7 +92051,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/akitakomachi/store-information/",
-    "officialUrl": "https://joyfit.jp/akitakomachi/store-information/"
+    "officialUrl": "https://joyfit.jp/akitakomachi/store-information/",
+    "lat": 39.701398,
+    "lng": 140.108542,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-aomori",
@@ -86118,7 +92070,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/aomori/store-information/",
-    "officialUrl": "https://joyfit.jp/aomori/store-information/"
+    "officialUrl": "https://joyfit.jp/aomori/store-information/",
+    "lat": 40.833222,
+    "lng": 140.702142,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-asahikawa",
@@ -86133,7 +92089,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/asahikawa/store-information/",
-    "officialUrl": "https://joyfit.jp/asahikawa/store-information/"
+    "officialUrl": "https://joyfit.jp/asahikawa/store-information/",
+    "lat": 43.780391,
+    "lng": 142.371208,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-fujimino",
@@ -86148,7 +92108,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/fujimino/store-information/",
-    "officialUrl": "https://joyfit.jp/fujimino/store-information/"
+    "officialUrl": "https://joyfit.jp/fujimino/store-information/",
+    "lat": 35.860154,
+    "lng": 139.507539,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-furukawa",
@@ -86163,7 +92127,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/furukawa/store-information/",
-    "officialUrl": "https://joyfit.jp/furukawa/store-information/"
+    "officialUrl": "https://joyfit.jp/furukawa/store-information/",
+    "lat": 38.573626,
+    "lng": 140.971668,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-hachinohe",
@@ -86178,7 +92146,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/hachinohe/store-information/",
-    "officialUrl": "https://joyfit.jp/hachinohe/store-information/"
+    "officialUrl": "https://joyfit.jp/hachinohe/store-information/",
+    "lat": 40.528706,
+    "lng": 141.49307,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-ikkyu",
@@ -86193,7 +92165,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/ikkyu/store-information/",
-    "officialUrl": "https://joyfit.jp/ikkyu/store-information/"
+    "officialUrl": "https://joyfit.jp/ikkyu/store-information/",
+    "lat": 42.921234,
+    "lng": 143.154202,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-ishinomaki",
@@ -86208,7 +92184,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/ishinomaki/store-information/",
-    "officialUrl": "https://joyfit.jp/ishinomaki/store-information/"
+    "officialUrl": "https://joyfit.jp/ishinomaki/store-information/",
+    "lat": 38.441249,
+    "lng": 141.299041,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-iwakikashima",
@@ -86223,7 +92203,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/iwakikashima/store-information/",
-    "officialUrl": "https://joyfit.jp/iwakikashima/store-information/"
+    "officialUrl": "https://joyfit.jp/iwakikashima/store-information/",
+    "lat": 36.979355,
+    "lng": 140.899953,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-iwakiuchigo",
@@ -86238,7 +92222,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/iwakiuchigo/store-information/",
-    "officialUrl": "https://joyfit.jp/iwakiuchigo/store-information/"
+    "officialUrl": "https://joyfit.jp/iwakiuchigo/store-information/",
+    "lat": 37.04608,
+    "lng": 140.862272,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-kasukabe",
@@ -86253,7 +92241,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/kasukabe/store-information/",
-    "officialUrl": "https://joyfit.jp/kasukabe/store-information/"
+    "officialUrl": "https://joyfit.jp/kasukabe/store-information/",
+    "lat": 35.969121,
+    "lng": 139.757925,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-koriyama",
@@ -86268,7 +92260,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/koriyama/store-information/",
-    "officialUrl": "https://joyfit.jp/koriyama/store-information/"
+    "officialUrl": "https://joyfit.jp/koriyama/store-information/",
+    "lat": 37.382819,
+    "lng": 140.377644,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-masagohonmachi",
@@ -86283,7 +92279,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/masagohonmachi/store-information/",
-    "officialUrl": "https://joyfit.jp/masagohonmachi/store-information/"
+    "officialUrl": "https://joyfit.jp/masagohonmachi/store-information/",
+    "lat": 31.557045,
+    "lng": 130.549003,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-matsumotoshounai",
@@ -86328,7 +92328,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/sapporokita/store-information/",
-    "officialUrl": "https://joyfit.jp/sapporokita/store-information/"
+    "officialUrl": "https://joyfit.jp/sapporokita/store-information/",
+    "lat": 43.139662,
+    "lng": 141.349704,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-sapporokousei",
@@ -86343,7 +92347,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/sapporokousei/store-information/",
-    "officialUrl": "https://joyfit.jp/sapporokousei/store-information/"
+    "officialUrl": "https://joyfit.jp/sapporokousei/store-information/",
+    "lat": 43.079492,
+    "lng": 141.361555,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-shibata",
@@ -86373,7 +92381,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/sukagawa/store-information/",
-    "officialUrl": "https://joyfit.jp/sukagawa/store-information/"
+    "officialUrl": "https://joyfit.jp/sukagawa/store-information/",
+    "lat": 37.281279,
+    "lng": 140.366829,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-teinemaeda",
@@ -86388,7 +92400,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://joyfit.jp/teinemaeda/store-information/",
-    "officialUrl": "https://joyfit.jp/teinemaeda/store-information/"
+    "officialUrl": "https://joyfit.jp/teinemaeda/store-information/",
+    "lat": 43.122052,
+    "lng": 141.250422,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-joyfit-yamagata-akanegaoka",
@@ -86433,7 +92449,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://lc-goryokaku-hotel.com/",
-    "officialUrl": "https://lc-goryokaku-hotel.com/"
+    "officialUrl": "https://lc-goryokaku-hotel.com/",
+    "lat": 41.787579,
+    "lng": 140.754676,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-harvia-sauna-tokachi",
@@ -86448,7 +92468,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://note.com/goodandsauna/n/n35c0ea4d2e11",
-    "officialUrl": "https://note.com/goodandsauna/n/n35c0ea4d2e11"
+    "officialUrl": "https://note.com/goodandsauna/n/n35c0ea4d2e11",
+    "lat": 42.916972,
+    "lng": 143.198021,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-livemax-sapporo-odori",
@@ -86463,7 +92487,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.hotel-livemax.com/hokkaido/sapporo_odorikoen/",
-    "officialUrl": "https://www.hotel-livemax.com/hokkaido/sapporo_odorikoen/"
+    "officialUrl": "https://www.hotel-livemax.com/hokkaido/sapporo_odorikoen/",
+    "lat": 43.056969,
+    "lng": 141.344114,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-yuen-sapporo",
@@ -86478,7 +92506,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.uds-hotels.com/yuen/sapporo/",
-    "officialUrl": "https://www.uds-hotels.com/yuen/sapporo/"
+    "officialUrl": "https://www.uds-hotels.com/yuen/sapporo/",
+    "lat": 43.061551,
+    "lng": 141.346201,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-minapirika-asahikawa",
@@ -86493,7 +92525,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.hotelwbf.com/grande-asahikawa/facility/spa/",
-    "officialUrl": "https://www.hotelwbf.com/grande-asahikawa/facility/spa/"
+    "officialUrl": "https://www.hotelwbf.com/grande-asahikawa/facility/spa/",
+    "lat": 43.76247,
+    "lng": 142.361871,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-tokachigawa-daiichi-hotel",
@@ -86508,7 +92544,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.daiichihotel.com/",
-    "officialUrl": "https://www.daiichihotel.com/"
+    "officialUrl": "https://www.daiichihotel.com/",
+    "lat": 42.93196,
+    "lng": 143.296304,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-cocoruku-no-yu",
@@ -86523,7 +92563,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://nihonkaigo.or.jp/facilities/onsen-kokoruku/",
-    "officialUrl": "https://nihonkaigo.or.jp/facilities/onsen-kokoruku/"
+    "officialUrl": "https://nihonkaigo.or.jp/facilities/onsen-kokoruku/",
+    "lat": 43.084735,
+    "lng": 141.494839,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-midorinokaze-kitayuzawa",
@@ -86538,7 +92582,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.midorinokaze-resort.com/",
-    "officialUrl": "http://www.midorinokaze-resort.com/"
+    "officialUrl": "http://www.midorinokaze-resort.com/",
+    "lat": 42.638204,
+    "lng": 140.99544,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-daiichi-takimotokan",
@@ -86553,7 +92601,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.takimotokan.co.jp/",
-    "officialUrl": "http://www.takimotokan.co.jp/"
+    "officialUrl": "http://www.takimotokan.co.jp/",
+    "lat": 42.494757,
+    "lng": 141.145325,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-mochizukiyu",
@@ -86568,7 +92620,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.kita-no-sento.com/sento/133/",
-    "officialUrl": "http://www.kita-no-sento.com/sento/133/"
+    "officialUrl": "http://www.kita-no-sento.com/sento/133/",
+    "lat": 43.038145,
+    "lng": 141.388183,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-tsurui-shitsugen-onsen",
@@ -86583,7 +92639,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://tsurui-onsen.com/",
-    "officialUrl": "http://tsurui-onsen.com/"
+    "officialUrl": "http://tsurui-onsen.com/",
+    "lat": 43.234083,
+    "lng": 144.326623,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-setoya-onsen-yuraku",
@@ -86598,7 +92658,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://yuraku.tv/",
-    "officialUrl": "http://yuraku.tv/"
+    "officialUrl": "http://yuraku.tv/",
+    "lat": 34.929831,
+    "lng": 138.201758,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-tsumagoi-shinrin-no-yu",
@@ -86613,7 +92677,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://hmihotelgroup.com/sainosato/relaxation/index.html",
-    "officialUrl": "https://hmihotelgroup.com/sainosato/relaxation/index.html"
+    "officialUrl": "https://hmihotelgroup.com/sainosato/relaxation/index.html",
+    "lat": 34.767507,
+    "lng": 138.048491,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-private-sauna-peace",
@@ -86628,7 +92696,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://peace-sauna.com/",
-    "officialUrl": "https://peace-sauna.com/"
+    "officialUrl": "https://peace-sauna.com/",
+    "lat": 34.601463,
+    "lng": 138.22937,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-ishiki385",
@@ -86643,7 +92715,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://izuglam385.com/",
-    "officialUrl": "https://izuglam385.com/"
+    "officialUrl": "https://izuglam385.com/",
+    "lat": 34.795035,
+    "lng": 138.804739,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-izukogen-no-yu",
@@ -86658,7 +92734,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.suiransou.com/",
-    "officialUrl": "http://www.suiransou.com/"
+    "officialUrl": "http://www.suiransou.com/",
+    "lat": 34.87856,
+    "lng": 139.103958,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-mizu-no-ie",
@@ -86673,7 +92753,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://mizunoie.jp/",
-    "officialUrl": "https://mizunoie.jp/"
+    "officialUrl": "https://mizunoie.jp/",
+    "lat": 34.8935,
+    "lng": 139.087411,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-new-hakkeien",
@@ -86688,7 +92772,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.hakkeien.jp/",
-    "officialUrl": "http://www.hakkeien.jp/"
+    "officialUrl": "http://www.hakkeien.jp/",
+    "lat": 35.027585,
+    "lng": 138.933495,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-shizuoka-sunhatoya",
@@ -86703,7 +92791,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.sunhatoya.co.jp/home/",
-    "officialUrl": "http://www.sunhatoya.co.jp/home/"
+    "officialUrl": "http://www.sunhatoya.co.jp/home/",
+    "lat": 34.984768,
+    "lng": 139.081671,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-nagano-saunaga",
@@ -86793,7 +92885,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://dragonsauna.net/",
-    "officialUrl": "https://dragonsauna.net/"
+    "officialUrl": "https://dragonsauna.net/",
+    "lat": 35.664603,
+    "lng": 138.376584,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-yamanashi-moi-sauna-villa",
@@ -86808,7 +92904,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.moi-saunavilla.com/",
-    "officialUrl": "https://www.moi-saunavilla.com/"
+    "officialUrl": "https://www.moi-saunavilla.com/",
+    "lat": 35.409558,
+    "lng": 138.892849,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-yokohama-onsen",
@@ -86823,7 +92923,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://simokita.org/onsen/yokohama",
-    "officialUrl": "http://simokita.org/onsen/yokohama"
+    "officialUrl": "http://simokita.org/onsen/yokohama",
+    "lat": 41.078676,
+    "lng": 141.251239,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-shariki-onsen",
@@ -86838,7 +92942,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://sr-onsen.com",
-    "officialUrl": "https://sr-onsen.com"
+    "officialUrl": "https://sr-onsen.com",
+    "lat": 40.95388,
+    "lng": 140.34381,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-akita-yukisawa-seifuso",
@@ -86853,7 +92961,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://primenet2010.biz/seifusou",
-    "officialUrl": "https://primenet2010.biz/seifusou"
+    "officialUrl": "https://primenet2010.biz/seifusou",
+    "lat": 40.332633,
+    "lng": 140.678249,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-iwate-seionsou",
@@ -86883,7 +92995,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://greentage.com",
-    "officialUrl": "http://greentage.com"
+    "officialUrl": "http://greentage.com",
+    "lat": 40.004143,
+    "lng": 141.373706,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-miyagi-hotel-mayflower-sendai",
@@ -86898,7 +93014,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://hpdsp.jp/hotelmayflower",
-    "officialUrl": "https://hpdsp.jp/hotelmayflower"
+    "officialUrl": "https://hpdsp.jp/hotelmayflower",
+    "lat": 38.267282,
+    "lng": 140.878805,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-akita-arinasu",
@@ -86913,7 +93033,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.noshiroyamamotokouikiken.jp/kouryuu/arinasu/detail.html?id=343",
-    "officialUrl": "http://www.noshiroyamamotokouikiken.jp/kouryuu/arinasu/detail.html?id=343"
+    "officialUrl": "http://www.noshiroyamamotokouikiken.jp/kouryuu/arinasu/detail.html?id=343",
+    "lat": 40.231841,
+    "lng": 140.015585,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-miyagi-crownhills-sendai-aobadori",
@@ -86928,7 +93052,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://breezbay-group.com/hch-s-aobadori/bath/index.html",
-    "officialUrl": "https://breezbay-group.com/hch-s-aobadori/bath/index.html"
+    "officialUrl": "https://breezbay-group.com/hch-s-aobadori/bath/index.html",
+    "lat": 38.260685,
+    "lng": 140.875582,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-yamagata-hotel-inn-tsuruoka",
@@ -86943,7 +93071,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://tsuruoka.hotelinn.jp",
-    "officialUrl": "https://tsuruoka.hotelinn.jp"
+    "officialUrl": "https://tsuruoka.hotelinn.jp",
+    "lat": 38.735858,
+    "lng": 139.796155,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-listel-inawashiro",
@@ -86958,7 +93090,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.listel-inawashiro.jp/",
-    "officialUrl": "http://www.listel-inawashiro.jp/"
+    "officialUrl": "http://www.listel-inawashiro.jp/",
+    "lat": 37.542632,
+    "lng": 140.16887,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-kitaaizu-fureai",
@@ -86973,7 +93109,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://awshakyo.or.jp/smarts/index/74/",
-    "officialUrl": "https://awshakyo.or.jp/smarts/index/74/"
+    "officialUrl": "https://awshakyo.or.jp/smarts/index/74/",
+    "lat": 37.498466,
+    "lng": 139.869851,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-koriyama-asaka",
@@ -86988,7 +93128,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://c-and-i.jp/onsen/",
-    "officialUrl": "http://c-and-i.jp/onsen/"
+    "officialUrl": "http://c-and-i.jp/onsen/",
+    "lat": 37.391241,
+    "lng": 140.381369,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-shintsuta",
@@ -87003,7 +93147,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.shintsuta.com/",
-    "officialUrl": "https://www.shintsuta.com/"
+    "officialUrl": "https://www.shintsuta.com/",
+    "lat": 37.005785,
+    "lng": 140.846517,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-otoginoyado-yoneya",
@@ -87018,7 +93166,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://e-yoneya.com/",
-    "officialUrl": "https://e-yoneya.com/"
+    "officialUrl": "https://e-yoneya.com/",
+    "lat": 37.261216,
+    "lng": 140.319634,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-shikisai-ichiriki",
@@ -87033,7 +93185,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.ichiriki.com/",
-    "officialUrl": "https://www.ichiriki.com/"
+    "officialUrl": "https://www.ichiriki.com/",
+    "lat": 37.483491,
+    "lng": 140.267892,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-crownhills-iwaki",
@@ -87063,7 +93219,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://hakueikai.gr.jp/kanaha/",
-    "officialUrl": "https://hakueikai.gr.jp/kanaha/"
+    "officialUrl": "https://hakueikai.gr.jp/kanaha/",
+    "lat": 37.122966,
+    "lng": 140.190309,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-iizaka-aoba",
@@ -87078,7 +93238,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.iizaka-aoba.jp/",
-    "officialUrl": "https://www.iizaka-aoba.jp/"
+    "officialUrl": "https://www.iizaka-aoba.jp/",
+    "lat": 37.834274,
+    "lng": 140.450845,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-greenpalace",
@@ -87093,7 +93257,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.fukushimagp.com/",
-    "officialUrl": "https://www.fukushimagp.com/"
+    "officialUrl": "https://www.fukushimagp.com/",
+    "lat": 37.753061,
+    "lng": 140.454832,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-hojinkan-tomioka",
@@ -87108,7 +93276,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://hojinkan.jp/tomioka/",
-    "officialUrl": "https://hojinkan.jp/tomioka/"
+    "officialUrl": "https://hojinkan.jp/tomioka/",
+    "lat": 37.346415,
+    "lng": 141.022187,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-grandpark-iwaki",
@@ -87138,7 +93310,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://a-gr.jp/",
-    "officialUrl": "https://a-gr.jp/"
+    "officialUrl": "https://a-gr.jp/",
+    "lat": 37.691697,
+    "lng": 140.084767,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-itoen-bandai-mukaitaki",
@@ -87153,7 +93329,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.itoenhotel.com/bandai_mukaitaki/",
-    "officialUrl": "https://www.itoenhotel.com/bandai_mukaitaki/"
+    "officialUrl": "https://www.itoenhotel.com/bandai_mukaitaki/",
+    "lat": 37.487501,
+    "lng": 140.262033,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-futabatei",
@@ -87168,7 +93348,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.futabatei.me/",
-    "officialUrl": "https://www.futabatei.me/"
+    "officialUrl": "https://www.futabatei.me/",
+    "lat": 37.228363,
+    "lng": 141.006765,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-kirakuya",
@@ -87183,7 +93367,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.kirakuya.jp",
-    "officialUrl": "https://www.kirakuya.jp"
+    "officialUrl": "https://www.kirakuya.jp",
+    "lat": 37.481843,
+    "lng": 140.26971,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-lakeresort-nekomarikyu",
@@ -87198,7 +93386,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.lakeresort.jp/niji/",
-    "officialUrl": "https://www.lakeresort.jp/niji/"
+    "officialUrl": "https://www.lakeresort.jp/niji/",
+    "lat": 37.691697,
+    "lng": 140.084767,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-honobono",
@@ -87213,7 +93405,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://honobono-urabandai-pension.com/",
-    "officialUrl": "https://honobono-urabandai-pension.com/"
+    "officialUrl": "https://honobono-urabandai-pension.com/",
+    "lat": 37.691697,
+    "lng": 140.084767,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-azumaso",
@@ -87228,7 +93424,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.f-adumasou.jp/",
-    "officialUrl": "http://www.f-adumasou.jp/"
+    "officialUrl": "http://www.f-adumasou.jp/",
+    "lat": 37.84097,
+    "lng": 140.430689,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-takinoyu",
@@ -87258,7 +93458,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.hotel-nishiyama.com",
-    "officialUrl": "https://www.hotel-nishiyama.com"
+    "officialUrl": "https://www.hotel-nishiyama.com",
+    "lat": 37.637448,
+    "lng": 140.968799,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-futabanomori",
@@ -87273,7 +93477,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://hotelfutabanomori.com",
-    "officialUrl": "http://hotelfutabanomori.com"
+    "officialUrl": "http://hotelfutabanomori.com",
+    "lat": 37.490208,
+    "lng": 141.012183,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-joyfit24-iwaki-nishiki",
@@ -87288,7 +93496,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://joyfit.jp/iwakinishiki",
-    "officialUrl": "http://joyfit.jp/iwakinishiki"
+    "officialUrl": "http://joyfit.jp/iwakinishiki",
+    "lat": 36.904556,
+    "lng": 140.782837,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-renaissance-koriyama24",
@@ -87303,7 +93515,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.s-re.jp/koriyama/",
-    "officialUrl": "https://www.s-re.jp/koriyama/"
+    "officialUrl": "https://www.s-re.jp/koriyama/",
+    "lat": 37.406978,
+    "lng": 140.355075,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-renaissance-fukushima24",
@@ -87348,7 +93564,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.vill-nakajima.jp/page/page000264.html",
-    "officialUrl": "http://www.vill-nakajima.jp/page/page000264.html"
+    "officialUrl": "http://www.vill-nakajima.jp/page/page000264.html",
+    "lat": 37.158574,
+    "lng": 140.371609,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-restay-koriyama",
@@ -87363,7 +93583,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://restay.com/koriyama/",
-    "officialUrl": "https://restay.com/koriyama/"
+    "officialUrl": "https://restay.com/koriyama/",
+    "lat": 37.425491,
+    "lng": 140.348079,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-hotel-fairies",
@@ -87378,7 +93602,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://fairy-group.jp/fairies",
-    "officialUrl": "https://fairy-group.jp/fairies"
+    "officialUrl": "https://fairy-group.jp/fairies",
+    "lat": 37.425491,
+    "lng": 140.348079,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-hotel-east-aizu",
@@ -87393,7 +93621,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://east-aizu.net",
-    "officialUrl": "https://east-aizu.net"
+    "officialUrl": "https://east-aizu.net",
+    "lat": 37.496031,
+    "lng": 139.949231,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-hotel-fairy11",
@@ -87408,7 +93640,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://fairy-group.jp/fairy11",
-    "officialUrl": "https://fairy-group.jp/fairy11"
+    "officialUrl": "https://fairy-group.jp/fairy11",
+    "lat": 37.4341,
+    "lng": 140.341948,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-iwase-yukyu-no-sato",
@@ -87423,7 +93659,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.city.sukagawa.fukushima.jp/shisetsu/1004390/1004374/1001607.html",
-    "officialUrl": "https://www.city.sukagawa.fukushima.jp/shisetsu/1004390/1004374/1001607.html"
+    "officialUrl": "https://www.city.sukagawa.fukushima.jp/shisetsu/1004390/1004374/1001607.html",
+    "lat": 37.306673,
+    "lng": 140.27529,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-hotel-luminous",
@@ -87438,7 +93678,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://hotel-luminous.net",
-    "officialUrl": "https://hotel-luminous.net"
+    "officialUrl": "https://hotel-luminous.net",
+    "lat": 37.418116,
+    "lng": 140.342747,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-gohousou",
@@ -87453,7 +93697,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://gohousou.com/onsen.html",
-    "officialUrl": "https://gohousou.com/onsen.html"
+    "officialUrl": "https://gohousou.com/onsen.html",
+    "lat": 37.158309,
+    "lng": 140.076742,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-aizu-tsuruga-higashiyama",
@@ -87468,7 +93716,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://tsuruga-higashiyama.com/",
-    "officialUrl": "https://tsuruga-higashiyama.com/"
+    "officialUrl": "https://tsuruga-higashiyama.com/",
+    "lat": 37.487713,
+    "lng": 139.951734,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-waterresort-koriyama",
@@ -87483,7 +93735,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://napo-ing.com/waterresort_koriyama/",
-    "officialUrl": "https://napo-ing.com/waterresort_koriyama/"
+    "officialUrl": "https://napo-ing.com/waterresort_koriyama/",
+    "lat": 37.4341,
+    "lng": 140.341948,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-jvillage",
@@ -87498,7 +93754,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://j-village.jp/fitness/",
-    "officialUrl": "https://j-village.jp/fitness/"
+    "officialUrl": "https://j-village.jp/fitness/",
+    "lat": 37.250943,
+    "lng": 140.990574,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-guesthouse-umbrella",
@@ -87513,7 +93773,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.umbrella-oonomuranouen.com/",
-    "officialUrl": "https://www.umbrella-oonomuranouen.com/"
+    "officialUrl": "https://www.umbrella-oonomuranouen.com/",
+    "lat": 37.838675,
+    "lng": 140.866533,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-paradise-hills",
@@ -87528,7 +93792,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://kuriyama-sakura.com/glamping.html",
-    "officialUrl": "https://kuriyama-sakura.com/glamping.html"
+    "officialUrl": "https://kuriyama-sakura.com/glamping.html",
+    "lat": 37.605807,
+    "lng": 140.358427,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-oyado-furaibo",
@@ -87543,7 +93811,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://furaibou.com/",
-    "officialUrl": "https://furaibou.com/"
+    "officialUrl": "https://furaibou.com/",
+    "lat": 37.691697,
+    "lng": 140.084767,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-angelforest-harmonia",
@@ -87558,7 +93830,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.ang-sk.com/stay/harmonia/",
-    "officialUrl": "https://www.ang-sk.com/stay/harmonia/"
+    "officialUrl": "https://www.ang-sk.com/stay/harmonia/",
+    "lat": 37.217065,
+    "lng": 140.025188,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-angelforest-mimosa",
@@ -87573,7 +93849,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.ang-sk.com/stay/mimosa/",
-    "officialUrl": "https://www.ang-sk.com/stay/mimosa/"
+    "officialUrl": "https://www.ang-sk.com/stay/mimosa/",
+    "lat": 37.217065,
+    "lng": 140.025188,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-angelforest-tuuli",
@@ -87588,7 +93868,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.ang-sk.com/stay/tuuli/",
-    "officialUrl": "https://www.ang-sk.com/stay/tuuli/"
+    "officialUrl": "https://www.ang-sk.com/stay/tuuli/",
+    "lat": 37.217065,
+    "lng": 140.025188,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-angelforest-bouquet",
@@ -87603,7 +93887,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.ang-sk.com/stay/bouquet/",
-    "officialUrl": "https://www.ang-sk.com/stay/bouquet/"
+    "officialUrl": "https://www.ang-sk.com/stay/bouquet/",
+    "lat": 37.217065,
+    "lng": 140.025188,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-menuma-earthbag",
@@ -87618,7 +93906,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://menuma-kominka.com/",
-    "officialUrl": "https://menuma-kominka.com/"
+    "officialUrl": "https://menuma-kominka.com/",
+    "lat": 37.685746,
+    "lng": 140.290256,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-hotel-nishiyama-soma",
@@ -87633,7 +93925,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.hotel-nishiyama.com/",
-    "officialUrl": "https://www.hotel-nishiyama.com/"
+    "officialUrl": "https://www.hotel-nishiyama.com/",
+    "lat": 37.802609,
+    "lng": 140.92267,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-koriyama-station-sauna",
@@ -87648,7 +93944,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://koriyama-station-sauna.jp/",
-    "officialUrl": "https://koriyama-station-sauna.jp/"
+    "officialUrl": "https://koriyama-station-sauna.jp/",
+    "lat": 37.399581,
+    "lng": 140.38316,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukushima-globalview-iwaki",
@@ -87678,7 +93978,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.sauna9.com/edge-sauna-9-minamiaizu-fukushima",
-    "officialUrl": "https://www.sauna9.com/edge-sauna-9-minamiaizu-fukushima"
+    "officialUrl": "https://www.sauna9.com/edge-sauna-9-minamiaizu-fukushima",
+    "lat": 37.084778,
+    "lng": 139.532749,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-yomogi-onsen",
@@ -87693,7 +93997,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.yomogita-assist.com/onsen.html",
-    "officialUrl": "http://www.yomogita-assist.com/onsen.html"
+    "officialUrl": "http://www.yomogita-assist.com/onsen.html",
+    "lat": 40.989908,
+    "lng": 140.639284,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-kamenoi-makado",
@@ -87708,7 +94016,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://kamenoi-hotels.com/aomorimakado/onsen/",
-    "officialUrl": "https://kamenoi-hotels.com/aomorimakado/onsen/"
+    "officialUrl": "https://kamenoi-hotels.com/aomorimakado/onsen/",
+    "lat": 40.875779,
+    "lng": 141.063628,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-azumashi-iiyudana",
@@ -87723,7 +94035,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/6797.html",
-    "officialUrl": "https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/6797.html"
+    "officialUrl": "https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/6797.html",
+    "lat": 40.816825,
+    "lng": 140.383567,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-suginoko-onsen",
@@ -87738,7 +94054,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://suginokoonsen.com/",
-    "officialUrl": "https://suginokoonsen.com/"
+    "officialUrl": "https://suginokoonsen.com/",
+    "lat": 40.689879,
+    "lng": 141.130743,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-appleland",
@@ -87753,7 +94073,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.apple-land.co.jp/onsen.php",
-    "officialUrl": "https://www.apple-land.co.jp/onsen.php"
+    "officialUrl": "https://www.apple-land.co.jp/onsen.php",
+    "lat": 40.583417,
+    "lng": 140.585788,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-kuraishi-onsen",
@@ -87768,7 +94092,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.town.gonohe.aomori.jp/kankou/annai/018.html",
-    "officialUrl": "http://www.town.gonohe.aomori.jp/kankou/annai/018.html"
+    "officialUrl": "http://www.town.gonohe.aomori.jp/kankou/annai/018.html",
+    "lat": 40.482221,
+    "lng": 141.215947,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-hotel-tetra-hachinohe",
@@ -87783,7 +94111,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.hotel-tetra-hachinohe.com/",
-    "officialUrl": "https://www.hotel-tetra-hachinohe.com/"
+    "officialUrl": "https://www.hotel-tetra-hachinohe.com/",
+    "lat": 40.520882,
+    "lng": 141.413693,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-daibou-onsen",
@@ -87798,7 +94130,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.daibo-onsen.com/",
-    "officialUrl": "https://www.daibo-onsen.com/"
+    "officialUrl": "https://www.daibo-onsen.com/",
+    "lat": 40.569818,
+    "lng": 140.5387,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-tokunoyu-onsen",
@@ -87813,7 +94149,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.atca.info/spot/spot-1921/",
-    "officialUrl": "https://www.atca.info/spot/spot-1921/"
+    "officialUrl": "https://www.atca.info/spot/spot-1921/",
+    "lat": 40.80678,
+    "lng": 140.768957,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-hotel-jogakura",
@@ -87828,7 +94168,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.jogakura.com/hotspring/",
-    "officialUrl": "https://www.jogakura.com/hotspring/"
+    "officialUrl": "https://www.jogakura.com/hotspring/",
+    "lat": 40.685571,
+    "lng": 140.777392,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-sarukura-onsen",
@@ -87843,7 +94187,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.sarukurasauna.com/",
-    "officialUrl": "https://www.sarukurasauna.com/"
+    "officialUrl": "https://www.sarukurasauna.com/",
+    "lat": 40.571653,
+    "lng": 141.033628,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-kiryu-tamanoyu",
@@ -87858,7 +94206,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.fujisaki-kanko.jp/onsen.html",
-    "officialUrl": "https://www.fujisaki-kanko.jp/onsen.html"
+    "officialUrl": "https://www.fujisaki-kanko.jp/onsen.html",
+    "lat": 40.65802,
+    "lng": 140.481122,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-tokiwa-onsen",
@@ -87873,7 +94225,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.fujisaki-kanko.jp/onsen.html",
-    "officialUrl": "https://www.fujisaki-kanko.jp/onsen.html"
+    "officialUrl": "https://www.fujisaki-kanko.jp/onsen.html",
+    "lat": 40.667073,
+    "lng": 140.545379,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-yanaginoyu",
@@ -87888,7 +94244,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://yanaginoyu.com/onsen/",
-    "officialUrl": "http://yanaginoyu.com/onsen/"
+    "officialUrl": "http://yanaginoyu.com/onsen/",
+    "lat": 40.887738,
+    "lng": 140.863658,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-grandmer",
@@ -87903,7 +94263,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.hotel-grandmer.com/facilities/",
-    "officialUrl": "https://www.hotel-grandmer.com/facilities/"
+    "officialUrl": "https://www.hotel-grandmer.com/facilities/",
+    "lat": 40.779722,
+    "lng": 140.235096,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-taihaku-onsen",
@@ -87918,7 +94282,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.kumagera.net/spot/taihaku.html",
-    "officialUrl": "https://www.kumagera.net/spot/taihaku.html"
+    "officialUrl": "https://www.kumagera.net/spot/taihaku.html",
+    "lat": 40.593639,
+    "lng": 140.282217,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-pension-benkei",
@@ -87933,7 +94301,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.pension-benkei.com/pansisetu.html",
-    "officialUrl": "http://www.pension-benkei.com/pansisetu.html"
+    "officialUrl": "http://www.pension-benkei.com/pansisetu.html",
+    "lat": 40.519168,
+    "lng": 141.527277,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-inaho-ikoinosato",
@@ -87948,7 +94320,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/inahoikoinosato/6784.html",
-    "officialUrl": "https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/inahoikoinosato/6784.html"
+    "officialUrl": "https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/inahoikoinosato/6784.html",
+    "lat": 40.878783,
+    "lng": 140.399822,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-towada-osakaya",
@@ -87963,7 +94339,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.towada-oosakaya.com/",
-    "officialUrl": "http://www.towada-oosakaya.com/"
+    "officialUrl": "http://www.towada-oosakaya.com/",
+    "lat": 40.617048,
+    "lng": 141.214595,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-utenayu",
@@ -87978,7 +94358,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.utenayu.co.jp/",
-    "officialUrl": "https://www.utenayu.co.jp/"
+    "officialUrl": "https://www.utenayu.co.jp/",
+    "lat": 40.825913,
+    "lng": 140.730754,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-kikunoyu",
@@ -87993,7 +94377,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://r.goope.jp/sr-02-024221s0018",
-    "officialUrl": "https://r.goope.jp/sr-02-024221s0018"
+    "officialUrl": "https://r.goope.jp/sr-02-024221s0018",
+    "lat": 41.405562,
+    "lng": 141.167906,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-tetora-honhachinohe",
@@ -88008,7 +94396,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://honhachinohe.e-tetora.com/",
-    "officialUrl": "https://honhachinohe.e-tetora.com/"
+    "officialUrl": "https://honhachinohe.e-tetora.com/",
+    "lat": 40.520006,
+    "lng": 141.487778,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-byobuzan-onsen",
@@ -88023,7 +94415,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://ma-day.net/?page_id=634",
-    "officialUrl": "https://ma-day.net/?page_id=634"
+    "officialUrl": "https://ma-day.net/?page_id=634",
+    "lat": 40.808896,
+    "lng": 140.375271,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-natsudomari-golf-links",
@@ -88038,7 +94434,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "http://www.natsudomari-gl.co.jp/",
-    "officialUrl": "http://www.natsudomari-gl.co.jp/"
+    "officialUrl": "http://www.natsudomari-gl.co.jp/",
+    "lat": 40.98056,
+    "lng": 140.903816,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-lodge-cowbell",
@@ -88068,7 +94468,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://relabo.com/",
-    "officialUrl": "https://relabo.com/"
+    "officialUrl": "https://relabo.com/",
+    "lat": 40.829311,
+    "lng": 140.73438,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-hachinohe-base-camdog",
@@ -88098,7 +94502,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.city.goshogawara.lg.jp/kenkou/kenkou/niconicoshiura.html",
-    "officialUrl": "https://www.city.goshogawara.lg.jp/kenkou/kenkou/niconicoshiura.html"
+    "officialUrl": "https://www.city.goshogawara.lg.jp/kenkou/kenkou/niconicoshiura.html",
+    "lat": 41.058497,
+    "lng": 140.35717,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-tiny-resort-misawa",
@@ -88113,7 +94521,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://kite-misawa.com/misawa/tiny_resort_misawa/",
-    "officialUrl": "https://kite-misawa.com/misawa/tiny_resort_misawa/"
+    "officialUrl": "https://kite-misawa.com/misawa/tiny_resort_misawa/",
+    "lat": 40.774847,
+    "lng": 141.382083,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-oraku-moana",
@@ -88128,7 +94540,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.sakura-moana.com/",
-    "officialUrl": "https://www.sakura-moana.com/"
+    "officialUrl": "https://www.sakura-moana.com/",
+    "lat": 40.565144,
+    "lng": 139.939515,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-yunaao-base",
@@ -88143,7 +94559,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://unitedaomori.site/united-aomori/experience-sauna-car/united-aomori-base-sauna/",
-    "officialUrl": "https://unitedaomori.site/united-aomori/experience-sauna-car/united-aomori-base-sauna/"
+    "officialUrl": "https://unitedaomori.site/united-aomori/experience-sauna-car/united-aomori-base-sauna/",
+    "lat": 40.728057,
+    "lng": 140.736756,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-worldplus-gym-goshogawara",
@@ -88158,7 +94578,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://www.worldplus-gym.com/shop/aomori-goshogawara.html",
-    "officialUrl": "https://www.worldplus-gym.com/shop/aomori-goshogawara.html"
+    "officialUrl": "https://www.worldplus-gym.com/shop/aomori-goshogawara.html",
+    "lat": 40.808137,
+    "lng": 140.423976,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aomori-ogawarako-fureaimura",
@@ -88188,7 +94612,11 @@ export const SEED_FACILITIES = [
     "features": [],
     "source": "公式",
     "sourceUrl": "https://rokkasho.tabino-hotel.jp/",
-    "officialUrl": "https://rokkasho.tabino-hotel.jp/"
+    "officialUrl": "https://rokkasho.tabino-hotel.jp/",
+    "lat": 40.974671,
+    "lng": 141.349127,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-yamagata-gachisauna",
@@ -88209,7 +94637,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://gachisauna.netlify.app/",
-    "officialUrl": "https://gachisauna.netlify.app/"
+    "officialUrl": "https://gachisauna.netlify.app/",
+    "lat": 38.285346,
+    "lng": 140.318018,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-carappo-toranomon",
@@ -88228,7 +94660,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.carappo-official.com/",
-    "officialUrl": "https://www.carappo-official.com/"
+    "officialUrl": "https://www.carappo-official.com/",
+    "lat": 35.667067,
+    "lng": 139.747324,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-ishikawa-hotel-zen-wakura",
@@ -88247,7 +94683,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://news.jp/i/1498821762428158263",
-    "officialUrl": "https://news.jp/i/1498821762428158263"
+    "officialUrl": "https://news.jp/i/1498821762428158263",
+    "lat": 37.087915,
+    "lng": 136.915107,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-taiseikan",
@@ -88262,7 +94702,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/taiseikan/"
+    "sourceUrl": "https://k-o-i.jp/koten/taiseikan/",
+    "lat": 35.422683,
+    "lng": 139.625496,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-konparuyu",
@@ -88277,7 +94721,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/konparuyu-yoko/"
+    "sourceUrl": "https://k-o-i.jp/koten/konparuyu-yoko/",
+    "lat": 35.418296,
+    "lng": 139.619137,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-dai2kouyou",
@@ -88292,7 +94740,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/dai2kouyou/"
+    "sourceUrl": "https://k-o-i.jp/koten/dai2kouyou/",
+    "lat": 35.415362,
+    "lng": 139.626594,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-nakamura",
@@ -88307,7 +94759,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/nakamura/"
+    "sourceUrl": "https://k-o-i.jp/koten/nakamura/",
+    "lat": 35.434924,
+    "lng": 139.632112,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-nakajimakan",
@@ -88322,7 +94778,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/nakajimakan/"
+    "sourceUrl": "https://k-o-i.jp/koten/nakajimakan/",
+    "lat": 35.424768,
+    "lng": 139.601606,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-koganeyu",
@@ -88384,7 +94844,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://k-o-i.jp/koten/koyamayu/",
-    "officialUrl": "http://www.koyamayu.jp/"
+    "officialUrl": "http://www.koyamayu.jp/",
+    "lat": 35.437364,
+    "lng": 139.640383,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-yuasobikan",
@@ -88400,7 +94864,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://k-o-i.jp/koten/yuasobikan/",
-    "officialUrl": "http://www.yuasobikan.com"
+    "officialUrl": "http://www.yuasobikan.com",
+    "lat": 35.433322,
+    "lng": 139.654336,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-riseikan",
@@ -88415,7 +94883,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/riseikan/"
+    "sourceUrl": "https://k-o-i.jp/koten/riseikan/",
+    "lat": 35.440683,
+    "lng": 139.627981,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-kinenyu",
@@ -88430,7 +94902,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/kinenyu/"
+    "sourceUrl": "https://k-o-i.jp/koten/kinenyu/",
+    "lat": 35.457063,
+    "lng": 139.620228,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-shinmatsunoyu",
@@ -88445,7 +94921,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/shinmatsunoyu/"
+    "sourceUrl": "https://k-o-i.jp/koten/shinmatsunoyu/",
+    "lat": 35.487833,
+    "lng": 139.62433,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-sakurayu",
@@ -88460,7 +94940,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/sakurayu-4/"
+    "sourceUrl": "https://k-o-i.jp/koten/sakurayu-4/",
+    "lat": 35.465995,
+    "lng": 139.502589,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-kotobukiyu",
@@ -88475,7 +94959,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/kotobukiyu-yoko/"
+    "sourceUrl": "https://k-o-i.jp/koten/kotobukiyu-yoko/",
+    "lat": 35.516908,
+    "lng": 139.682709,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-takenoyu",
@@ -88490,7 +94978,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/takenoyu/"
+    "sourceUrl": "https://k-o-i.jp/koten/takenoyu/",
+    "lat": 35.493218,
+    "lng": 139.668063,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-asahiyu",
@@ -88505,7 +94997,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/asahiyu-2/"
+    "sourceUrl": "https://k-o-i.jp/koten/asahiyu-2/",
+    "lat": 35.495223,
+    "lng": 139.668361,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-fujinoyu",
@@ -88520,7 +95016,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/fujinoyu-3/"
+    "sourceUrl": "https://k-o-i.jp/koten/fujinoyu-3/",
+    "lat": 35.536096,
+    "lng": 139.679738,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-yakouyu",
@@ -88535,7 +95035,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/yakouyu/"
+    "sourceUrl": "https://k-o-i.jp/koten/yakouyu/",
+    "lat": 35.536875,
+    "lng": 139.684249,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-tachibanaonsen",
@@ -88551,7 +95055,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://k-o-i.jp/koten/tachibanaonsen/",
-    "officialUrl": "http://www2s.biglobe.ne.jp/~hd1wuz/sentou.html"
+    "officialUrl": "http://www2s.biglobe.ne.jp/~hd1wuz/sentou.html",
+    "lat": 35.575487,
+    "lng": 139.629002,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-suzunoyu",
@@ -88581,7 +95089,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/matsuba/"
+    "sourceUrl": "https://k-o-i.jp/koten/matsuba/",
+    "lat": 35.604059,
+    "lng": 139.518414,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-syukugawara",
@@ -88596,7 +95108,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/syukugawara/"
+    "sourceUrl": "https://k-o-i.jp/koten/syukugawara/",
+    "lat": 35.614668,
+    "lng": 139.579635,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-koshinoyu",
@@ -88611,7 +95127,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/koshinoyu/"
+    "sourceUrl": "https://k-o-i.jp/koten/koshinoyu/",
+    "lat": 35.55456,
+    "lng": 139.683704,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-ogurayu",
@@ -88626,7 +95146,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/ogurayu/"
+    "sourceUrl": "https://k-o-i.jp/koten/ogurayu/",
+    "lat": 35.538887,
+    "lng": 139.668719,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-akebonoyu",
@@ -88641,7 +95165,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/akebonoyu/"
+    "sourceUrl": "https://k-o-i.jp/koten/akebonoyu/",
+    "lat": 35.52914,
+    "lng": 139.733019,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-kamaburoonsen",
@@ -88657,7 +95185,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://k-o-i.jp/koten/kamaburoonsen/",
-    "officialUrl": "http://kamaburoyu.com"
+    "officialUrl": "http://kamaburoyu.com",
+    "lat": 35.525051,
+    "lng": 139.720639,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-bardenhouse",
@@ -88673,7 +95205,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://k-o-i.jp/koten/bardenhouse/",
-    "officialUrl": "https://baden-house.com/"
+    "officialUrl": "https://baden-house.com/",
+    "lat": 35.522619,
+    "lng": 139.710362,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-sakaeyu-kawasaki",
@@ -88688,7 +95224,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-kawa/"
+    "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-kawa/",
+    "lat": 35.515984,
+    "lng": 139.705256,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-sanyoukan",
@@ -88703,7 +95243,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/sanyoukan/"
+    "sourceUrl": "https://k-o-i.jp/koten/sanyoukan/",
+    "lat": 35.519252,
+    "lng": 139.706182,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-suehiroyu",
@@ -88718,7 +95262,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/suehiroyu-kawa/"
+    "sourceUrl": "https://k-o-i.jp/koten/suehiroyu-kawa/",
+    "lat": 35.535109,
+    "lng": 139.727014,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-masanoyu",
@@ -88733,7 +95281,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/masanoyu-kawa/"
+    "sourceUrl": "https://k-o-i.jp/koten/masanoyu-kawa/",
+    "lat": 35.527016,
+    "lng": 139.699521,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-hoshinoyu",
@@ -88748,7 +95300,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/hoshinoyu/"
+    "sourceUrl": "https://k-o-i.jp/koten/hoshinoyu/",
+    "lat": 35.518771,
+    "lng": 139.715868,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-asadaonsen",
@@ -88763,7 +95319,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/asadaonsen/"
+    "sourceUrl": "https://k-o-i.jp/koten/asadaonsen/",
+    "lat": 35.506467,
+    "lng": 139.704181,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-tatsumiyu",
@@ -88778,7 +95338,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/tatsumiyu/"
+    "sourceUrl": "https://k-o-i.jp/koten/tatsumiyu/",
+    "lat": 35.510702,
+    "lng": 139.704922,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-hinodeofuro",
@@ -88794,7 +95358,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://k-o-i.jp/koten/hinodeofuro/",
-    "officialUrl": "http://www.hocenter.co.jp"
+    "officialUrl": "http://www.hocenter.co.jp",
+    "lat": 35.530683,
+    "lng": 139.736129,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-kikunoyu-sho",
@@ -88809,7 +95377,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-sho/"
+    "sourceUrl": "https://k-o-i.jp/koten/kikunoyu-2-sho/",
+    "lat": 35.490619,
+    "lng": 139.447598,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-sakaeyu-shonan",
@@ -88825,7 +95397,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://k-o-i.jp/koten/sakaeyu-sho/",
-    "officialUrl": "http://www.cityfujisawa.ne.jp/~shouten/shop/6i13/6i13.html"
+    "officialUrl": "http://www.cityfujisawa.ne.jp/~shouten/shop/6i13/6i13.html",
+    "lat": 35.384499,
+    "lng": 139.471852,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-nodanoyu",
@@ -88840,7 +95416,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/nodanoyu/"
+    "sourceUrl": "https://k-o-i.jp/koten/nodanoyu/",
+    "lat": 35.345141,
+    "lng": 139.529315,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-sagami",
@@ -88855,7 +95435,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/sagami/"
+    "sourceUrl": "https://k-o-i.jp/koten/sagami/",
+    "lat": 35.573928,
+    "lng": 139.376559,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-nichiei",
@@ -88885,7 +95469,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/misaki/"
+    "sourceUrl": "https://k-o-i.jp/koten/misaki/",
+    "lat": 35.146994,
+    "lng": 139.623416,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-newmatsunoyu",
@@ -88901,7 +95489,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://k-o-i.jp/koten/newmatsunoyu/",
-    "officialUrl": "https://newmatsunoyu.wixsite.com/kikucafe"
+    "officialUrl": "https://newmatsunoyu.wixsite.com/kikucafe",
+    "lat": 35.315357,
+    "lng": 139.630789,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-miyamotoonsen",
@@ -88916,7 +95508,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/miyamotoonsen/"
+    "sourceUrl": "https://k-o-i.jp/koten/miyamotoonsen/",
+    "lat": 35.260935,
+    "lng": 139.692666,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-manyouyu",
@@ -88931,7 +95527,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/manyouyu/"
+    "sourceUrl": "https://k-o-i.jp/koten/manyouyu/",
+    "lat": 35.230351,
+    "lng": 139.701009,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kanagawa-yasuragi",
@@ -88946,7 +95546,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://k-o-i.jp/koten/yasuragi/"
+    "sourceUrl": "https://k-o-i.jp/koten/yasuragi/",
+    "lat": 35.259442,
+    "lng": 139.654719,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-chiba-yamatoyu",
@@ -88961,7 +95565,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://chiba1126sento.com/?page_id=134"
+    "sourceUrl": "https://chiba1126sento.com/?page_id=134",
+    "lat": 35.592486,
+    "lng": 140.121748,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-chiba-ishinoyu",
@@ -88976,7 +95584,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://chiba1126sento.com/?page_id=144"
+    "sourceUrl": "https://chiba1126sento.com/?page_id=144",
+    "lat": 35.594918,
+    "lng": 140.120315,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-chiba-asahiyu",
@@ -88991,7 +95603,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://chiba1126sento.com/?page_id=169"
+    "sourceUrl": "https://chiba1126sento.com/?page_id=169",
+    "lat": 35.73216,
+    "lng": 139.901533,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-chiba-hamachoyokujo",
@@ -89006,7 +95622,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://chiba1126sento.com/?page_id=210"
+    "sourceUrl": "https://chiba1126sento.com/?page_id=210",
+    "lat": 35.689197,
+    "lng": 139.993063,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-chiba-takinoyu",
@@ -89021,7 +95641,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://chiba1126sento.com/?page_id=249"
+    "sourceUrl": "https://chiba1126sento.com/?page_id=249",
+    "lat": 35.71338,
+    "lng": 139.946586,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-chiba-miyanoyu-funabashi",
@@ -89036,7 +95660,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://chiba1126sento.com/?page_id=266"
+    "sourceUrl": "https://chiba1126sento.com/?page_id=266",
+    "lat": 35.698351,
+    "lng": 139.993304,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-chiba-heiwayuland",
@@ -89051,7 +95679,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://chiba1126sento.com/?page_id=278"
+    "sourceUrl": "https://chiba1126sento.com/?page_id=278",
+    "lat": 35.792262,
+    "lng": 139.966073,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-chiba-miyanoyu-kisarazu",
@@ -89066,7 +95698,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://chiba1126sento.com/?page_id=447"
+    "sourceUrl": "https://chiba1126sento.com/?page_id=447",
+    "lat": 35.379309,
+    "lng": 139.924337,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-saitama-kashimayu",
@@ -89081,7 +95717,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.saiyoku.jp/id-1/107"
+    "sourceUrl": "https://www.saiyoku.jp/id-1/107",
+    "lat": 35.85443,
+    "lng": 139.647319,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-saitama-iwatsukijumbo",
@@ -89096,7 +95736,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.saiyoku.jp/id-1/504"
+    "sourceUrl": "https://www.saiyoku.jp/id-1/504",
+    "lat": 35.949215,
+    "lng": 139.69717,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-saitama-yuparkradium",
@@ -89111,7 +95755,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.saiyoku.jp/id-1/1020"
+    "sourceUrl": "https://www.saiyoku.jp/id-1/1020",
+    "lat": 35.808959,
+    "lng": 139.733697,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-saitama-sankoyu",
@@ -89126,7 +95774,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.saiyoku.jp/id-1/212"
+    "sourceUrl": "https://www.saiyoku.jp/id-1/212",
+    "lat": 35.811464,
+    "lng": 139.682242,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-saitama-kenkoyu",
@@ -89141,7 +95793,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.saiyoku.jp/id-1/213"
+    "sourceUrl": "https://www.saiyoku.jp/id-1/213",
+    "lat": 35.805191,
+    "lng": 139.683928,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-minatoyu",
@@ -89156,7 +95812,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-58",
-    "officialUrl": "http://www.minatoyu.jp/"
+    "officialUrl": "http://www.minatoyu.jp/",
+    "lat": 35.672536,
+    "lng": 139.77971,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-chuo-hinodeyu",
@@ -89171,7 +95831,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-63",
-    "officialUrl": "http://www.268chuou.com/"
+    "officialUrl": "http://www.268chuou.com/",
+    "lat": 35.667628,
+    "lng": 139.783314,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-tsukishimaonsen",
@@ -89186,7 +95850,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-65",
-    "officialUrl": "http://www.268chuou.com/"
+    "officialUrl": "http://www.268chuou.com/",
+    "lat": 35.663629,
+    "lng": 139.781025,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kachidokiyu",
@@ -89201,7 +95869,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-66",
-    "officialUrl": "http://www.268chuou.com/"
+    "officialUrl": "http://www.268chuou.com/",
+    "lat": 35.658045,
+    "lng": 139.774038,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-jisshiyu",
@@ -89216,7 +95888,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-67",
-    "officialUrl": "http://www.268chuou.com/"
+    "officialUrl": "http://www.268chuou.com/",
+    "lat": 35.69107,
+    "lng": 139.777411,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-taito-hinodeyu",
@@ -89231,7 +95907,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-72",
-    "officialUrl": "http://hinodeyu.com/"
+    "officialUrl": "http://hinodeyu.com/",
+    "lat": 35.710762,
+    "lng": 139.784472,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-akuapureisuasahi",
@@ -89246,7 +95926,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-77",
-    "officialUrl": "https://www.taitosento.com/"
+    "officialUrl": "https://www.taitosento.com/",
+    "lat": 35.720182,
+    "lng": 139.794364,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-taito-tsurunoyu",
@@ -89261,7 +95945,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-78",
-    "officialUrl": "https://www.taitosento.com/tsurunoyu-asakusa/"
+    "officialUrl": "https://www.taitosento.com/tsurunoyu-asakusa/",
+    "lat": 35.720827,
+    "lng": 139.799204,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-teiryuusen",
@@ -89276,7 +95964,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-80",
-    "officialUrl": "https://www.taitosento.com/"
+    "officialUrl": "https://www.taitosento.com/",
+    "lat": 35.723621,
+    "lng": 139.797456,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-fujinoyu",
@@ -89291,7 +95983,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-81",
-    "officialUrl": "https://www.taitosento.com/"
+    "officialUrl": "https://www.taitosento.com/",
+    "lat": 35.727666,
+    "lng": 139.805478,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-taito-housenyu",
@@ -89306,7 +96002,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-88",
-    "officialUrl": "https://www.taitosento.com/housenyu/"
+    "officialUrl": "https://www.taitosento.com/housenyu/",
+    "lat": 35.722448,
+    "lng": 139.782444,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shiromizuyu",
@@ -89321,7 +96021,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-89",
-    "officialUrl": "https://shiromizuyu.jp/"
+    "officialUrl": "https://shiromizuyu.jp/",
+    "lat": 35.72067,
+    "lng": 139.786463,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-asahiyu",
@@ -89336,7 +96040,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-96",
-    "officialUrl": "https://www.taitosento.com/"
+    "officialUrl": "https://www.taitosento.com/",
+    "lat": 35.72442,
+    "lng": 139.764448,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-bunkyo-daikokuyu",
@@ -89351,7 +96059,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-99",
-    "officialUrl": "http://www.sentou-bunkyo.com/daikokuyu.html"
+    "officialUrl": "http://www.sentou-bunkyo.com/daikokuyu.html",
+    "lat": 35.720737,
+    "lng": 139.732967,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-akuagaadenmitsukoshiyu",
@@ -89366,7 +96078,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-107",
-    "officialUrl": "https://minatobranch.com/bath_house#mithukoshiyu"
+    "officialUrl": "https://minatobranch.com/bath_house#mithukoshiyu",
+    "lat": 35.645246,
+    "lng": 139.724082,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-azabukokubisuionsentakenoyu",
@@ -89381,7 +96097,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-108",
-    "officialUrl": "https://takenoyuazabu.wixsite.com/takeno-yu"
+    "officialUrl": "https://takenoyuazabu.wixsite.com/takeno-yu",
+    "lat": 35.651493,
+    "lng": 139.734292,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-arakawa-koganeyu",
@@ -89396,7 +96116,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-114",
-    "officialUrl": "https://arakawa-sento.jp/2026/03/07/ogonyu/"
+    "officialUrl": "https://arakawa-sento.jp/2026/03/07/ogonyu/",
+    "lat": 35.728889,
+    "lng": 139.780656,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-arakawa-fujinoyu",
@@ -89411,7 +96135,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-125",
-    "officialUrl": "https://fujinoyu.studio.site/"
+    "officialUrl": "https://fujinoyu.studio.site/",
+    "lat": 35.732832,
+    "lng": 139.782765,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kirakuyu",
@@ -89426,7 +96154,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-126",
-    "officialUrl": "https://arakawa-sento.jp/2026/03/06/kirakuyu/"
+    "officialUrl": "https://arakawa-sento.jp/2026/03/06/kirakuyu/",
+    "lat": 35.734115,
+    "lng": 139.779608,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-taimurizooto",
@@ -89441,7 +96173,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-132",
-    "officialUrl": "https://arakawa-sento.jp/2026/03/06/taimurizoto/"
+    "officialUrl": "https://arakawa-sento.jp/2026/03/06/taimurizoto/",
+    "lat": 35.745905,
+    "lng": 139.777155,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nyuuebisu",
@@ -89456,7 +96192,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-134",
-    "officialUrl": "https://arakawa-sento.jp/2026/03/06/nyuebisu/"
+    "officialUrl": "https://arakawa-sento.jp/2026/03/06/nyuebisu/",
+    "lat": 35.743645,
+    "lng": 139.767607,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-oguyuurando",
@@ -89471,7 +96211,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-135",
-    "officialUrl": "https://arakawa-sento.jp/2026/03/08/yurando/"
+    "officialUrl": "https://arakawa-sento.jp/2026/03/08/yurando/",
+    "lat": 35.745391,
+    "lng": 139.767382,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-arakawa-umenoyu",
@@ -89486,7 +96230,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-137",
-    "officialUrl": "https://umenoyu.web-change.jp/"
+    "officialUrl": "https://umenoyu.web-change.jp/",
+    "lat": 35.74699,
+    "lng": 139.761331,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-sumida-takasagoyu",
@@ -89500,7 +96248,11 @@ export const SEED_FACILITIES = [
       "墨田区"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-141"
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-141",
+    "lat": 35.691151,
+    "lng": 139.806714,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-sumida-matsunoyu",
@@ -89515,7 +96267,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-143",
-    "officialUrl": "http://www.matsuno-yu.com/"
+    "officialUrl": "http://www.matsuno-yu.com/",
+    "lat": 35.693132,
+    "lng": 139.805051,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-sumida-sakurayu",
@@ -89530,7 +96286,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-151",
-    "officialUrl": "http://sakurayu.jp/"
+    "officialUrl": "http://sakurayu.jp/",
+    "lat": 35.707178,
+    "lng": 139.815176,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yakushiyu",
@@ -89545,7 +96305,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-152",
-    "officialUrl": "https://yakushiyu.com/"
+    "officialUrl": "https://yakushiyu.com/",
+    "lat": 35.711163,
+    "lng": 139.808817,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-denkiyu",
@@ -89560,7 +96324,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-159",
-    "officialUrl": "https://twitter.com/denkiyu1010"
+    "officialUrl": "https://twitter.com/denkiyu1010",
+    "lat": 35.7167,
+    "lng": 139.822583,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-dainihisanoyu",
@@ -89575,7 +96343,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-180",
-    "officialUrl": "https://sites.google.com/view/hisanoyu"
+    "officialUrl": "https://sites.google.com/view/hisanoyu",
+    "lat": 35.687207,
+    "lng": 139.825702,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-rakanyu",
@@ -89590,7 +96362,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-181",
-    "officialUrl": "https://saipon.jp/h/rakanyu"
+    "officialUrl": "https://saipon.jp/h/rakanyu",
+    "lat": 35.691346,
+    "lng": 139.82536,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nikonikoyu",
@@ -89605,7 +96381,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-202",
-    "officialUrl": "https://adachi1010.tokyo/archives/473"
+    "officialUrl": "https://adachi1010.tokyo/archives/473",
+    "lat": 35.752851,
+    "lng": 139.797342,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kanenoyu",
@@ -89620,7 +96400,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-203",
-    "officialUrl": "https://adachi1010.tokyo/archives/463"
+    "officialUrl": "https://adachi1010.tokyo/archives/463",
+    "lat": 35.755022,
+    "lng": 139.796657,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-takarayu",
@@ -89635,7 +96419,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-204",
-    "officialUrl": "http://slowtime.net/takarayu"
+    "officialUrl": "http://slowtime.net/takarayu",
+    "lat": 35.756411,
+    "lng": 139.793725,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-akebonoyu",
@@ -89650,7 +96438,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-206",
-    "officialUrl": "https://akebonoyu.jp/"
+    "officialUrl": "https://akebonoyu.jp/",
+    "lat": 35.765691,
+    "lng": 139.805484,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-akemiyu",
@@ -89665,7 +96457,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-209",
-    "officialUrl": "https://adachi1010.tokyo/archives/439"
+    "officialUrl": "https://adachi1010.tokyo/archives/439",
+    "lat": 35.765806,
+    "lng": 139.79209,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-wakamatsuyu",
@@ -89680,7 +96476,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-210",
-    "officialUrl": "https://www.wakamatsuyu.com/"
+    "officialUrl": "https://www.wakamatsuyu.com/",
+    "lat": 35.770266,
+    "lng": 139.810013,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-eisenyu",
@@ -89695,7 +96495,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-212",
-    "officialUrl": "https://adachi1010.tokyo/archives/423"
+    "officialUrl": "https://adachi1010.tokyo/archives/423",
+    "lat": 35.787972,
+    "lng": 139.783409,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yudokorojinnobi",
@@ -89710,7 +96514,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-213",
-    "officialUrl": "https://adachi1010.tokyo/archives/313"
+    "officialUrl": "https://adachi1010.tokyo/archives/313",
+    "lat": 35.782462,
+    "lng": 139.777211,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-adachi-takenoyu",
@@ -89725,7 +96533,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-216",
-    "officialUrl": "https://adachi1010.tokyo/archives/411"
+    "officialUrl": "https://adachi1010.tokyo/archives/411",
+    "lat": 35.764539,
+    "lng": 139.788468,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-okadayu",
@@ -89740,7 +96552,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-219",
-    "officialUrl": "http://okadayu.com/"
+    "officialUrl": "http://okadayu.com/",
+    "lat": 35.771648,
+    "lng": 139.785248,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-adachi-tamanoyu",
@@ -89755,7 +96571,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-227",
-    "officialUrl": "https://adachi1010.tokyo/archives/378"
+    "officialUrl": "https://adachi1010.tokyo/archives/378",
+    "lat": 35.75968,
+    "lng": 139.829377,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-akuagaadensakaeyu",
@@ -89770,7 +96590,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-240",
-    "officialUrl": "https://katsushika1010.com/sento/%E3%82%A2%E3%82%AF%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%87%E3%83"
+    "officialUrl": "https://katsushika1010.com/sento/%E3%82%A2%E3%82%AF%E3%82%A2%E3%82%AC%E3%83%BC%E3%83%87%E3%83",
+    "lat": 35.730613,
+    "lng": 139.840208,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-katsushika-kotobukiyu",
@@ -89785,7 +96609,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-241",
-    "officialUrl": "https://katsushika1010.com/sento/%E5%AF%BF%E6%B9%AF/"
+    "officialUrl": "https://katsushika1010.com/sento/%E5%AF%BF%E6%B9%AF/",
+    "lat": 35.733354,
+    "lng": 139.83862,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-seikouyu",
@@ -89800,7 +96628,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-244",
-    "officialUrl": "https://katsushika1010.com/sento/%E6%88%90%E5%BC%98%E6%B9%AF/"
+    "officialUrl": "https://katsushika1010.com/sento/%E6%88%90%E5%BC%98%E6%B9%AF/",
+    "lat": 35.743358,
+    "lng": 139.852915,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-akuadorufinrando",
@@ -89815,7 +96647,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-245",
-    "officialUrl": "https://katsushika1010.com/sento/アクアドルフィンランド/"
+    "officialUrl": "https://katsushika1010.com/sento/アクアドルフィンランド/",
+    "lat": 35.740789,
+    "lng": 139.850042,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kikunoyu",
@@ -89830,7 +96666,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-246",
-    "officialUrl": "https://katsushika1010.com/sento/%E5%96%9C%E4%B9%85%E3%81%AE%E6%B9%AF/"
+    "officialUrl": "https://katsushika1010.com/sento/%E5%96%9C%E4%B9%85%E3%81%AE%E6%B9%AF/",
+    "lat": 35.732686,
+    "lng": 139.850604,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kouwayokujou",
@@ -89845,7 +96685,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-251",
-    "officialUrl": "https://katsushika1010.com/sento/%E8%88%88%E5%92%8C%E6%B5%B4%E5%A0%B4/"
+    "officialUrl": "https://katsushika1010.com/sento/%E8%88%88%E5%92%8C%E6%B5%B4%E5%A0%B4/",
+    "lat": 35.749249,
+    "lng": 139.879959,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kanamachiyu",
@@ -89860,7 +96704,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-256",
-    "officialUrl": "https://kanamatiyu1943.wixsite.com/kanamachiyu"
+    "officialUrl": "https://kanamatiyu1943.wixsite.com/kanamachiyu",
+    "lat": 35.768479,
+    "lng": 139.866383,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yuutopianijuuichi",
@@ -89875,7 +96723,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-259",
-    "officialUrl": "https://katsushika1010.com/sento/%E3%82%86%E3%83%BC%E3%83%88%E3%83%94%E3%82%A221/"
+    "officialUrl": "https://katsushika1010.com/sento/%E3%82%86%E3%83%BC%E3%83%88%E3%83%94%E3%82%A221/",
+    "lat": 35.765831,
+    "lng": 139.848569,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-satsukiyu",
@@ -89890,7 +96742,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-270",
-    "officialUrl": "https://katsushika1010.com/sento/%E3%81%95%E3%81%A4%E3%81%8D%E6%B9%AF/"
+    "officialUrl": "https://katsushika1010.com/sento/%E3%81%95%E3%81%A4%E3%81%8D%E6%B9%AF/",
+    "lat": 35.753529,
+    "lng": 139.839072,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nakanoyu",
@@ -89905,7 +96761,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-279",
-    "officialUrl": "https://www.oyunofuji1010.com/gallery/1838/"
+    "officialUrl": "https://www.oyunofuji1010.com/gallery/1838/",
+    "lat": 35.710525,
+    "lng": 139.843669,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-tsurunoyu",
@@ -89920,7 +96780,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-281",
-    "officialUrl": "http://tsurunoyu.tokyo/"
+    "officialUrl": "http://tsurunoyu.tokyo/",
+    "lat": 35.682935,
+    "lng": 139.859293,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-otomeyu",
@@ -89935,7 +96799,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-283",
-    "officialUrl": "https://www.oyunofuji1010.com/gallery/1839/"
+    "officialUrl": "https://www.oyunofuji1010.com/gallery/1839/",
+    "lat": 35.678366,
+    "lng": 139.868802,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nigishiyu",
@@ -89950,7 +96818,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-297",
-    "officialUrl": "https://www.oyunofuji1010.com/gallery/2088/"
+    "officialUrl": "https://www.oyunofuji1010.com/gallery/2088/",
+    "lat": 35.708224,
+    "lng": 139.872523,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-azumayokusen",
@@ -89965,7 +96837,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-300",
-    "officialUrl": "https://www.oyunofuji1010.com/gallery/2067/"
+    "officialUrl": "https://www.oyunofuji1010.com/gallery/2067/",
+    "lat": 35.7088,
+    "lng": 139.875759,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-tomonoyu",
@@ -89980,7 +96856,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-303",
-    "officialUrl": "http://tomonoyu.com/"
+    "officialUrl": "http://tomonoyu.com/",
+    "lat": 35.729315,
+    "lng": 139.887691,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shinjuku-takenoyu",
@@ -89995,7 +96875,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-321",
-    "officialUrl": "http://1010yuge-g.jp/"
+    "officialUrl": "http://1010yuge-g.jp/",
+    "lat": 35.706531,
+    "lng": 139.734619,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-daisantamanoyu",
@@ -90010,7 +96894,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-323",
-    "officialUrl": "http://1010yuge-g.jp/"
+    "officialUrl": "http://1010yuge-g.jp/",
+    "lat": 35.702937,
+    "lng": 139.738632,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-bentenyu",
@@ -90025,7 +96913,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-325",
-    "officialUrl": "https://bentenyu.jimdo.com/"
+    "officialUrl": "https://bentenyu.jimdo.com/",
+    "lat": 35.69556,
+    "lng": 139.71489,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-taiseiyu",
@@ -90040,7 +96932,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-326",
-    "officialUrl": "http://1010yuge-g.jp/"
+    "officialUrl": "http://1010yuge-g.jp/",
+    "lat": 35.694564,
+    "lng": 139.717234,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-sekaiyu",
@@ -90055,7 +96951,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-336",
-    "officialUrl": "http://1010yuge-g.jp/"
+    "officialUrl": "http://1010yuge-g.jp/",
+    "lat": 35.713953,
+    "lng": 139.700717,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-minowayu",
@@ -90070,7 +96970,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-340",
-    "officialUrl": "http://1010yuge-g.jp/"
+    "officialUrl": "http://1010yuge-g.jp/",
+    "lat": 35.713933,
+    "lng": 139.681662,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-fukunoyu",
@@ -90085,7 +96989,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-341",
-    "officialUrl": "http://1010yuge-g.jp/"
+    "officialUrl": "http://1010yuge-g.jp/",
+    "lat": 35.721733,
+    "lng": 139.694707,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yuuzanakai",
@@ -90100,7 +97008,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-342",
-    "officialUrl": "http://1010yuge-g.jp/"
+    "officialUrl": "http://1010yuge-g.jp/",
+    "lat": 35.715879,
+    "lng": 139.688717,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shinjuku-sakaeyu",
@@ -90115,7 +97027,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-343",
-    "officialUrl": "http://1010yuge-g.jp/"
+    "officialUrl": "http://1010yuge-g.jp/",
+    "lat": 35.720934,
+    "lng": 139.678241,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-houraiyu",
@@ -90130,7 +97046,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-345",
-    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_horai.html"
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_horai.html",
+    "lat": 35.643824,
+    "lng": 139.720514,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shibuyasasazukaonsensakaeyu",
@@ -90145,7 +97065,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-350",
-    "officialUrl": "http://sasazukasakaeyu.com/"
+    "officialUrl": "http://sasazukasakaeyu.com/",
+    "lat": 35.6755,
+    "lng": 139.668759,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shibuya-kannonyu",
@@ -90160,7 +97084,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-351",
-    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_kannon.html"
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_kannon.html",
+    "lat": 35.679276,
+    "lng": 139.676423,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-hagoromoyu",
@@ -90175,7 +97103,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-354",
-    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_hagoromo.html"
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_hagoromo.html",
+    "lat": 35.691896,
+    "lng": 139.683668,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-sengokuyu",
@@ -90190,7 +97122,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-356",
-    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_sengoku.html"
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_sengoku.html",
+    "lat": 35.675024,
+    "lng": 139.678328,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shibuya-daikokuyu",
@@ -90205,7 +97141,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-357",
-    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_daikoku.html"
+    "officialUrl": "https://www.city.shibuya.tokyo.jp/kurashi/yokujo/yokujoshisetsu/public_bath_daikoku.html",
+    "lat": 35.670982,
+    "lng": 139.683161,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kenkouyokusen",
@@ -90220,7 +97160,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-359",
-    "officialUrl": "http://kenkouyokusen.tokyo/"
+    "officialUrl": "http://kenkouyokusen.tokyo/",
+    "lat": 35.708804,
+    "lng": 139.681234,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nakano-terunoyu",
@@ -90235,7 +97179,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-363",
-    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf"
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf",
+    "lat": 35.698688,
+    "lng": 139.672573,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nakano-takasagoyu",
@@ -90250,7 +97198,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-364",
-    "officialUrl": "http://takasagoyu.jimdo.com/"
+    "officialUrl": "http://takasagoyu.jimdo.com/",
+    "lat": 35.701915,
+    "lng": 139.669557,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shouwayokujou",
@@ -90265,7 +97217,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-365",
-    "officialUrl": "https://showa-bathhouse.com/"
+    "officialUrl": "https://showa-bathhouse.com/",
+    "lat": 35.69969,
+    "lng": 139.662027,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kiyoharuyu",
@@ -90280,7 +97236,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-369",
-    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf"
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf",
+    "lat": 35.690413,
+    "lng": 139.676824,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-tsukinoyu",
@@ -90295,7 +97255,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-370",
-    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf"
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf",
+    "lat": 35.684071,
+    "lng": 139.670337,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shouwayu",
@@ -90310,7 +97274,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-372",
-    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf"
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf",
+    "lat": 35.71218,
+    "lng": 139.657493,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-jouetsusen",
@@ -90325,7 +97293,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-373",
-    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf"
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf",
+    "lat": 35.710799,
+    "lng": 139.654789,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yamatoyu",
@@ -90340,7 +97312,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-374",
-    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf"
+    "officialUrl": "https://www.city.tokyo-nakano.lg.jp/kusei/public/kuhou/2022/kuhou0205.files/230205_all.pdf",
+    "lat": 35.713236,
+    "lng": 139.648619,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nakanokotobukiyuonsen",
@@ -90355,7 +97331,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-375",
-    "officialUrl": "https://nakano-kotobukiyu.studio.site/"
+    "officialUrl": "https://nakano-kotobukiyu.studio.site/",
+    "lat": 35.710898,
+    "lng": 139.666823,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shinetsusen",
@@ -90370,7 +97350,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-376",
-    "officialUrl": "http://shinetusen.com/"
+    "officialUrl": "http://shinetusen.com/",
+    "lat": 35.715344,
+    "lng": 139.670205,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-ichinoyu",
@@ -90385,7 +97369,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-378",
-    "officialUrl": "http://www.ichino-yu.jp"
+    "officialUrl": "http://www.ichino-yu.jp",
+    "lat": 35.72005,
+    "lng": 139.663931,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-koutouyu",
@@ -90400,7 +97388,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-381",
-    "officialUrl": "https://suginami1010.com/kotoyu/"
+    "officialUrl": "https://suginami1010.com/kotoyu/",
+    "lat": 35.701652,
+    "lng": 139.660628,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-suginami-tamanoyu",
@@ -90415,7 +97407,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-384",
-    "officialUrl": "https://suginami1010.com/tamanoyu/"
+    "officialUrl": "https://suginami1010.com/tamanoyu/",
+    "lat": 35.706849,
+    "lng": 139.639676,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-asagayaonsententokusen",
@@ -90430,7 +97426,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-385",
-    "officialUrl": "https://suginami1010.com/tentokusen/"
+    "officialUrl": "https://suginami1010.com/tentokusen/",
+    "lat": 35.706392,
+    "lng": 139.63198,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-suginamiyu",
@@ -90445,7 +97445,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-387",
-    "officialUrl": "https://suginami1010.com/suginamiyu/"
+    "officialUrl": "https://suginami1010.com/suginamiyu/",
+    "lat": 35.697693,
+    "lng": 139.65033,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-suginami-sakurayu",
@@ -90460,7 +97464,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-390",
-    "officialUrl": "https://suginami1010.com/sakurayu/"
+    "officialUrl": "https://suginami1010.com/sakurayu/",
+    "lat": 35.692872,
+    "lng": 139.65615,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-dainitakarayu",
@@ -90475,7 +97483,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-392",
-    "officialUrl": "https://suginami1010.com/daini-takarayu/"
+    "officialUrl": "https://suginami1010.com/daini-takarayu/",
+    "lat": 35.711687,
+    "lng": 139.624493,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-igusayu",
@@ -90490,7 +97502,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-393",
-    "officialUrl": "https://suginami1010.com/igusayu/"
+    "officialUrl": "https://suginami1010.com/igusayu/",
+    "lat": 35.719229,
+    "lng": 139.614514,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-hidenoyu",
@@ -90505,7 +97521,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-395",
-    "officialUrl": "https://hidenoyu.wixsite.com/index"
+    "officialUrl": "https://hidenoyu.wixsite.com/index",
+    "lat": 35.712292,
+    "lng": 139.60306,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yunorakudaitabashionsen",
@@ -90520,7 +97540,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-400",
-    "officialUrl": "https://suginami1010.com/yunoraku/"
+    "officialUrl": "https://suginami1010.com/yunoraku/",
+    "lat": 35.672791,
+    "lng": 139.660024,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-suginami-daikokuyu",
@@ -90535,7 +97559,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-401",
-    "officialUrl": "https://suginami1010.com/daikokuyu/"
+    "officialUrl": "https://suginami1010.com/daikokuyu/",
+    "lat": 35.67614,
+    "lng": 139.657012,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shinagawa-midoriyu",
@@ -90550,7 +97578,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-415",
-    "officialUrl": "http://www.shinagawa1010.jp/list/midoriyu.html"
+    "officialUrl": "http://www.shinagawa1010.jp/list/midoriyu.html",
+    "lat": 35.601168,
+    "lng": 139.723624,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-piisuyu",
@@ -90565,7 +97597,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-416",
-    "officialUrl": "http://www.shinagawa1010.jp/list/peaceyu.html"
+    "officialUrl": "http://www.shinagawa1010.jp/list/peaceyu.html",
+    "lat": 35.599818,
+    "lng": 139.716308,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nakanobuonsenmatsunoyu",
@@ -90580,7 +97616,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-423",
-    "officialUrl": "https://matsunoyu.com/"
+    "officialUrl": "https://matsunoyu.com/",
+    "lat": 35.606332,
+    "lng": 139.714298,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nakanobukinenyu",
@@ -90595,7 +97635,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-430",
-    "officialUrl": "http://www.nakanobukinenyu.com/"
+    "officialUrl": "http://www.nakanobukinenyu.com/",
+    "lat": 35.601674,
+    "lng": 139.703011,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-ota-takenoyu",
@@ -90610,7 +97654,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-432",
-    "officialUrl": "http://ota1010.com/explore/%E7%AB%B9%E3%81%AE%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E7%AB%B9%E3%81%AE%E6%B9%AF/?lang=ja",
+    "lat": 35.550282,
+    "lng": 139.742992,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shigenoyu",
@@ -90625,7 +97673,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-433",
-    "officialUrl": "http://ota1010.com/explore/%E9%87%8D%E3%81%AE%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E9%87%8D%E3%81%AE%E6%B9%AF/?lang=ja",
+    "lat": 35.546009,
+    "lng": 139.743919,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-ota-takarayu",
@@ -90640,7 +97692,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-437",
-    "officialUrl": "http://ota1010.com/explore/%E5%AE%9D%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E5%AE%9D%E6%B9%AF/?lang=ja",
+    "lat": 35.553397,
+    "lng": 139.740854,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-sachinoyu",
@@ -90655,7 +97711,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-438",
-    "officialUrl": "http://ota1010.com/explore/%E5%B9%B8%E3%81%AE%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E5%B9%B8%E3%81%AE%E6%B9%AF/?lang=ja",
+    "lat": 35.557747,
+    "lng": 139.73283,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-ota-kannonyu",
@@ -90670,7 +97730,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-439",
-    "officialUrl": "http://ota1010.com/explore/%E8%A6%B3%E9%9F%B3%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E8%A6%B3%E9%9F%B3%E6%B9%AF/?lang=ja",
+    "lat": 35.554084,
+    "lng": 139.735902,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shinnomigawayu",
@@ -90685,7 +97749,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-440",
-    "officialUrl": "https://ota1010.com/explore/新呑川湯/"
+    "officialUrl": "https://ota1010.com/explore/新呑川湯/",
+    "lat": 35.561859,
+    "lng": 139.738556,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yuushitikamata",
@@ -90700,7 +97768,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-442",
-    "officialUrl": "https://youcity26.com/"
+    "officialUrl": "https://youcity26.com/",
+    "lat": 35.56555,
+    "lng": 139.717892,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-ota-kotobukiyu",
@@ -90715,7 +97787,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-443",
-    "officialUrl": "http://ota1010.com/explore/%E5%AF%BF%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E5%AF%BF%E6%B9%AF/?lang=ja",
+    "lat": 35.564031,
+    "lng": 139.723925,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kamataonsen",
@@ -90730,7 +97806,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-444",
-    "officialUrl": "https://kamata-onsen.com/"
+    "officialUrl": "https://kamata-onsen.com/",
+    "lat": 35.555826,
+    "lng": 139.717981,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-taishouyu",
@@ -90745,7 +97825,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-445",
-    "officialUrl": "http://ota1010.com/explore/%E5%A4%A7%E6%AD%A3%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E5%A4%A7%E6%AD%A3%E6%B9%AF/?lang=ja",
+    "lat": 35.563509,
+    "lng": 139.726877,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-hasunumaonsen",
@@ -90760,7 +97844,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-448",
-    "officialUrl": "https://www.hasunuma-onsen.com/"
+    "officialUrl": "https://www.hasunuma-onsen.com/",
+    "lat": 35.565661,
+    "lng": 139.708305,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-tenjinyu",
@@ -90775,7 +97863,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-449",
-    "officialUrl": "http://www.ota1010.com/tenjinyu/"
+    "officialUrl": "http://www.ota1010.com/tenjinyu/",
+    "lat": 35.559464,
+    "lng": 139.726789,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nuurandosagamiyu",
@@ -90790,7 +97882,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-452",
-    "officialUrl": "http://www.nu-land.com"
+    "officialUrl": "http://www.nu-land.com",
+    "lat": 35.552086,
+    "lng": 139.714456,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-ota-terunoyu",
@@ -90805,7 +97901,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-454",
-    "officialUrl": "http://ota1010.com/explore/照の湯"
+    "officialUrl": "http://ota1010.com/explore/照の湯",
+    "lat": 35.54566,
+    "lng": 139.710942,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-taiheiyu",
@@ -90820,7 +97920,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-456",
-    "officialUrl": "http://ota1010.com/explore/%E5%A4%AA%E5%B9%B3%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E5%A4%AA%E5%B9%B3%E6%B9%AF/?lang=ja",
+    "lat": 35.550717,
+    "lng": 139.721411,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-daigosagamiyu",
@@ -90835,7 +97939,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-457",
-    "officialUrl": "http://ota1010.com/explore/第五相模湯/"
+    "officialUrl": "http://ota1010.com/explore/第五相模湯/",
+    "lat": 35.548414,
+    "lng": 139.719021,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kusatsuyu",
@@ -90850,7 +97958,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-458",
-    "officialUrl": "http://ota1010.com/explore/%E8%8D%89%E6%B4%A5%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E8%8D%89%E6%B4%A5%E6%B9%AF/?lang=ja",
+    "lat": 35.565359,
+    "lng": 139.700117,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-miyakoyu",
@@ -90865,7 +97977,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-460",
-    "officialUrl": "http://ota1010.com/explore/%E9%83%BD%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E9%83%BD%E6%B9%AF/?lang=ja",
+    "lat": 35.572392,
+    "lng": 139.683039,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-tenguyu",
@@ -90880,7 +97996,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-463",
-    "officialUrl": "http://ota1010.com/explore/%E7%AC%AC%E4%BA%8C%E5%A4%A9%E7%8B%97%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E7%AC%AC%E4%BA%8C%E5%A4%A9%E7%8B%97%E6%B9%AF/?lang=ja",
+    "lat": 35.577626,
+    "lng": 139.729866,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-oomoriyu",
@@ -90895,7 +98015,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-464",
-    "officialUrl": "http://ota1010.com/explore/%E5%A4%A7%E6%A3%AE%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E5%A4%A7%E6%A3%AE%E6%B9%AF/?lang=ja",
+    "lat": 35.573822,
+    "lng": 139.730345,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-atariyu",
@@ -90910,7 +98034,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-465",
-    "officialUrl": "http://ota1010.com/explore/%E3%81%82%E3%81%9F%E3%82%8A%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E3%81%82%E3%81%9F%E3%82%8A%E6%B9%AF/?lang=ja",
+    "lat": 35.57357,
+    "lng": 139.725811,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-hisamatsuonsen",
@@ -90925,7 +98053,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-467",
-    "officialUrl": "http://www.hisamatsu-onsen.com/"
+    "officialUrl": "http://www.hisamatsu-onsen.com/",
+    "lat": 35.573896,
+    "lng": 139.702927,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-sakurakan",
@@ -90940,7 +98072,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-468",
-    "officialUrl": "https://sakurakan.info/"
+    "officialUrl": "https://sakurakan.info/",
+    "lat": 35.568456,
+    "lng": 139.702824,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kugaharayu",
@@ -90955,7 +98091,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-469",
-    "officialUrl": "http://ota1010.com/explore/%E4%B9%85%E3%81%8C%E5%8E%9F%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E4%B9%85%E3%81%8C%E5%8E%9F%E6%B9%AF/?lang=ja",
+    "lat": 35.582627,
+    "lng": 139.697343,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-dainikurinoyu",
@@ -90970,7 +98110,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-474",
-    "officialUrl": "http://ota1010.com/explore/%E7%AC%AC%E4%BA%8C%E6%A0%97%E3%81%AE%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E7%AC%AC%E4%BA%8C%E6%A0%97%E3%81%AE%E6%B9%AF/?lang=ja",
+    "lat": 35.572736,
+    "lng": 139.678674,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-choufubentenyu",
@@ -90985,7 +98129,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-477",
-    "officialUrl": "http://ota1010.com/explore/%E8%AA%BF%E5%B8%83%E5%BC%81%E5%A4%A9%E6%B9%AF/?lang=ja"
+    "officialUrl": "http://ota1010.com/explore/%E8%AA%BF%E5%B8%83%E5%BC%81%E5%A4%A9%E6%B9%AF/?lang=ja",
+    "lat": 35.586402,
+    "lng": 139.682532,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-hachimanyu",
@@ -91000,7 +98148,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-479",
-    "officialUrl": "https://www.setagaya1010.tokyo/guide/hachiman-yu/"
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/hachiman-yu/",
+    "lat": 35.648094,
+    "lng": 139.666146,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-komanoyu",
@@ -91015,7 +98167,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-480",
-    "officialUrl": "https://www.setagaya1010.tokyo/guide/koma-no-yu/"
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/koma-no-yu/",
+    "lat": 35.642915,
+    "lng": 139.666861,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-setagaya-fujimiyu",
@@ -91030,7 +98186,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-486",
-    "officialUrl": "https://www.setagaya1010.tokyo/guide/fujimi-yu/"
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/fujimi-yu/",
+    "lat": 35.647135,
+    "lng": 139.671978,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-chiyonoyu",
@@ -91045,7 +98205,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-487",
-    "officialUrl": "https://www.setagaya1010.tokyo/guide/chiyo-no-yu/"
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/chiyo-no-yu/",
+    "lat": 35.642489,
+    "lng": 139.669505,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-setagayaonsenshikinoyu",
@@ -91060,7 +98224,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-488",
-    "officialUrl": "https://www.setagaya1010.tokyo/guide/setagaya-onsen-shiki-no-yu/"
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/setagaya-onsen-shiki-no-yu/",
+    "lat": 35.645627,
+    "lng": 139.624913,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-tsukimiyuonsen",
@@ -91075,7 +98243,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-493",
-    "officialUrl": "http://tsukimiyu.com"
+    "officialUrl": "http://tsukimiyu.com",
+    "lat": 35.665528,
+    "lng": 139.635776,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-masuhoyu",
@@ -91090,7 +98262,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-499",
-    "officialUrl": "https://www.setagaya1010.tokyo/guide/masuho-yu/"
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/masuho-yu/",
+    "lat": 35.666151,
+    "lng": 139.602139,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-marushouyokujou",
@@ -91105,7 +98281,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-500",
-    "officialUrl": "https://www.setagaya1010.tokyo/guide/marusho-yokujou/"
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/marusho-yokujou/",
+    "lat": 35.632648,
+    "lng": 139.59148,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yupaakurebirando",
@@ -91120,7 +98300,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-502",
-    "officialUrl": "https://www.setagaya1010.tokyo/guide/yu-park-levee-land/"
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/yu-park-levee-land/",
+    "lat": 35.646411,
+    "lng": 139.613481,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kurinoyu",
@@ -91135,7 +98319,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-510",
-    "officialUrl": "https://www.setagaya1010.tokyo/guide/kuri-no-yu/"
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/kuri-no-yu/",
+    "lat": 35.627591,
+    "lng": 139.646772,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-setagaya-sakaeyu",
@@ -91150,7 +98338,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-511",
-    "officialUrl": "https://www.setagaya1010.tokyo/guide/youga_sakae-yu/"
+    "officialUrl": "https://www.setagaya1010.tokyo/guide/youga_sakae-yu/",
+    "lat": 35.629341,
+    "lng": 139.634139,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-meguro-midoriyu",
@@ -91165,7 +98357,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-520",
-    "officialUrl": "http://midoriyururi.com/"
+    "officialUrl": "http://midoriyururi.com/",
+    "lat": 35.609199,
+    "lng": 139.674473,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-meguro-asahiyu",
@@ -91180,7 +98376,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-521",
-    "officialUrl": "http://1010meguro.tokyo/map/more/asahiyu/"
+    "officialUrl": "http://1010meguro.tokyo/map/more/asahiyu/",
+    "lat": 35.617034,
+    "lng": 139.67681,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yuuyurandoazuma",
@@ -91195,7 +98395,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-528",
-    "officialUrl": "https://toshima-1010.com/public_bath/public_bath-113/"
+    "officialUrl": "https://toshima-1010.com/public_bath/public_bath-113/",
+    "lat": 35.728621,
+    "lng": 139.699639,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kenkourandosuehiroyu",
@@ -91210,7 +98414,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-533",
-    "officialUrl": "https://toshima-1010.com/public_bath/suehiroyu/"
+    "officialUrl": "https://toshima-1010.com/public_bath/suehiroyu/",
+    "lat": 35.732506,
+    "lng": 139.692212,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-miyashitayu",
@@ -91225,7 +98433,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-546",
-    "officialUrl": "https://toshima-1010.com/public_bath/miyashitayu/"
+    "officialUrl": "https://toshima-1010.com/public_bath/miyashitayu/",
+    "lat": 35.731934,
+    "lng": 139.737858,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yasuraginoyunyuutsubaki",
@@ -91240,7 +98452,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-548",
-    "officialUrl": "https://toshima-1010.com/public_bath/newtsubaki/"
+    "officialUrl": "https://toshima-1010.com/public_bath/newtsubaki/",
+    "lat": 35.741432,
+    "lng": 139.731225,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-ootsukakinenyu",
@@ -91255,7 +98471,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-552",
-    "officialUrl": "https://toshima-1010.com/public_bath/otsukakinenyu/"
+    "officialUrl": "https://toshima-1010.com/public_bath/otsukakinenyu/",
+    "lat": 35.730038,
+    "lng": 139.726942,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-katoriyu",
@@ -91270,7 +98490,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-554",
-    "officialUrl": "https://toshima-1010.com/public_bath/katoriyu/"
+    "officialUrl": "https://toshima-1010.com/public_bath/katoriyu/",
+    "lat": 35.739999,
+    "lng": 139.742979,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-ebisuyu",
@@ -91285,7 +98509,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-556",
-    "officialUrl": "https://www.facebook.com/kitasento/"
+    "officialUrl": "https://www.facebook.com/kitasento/",
+    "lat": 35.748729,
+    "lng": 139.73857,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kita-tsurunoyu",
@@ -91300,7 +98528,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-557",
-    "officialUrl": "https://x.com/TsuruTava"
+    "officialUrl": "https://x.com/TsuruTava",
+    "lat": 35.746918,
+    "lng": 139.736875,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-asukayamaonsen",
@@ -91315,7 +98547,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-558",
-    "officialUrl": "http://asuka1010.main.jp/"
+    "officialUrl": "http://asuka1010.main.jp/",
+    "lat": 35.749537,
+    "lng": 139.734172,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kuaparesuyuuyuu",
@@ -91330,7 +98566,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-561",
-    "officialUrl": "https://www.facebook.com/kitasento/"
+    "officialUrl": "https://www.facebook.com/kitasento/",
+    "lat": 35.744933,
+    "lng": 139.72122,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kita-daikokuyu",
@@ -91345,7 +98585,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-565",
-    "officialUrl": "https://daikokuyu-kaminakazato.com/"
+    "officialUrl": "https://daikokuyu-kaminakazato.com/",
+    "lat": 35.747922,
+    "lng": 139.748114,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-toshimayu",
@@ -91360,7 +98604,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-569",
-    "officialUrl": "https://www.facebook.com/kitasento/"
+    "officialUrl": "https://www.facebook.com/kitasento/",
+    "lat": 35.760896,
+    "lng": 139.746103,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kita-housenyu",
@@ -91375,7 +98623,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-571",
-    "officialUrl": "https://www.facebook.com/kitasento/"
+    "officialUrl": "https://www.facebook.com/kitasento/",
+    "lat": 35.766637,
+    "lng": 139.740358,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yanagiyu",
@@ -91390,7 +98642,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-575",
-    "officialUrl": "https://twitter.com/yanagiyu_1010"
+    "officialUrl": "https://twitter.com/yanagiyu_1010",
+    "lat": 35.765258,
+    "lng": 139.73094,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-juujouyu",
@@ -91405,7 +98661,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-578",
-    "officialUrl": "https://x.com/jujoyu_1010"
+    "officialUrl": "https://x.com/jujoyu_1010",
+    "lat": 35.763062,
+    "lng": 139.719919,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-otamayu",
@@ -91420,7 +98680,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-580",
-    "officialUrl": "https://www.facebook.com/otamayu.akabane"
+    "officialUrl": "https://www.facebook.com/otamayu.akabane",
+    "lat": 35.786782,
+    "lng": 139.715134,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kita-fujinoyu",
@@ -91435,7 +98699,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-582",
-    "officialUrl": "https://www.facebook.com/kitasento/"
+    "officialUrl": "https://www.facebook.com/kitasento/",
+    "lat": 35.772178,
+    "lng": 139.730627,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kita-heiwayu",
@@ -91450,7 +98718,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-583",
-    "officialUrl": "https://www.facebook.com/kitasento/"
+    "officialUrl": "https://www.facebook.com/kitasento/",
+    "lat": 35.770284,
+    "lng": 139.732411,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-hottorandomidoriyu",
@@ -91465,7 +98737,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-585",
-    "officialUrl": "http://midoriyu.main.jp/"
+    "officialUrl": "http://midoriyu.main.jp/",
+    "lat": 35.779411,
+    "lng": 139.733547,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-terumesuehiro",
@@ -91480,7 +98756,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-586",
-    "officialUrl": "http://www.therme.co.jp/"
+    "officialUrl": "http://www.therme.co.jp/",
+    "lat": 35.782344,
+    "lng": 139.730773,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yuurando",
@@ -91495,7 +98775,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-588",
-    "officialUrl": "https://1010itabashi.or.jp/facility/ゆーらんど/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/ゆーらんど/",
+    "lat": 35.748785,
+    "lng": 139.714748,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-itabashi-sakurayu",
@@ -91510,7 +98794,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-590",
-    "officialUrl": "https://1010itabashi.or.jp/facility/さくら湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/さくら湯/",
+    "lat": 35.752543,
+    "lng": 139.713575,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-dainifujimiyu",
@@ -91525,7 +98813,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-592",
-    "officialUrl": "https://1010itabashi.or.jp/facility/第二富士見湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/第二富士見湯/",
+    "lat": 35.744363,
+    "lng": 139.699801,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-aizenyu",
@@ -91540,7 +98832,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-595",
-    "officialUrl": "https://1010itabashi.or.jp/facility/愛染湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/愛染湯/",
+    "lat": 35.7566,
+    "lng": 139.704129,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-akuasezon",
@@ -91555,7 +98851,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-599",
-    "officialUrl": "http://aqua-saison.com/"
+    "officialUrl": "http://aqua-saison.com/",
+    "lat": 35.76176,
+    "lng": 139.684373,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-paburibahakkou",
@@ -91570,7 +98870,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-601",
-    "officialUrl": "https://1010itabashi.or.jp/facility/パプリバ八光/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/パプリバ八光/",
+    "lat": 35.75332,
+    "lng": 139.683245,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-itabashi-kotobukiyu",
@@ -91585,7 +98889,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-602",
-    "officialUrl": "https://1010itabashi.or.jp/facility/寿湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/寿湯/",
+    "lat": 35.761798,
+    "lng": 139.675613,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yuhausu",
@@ -91600,7 +98908,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-603",
-    "officialUrl": "https://1010itabashi.or.jp/facility/湯～-house/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/湯～-house/",
+    "lat": 35.765329,
+    "lng": 139.673041,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-itabashi-daikokuyu",
@@ -91615,7 +98927,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-605",
-    "officialUrl": "https://1010itabashi.or.jp/facility/大黒湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/大黒湯/",
+    "lat": 35.743128,
+    "lng": 139.689447,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kuaparesufuji",
@@ -91630,7 +98946,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-606",
-    "officialUrl": "https://1010itabashi.or.jp/facility/クアパレス藤/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/クアパレス藤/",
+    "lat": 35.741013,
+    "lng": 139.699666,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-itabashi-miyakoyu",
@@ -91645,7 +98965,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-607",
-    "officialUrl": "https://1010itabashi.or.jp/facility/みやこ湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/みやこ湯/",
+    "lat": 35.743066,
+    "lng": 139.705195,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kumanoyu",
@@ -91660,7 +98984,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-610",
-    "officialUrl": "https://1010itabashi.or.jp/facility/熊野湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/熊野湯/",
+    "lat": 35.775687,
+    "lng": 139.690739,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-itabashi-matsunoyu",
@@ -91675,7 +99003,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-611",
-    "officialUrl": "https://1010itabashi.or.jp/facility/松の湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/松の湯/",
+    "lat": 35.778623,
+    "lng": 139.687432,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kinokuniyu",
@@ -91690,7 +99022,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-612",
-    "officialUrl": "https://1010itabashi.or.jp/facility/紀の国湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/紀の国湯/",
+    "lat": 35.784769,
+    "lng": 139.679796,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-hatsuneyu",
@@ -91705,7 +99041,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-614",
-    "officialUrl": "https://1010itabashi.or.jp/facility/初音湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/初音湯/",
+    "lat": 35.782496,
+    "lng": 139.629319,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-iwanoyu",
@@ -91720,7 +99060,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-616",
-    "officialUrl": "https://1010itabashi.or.jp/facility/岩乃湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/岩乃湯/",
+    "lat": 35.774816,
+    "lng": 139.643981,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-tokiwakenkouonsen",
@@ -91735,7 +99079,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-617",
-    "officialUrl": "https://1010itabashi.or.jp/facility/ときわ健康温泉/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/ときわ健康温泉/",
+    "lat": 35.766475,
+    "lng": 139.679279,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kousenyu",
@@ -91750,7 +99098,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-619",
-    "officialUrl": "https://1010itabashi.or.jp/facility/功泉湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/功泉湯/",
+    "lat": 35.779589,
+    "lng": 139.6731,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-koutokuyu",
@@ -91765,7 +99117,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-621",
-    "officialUrl": "https://1010itabashi.or.jp/facility/光徳湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/光徳湯/",
+    "lat": 35.770406,
+    "lng": 139.65534,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-itabashi-koganeyu",
@@ -91780,7 +99136,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-622",
-    "officialUrl": "https://1010itabashi.or.jp/facility/黄金湯/"
+    "officialUrl": "https://1010itabashi.or.jp/facility/黄金湯/",
+    "lat": 35.776217,
+    "lng": 139.658156,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nerima-heiwayu",
@@ -91795,7 +99155,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-630",
-    "officialUrl": "https://1010nerima.com/heiwayu"
+    "officialUrl": "https://1010nerima.com/heiwayu",
+    "lat": 35.726385,
+    "lng": 139.641016,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nakamurayokujou",
@@ -91810,7 +99174,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-631",
-    "officialUrl": "https://1010nerima.com/nakamurayokujou"
+    "officialUrl": "https://1010nerima.com/nakamurayokujou",
+    "lat": 35.736218,
+    "lng": 139.641035,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nukuiyokujou",
@@ -91825,7 +99193,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-633",
-    "officialUrl": "https://1010nerima.com/nukuiyokujou"
+    "officialUrl": "https://1010nerima.com/nukuiyokujou",
+    "lat": 35.740203,
+    "lng": 139.632268,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yupoppo",
@@ -91840,7 +99212,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-636",
-    "officialUrl": "https://www.yu-pop.jp/"
+    "officialUrl": "https://www.yu-pop.jp/",
+    "lat": 35.760018,
+    "lng": 139.655791,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-ogawabasumanshon",
@@ -91855,7 +99231,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-638",
-    "officialUrl": "https://1010nerima.com/kikunoyu"
+    "officialUrl": "https://1010nerima.com/kikunoyu",
+    "lat": 35.768547,
+    "lng": 139.645219,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nerima-tatsumiyu",
@@ -91870,7 +99250,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-640",
-    "officialUrl": "http://tatsumiyu-nerima.com/"
+    "officialUrl": "http://tatsumiyu-nerima.com/",
+    "lat": 35.740753,
+    "lng": 139.656839,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-nerimayuuyuuteimatsunoyu",
@@ -91885,7 +99269,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-642",
-    "officialUrl": "https://x.com/matsunoyu_1010"
+    "officialUrl": "https://x.com/matsunoyu_1010",
+    "lat": 35.729844,
+    "lng": 139.578647,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-misuzuyu",
@@ -91900,7 +99288,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-649",
-    "officialUrl": "https://1010nerima.com/misuzuyu"
+    "officialUrl": "https://1010nerima.com/misuzuyu",
+    "lat": 35.756595,
+    "lng": 139.594549,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-matsumiyu",
@@ -91914,7 +99306,11 @@ export const SEED_FACILITIES = [
       "立川市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-652"
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-652",
+    "lat": 35.696459,
+    "lng": 139.425883,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-tachikawayuyashikiumenoyu",
@@ -91929,7 +99325,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-653",
-    "officialUrl": "https://www.facebook.com/masato.saeki.33"
+    "officialUrl": "https://www.facebook.com/masato.saeki.33",
+    "lat": 35.70364,
+    "lng": 139.416906,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-hatonoyu",
@@ -91944,7 +99344,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-654",
-    "officialUrl": "http://hatonoyu.jp/"
+    "officialUrl": "http://hatonoyu.jp/",
+    "lat": 35.69474,
+    "lng": 139.452062,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-fujimiyukenkousentoo",
@@ -91958,7 +99362,11 @@ export const SEED_FACILITIES = [
       "東大和市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-655"
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-655",
+    "lat": 35.737383,
+    "lng": 139.429784,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-shinmeiyu",
@@ -91973,7 +99381,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-656",
-    "officialUrl": "https://shinmeiyu1126.com/"
+    "officialUrl": "https://shinmeiyu1126.com/",
+    "lat": 35.739591,
+    "lng": 139.449483,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-akishima-fujimiyu",
@@ -91988,7 +99400,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-660",
-    "officialUrl": "https://www.akishimafujimiyu.jp/"
+    "officialUrl": "https://www.akishimafujimiyu.jp/",
+    "lat": 35.708145,
+    "lng": 139.381353,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-fuchu-asahiyu",
@@ -92002,7 +99418,11 @@ export const SEED_FACILITIES = [
       "府中市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-664"
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-664",
+    "lat": 35.671941,
+    "lng": 139.474511,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-fuchuuyurakukansakurayu",
@@ -92017,7 +99437,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-666",
-    "officialUrl": "https://twitter.com/UmenoyuSakurayu"
+    "officialUrl": "https://twitter.com/UmenoyuSakurayu",
+    "lat": 35.670771,
+    "lng": 139.481915,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-fuchu-matsunoyu",
@@ -92031,7 +99455,11 @@ export const SEED_FACILITIES = [
       "府中市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-667"
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-667",
+    "lat": 35.692356,
+    "lng": 139.487654,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-chofu-tsurunoyu",
@@ -92046,7 +99474,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-669",
-    "officialUrl": "https://tsurunoyu1010.com/"
+    "officialUrl": "https://tsurunoyu1010.com/",
+    "lat": 35.657421,
+    "lng": 139.534967,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-jindaiyu",
@@ -92061,7 +99493,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-670",
-    "officialUrl": "http://www.jindaiyu.jp/"
+    "officialUrl": "http://www.jindaiyu.jp/",
+    "lat": 35.654463,
+    "lng": 139.566476,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-chofu-umenoyu",
@@ -92075,7 +99511,11 @@ export const SEED_FACILITIES = [
       "調布市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-671"
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-671",
+    "lat": 35.67483,
+    "lng": 139.557903,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yunomorijindaiyu",
@@ -92090,7 +99530,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-672",
-    "officialUrl": "http://jindaiyu.web.fc2.com"
+    "officialUrl": "http://jindaiyu.web.fc2.com",
+    "lat": 35.677457,
+    "lng": 139.546407,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-tominoyu",
@@ -92105,7 +99549,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-673",
-    "officialUrl": "https://tominoyu.com/"
+    "officialUrl": "https://tominoyu.com/",
+    "lat": 35.64654,
+    "lng": 139.569704,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-oyudokoronogawa",
@@ -92120,7 +99568,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-676",
-    "officialUrl": "https://twitter.com/oyudokoronogawa"
+    "officialUrl": "https://twitter.com/oyudokoronogawa",
+    "lat": 35.641036,
+    "lng": 139.583281,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-kyounanyokujou",
@@ -92135,7 +99587,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-681",
-    "officialUrl": "https://twitter.com/kyonan_sento"
+    "officialUrl": "https://twitter.com/kyonan_sento",
+    "lat": 35.700449,
+    "lng": 139.541517,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-harunoyu",
@@ -92149,7 +99605,11 @@ export const SEED_FACILITIES = [
       "三鷹市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-682"
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-682",
+    "lat": 35.700288,
+    "lng": 139.560047,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-mitaka-chiyonoyu",
@@ -92164,7 +99624,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-684",
-    "officialUrl": "http://www.chiyonoyu.co.jp"
+    "officialUrl": "http://www.chiyonoyu.co.jp",
+    "lat": 35.687086,
+    "lng": 139.549138,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-higashimurayama-sakurayu",
@@ -92178,7 +99642,11 @@ export const SEED_FACILITIES = [
       "東村山市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-689"
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-689",
+    "lat": 35.745722,
+    "lng": 139.472293,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-yupauzahibari",
@@ -92193,7 +99661,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-692",
-    "officialUrl": "http://www.yu-pauza.com/"
+    "officialUrl": "http://www.yu-pauza.com/",
+    "lat": 35.748028,
+    "lng": 139.543487,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-koushinyu",
@@ -92208,7 +99680,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-693",
-    "officialUrl": "http://www.koushin-yu.com/"
+    "officialUrl": "http://www.koushin-yu.com/",
+    "lat": 35.72255,
+    "lng": 139.527897,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-gennoyu",
@@ -92222,7 +99698,11 @@ export const SEED_FACILITIES = [
       "東久留米市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-697"
+    "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-697",
+    "lat": 35.762606,
+    "lng": 139.532093,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-dainikitanoyu",
@@ -92237,7 +99717,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-698",
-    "officialUrl": "https://2kitanoyu.business.site/"
+    "officialUrl": "https://2kitanoyu.business.site/",
+    "lat": 35.76017,
+    "lng": 139.523532,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-inariyu",
@@ -92252,7 +99736,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-699",
-    "officialUrl": "http://www.hachinan.com/"
+    "officialUrl": "http://www.hachinan.com/",
+    "lat": 35.652654,
+    "lng": 139.340039,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-hachioji-matsunoyu",
@@ -92267,7 +99755,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-700",
-    "officialUrl": "https://hachiouji-matsunoyu.com/"
+    "officialUrl": "https://hachiouji-matsunoyu.com/",
+    "lat": 35.658809,
+    "lng": 139.324898,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-tokyo-ookurayu",
@@ -92282,7 +99774,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-704",
-    "officialUrl": "http://www.ookurayu.com/"
+    "officialUrl": "http://www.ookurayu.com/",
+    "lat": 35.561186,
+    "lng": 139.429555,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-fukakusa-onsen",
@@ -92297,7 +99793,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/⑰共同プロジェクト-深草温泉/",
-    "officialUrl": "https://ja-jp.facebook.com/fukakusa4126"
+    "officialUrl": "https://ja-jp.facebook.com/fukakusa4126",
+    "lat": 34.713623,
+    "lng": 135.545597,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tensui-yu",
@@ -92311,7 +99811,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/⑰天水湯/"
+    "sourceUrl": "https://osaka268.com/sento/⑰天水湯/",
+    "lat": 34.636109,
+    "lng": 135.49804,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-asahi-yu",
@@ -92326,7 +99830,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/あさひ湯/"
+    "sourceUrl": "https://osaka268.com/sento/あさひ湯/",
+    "lat": 34.63838,
+    "lng": 135.488292,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-irifune-onsen",
@@ -92342,7 +99850,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/いりふね温泉/",
-    "officialUrl": "https://irifune-onsen.net"
+    "officialUrl": "https://irifune-onsen.net",
+    "lat": 34.62115,
+    "lng": 135.515952,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shikishima-onsen",
@@ -92357,7 +99869,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/しきしま温泉/"
+    "sourceUrl": "https://osaka268.com/sento/しきしま温泉/",
+    "lat": 34.69235,
+    "lng": 135.556086,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tsubohana-onsen",
@@ -92372,7 +99888,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/つぼ花温泉/"
+    "sourceUrl": "https://osaka268.com/sento/つぼ花温泉/",
+    "lat": 34.711338,
+    "lng": 135.559941,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tsurugaoka-onsen",
@@ -92388,7 +99908,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/つるが丘温泉/",
-    "officialUrl": "https://tsurugaoka-onsen.com/"
+    "officialUrl": "https://tsurugaoka-onsen.com/",
+    "lat": 34.617513,
+    "lng": 135.518474,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-nagomi-yu",
@@ -92404,7 +99928,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/なごみ湯/",
-    "officialUrl": "https://www.twitter.com/nagomiyu753"
+    "officialUrl": "https://www.twitter.com/nagomiyu753",
+    "lat": 34.410326,
+    "lng": 135.308495,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-midori-onsen",
@@ -92419,7 +99947,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/みどり温泉/"
+    "sourceUrl": "https://osaka268.com/sento/みどり温泉/",
+    "lat": 34.610124,
+    "lng": 135.529768,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-national-onsen",
@@ -92433,7 +99965,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/ナショナル温泉/"
+    "sourceUrl": "https://osaka268.com/sento/ナショナル温泉/",
+    "lat": 34.736247,
+    "lng": 135.581703,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-new-miyoshi-yu",
@@ -92448,7 +99984,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/ニューみよし湯/"
+    "sourceUrl": "https://osaka268.com/sento/ニューみよし湯/",
+    "lat": 34.728557,
+    "lng": 135.544989,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-new-national-onsen",
@@ -92462,7 +100002,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/ニューナショナル温泉/"
+    "sourceUrl": "https://osaka268.com/sento/ニューナショナル温泉/",
+    "lat": 34.639505,
+    "lng": 135.499441,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-new-yoku-house-wellness",
@@ -92476,7 +100020,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/ニュー浴ハウス-ウエルネス/"
+    "sourceUrl": "https://osaka268.com/sento/ニュー浴ハウス-ウエルネス/",
+    "lat": 34.626234,
+    "lng": 135.495144,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-new-kiyotaki-onsen",
@@ -92491,7 +100039,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/ニュー清滝温泉/"
+    "sourceUrl": "https://osaka268.com/sento/ニュー清滝温泉/",
+    "lat": 34.655151,
+    "lng": 135.538907,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-for-you",
@@ -92523,7 +100075,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/ヘルシーバスニュー栄/",
-    "officialUrl": "https://www.newsakae.com/"
+    "officialUrl": "https://www.newsakae.com/",
+    "lat": 34.614026,
+    "lng": 135.591404,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shichifuku-onsen",
@@ -92538,7 +100094,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/七福温泉/"
+    "sourceUrl": "https://osaka268.com/sento/七福温泉/",
+    "lat": 34.691406,
+    "lng": 135.56695,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shichifuku-yu",
@@ -92552,7 +100112,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/七福湯/"
+    "sourceUrl": "https://osaka268.com/sento/七福湯/",
+    "lat": 34.644894,
+    "lng": 135.491576,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-sampo-yu",
@@ -92568,7 +100132,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/三-宝-湯/",
-    "officialUrl": "https://www.instagram.com/sanpoyu/?hl=ja"
+    "officialUrl": "https://www.instagram.com/sanpoyu/?hl=ja",
+    "lat": 34.751274,
+    "lng": 135.548233,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-mitsuya-onsen",
@@ -92582,7 +100150,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/三津屋温泉/"
+    "sourceUrl": "https://osaka268.com/sento/三津屋温泉/",
+    "lat": 34.727115,
+    "lng": 135.468157,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-chuo-onsen",
@@ -92597,7 +100169,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/中央温泉/",
-    "officialUrl": "http://osaka268.com"
+    "officialUrl": "http://osaka268.com",
+    "lat": 34.591956,
+    "lng": 135.623472,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-maruno-yu",
@@ -92611,7 +100187,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/丸-の-湯/"
+    "sourceUrl": "https://osaka268.com/sento/丸-の-湯/",
+    "lat": 34.712831,
+    "lng": 135.46422,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-satsuki-yu",
@@ -92625,7 +100205,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/五-月-湯/"
+    "sourceUrl": "https://osaka268.com/sento/五-月-湯/",
+    "lat": 34.825408,
+    "lng": 135.422871,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-sumiyoshi-onsen",
@@ -92636,7 +100220,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市西淀川区",
     "trait": "urban",
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/住吉温泉/"
+    "sourceUrl": "https://osaka268.com/sento/住吉温泉/",
+    "lat": 34.709471,
+    "lng": 135.463551,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-yoki-onsen",
@@ -92650,7 +100238,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/余喜温泉/"
+    "sourceUrl": "https://osaka268.com/sento/余喜温泉/",
+    "lat": 34.66996,
+    "lng": 135.559817,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-hatcho-onsen",
@@ -92666,7 +100258,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/八丁温泉/",
-    "officialUrl": "https://hacchou-onsen-81010.amebaownd.com/"
+    "officialUrl": "https://hacchou-onsen-81010.amebaownd.com/",
+    "lat": 34.717409,
+    "lng": 135.460547,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-yasaka-onsen",
@@ -92682,7 +100278,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/八坂温泉/",
-    "officialUrl": "http://osaka268.com"
+    "officialUrl": "http://osaka268.com",
+    "lat": 34.692143,
+    "lng": 135.469907,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-yaenosato-onsen",
@@ -92696,7 +100296,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/八戸ノ里温泉/"
+    "sourceUrl": "https://osaka268.com/sento/八戸ノ里温泉/",
+    "lat": 34.66515,
+    "lng": 135.588214,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shusse-onsen",
@@ -92710,7 +100314,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/出世温泉/"
+    "sourceUrl": "https://osaka268.com/sento/出世温泉/",
+    "lat": 34.702533,
+    "lng": 135.48141,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-hatsushiba-onsen",
@@ -92724,7 +100332,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/初-芝-湯/"
+    "sourceUrl": "https://osaka268.com/sento/初-芝-湯/",
+    "lat": 34.5456,
+    "lng": 135.538773,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-inada-shinmachi-kaga-onsen",
@@ -92739,7 +100351,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/加賀温泉-2/"
+    "sourceUrl": "https://osaka268.com/sento/加賀温泉-2/",
+    "lat": 34.687937,
+    "lng": 135.583608,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tatsumi-nishi-kaga-onsen",
@@ -92754,7 +100370,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/加賀温泉/"
+    "sourceUrl": "https://osaka268.com/sento/加賀温泉/",
+    "lat": 34.643556,
+    "lng": 135.545093,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-katsu-onsen",
@@ -92769,7 +100389,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/勝-温-泉/",
-    "officialUrl": "https://www.instagram.com/masaruonsen/"
+    "officialUrl": "https://www.instagram.com/masaruonsen/",
+    "lat": 34.768947,
+    "lng": 135.613506,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-chitose-onsen",
@@ -92783,7 +100407,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/千歳温泉/"
+    "sourceUrl": "https://osaka268.com/sento/千歳温泉/",
+    "lat": 34.663769,
+    "lng": 135.538088,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-chidori-onsen",
@@ -92798,7 +100426,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/千鳥温泉/",
-    "officialUrl": "https://jitenshayu.jp/"
+    "officialUrl": "https://jitenshayu.jp/",
+    "lat": 34.682189,
+    "lng": 135.458201,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-daiei-yu",
@@ -92812,7 +100444,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/大-栄-湯/"
+    "sourceUrl": "https://osaka268.com/sento/大-栄-湯/",
+    "lat": 34.665475,
+    "lng": 135.55393,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-nishikujo-daifuku-yu",
@@ -92826,7 +100462,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/大-福-湯/"
+    "sourceUrl": "https://osaka268.com/sento/大-福-湯/",
+    "lat": 34.681845,
+    "lng": 135.468747,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-daiichi-onsen",
@@ -92842,7 +100482,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/大−温泉/",
-    "officialUrl": "http://www5c.biglobe.ne.jp/~moritaka/"
+    "officialUrl": "http://www5c.biglobe.ne.jp/~moritaka/",
+    "lat": 34.747607,
+    "lng": 135.591176,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tengachaya-daifuku-yu",
@@ -92856,7 +100500,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/大福湯/"
+    "sourceUrl": "https://osaka268.com/sento/大福湯/",
+    "lat": 34.641375,
+    "lng": 135.498909,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tenroku-onsen",
@@ -92872,7 +100520,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/天六温泉/",
-    "officialUrl": "http://osaka268.com"
+    "officialUrl": "http://osaka268.com",
+    "lat": 34.712716,
+    "lng": 135.513053,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-nosato-no-yu",
@@ -92886,7 +100538,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/天然温泉　野里の湯/"
+    "sourceUrl": "https://osaka268.com/sento/天然温泉　野里の湯/",
+    "lat": 34.711176,
+    "lng": 135.462191,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-himematsu-onsen",
@@ -92902,7 +100558,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/姫松温泉/",
-    "officialUrl": "https://ja-jp.facebook.com/pages/category/Personal-Blog/姫松温泉-1324642764328335/"
+    "officialUrl": "https://ja-jp.facebook.com/pages/category/Personal-Blog/姫松温泉-1324642764328335/",
+    "lat": 34.612565,
+    "lng": 135.480183,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-yasui-onsen",
@@ -92931,7 +100591,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/宝-来-湯/"
+    "sourceUrl": "https://osaka268.com/sento/宝-来-湯/",
+    "lat": 34.662882,
+    "lng": 135.605323,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-takara-yu",
@@ -92945,7 +100609,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/宝-湯/"
+    "sourceUrl": "https://osaka268.com/sento/宝-湯/",
+    "lat": 34.720986,
+    "lng": 135.483708,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shioji-horai-yu",
@@ -92956,7 +100624,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市西成区",
     "trait": "urban",
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/宝来湯/"
+    "sourceUrl": "https://osaka268.com/sento/宝来湯/",
+    "lat": 34.636864,
+    "lng": 135.49424,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-kotobuki-onsen",
@@ -92970,7 +100642,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/寿温泉-2/"
+    "sourceUrl": "https://osaka268.com/sento/寿温泉-2/",
+    "lat": 34.706739,
+    "lng": 135.538223,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-koharu-yu",
@@ -92985,7 +100661,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/小-春-湯/"
+    "sourceUrl": "https://osaka268.com/sento/小-春-湯/",
+    "lat": 34.707363,
+    "lng": 135.447711,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-yamamoto-shin-onsen",
@@ -92999,7 +100679,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/山本新温泉/"
+    "sourceUrl": "https://osaka268.com/sento/山本新温泉/",
+    "lat": 34.646836,
+    "lng": 135.615926,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-sumoto-onsen",
@@ -93014,7 +100698,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/巣本温泉/",
-    "officialUrl": "http://sumoto-onsen.net"
+    "officialUrl": "http://sumoto-onsen.net",
+    "lat": 34.740093,
+    "lng": 135.620306,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tokiwa-onsen",
@@ -93029,7 +100717,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/常盤温泉/",
-    "officialUrl": "https://page.line.me/fft4144m"
+    "officialUrl": "https://page.line.me/fft4144m",
+    "lat": 34.739306,
+    "lng": 135.598394,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-minami-nakafuri-heiwa-onsen",
@@ -93043,7 +100735,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/平和温泉-2/"
+    "sourceUrl": "https://osaka268.com/sento/平和温泉-2/",
+    "lat": 34.791333,
+    "lng": 135.629828,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-ishibashi-heiwa-onsen",
@@ -93058,7 +100754,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/平和温泉-3/",
-    "officialUrl": "http://heiwaonsen.com"
+    "officialUrl": "http://heiwaonsen.com",
+    "lat": 34.809163,
+    "lng": 135.444649,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shin-maneki-onsen",
@@ -93073,7 +100773,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/新マネキ温泉/"
+    "sourceUrl": "https://osaka268.com/sento/新マネキ温泉/",
+    "lat": 34.585823,
+    "lng": 135.534856,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shingu-onsen",
@@ -93088,7 +100792,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/新宮温泉/"
+    "sourceUrl": "https://osaka268.com/sento/新宮温泉/",
+    "lat": 34.689559,
+    "lng": 135.550021,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shin-koharu-onsen",
@@ -93103,7 +100811,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/新小春温泉/"
+    "sourceUrl": "https://osaka268.com/sento/新小春温泉/",
+    "lat": 34.729476,
+    "lng": 135.560992,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shinjo-onsen",
@@ -93119,7 +100831,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/新庄温泉/",
-    "officialUrl": "http://shinjou-onsen.life.coocan.jp/"
+    "officialUrl": "http://shinjou-onsen.life.coocan.jp/",
+    "lat": 34.744933,
+    "lng": 135.517776,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shin-asahi-onsen",
@@ -93133,7 +100849,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/新旭温泉/"
+    "sourceUrl": "https://osaka268.com/sento/新旭温泉/",
+    "lat": 34.719228,
+    "lng": 135.532375,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shin-kashiwara-onsen",
@@ -93149,7 +100869,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/新柏原温泉/",
-    "officialUrl": "https://www.instagram.com/shinkashiwara"
+    "officialUrl": "https://www.instagram.com/shinkashiwara",
+    "lat": 34.586553,
+    "lng": 135.620075,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shinmachi-onsen",
@@ -93165,7 +100889,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/新町温泉/",
-    "officialUrl": "https://twitter.com/@shinmachi26"
+    "officialUrl": "https://twitter.com/@shinmachi26",
+    "lat": 34.748656,
+    "lng": 135.616728,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-hinomoto-yu",
@@ -93181,7 +100909,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/日の本湯/",
-    "officialUrl": "https://twitter.com/hinomotoyu_268"
+    "officialUrl": "https://twitter.com/hinomotoyu_268",
+    "lat": 34.748722,
+    "lng": 135.565327,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-hinode-onsen",
@@ -93196,7 +100928,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/日之出温泉-2/",
-    "officialUrl": "https://www.facebook.com/日之出温泉-105679798130696"
+    "officialUrl": "https://www.facebook.com/日之出温泉-105679798130696",
+    "lat": 34.696826,
+    "lng": 135.477268,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-nikko-onsen",
@@ -93211,7 +100947,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/日光温泉/",
-    "officialUrl": "http://nikkouonsen.a.la9.jp"
+    "officialUrl": "http://nikkouonsen.a.la9.jp",
+    "lat": 34.707264,
+    "lng": 135.526805,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-sakai-asahi-yu",
@@ -93242,7 +100982,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/春日湯/",
-    "officialUrl": "https://twitter.com/kasugayu268"
+    "officialUrl": "https://twitter.com/kasugayu268",
+    "lat": 34.720296,
+    "lng": 135.550231,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-showa-yu",
@@ -93257,7 +101001,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/昭-和-湯/",
-    "officialUrl": "http://morikawashoji.co.jp"
+    "officialUrl": "http://morikawashoji.co.jp",
+    "lat": 34.740619,
+    "lng": 135.516481,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-yuraku-onsen",
@@ -93272,7 +101020,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/有楽温泉/",
-    "officialUrl": "https://sauna-ikitai.com/saunas/4425"
+    "officialUrl": "https://sauna-ikitai.com/saunas/4425",
+    "lat": 34.489586,
+    "lng": 135.427123,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-suehiro-yu",
@@ -93286,7 +101038,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/末-広-湯/"
+    "sourceUrl": "https://osaka268.com/sento/末-広-湯/",
+    "lat": 34.666333,
+    "lng": 135.507426,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tojo-onsen",
@@ -93300,7 +101056,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/東上温泉/"
+    "sourceUrl": "https://osaka268.com/sento/東上温泉/",
+    "lat": 34.663276,
+    "lng": 135.529319,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-baika-onsen",
@@ -93315,7 +101075,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/梅香温泉/"
+    "sourceUrl": "https://osaka268.com/sento/梅香温泉/",
+    "lat": 34.683751,
+    "lng": 135.457546,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-hattori-gokuraku-onsen",
@@ -93329,7 +101093,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/極楽温泉-2/"
+    "sourceUrl": "https://osaka268.com/sento/極楽温泉-2/",
+    "lat": 34.75944,
+    "lng": 135.472445,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-katsuyama-kita-gokuraku-onsen",
@@ -93344,7 +101112,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/極楽温泉/"
+    "sourceUrl": "https://osaka268.com/sento/極楽温泉/",
+    "lat": 34.656927,
+    "lng": 135.529914,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-kami-tachibana-yu",
@@ -93358,7 +101130,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/橘-湯/"
+    "sourceUrl": "https://osaka268.com/sento/橘-湯/",
+    "lat": 34.631346,
+    "lng": 135.556879,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tajima-tachibana-yu",
@@ -93372,7 +101148,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/橘湯/"
+    "sourceUrl": "https://osaka268.com/sento/橘湯/",
+    "lat": 34.648888,
+    "lng": 135.542691,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-eiwa-yu",
@@ -93387,7 +101167,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/永-和-湯/"
+    "sourceUrl": "https://osaka268.com/sento/永-和-湯/",
+    "lat": 34.658983,
+    "lng": 135.574333,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-hamaguchi-onsen",
@@ -93403,7 +101187,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/浜口温泉/",
-    "officialUrl": "https://www.youtube.com/watch?v=CQQVDfPuj5w"
+    "officialUrl": "https://www.youtube.com/watch?v=CQQVDfPuj5w",
+    "lat": 34.605387,
+    "lng": 135.490738,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-naniwa-onsen-jabujabu-land",
@@ -93418,7 +101206,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/浪華温泉-ジャブジャブランド/"
+    "sourceUrl": "https://osaka268.com/sento/浪華温泉-ジャブジャブランド/",
+    "lat": 34.681459,
+    "lng": 135.446679,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-minato-shio-yu",
@@ -93447,7 +101239,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/玉水温泉/"
+    "sourceUrl": "https://osaka268.com/sento/玉水温泉/",
+    "lat": 34.637753,
+    "lng": 135.489957,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-uriwari-onsen",
@@ -93461,7 +101257,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/瓜破温泉/"
+    "sourceUrl": "https://osaka268.com/sento/瓜破温泉/",
+    "lat": 34.606326,
+    "lng": 135.557149,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-eirakucho-ikoma-yu",
@@ -93475,7 +101275,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/生-駒-湯-2/"
+    "sourceUrl": "https://osaka268.com/sento/生-駒-湯-2/",
+    "lat": 34.84601,
+    "lng": 135.635831,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-mikuriya-ikoma-yu",
@@ -93489,7 +101293,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/生-駒-湯/"
+    "sourceUrl": "https://osaka268.com/sento/生-駒-湯/",
+    "lat": 34.665238,
+    "lng": 135.589414,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-ikoma-onsen",
@@ -93503,7 +101311,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/生駒温泉/"
+    "sourceUrl": "https://osaka268.com/sento/生駒温泉/",
+    "lat": 34.677202,
+    "lng": 135.537852,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tajima-shin-onsen",
@@ -93518,7 +101330,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/田島新温泉/",
-    "officialUrl": "http://tashimashinonsen.ddns.net"
+    "officialUrl": "http://tashimashinonsen.ddns.net",
+    "lat": 34.645166,
+    "lng": 135.541403,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shiragiku-onsen",
@@ -93533,7 +101349,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/白菊温泉/"
+    "sourceUrl": "https://osaka268.com/sento/白菊温泉/",
+    "lat": 34.76335,
+    "lng": 135.599508,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-momokusa-yu",
@@ -93547,7 +101367,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/百草湯/"
+    "sourceUrl": "https://osaka268.com/sento/百草湯/",
+    "lat": 34.662211,
+    "lng": 135.537936,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tsukawaki-minasama-onsen",
@@ -93561,7 +101385,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/皆様温泉-2/"
+    "sourceUrl": "https://osaka268.com/sento/皆様温泉-2/",
+    "lat": 34.73497,
+    "lng": 135.640757,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-ishiharacho-minasama-onsen",
@@ -93575,7 +101403,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/皆様温泉/"
+    "sourceUrl": "https://osaka268.com/sento/皆様温泉/",
+    "lat": 34.744268,
+    "lng": 135.588775,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-kobai-onsen",
@@ -93590,7 +101422,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/紅梅温泉/",
-    "officialUrl": "https://twitter.com/koubaionsen"
+    "officialUrl": "https://twitter.com/koubaionsen",
+    "lat": 34.699466,
+    "lng": 135.512119,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-mitsuwa-onsen",
@@ -93619,7 +101455,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/蓬莱温泉-2/",
-    "officialUrl": "https://e-sento.com/%E8%93%AC%E8%8E%B1%E6%B8%A9%E6%B3%89/"
+    "officialUrl": "https://e-sento.com/%E8%93%AC%E8%8E%B1%E6%B8%A9%E6%B3%89/",
+    "lat": 34.643378,
+    "lng": 135.57049,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-fujiidera-onsen",
@@ -93633,7 +101473,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/藤井寺温泉/"
+    "sourceUrl": "https://osaka268.com/sento/藤井寺温泉/",
+    "lat": 34.571236,
+    "lng": 135.595627,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-fujita-onsen",
@@ -93647,7 +101491,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/藤田温泉/"
+    "sourceUrl": "https://osaka268.com/sento/藤田温泉/",
+    "lat": 34.747235,
+    "lng": 135.599411,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-kanko-onsen",
@@ -93661,7 +101509,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/観幸温泉/"
+    "sourceUrl": "https://osaka268.com/sento/観幸温泉/",
+    "lat": 34.686708,
+    "lng": 135.5494,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-yutaka-onsen",
@@ -93676,7 +101528,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/豊-温-泉/"
+    "sourceUrl": "https://osaka268.com/sento/豊-温-泉/",
+    "lat": 34.636912,
+    "lng": 135.602114,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-hoei-onsen",
@@ -93691,7 +101547,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/豊栄温泉/"
+    "sourceUrl": "https://osaka268.com/sento/豊栄温泉/",
+    "lat": 34.627297,
+    "lng": 135.623179,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-miyako-onsen",
@@ -93706,7 +101566,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/都温泉/"
+    "sourceUrl": "https://osaka268.com/sento/都温泉/",
+    "lat": 34.647681,
+    "lng": 135.493341,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-kanaoka-onsen",
@@ -93734,7 +101598,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/鈴蘭温泉/"
+    "sourceUrl": "https://osaka268.com/sento/鈴蘭温泉/",
+    "lat": 34.712097,
+    "lng": 135.543859,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-kamitabe-nishiki-onsen",
@@ -93748,7 +101616,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/錦温泉-2/"
+    "sourceUrl": "https://osaka268.com/sento/錦温泉-2/",
+    "lat": 34.850172,
+    "lng": 135.616832,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-karita-nishiki-onsen",
@@ -93764,7 +101636,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/錦温泉/",
-    "officialUrl": "https://nishiki-onsen.com"
+    "officialUrl": "https://nishiki-onsen.com",
+    "lat": 34.597331,
+    "lng": 135.51939,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-aoyama-onsen",
@@ -93778,7 +101654,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/青山温泉/"
+    "sourceUrl": "https://osaka268.com/sento/青山温泉/",
+    "lat": 34.739612,
+    "lng": 135.486854,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-ogon-yu",
@@ -93792,7 +101672,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/おーごん湯/"
+    "sourceUrl": "https://osaka268.com/sento/おーごん湯/",
+    "lat": 34.604519,
+    "lng": 135.548354,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-healthy-bath-matsuno-yu",
@@ -93806,7 +101690,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/ヘルシーバス松の湯/"
+    "sourceUrl": "https://osaka268.com/sento/ヘルシーバス松の湯/",
+    "lat": 34.703967,
+    "lng": 135.45988,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-radium-onsen",
@@ -93822,7 +101710,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/ラジウム温泉/",
-    "officialUrl": "http://www.radium.co.jp"
+    "officialUrl": "http://www.radium.co.jp",
+    "lat": 34.652511,
+    "lng": 135.506863,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-minami-ikuno-onsen",
@@ -93837,7 +101729,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/南生野温泉/",
-    "officialUrl": "http://spa3719.web.fc2.com"
+    "officialUrl": "http://spa3719.web.fc2.com",
+    "lat": 34.64761,
+    "lng": 135.529196,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-wako-yokujo",
@@ -93853,7 +101749,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/和光浴場/",
-    "officialUrl": "https://www.ofuroya-wako.com"
+    "officialUrl": "https://www.ofuroya-wako.com",
+    "lat": 34.646903,
+    "lng": 135.506758,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-jonan-onsen",
@@ -93867,7 +101767,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/城南温泉/"
+    "sourceUrl": "https://osaka268.com/sento/城南温泉/",
+    "lat": 34.820412,
+    "lng": 135.429447,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-sakai-shin-onsen",
@@ -93893,7 +101797,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市生野区",
     "trait": "urban",
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/平和温泉/"
+    "sourceUrl": "https://osaka268.com/sento/平和温泉/",
+    "lat": 34.64507,
+    "lng": 135.555384,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-kofuku-onsen",
@@ -93921,7 +101829,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/庚-申-湯/"
+    "sourceUrl": "https://osaka268.com/sento/庚-申-湯/",
+    "lat": 34.687048,
+    "lng": 135.446691,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-kotoku-onsen",
@@ -93935,7 +101847,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/弘徳温泉/"
+    "sourceUrl": "https://osaka268.com/sento/弘徳温泉/",
+    "lat": 34.663798,
+    "lng": 135.541053,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-onchi-onsen",
@@ -93949,7 +101865,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/恩智温泉/"
+    "sourceUrl": "https://osaka268.com/sento/恩智温泉/",
+    "lat": 34.608676,
+    "lng": 135.626894,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-hirano-ebisu-yu",
@@ -93964,7 +101884,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/戎-湯/",
-    "officialUrl": "https://twitter.com/ebisuyu4126"
+    "officialUrl": "https://twitter.com/ebisuyu4126",
+    "lat": 34.621445,
+    "lng": 135.553073,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shoji-ebisu-yu",
@@ -93979,7 +101903,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/戎湯/"
+    "sourceUrl": "https://osaka268.com/sento/戎湯/",
+    "lat": 34.661823,
+    "lng": 135.560312,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-narita-onsen",
@@ -93994,7 +101922,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/成田温泉/"
+    "sourceUrl": "https://osaka268.com/sento/成田温泉/",
+    "lat": 34.779175,
+    "lng": 135.632458,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-settsu-onsen",
@@ -94008,7 +101940,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/摂津温泉/"
+    "sourceUrl": "https://osaka268.com/sento/摂津温泉/",
+    "lat": 34.830215,
+    "lng": 135.598484,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shikishima-yu",
@@ -94019,7 +101955,11 @@ export const SEED_FACILITIES = [
     "city": "大阪市生野区",
     "trait": "urban",
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/敷島湯/"
+    "sourceUrl": "https://osaka268.com/sento/敷島湯/",
+    "lat": 34.64589,
+    "lng": 135.534921,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shinmachi-yu",
@@ -94033,7 +101973,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/新-町-湯/"
+    "sourceUrl": "https://osaka268.com/sento/新-町-湯/",
+    "lat": 34.751865,
+    "lng": 135.603249,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-matsunohama-onsen",
@@ -94048,7 +101992,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/松之浜温泉/"
+    "sourceUrl": "https://osaka268.com/sento/松之浜温泉/",
+    "lat": 34.510225,
+    "lng": 135.41388,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-shochiku-onsen",
@@ -94063,7 +102011,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/松竹温泉/"
+    "sourceUrl": "https://osaka268.com/sento/松竹温泉/",
+    "lat": 34.60828,
+    "lng": 135.559042,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-noda-sakae-yu",
@@ -94077,7 +102029,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/栄-湯/"
+    "sourceUrl": "https://osaka268.com/sento/栄-湯/",
+    "lat": 34.687603,
+    "lng": 135.474336,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-hayashiji-sakae-yu",
@@ -94091,7 +102047,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/栄湯/"
+    "sourceUrl": "https://osaka268.com/sento/栄湯/",
+    "lat": 34.64129,
+    "lng": 135.533663,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-momono-yu",
@@ -94105,7 +102065,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/桃-の-湯/"
+    "sourceUrl": "https://osaka268.com/sento/桃-の-湯/",
+    "lat": 34.714805,
+    "lng": 135.535876,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-momodani-onsen",
@@ -94120,7 +102084,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/桃谷温泉/"
+    "sourceUrl": "https://osaka268.com/sento/桃谷温泉/",
+    "lat": 34.656896,
+    "lng": 135.527936,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-yunohana-onsen",
@@ -94134,7 +102102,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/湯乃華温泉/"
+    "sourceUrl": "https://osaka268.com/sento/湯乃華温泉/",
+    "lat": 34.828165,
+    "lng": 135.602956,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-yada-onsen",
@@ -94148,7 +102120,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/矢田温泉/"
+    "sourceUrl": "https://osaka268.com/sento/矢田温泉/",
+    "lat": 34.603732,
+    "lng": 135.53287,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-fukumizu-onsen",
@@ -94163,7 +102139,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/福水温泉/"
+    "sourceUrl": "https://osaka268.com/sento/福水温泉/",
+    "lat": 34.632838,
+    "lng": 135.514834,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-daini-kotobuki-yu",
@@ -94178,7 +102158,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/第二寿湯/",
-    "officialUrl": "https://dai2kotobukiyu.sakura.ne.jp"
+    "officialUrl": "https://dai2kotobukiyu.sakura.ne.jp",
+    "lat": 34.668748,
+    "lng": 135.56537,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-kono-yu",
@@ -94193,7 +102177,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/鴻-之-湯/"
+    "sourceUrl": "https://osaka268.com/sento/鴻-之-湯/",
+    "lat": 34.69749,
+    "lng": 135.604064,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tsurumachi-yu",
@@ -94207,7 +102195,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/鶴-町-湯/"
+    "sourceUrl": "https://osaka268.com/sento/鶴-町-湯/",
+    "lat": 34.637007,
+    "lng": 135.454654,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tsurukame-onsen",
@@ -94221,7 +102213,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/鶴亀温泉/"
+    "sourceUrl": "https://osaka268.com/sento/鶴亀温泉/",
+    "lat": 34.657926,
+    "lng": 135.540654,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-kashima-yu",
@@ -94235,7 +102231,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/鹿-島-湯/"
+    "sourceUrl": "https://osaka268.com/sento/鹿-島-湯/",
+    "lat": 34.671473,
+    "lng": 135.553444,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-ryubi-onsen",
@@ -94249,7 +102249,11 @@ export const SEED_FACILITIES = [
       "水風呂あり"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/龍美温泉/"
+    "sourceUrl": "https://osaka268.com/sento/龍美温泉/",
+    "lat": 34.698773,
+    "lng": 135.471245,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-tsurumi-shin-asahi-onsen",
@@ -94265,7 +102269,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://osaka268.com/sento/⑰立花産業-新朝日温泉/",
-    "officialUrl": "https://www.facebook.com/sinasahitosibo"
+    "officialUrl": "https://www.facebook.com/sinasahitosibo",
+    "lat": 34.690262,
+    "lng": 135.572229,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-osaka-hirano-asahi-onsen",
@@ -94280,7 +102288,11 @@ export const SEED_FACILITIES = [
       "露天風呂"
     ],
     "source": "公式",
-    "sourceUrl": "https://osaka268.com/sento/朝日温泉-2/"
+    "sourceUrl": "https://osaka268.com/sento/朝日温泉-2/",
+    "lat": 34.619533,
+    "lng": 135.541452,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-kobe-kohukuonsen",
@@ -94295,7 +102307,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kohukuonsen/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kohukuonsen/",
+    "lat": 34.718373,
+    "lng": 135.283317,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-kobe-fujionsen",
@@ -94310,7 +102326,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-fujionsen/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-fujionsen/",
+    "lat": 34.718265,
+    "lng": 135.232007,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-kobe-ashiharaonsen",
@@ -94326,7 +102346,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://hyogo1010.com/sento_list/kobe-ashiharaonsen/",
-    "officialUrl": "http://kobe-ashihara.sakura.ne.jp/"
+    "officialUrl": "http://kobe-ashihara.sakura.ne.jp/",
+    "lat": 34.685152,
+    "lng": 135.162844,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-kobe-mizukiyu",
@@ -94341,7 +102365,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-mizukiyu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-mizukiyu/",
+    "lat": 34.675814,
+    "lng": 135.167083,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-kobe-yuyulandkinokuni",
@@ -94357,7 +102385,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://hyogo1010.com/sento_list/kobe-yuyulandkinokuni/",
-    "officialUrl": "https://yuuyuu.jimdofree.com/"
+    "officialUrl": "https://yuuyuu.jimdofree.com/",
+    "lat": 34.648685,
+    "lng": 135.143379,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-kobe-nagurayu",
@@ -94372,7 +102404,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-nagurayu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-nagurayu/",
+    "lat": 34.678029,
+    "lng": 135.146282,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-kobe-kikusuionsen",
@@ -94388,7 +102424,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://hyogo1010.com/sento_list/kobe-kikusuionsen/",
-    "officialUrl": "https://e-sento.com/%E8%8F%8A%E6%B0%B4%E6%B8%A9%E6%B3%89/"
+    "officialUrl": "https://e-sento.com/%E8%8F%8A%E6%B0%B4%E6%B8%A9%E6%B3%89/",
+    "lat": 34.652925,
+    "lng": 135.146099,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-kobe-honjoyu",
@@ -94403,7 +102443,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-honjoyu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-honjoyu/",
+    "lat": 34.648748,
+    "lng": 135.139281,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-kobe-senkoyu",
@@ -94418,7 +102462,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-senkoyu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-senkoyu/",
+    "lat": 34.651762,
+    "lng": 135.148023,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-kobe-asagiriyu",
@@ -94433,7 +102481,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-asagiriyu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/kobe-asagiriyu/",
+    "lat": 34.669115,
+    "lng": 135.13354,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-amagasaki-yakumoonsen",
@@ -94448,7 +102500,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-yakumoonsen/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-yakumoonsen/",
+    "lat": 34.728695,
+    "lng": 135.403713,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-amagasaki-tamanoyu",
@@ -94478,7 +102534,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tsukijiebisuyu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-tsukijiebisuyu/",
+    "lat": 34.711652,
+    "lng": 135.419417,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-amagasaki-nagasuonsen",
@@ -94493,7 +102553,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nagasuonsen/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nagasuonsen/",
+    "lat": 34.722458,
+    "lng": 135.432176,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-amagasaki-hukujuonsen",
@@ -94508,7 +102572,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hukujuonsen/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hukujuonsen/",
+    "lat": 34.753355,
+    "lng": 135.449704,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-amagasaki-hakutsuruonsen",
@@ -94523,7 +102591,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hakutsuruonsen/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-hakutsuruonsen/",
+    "lat": 34.717926,
+    "lng": 135.425063,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-amagasaki-komyoonsen",
@@ -94538,7 +102610,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-komyoonsen/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-komyoonsen/",
+    "lat": 34.74656,
+    "lng": 135.443413,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-amagasaki-sakaemachionsen",
@@ -94553,7 +102629,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-sakaemachionsen/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-sakaemachionsen/",
+    "lat": 34.721165,
+    "lng": 135.434931,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-amagasaki-heiwayu",
@@ -94568,7 +102648,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-heiwayu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-heiwayu/",
+    "lat": 34.742264,
+    "lng": 135.431557,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-amagasaki-minoriyu",
@@ -94583,7 +102667,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-minoriyu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-minoriyu/",
+    "lat": 34.723715,
+    "lng": 135.392755,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-amagasaki-nanamatsuonsen",
@@ -94599,7 +102687,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://hyogo1010.com/sento_list/amagasaki-nanamatsuonsen/",
-    "officialUrl": "http://www.nanamatsu-onsen.com/"
+    "officialUrl": "http://www.nanamatsu-onsen.com/",
+    "lat": 34.734057,
+    "lng": 135.398968,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-nishinomiya-shinyu",
@@ -94614,7 +102706,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/nishinomiya-shinyu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/nishinomiya-shinyu/",
+    "lat": 34.715678,
+    "lng": 135.370422,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-akashi-azumayu",
@@ -94629,7 +102725,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/akashi-azumayu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/akashi-azumayu/",
+    "lat": 34.645138,
+    "lng": 135.002295,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-akashi-daifukuyu",
@@ -94644,7 +102744,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/akashi-daifukuyu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/akashi-daifukuyu/",
+    "lat": 34.646177,
+    "lng": 134.978113,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-akashi-sankoyu",
@@ -94659,7 +102763,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/akashi-sankoyu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/akashi-sankoyu/",
+    "lat": 34.647272,
+    "lng": 134.983555,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-awaji-maruyoshiyu",
@@ -94674,7 +102782,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/awaji-maruyoshiyu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/awaji-maruyoshiyu/",
+    "lat": 34.598363,
+    "lng": 135.010137,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-sumoto-tokoyu",
@@ -94689,7 +102801,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-tokoyu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-tokoyu/",
+    "lat": 34.340002,
+    "lng": 134.891821,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-sumoto-masudayu",
@@ -94704,7 +102820,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-masudayu/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/sumoto-masudayu/",
+    "lat": 34.287006,
+    "lng": 134.946106,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-himeji-meiwaonsen",
@@ -94719,7 +102839,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://hyogo1010.com/sento_list/himeji-meiwaonsen/"
+    "sourceUrl": "https://hyogo1010.com/sento_list/himeji-meiwaonsen/",
+    "lat": 34.842537,
+    "lng": 134.704138,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hyogo-himeji-ikoinoyu",
@@ -94735,7 +102859,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://hyogo1010.com/sento_list/himeji-ikoinoyu/",
-    "officialUrl": "https://ikoinoyuhimeji.wixsite.com/ikoi"
+    "officialUrl": "https://ikoinoyuhimeji.wixsite.com/ikoi",
+    "lat": 34.832457,
+    "lng": 134.698259,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-kumano-tokiwayu",
@@ -94750,7 +102878,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm",
+    "lat": 33.902997,
+    "lng": 136.100353,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-kumano-mihamayu",
@@ -94765,7 +102897,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/higashikisyu_list.htm",
+    "lat": 33.889903,
+    "lng": 136.102901,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-idutsu-onsen",
@@ -94780,7 +102916,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+    "lat": 34.494573,
+    "lng": 136.700919,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-kotobukiyu",
@@ -94795,7 +102935,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+    "lat": 34.496186,
+    "lng": 136.701269,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-ise-tokiwayu",
@@ -94810,7 +102954,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/ise_list.htm",
+    "lat": 34.491768,
+    "lng": 136.698063,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-shichiri-watashiyu",
@@ -94825,7 +102973,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/kuwana_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/kuwana_list.htm",
+    "lat": 35.068699,
+    "lng": 136.695629,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-ebisuyu",
@@ -94840,7 +102992,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+    "lat": 34.604031,
+    "lng": 136.548479,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-kasuga-onsen",
@@ -94855,7 +103011,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+    "lat": 34.563857,
+    "lng": 136.535199,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-hamanoyu",
@@ -94870,7 +103030,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/matsusaka_list.htm",
+    "lat": 34.604031,
+    "lng": 136.548479,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-shinmachi-onsen",
@@ -94885,7 +103049,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/nabariueno_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/nabariueno_list.htm",
+    "lat": 34.619587,
+    "lng": 136.085896,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-misuzu-onsen",
@@ -94900,7 +103068,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/suzuka_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/suzuka_list.htm",
+    "lat": 34.882514,
+    "lng": 136.5758,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-shima-tokiwayu",
@@ -94930,7 +103102,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/tsuhisai_list.htm",
+    "lat": 34.718922,
+    "lng": 136.517708,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-showa-onsen",
@@ -94960,7 +103136,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm",
+    "lat": 34.970269,
+    "lng": 136.621533,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-mie-yokkaichi-mihamayu",
@@ -94975,7 +103155,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm"
+    "sourceUrl": "http://www.mie-sento.com/mie_itiran/yokkaichi_list.htm",
+    "lat": 34.94134,
+    "lng": 136.621762,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-ginsuiyu",
@@ -94990,7 +103174,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/ginsuiyu/"
+    "sourceUrl": "https://1010.kyoto/spot/ginsuiyu/",
+    "lat": 35.024221,
+    "lng": 135.795069,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-ishidayu",
@@ -95005,7 +103193,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/ishidayu/"
+    "sourceUrl": "https://1010.kyoto/spot/ishidayu/",
+    "lat": 34.971917,
+    "lng": 135.760525,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-izumiyu",
@@ -95020,7 +103212,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/izumiyu/"
+    "sourceUrl": "https://1010.kyoto/spot/izumiyu/",
+    "lat": 34.983027,
+    "lng": 135.770517,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-uenoyu",
@@ -95035,7 +103231,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/uenoyu/"
+    "sourceUrl": "https://1010.kyoto/spot/uenoyu/",
+    "lat": 35.048203,
+    "lng": 135.742809,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-omiyaonsen",
@@ -95065,7 +103265,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/katsuyamayu/"
+    "sourceUrl": "https://1010.kyoto/spot/katsuyamayu/",
+    "lat": 34.946314,
+    "lng": 135.70124,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-katurayu",
@@ -95080,7 +103284,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/katurayu/"
+    "sourceUrl": "https://1010.kyoto/spot/katurayu/",
+    "lat": 34.978588,
+    "lng": 135.706658,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-kangetuyu",
@@ -95095,7 +103303,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/kangetuyu/"
+    "sourceUrl": "https://1010.kyoto/spot/kangetuyu/",
+    "lat": 34.924192,
+    "lng": 135.773741,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-kirarayu",
@@ -95110,7 +103322,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/kirarayu/"
+    "sourceUrl": "https://1010.kyoto/spot/kirarayu/",
+    "lat": 35.045626,
+    "lng": 135.793668,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-kinryuyu",
@@ -95125,7 +103341,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/kinryuyu/"
+    "sourceUrl": "https://1010.kyoto/spot/kinryuyu/",
+    "lat": 35.041766,
+    "lng": 135.749448,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-goshikiyu",
@@ -95140,7 +103360,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/goshikiyu/"
+    "sourceUrl": "https://1010.kyoto/spot/goshikiyu/",
+    "lat": 35.006012,
+    "lng": 135.73478,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-fushimi-kotobukiyu",
@@ -95155,7 +103379,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/kotobukiyu1/"
+    "sourceUrl": "https://1010.kyoto/spot/kotobukiyu1/",
+    "lat": 34.927602,
+    "lng": 135.765546,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-yamanouchi-kotobukiyu",
@@ -95170,7 +103398,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/kotobukiyu2/"
+    "sourceUrl": "https://1010.kyoto/spot/kotobukiyu2/",
+    "lat": 35.011366,
+    "lng": 135.72341,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-sinonomeyu",
@@ -95185,7 +103417,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/sinonomeyu/"
+    "sourceUrl": "https://1010.kyoto/spot/sinonomeyu/",
+    "lat": 35.033141,
+    "lng": 135.780077,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-shinmeiyu",
@@ -95200,7 +103436,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/shinmeiyu/"
+    "sourceUrl": "https://1010.kyoto/spot/shinmeiyu/",
+    "lat": 34.881065,
+    "lng": 135.78973,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-suzunariyu",
@@ -95215,7 +103455,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/suzunariyu/"
+    "sourceUrl": "https://1010.kyoto/spot/suzunariyu/",
+    "lat": 35.046786,
+    "lng": 135.786159,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-taiseionsen",
@@ -95230,7 +103474,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/taiseionsen/"
+    "sourceUrl": "https://1010.kyoto/spot/taiseionsen/",
+    "lat": 34.87312,
+    "lng": 135.768171,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-daitokujionsen",
@@ -95245,7 +103493,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/daitokujionsen/"
+    "sourceUrl": "https://1010.kyoto/spot/daitokujionsen/",
+    "lat": 35.046602,
+    "lng": 135.74783,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-nagaikeyu",
@@ -95260,7 +103512,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/nagaikeyu/"
+    "sourceUrl": "https://1010.kyoto/spot/nagaikeyu/",
+    "lat": 35.010196,
+    "lng": 135.745026,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-magobashiyu",
@@ -95290,7 +103546,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/mibuyu/"
+    "sourceUrl": "https://1010.kyoto/spot/mibuyu/",
+    "lat": 35.000853,
+    "lng": 135.743976,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-yashiroyu",
@@ -95320,7 +103580,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/yamanoutiyu/"
+    "sourceUrl": "https://1010.kyoto/spot/yamanoutiyu/",
+    "lat": 35.006155,
+    "lng": 135.722562,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-yayoiyu",
@@ -95335,7 +103599,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/yayoiyu/"
+    "sourceUrl": "https://1010.kyoto/spot/yayoiyu/",
+    "lat": 35.003106,
+    "lng": 135.733572,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-ryuguonsen",
@@ -95365,7 +103633,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/wakamatsuyu/"
+    "sourceUrl": "https://1010.kyoto/spot/wakamatsuyu/",
+    "lat": 35.016864,
+    "lng": 135.736569,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-uzumasaonsen",
@@ -95395,7 +103667,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/shinchiyu/"
+    "sourceUrl": "https://1010.kyoto/spot/shinchiyu/",
+    "lat": 34.927624,
+    "lng": 135.759527,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-uji-sakurayu",
@@ -95410,7 +103686,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/sakurayu3/"
+    "sourceUrl": "https://1010.kyoto/spot/sakurayu3/",
+    "lat": 34.896269,
+    "lng": 135.780373,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-yamabana-daikokuyu",
@@ -95425,7 +103705,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/daikokuyu-2/"
+    "sourceUrl": "https://1010.kyoto/spot/daikokuyu-2/",
+    "lat": 35.048903,
+    "lng": 135.790628,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-hananoyu",
@@ -95440,7 +103724,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/hananoyu/"
+    "sourceUrl": "https://1010.kyoto/spot/hananoyu/",
+    "lat": 35.013973,
+    "lng": 135.737954,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kyoto-higashiyama-asahiyu",
@@ -95470,7 +103758,11 @@ export const SEED_FACILITIES = [
       "銭湯"
     ],
     "source": "公式",
-    "sourceUrl": "https://1010.kyoto/spot/asahiyu1/"
+    "sourceUrl": "https://1010.kyoto/spot/asahiyu1/",
+    "lat": 35.006426,
+    "lng": 135.731701,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-maruyamaonsen",
@@ -95486,7 +103778,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/102-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/102-2/",
+    "lat": 43.049457,
+    "lng": 141.32406,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-kirakuyu",
@@ -95501,7 +103797,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/103-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/103-2/",
+    "lat": 43.054303,
+    "lng": 141.34292,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-taihouyu",
@@ -95517,7 +103817,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kita-no-sento.com/sento/130-2/",
-    "officialUrl": "https://www.taihouyu.com/"
+    "officialUrl": "https://www.taihouyu.com/",
+    "lat": 43.060757,
+    "lng": 141.411616,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-shouchikuyu",
@@ -95532,7 +103836,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9d%be%e7%ab%b9%e6%b9%af/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9d%be%e7%ab%b9%e6%b9%af/",
+    "lat": 43.03903,
+    "lng": 141.382285,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-sennariyu",
@@ -95547,7 +103855,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/136-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/136-2/",
+    "lat": 43.041373,
+    "lng": 141.368638,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-fujinoyu",
@@ -95562,7 +103874,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/149-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/149-2/",
+    "lat": 43.116635,
+    "lng": 141.244233,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-taishouyu",
@@ -95577,7 +103893,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/138-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/138-2/",
+    "lat": 43.021963,
+    "lng": 141.392283,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-makomanaiyu",
@@ -95592,7 +103912,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/141-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/141-2/",
+    "lat": 42.995659,
+    "lng": 141.353631,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-ouginoyu",
@@ -95607,7 +103931,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/142-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/142-2/",
+    "lat": 43.07814,
+    "lng": 141.301389,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-fuminoyu",
@@ -95622,7 +103950,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/144-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/144-2/",
+    "lat": 43.073366,
+    "lng": 141.295057,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-miharuyu",
@@ -95638,7 +103970,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kita-no-sento.com/sento/129-2/",
-    "officialUrl": "http://www.nakazawa-bldg.com/miharuyu/"
+    "officialUrl": "http://www.nakazawa-bldg.com/miharuyu/",
+    "lat": 43.040734,
+    "lng": 141.412078,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-asahiyu",
@@ -95653,7 +103989,11 @@ export const SEED_FACILITIES = [
       "小樽市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9c%9d%e6%97%a5%e6%b9%af/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/%e6%9c%9d%e6%97%a5%e6%b9%af/",
+    "lat": 43.18652,
+    "lng": 140.988768,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-taishouyuonsen",
@@ -95669,7 +104009,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/209-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/209-2/",
+    "lat": 43.188081,
+    "lng": 140.998189,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-shinbutsuyuonsen",
@@ -95685,7 +104029,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/208-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/208-2/",
+    "lat": 43.186808,
+    "lng": 141.004491,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-higashinoyu",
@@ -95700,7 +104048,11 @@ export const SEED_FACILITIES = [
       "江別市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/182-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/182-2/",
+    "lat": 43.091892,
+    "lng": 141.533234,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-kiyomiyu",
@@ -95715,7 +104067,11 @@ export const SEED_FACILITIES = [
       "江別市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/179-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/179-2/",
+    "lat": 43.1015,
+    "lng": 141.579346,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-fukunoyu",
@@ -95731,7 +104087,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kita-no-sento.com/sento/172-2/",
-    "officialUrl": "http://www.fukunoyu.net/"
+    "officialUrl": "http://www.fukunoyu.net/",
+    "lat": 43.114234,
+    "lng": 141.326331,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-okunoyu",
@@ -95747,7 +104107,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kita-no-sento.com/sento/170-2/",
-    "officialUrl": "http://okunoyu-sentou.com/"
+    "officialUrl": "http://okunoyu-sentou.com/",
+    "lat": 43.098645,
+    "lng": 141.343289,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-hokutoyu",
@@ -95762,7 +104126,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/166-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/166-2/",
+    "lat": 43.093571,
+    "lng": 141.338183,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-akebonoyu",
@@ -95777,7 +104145,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/150-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/150-2/",
+    "lat": 43.135387,
+    "lng": 141.240516,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-touhouyu",
@@ -95792,7 +104164,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/119-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/119-2/",
+    "lat": 43.045395,
+    "lng": 141.369991,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-kawazoeyu",
@@ -95807,7 +104183,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/116-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/116-2/",
+    "lat": 42.994863,
+    "lng": 141.330662,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-tsurunoyu",
@@ -95822,7 +104202,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/114-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/114-2/",
+    "lat": 43.034234,
+    "lng": 141.350809,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-suehiroyu",
@@ -95837,7 +104221,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/111-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/111-2/",
+    "lat": 43.045297,
+    "lng": 141.340586,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-taihouyunumanohata",
@@ -95853,7 +104241,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kita-no-sento.com/sento/502-2/",
-    "officialUrl": "http://www.taihouyu-n.com"
+    "officialUrl": "http://www.taihouyu-n.com",
+    "lat": 42.669272,
+    "lng": 141.69311,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-kitamiharaonsen",
@@ -95869,7 +104261,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/326-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/326-2/",
+    "lat": 41.828025,
+    "lng": 140.744571,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-ouseiyokujou",
@@ -95884,7 +104280,11 @@ export const SEED_FACILITIES = [
       "函館市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/317-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/317-2/",
+    "lat": 41.779708,
+    "lng": 140.736278,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-minatoyu",
@@ -95899,7 +104299,11 @@ export const SEED_FACILITIES = [
       "函館市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/316-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/316-2/",
+    "lat": 41.802864,
+    "lng": 140.724014,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-hanazonoonsen",
@@ -95915,7 +104319,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/309-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/309-2/",
+    "lat": 41.795873,
+    "lng": 140.778447,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-nishikiyu",
@@ -95931,7 +104339,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/308-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/308-2/",
+    "lat": 41.789494,
+    "lng": 140.776398,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-kirinoyu",
@@ -95946,7 +104358,11 @@ export const SEED_FACILITIES = [
       "函館市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/307-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/307-2/",
+    "lat": 41.787511,
+    "lng": 140.76028,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-masagoyu",
@@ -95962,7 +104378,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kita-no-sento.com/sento/508-2/",
-    "officialUrl": "http://www9.plala.or.jp/masagoyu/"
+    "officialUrl": "http://www9.plala.or.jp/masagoyu/",
+    "lat": 42.176671,
+    "lng": 142.761116,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-kouenyu",
@@ -95978,7 +104398,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kita-no-sento.com/sento/503-2/",
-    "officialUrl": "http://www.kouenyu.com"
+    "officialUrl": "http://www.kouenyu.com",
+    "lat": 42.65573,
+    "lng": 141.609301,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-kikusuiyu",
@@ -95993,7 +104417,11 @@ export const SEED_FACILITIES = [
       "旭川市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/804-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/804-2/",
+    "lat": 43.776266,
+    "lng": 142.342911,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-tayanoyu",
@@ -96008,7 +104436,11 @@ export const SEED_FACILITIES = [
       "函館市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/337-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/337-2/",
+    "lat": 41.798468,
+    "lng": 140.749428,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-satsukiyu",
@@ -96023,7 +104455,11 @@ export const SEED_FACILITIES = [
       "札幌市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/105-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/105-2/",
+    "lat": 43.063473,
+    "lng": 141.319296,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-sakaeyu",
@@ -96039,7 +104475,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kita-no-sento.com/sento/911-2/",
-    "officialUrl": "http://sakaeyu946.com/"
+    "officialUrl": "http://sakaeyu946.com/",
+    "lat": 42.996353,
+    "lng": 144.381695,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-harunoyu",
@@ -96054,7 +104494,11 @@ export const SEED_FACILITIES = [
       "釧路市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/903-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/903-2/",
+    "lat": 42.981422,
+    "lng": 144.428895,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-minatoyu-nemuro",
@@ -96069,7 +104513,11 @@ export const SEED_FACILITIES = [
       "根室市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/1002-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/1002-2/",
+    "lat": 43.341351,
+    "lng": 145.5878,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-koueiyu",
@@ -96084,7 +104532,11 @@ export const SEED_FACILITIES = [
       "北見市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/1303-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/1303-2/",
+    "lat": 43.814447,
+    "lng": 143.860081,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-jiyuugaokaonsen",
@@ -96100,7 +104552,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/1110-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/1110-2/",
+    "lat": 42.901547,
+    "lng": 143.156842,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-shirakabaonsen",
@@ -96116,7 +104572,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/1108-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/1108-2/",
+    "lat": 42.916635,
+    "lng": 143.173259,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-kounanonsen",
@@ -96133,7 +104593,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kita-no-sento.com/sento/1106-2/",
-    "officialUrl": "http://www.h-kounan.com/"
+    "officialUrl": "http://www.h-kounan.com/",
+    "lat": 42.910784,
+    "lng": 143.210046,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-nijinoyu",
@@ -96148,7 +104612,11 @@ export const SEED_FACILITIES = [
       "旭川市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/824-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/824-2/",
+    "lat": 43.803453,
+    "lng": 142.43101,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-yuuransen",
@@ -96164,7 +104632,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kita-no-sento.com/sento/826-2/",
-    "officialUrl": "https://yu-ransen.com/"
+    "officialUrl": "https://yu-ransen.com/",
+    "lat": 43.77348,
+    "lng": 142.327646,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-ikoiyu",
@@ -96179,7 +104651,11 @@ export const SEED_FACILITIES = [
       "旭川市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/808-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/808-2/",
+    "lat": 43.762694,
+    "lng": 142.386621,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-daikokuyu",
@@ -96194,7 +104670,11 @@ export const SEED_FACILITIES = [
       "旭川市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/806-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/806-2/",
+    "lat": 43.763565,
+    "lng": 142.374829,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-taikiyuharutoriten",
@@ -96210,7 +104690,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kita-no-sento.com/sento/921-2/",
-    "officialUrl": "http://www.taikiyu.com/"
+    "officialUrl": "http://www.taikiyu.com/",
+    "lat": 42.977085,
+    "lng": 144.413296,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-kikunoyu",
@@ -96225,7 +104709,11 @@ export const SEED_FACILITIES = [
       "旭川市"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/802-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/802-2/",
+    "lat": 43.745594,
+    "lng": 142.356782,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-hokkaido-kirakunoyu",
@@ -96240,7 +104728,11 @@ export const SEED_FACILITIES = [
       "標津郡標津町"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kita-no-sento.com/sento/1009-2/"
+    "sourceUrl": "https://www.kita-no-sento.com/sento/1009-2/",
+    "lat": 43.64929,
+    "lng": 145.137819,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-gorakuyu",
@@ -96255,7 +104747,11 @@ export const SEED_FACILITIES = [
       "名古屋市"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/1"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/1",
+    "lat": 35.16219,
+    "lng": 136.94087,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-daiko-onsen",
@@ -96271,7 +104767,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/8"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/8",
+    "lat": 35.19028,
+    "lng": 136.951127,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-hotokuyu",
@@ -96286,7 +104786,11 @@ export const SEED_FACILITIES = [
       "名古屋市"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/13"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/13",
+    "lat": 35.195495,
+    "lng": 136.933694,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-hira-onsen",
@@ -96303,7 +104807,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://aichi1010.jp/page/detail/l/16",
-    "officialUrl": "https://hira8002.stars.ne.jp/"
+    "officialUrl": "https://hira8002.stars.ne.jp/",
+    "lat": 35.230977,
+    "lng": 136.896362,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-odai-onsen",
@@ -96319,7 +104827,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/17"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/17",
+    "lat": 35.217374,
+    "lng": 136.879563,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-daikokuyu",
@@ -96334,7 +104846,11 @@ export const SEED_FACILITIES = [
       "名古屋市"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/22"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/22",
+    "lat": 35.164912,
+    "lng": 136.871377,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-terebi-onsen",
@@ -96350,7 +104866,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/26"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/26",
+    "lat": 35.159503,
+    "lng": 136.864641,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-kusunokiyu",
@@ -96365,7 +104885,11 @@ export const SEED_FACILITIES = [
       "名古屋市"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/27"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/27",
+    "lat": 35.167625,
+    "lng": 136.859328,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-hibitsu-onsen",
@@ -96381,7 +104905,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/30"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/30",
+    "lat": 35.180346,
+    "lng": 136.863066,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-suminoyu",
@@ -96397,7 +104925,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://aichi1010.jp/page/detail/l/32",
-    "officialUrl": "http://suminoyuhotel.com/"
+    "officialUrl": "http://suminoyuhotel.com/",
+    "lat": 35.174281,
+    "lng": 136.877972,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-eirakuyu",
@@ -96412,7 +104944,11 @@ export const SEED_FACILITIES = [
       "名古屋市"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/34"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/34",
+    "lat": 35.160666,
+    "lng": 136.895565,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-yoro-onsen",
@@ -96429,7 +104965,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://aichi1010.jp/page/detail/l/35",
-    "officialUrl": "http://yourou.crayonsite.net/"
+    "officialUrl": "http://yourou.crayonsite.net/",
+    "lat": 35.164014,
+    "lng": 136.918304,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-ontake-onsen",
@@ -96445,7 +104985,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/36"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/36",
+    "lat": 35.148172,
+    "lng": 136.92391,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-hirojiyu",
@@ -96460,7 +105004,11 @@ export const SEED_FACILITIES = [
       "名古屋市"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/37"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/37",
+    "lat": 35.15565,
+    "lng": 136.943983,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-kawasumiyu",
@@ -96475,7 +105023,11 @@ export const SEED_FACILITIES = [
       "名古屋市"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/40"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/40",
+    "lat": 35.137619,
+    "lng": 136.935392,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-sakaeyu",
@@ -96490,7 +105042,11 @@ export const SEED_FACILITIES = [
       "名古屋市"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/42"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/42",
+    "lat": 35.133164,
+    "lng": 136.921899,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-tamanoyu",
@@ -96521,7 +105077,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/50"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/50",
+    "lat": 35.081171,
+    "lng": 136.85516,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-shibata-onsen",
@@ -96537,7 +105097,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/56"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/56",
+    "lat": 35.073425,
+    "lng": 136.905611,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-sankichi-onsen",
@@ -96553,7 +105117,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/59"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/59",
+    "lat": 35.072518,
+    "lng": 136.913423,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-nagoya-onsen",
@@ -96569,7 +105137,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/60"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/60",
+    "lat": 35.102839,
+    "lng": 136.927064,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-yamada-onsen",
@@ -96585,7 +105157,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/61"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/61",
+    "lat": 35.093131,
+    "lng": 136.934798,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-narumi-onsen",
@@ -96602,7 +105178,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://aichi1010.jp/page/detail/l/63",
-    "officialUrl": "https://www.midori-up.com/narumionsen"
+    "officialUrl": "https://www.midori-up.com/narumionsen",
+    "lat": 35.077809,
+    "lng": 136.949487,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-kamezakinoyu",
@@ -96617,7 +105197,11 @@ export const SEED_FACILITIES = [
       "半田市"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/69"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/69",
+    "lat": 34.921168,
+    "lng": 136.967879,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-shimizu-onsen",
@@ -96633,7 +105217,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/71"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/71",
+    "lat": 35.222479,
+    "lng": 137.089555,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-iwamotoyu",
@@ -96648,7 +105236,11 @@ export const SEED_FACILITIES = [
       "春日井市"
     ],
     "source": "公式",
-    "sourceUrl": "https://aichi1010.jp/page/detail/l/74"
+    "sourceUrl": "https://aichi1010.jp/page/detail/l/74",
+    "lat": 35.235022,
+    "lng": 136.938025,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-sugitoyokujo",
@@ -96664,7 +105256,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://aichi1010.jp/page/detail/l/80",
-    "officialUrl": "http://sugitoyokujyou.com/"
+    "officialUrl": "http://sugitoyokujyou.com/",
+    "lat": 35.310434,
+    "lng": 136.799703,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-yamanashi-isawa-onsen",
@@ -96680,7 +105276,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "http://yamanashi.k-o-i.jp/"
+    "sourceUrl": "http://yamanashi.k-o-i.jp/",
+    "lat": 35.650742,
+    "lng": 138.63672,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-yamanashi-fuji-onsen",
@@ -96696,7 +105296,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "http://yamanashi.k-o-i.jp/"
+    "sourceUrl": "http://yamanashi.k-o-i.jp/",
+    "lat": 35.640179,
+    "lng": 138.576598,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-ishikawa-hyotanyu",
@@ -96711,7 +105315,11 @@ export const SEED_FACILITIES = [
       "金沢市"
     ],
     "source": "公式",
-    "sourceUrl": "https://ishikawa1010.com/bath/11/"
+    "sourceUrl": "https://ishikawa1010.com/bath/11/",
+    "lat": 36.576436,
+    "lng": 136.656517,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-ishikawa-kobashiyu",
@@ -96726,7 +105334,11 @@ export const SEED_FACILITIES = [
       "金沢市"
     ],
     "source": "公式",
-    "sourceUrl": "https://ishikawa1010.com/bath/13/"
+    "sourceUrl": "https://ishikawa1010.com/bath/13/",
+    "lat": 36.575171,
+    "lng": 136.661991,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-ishikawa-mikawa-onsen-anzannoyu",
@@ -96742,7 +105354,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://ishikawa1010.com/bath/32/"
+    "sourceUrl": "https://ishikawa1010.com/bath/32/",
+    "lat": 36.494379,
+    "lng": 136.489495,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-niigata-komatsuyu-kameda",
@@ -96789,7 +105405,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://tottori1010.web.fc2.com/ou.html",
-    "officialUrl": "https://www.ou-kaike.co.jp/"
+    "officialUrl": "https://www.ou-kaike.co.jp/",
+    "lat": 35.455351,
+    "lng": 133.360628,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukuoka-kikuyu",
@@ -96804,7 +105424,11 @@ export const SEED_FACILITIES = [
       "北九州市"
     ],
     "source": "公式",
-    "sourceUrl": "https://fukuoka1010.com/kitakyu/kikuyu/"
+    "sourceUrl": "https://fukuoka1010.com/kitakyu/kikuyu/",
+    "lat": 33.950186,
+    "lng": 130.973276,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukuoka-fujinoyu",
@@ -96819,7 +105443,11 @@ export const SEED_FACILITIES = [
       "北九州市"
     ],
     "source": "公式",
-    "sourceUrl": "https://fukuoka1010.com/kitakyu/fujinoyu/"
+    "sourceUrl": "https://fukuoka1010.com/kitakyu/fujinoyu/",
+    "lat": 33.895857,
+    "lng": 130.927863,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukuoka-daikokuyu",
@@ -96834,7 +105462,11 @@ export const SEED_FACILITIES = [
       "北九州市"
     ],
     "source": "公式",
-    "sourceUrl": "https://fukuoka1010.com/kitakyu/daikokuyu-kokurakita/"
+    "sourceUrl": "https://fukuoka1010.com/kitakyu/daikokuyu-kokurakita/",
+    "lat": 33.877524,
+    "lng": 130.878434,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukuoka-sachi-onsen",
@@ -96850,7 +105482,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://fukuoka1010.com/kitakyu/sachionsen/"
+    "sourceUrl": "https://fukuoka1010.com/kitakyu/sachionsen/",
+    "lat": 33.851587,
+    "lng": 130.874437,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-fukuoka-nagaoyu",
@@ -96865,7 +105501,11 @@ export const SEED_FACILITIES = [
       "福岡市"
     ],
     "source": "公式",
-    "sourceUrl": "https://fukuoka1010.com/fukuoka/nagaoyu/"
+    "sourceUrl": "https://fukuoka1010.com/fukuoka/nagaoyu/",
+    "lat": 33.5591,
+    "lng": 130.378995,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kumamoto-daifukuyu",
@@ -96880,7 +105520,11 @@ export const SEED_FACILITIES = [
       "熊本市"
     ],
     "source": "公式",
-    "sourceUrl": "https://kuma1010.com/custom/399"
+    "sourceUrl": "https://kuma1010.com/custom/399",
+    "lat": 32.810546,
+    "lng": 130.71248,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kagoshima-miyako-onsen",
@@ -96896,7 +105540,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-1.php"
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-1.php",
+    "lat": 31.606906,
+    "lng": 130.560595,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kagoshima-sakamoto-onsen",
@@ -96912,7 +105560,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-3.php"
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-3.php",
+    "lat": 31.620072,
+    "lng": 130.552192,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kagoshima-shiroyama-chojusen",
@@ -96928,7 +105580,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-75.php"
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/uemachi-tyuo/post-75.php",
+    "lat": 31.599547,
+    "lng": 130.550442,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kagoshima-kasuga-onsen",
@@ -96944,7 +105600,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/kamoike-kounan/post-4.php"
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/kamoike-kounan/post-4.php",
+    "lat": 31.577104,
+    "lng": 130.555869,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kagoshima-takeoka-onsen",
@@ -96960,7 +105620,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-36.php"
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/josai/post-36.php",
+    "lat": 31.581508,
+    "lng": 130.526474,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kagoshima-nagayoshi-onsen",
@@ -96976,7 +105640,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-34.php"
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/harara/post-34.php",
+    "lat": 31.602286,
+    "lng": 130.5352,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kagoshima-keikokuen",
@@ -96992,7 +105660,11 @@ export const SEED_FACILITIES = [
       "温泉"
     ],
     "source": "公式",
-    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/yoshino-yoshida/post-18.php"
+    "sourceUrl": "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/yoshino-yoshida/post-18.php",
+    "lat": 31.733092,
+    "lng": 130.572752,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-kagoshima-kirishimaonsen",
@@ -97009,7 +105681,11 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "https://www.kirishima-onsen.net/",
-    "officialUrl": "https://www.kirishima-onsen.net/"
+    "officialUrl": "https://www.kirishima-onsen.net/",
+    "lat": 31.589483,
+    "lng": 130.547677,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "manual-aichi-sunvillage",
@@ -97026,6 +105702,10 @@ export const SEED_FACILITIES = [
     ],
     "source": "公式",
     "sourceUrl": "http://www.katch.ne.jp/~kinu-ei/sunvillage/index.html",
-    "officialUrl": "http://www.katch.ne.jp/~kinu-ei/sunvillage/index.html"
+    "officialUrl": "http://www.katch.ne.jp/~kinu-ei/sunvillage/index.html",
+    "lat": 34.913601,
+    "lng": 136.998363,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   }
 ];

@@ -1,6 +1,7 @@
 import { load } from "cheerio";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { DATASET_META, PREFECTURES, SEED_FACILITIES } from "../data.js";
+import { FACILITY_GEO } from "../data-geo.mjs";
 import { addressIssues } from "./audit-facility-evidence.mjs";
 
 const apply = process.argv.includes("--apply");
@@ -46,6 +47,22 @@ if (apply) {
   // count every facility whose sourceCheckedAt is the run date after applying.
   const verifiedOnDate = SEED_FACILITIES.filter(f => f.sourceCheckedAt === checkedAt).length;
   DATASET_META.lastSourceAuditScope = `SaunaTime施設別参照ページ${verifiedOnDate}件（${checkedAt}照合分）。全施設の営業状況確認を意味しません。`;
+  // 位置参照情報（国土交通省）の突合座標をマージする。既存座標がある施設は上書きしない。
+  // enrich-addresses.mjs 側にも同じマージがある（片方だけだと再生成で座標が消える）。
+  let geoMerged = 0;
+  for (const facility of SEED_FACILITIES) {
+    const geo = FACILITY_GEO[facility.id];
+    if (geo && typeof facility.lat !== "number") {
+      facility.lat = geo.lat;
+      facility.lng = geo.lng;
+      facility.geoLevel = geo.level; // "gaiku" | "oaza"
+      facility.geoSource = "位置参照情報（国土交通省）"; // source: "isj-2025" の表示用
+      geoMerged += 1;
+    }
+  }
+  DATASET_META.geoMergedAt = new Date().toISOString();
+  DATASET_META.geoSource = "位置参照情報（国土交通省、令和7年版）を編集・加工して利用";
+  DATASET_META.geoMergedCount = geoMerged;
   const output = `// Generated data for サ印帳. Edit source lists carefully; keep sourceUrl as the verification page.\nexport const DATASET_META = ${JSON.stringify(DATASET_META,null,2)};\n\nexport const PREFECTURES = ${JSON.stringify(PREFECTURES,null,2)};\n\nexport const SEED_FACILITIES = ${JSON.stringify(SEED_FACILITIES,null,2)};\n`;
   await writeFile(new URL("../data.js", import.meta.url),output);
 }

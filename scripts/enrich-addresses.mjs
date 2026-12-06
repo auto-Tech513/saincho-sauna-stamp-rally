@@ -2,6 +2,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { DATASET_META, PREFECTURES, SEED_FACILITIES } from "../data.js";
+import { FACILITY_GEO } from "../data-geo.mjs";
 import { addressIssues } from "./audit-facility-evidence.mjs";
 
 const args = new Map(process.argv.slice(2).map((arg) => {
@@ -53,6 +54,23 @@ await writeFile(cachePath, JSON.stringify(cache), "utf8");
 DATASET_META.addressEnrichedAt = new Date().toISOString();
 DATASET_META.addressEnrichmentScope = `住所取得対象${targets.length}件、反映${enriched}件。全施設の営業確認は未実施。`;
 DATASET_META.addressMethod = "公開参照ページの住所欄を取得し、都道府県一致を検証。推測値は不使用。";
+
+// 位置参照情報（国土交通省）の突合座標をマージする。既存座標がある施設は上書きしない。
+// refresh-catalog.mjs 側にも同じマージがある（片方だけだと再生成で座標が消える）。
+let geoMerged = 0;
+for (const facility of SEED_FACILITIES) {
+  const geo = FACILITY_GEO[facility.id];
+  if (geo && typeof facility.lat !== "number") {
+    facility.lat = geo.lat;
+    facility.lng = geo.lng;
+    facility.geoLevel = geo.level; // "gaiku" | "oaza"
+    facility.geoSource = "位置参照情報（国土交通省）"; // source: "isj-2025" の表示用
+    geoMerged += 1;
+  }
+}
+DATASET_META.geoMergedAt = new Date().toISOString();
+DATASET_META.geoSource = "位置参照情報（国土交通省、令和7年版）を編集・加工して利用";
+DATASET_META.geoMergedCount = geoMerged;
 
 const output = [
   "// Generated data for サ印帳. Edit source lists carefully; keep sourceUrl as the verification page.",
