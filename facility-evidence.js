@@ -59295,7 +59295,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://sumireno-yu.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"〒567-0059 大阪府茨木市清水1-30-7","sourceUrl":"https://sumireno-yu.com/access.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"072-643-4126","sourceUrl":"https://sumireno-yu.com/access.html","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"平日／午前9:00～翌午前2:00（最終受付／翌午前1:00）、土日祝／午前6:00～翌午前2:00（最終受付／翌午前1:00）","sourceUrl":"https://sumireno-yu.com/user.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）900円","sourceUrl":"https://sumireno-yu.com/user.html","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://sumireno-yu.com/user.html","checkedAt":"2026-12-06"}, {"label":"泉質","value":"塩化物泉の源泉をかけ流しにしています","sourceUrl":"https://sumireno-yu.com/about.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青・タトゥーのある方は、部位・大小に関わらず当館全ての施設の利用ができません","sourceUrl":"https://sumireno-yu.com/user.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -67317,7 +67317,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://takanoyu.jimdo.com/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"岐阜県高山市宗猷寺町107番地","sourceUrl":"https://takanoyu.jimdofree.com/%E3%81%94%E6%A1%88%E5%86%85","checkedAt":"2026-12-06"}, {"label":"電話","value":"0577-34-3561","sourceUrl":"https://takanoyu.jimdofree.com/%E3%81%94%E6%A1%88%E5%86%85","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"13:00～22:00","sourceUrl":"https://takanoyu.jimdofree.com/%E3%81%94%E6%A1%88%E5%86%85","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人500円。サウナセットは大人850円・中高生650円・小学生400円","sourceUrl":"https://takanoyu.jimdofree.com/%E3%81%94%E6%A1%88%E5%86%85","checkedAt":"2026-12-06"}, {"label":"定休日","value":"毎週水曜日","sourceUrl":"https://takanoyu.jimdofree.com/%E3%81%94%E6%A1%88%E5%86%85","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -90226,7 +90226,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "si-1565"
     ],
     "name": "甲斐駒ヶ岳温泉 尾白の湯",
-    "officialUrl": "https://www.verga.jp/",
+    "officialUrl": "https://www.verga.info/",
     "features": [],
     "facts": [
       {
@@ -90235,7 +90235,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.verga.info/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"山梨県北杜市白州町白須8056","sourceUrl":"https://www.verga.info/acsess","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"温泉 10:00〜21:00（最終受付20:30）","sourceUrl":"https://www.verga.info/onsen","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人830円","sourceUrl":"https://www.verga.info/onsen","checkedAt":"2026-12-06"}, {"label":"定休日","value":"温泉は水曜日","sourceUrl":"https://www.verga.info/onsen","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -91329,7 +91329,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://setouchikakuregaresorts.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"CIELA：広島県尾道市百島町2586-22／VIENA：広島県尾道市百島町2581-8（貸別荘ごとに住所が異なります）","sourceUrl":"https://setouchikakuregaresorts.jp/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -111016,7 +111016,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://onsen.oshushi.com/nozomi.php",
         "checkedAt": "2026-12-01"
       }
-    ]
+    , {"label":"電話","value":"0197-52-3150","sourceUrl":"https://onsen.oshushi.com/nozomi.php","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -119308,7 +119308,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://nature-sauna.jp/archives/430",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"住所","value":"鳥取県東伯郡琴浦町赤碕1929-11 鳴り石カフェ内","sourceUrl":"https://nature-sauna.jp/archives/430","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -153440,7 +153440,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yamaguchi-tourism.jp/spot/detail_12131.html",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"料金","value":"1日一組 貸切料金10,000円／要予約","sourceUrl":"https://yamaguchi-city.jp/details/ca_ishiburo.html","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"山口市の公式観光ページに「令和8年7月～令和10年3月までを目途に保存修理工事を行うため風呂焚き休止」とある","sourceUrl":"https://yamaguchi-city.jp/details/ca_ishiburo.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -153460,7 +153460,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.city.nagato.yamaguchi.jp/site/kanko/2208.html",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"住所","value":"〒759-3802 山口県長門市三隅中湯免251番地6","sourceUrl":"https://nanavi.jp/stay/yumen","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"10:00～21:00（受付は20:30まで）","sourceUrl":"https://nanavi.jp/stay/yumen","checkedAt":"2026-12-06"}, {"label":"定休日","value":"毎週火曜日（祝祭日の場合は翌日の水曜日）","sourceUrl":"https://nanavi.jp/stay/yumen","checkedAt":"2026-12-06"}, {"label":"料金","value":"入浴料／中学生以上500円、小学生以下200円、幼児100円","sourceUrl":"https://nanavi.jp/stay/yumen","checkedAt":"2026-12-06"}, {"label":"泉質","value":"アルカリ性単純温泉","sourceUrl":"https://www.city.nagato.yamaguchi.jp/site/kanko/2208.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -155833,7 +155833,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-06"
       }
     ]
-  },
+  }
 
 ];
 
