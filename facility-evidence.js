@@ -10919,7 +10919,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "営業時間", value: "月〜木（祝前日除く）11:00-23:00（最終入館22:00）、金・平日祝前日11:00-24:00（最終入館23:00）、土・土日祝/祝前日10:00-24:00（最終入館23:00）、日・祝日（祝前日除く）10:00-23:00（最終入館22:00）", sourceUrl: "https://yuiru.net/", checkedAt: "2026-11-26" },
       { label: "設備", value: "アウフグースに特化したサウナ室（3段ベンチ式）があり、タワーストーブ2基で20分ごとにオートロウリュが発生し、アウフグースは1時間毎に開催", sourceUrl: "https://yuiru.net/", checkedAt: "2026-11-26" },
       { label: "水風呂", value: "水風呂は最大水深150cm・水温13度で潜水OK", sourceUrl: "https://yuiru.net/", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"神奈川県川崎市川崎区鋼管通3丁目1-2","sourceUrl":"https://yuiru.net/","checkedAt":"2026-12-06"}, {"label":"電話","value":"044-333-4126","sourceUrl":"https://yuiru.net/access","checkedAt":"2026-12-06"}, {"label":"料金","value":"平日大人限定 1時間コース 1,540円（税込）。一般コース（5時間）2,780円（税込）＋入湯税150円、小学生1,760円（税込）","sourceUrl":"https://yuiru.net/price","checkedAt":"2026-12-06"}, {"label":"泉質","value":"含よう素-ナトリウム-塩化物強塩温泉（高張性・弱アルカリ性温泉）","sourceUrl":"https://yuiru.net/spa","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-nagano-11218"], name: "The TOJIBA 松川館", officialUrl: "https://ryokan-matsukawa.com", status: "suspended",
@@ -10928,14 +10928,14 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "営業状況", value: "リニューアルのため現在は臨時休業中", sourceUrl: "https://ryokan-matsukawa.com", checkedAt: "2026-11-26" },
       { label: "設備", value: "森のサウナは共有利用が基本で貸切も可能。天空のサウナは1組ごとの完全貸切で、日帰り1組9,800円（税込）〜、宿泊者1組3,000円（税込）", sourceUrl: "https://ryokan-matsukawa.com", checkedAt: "2026-11-26" },
       { label: "利用条件", value: "日帰りは11:00〜20:00に内湯・サウナ・ランチを利用でき、サウナは事前予約制", sourceUrl: "https://ryokan-matsukawa.com", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"〒382-0816 長野県上高井郡高山村山田温泉3507-1","sourceUrl":"https://ryokan-matsukawa.com","checkedAt":"2026-12-06"}, {"label":"電話","value":"050-1807-3973","sourceUrl":"https://ryokan-matsukawa.com","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-yamaguchi-3578"], name: "天宿の杜 桂月", officialUrl: "https://tenjukunomori.com/",
     features: ["セルフロウリュ", "外気あり", "温泉付き", "宿泊可"],
     facts: [
       { label: "設備", value: "山口県内初のセルフロウリュウ完備のサウナがあり、広々としたウッドデッキで外気浴が楽しめる", sourceUrl: "https://tenjukunomori.com/", checkedAt: "2026-11-26" },
-     {"label":"住所","value":"〒754-0122 山口県美祢市美東町真名1071（湯の口温泉）","sourceUrl":"https://yamaguchikeigetsu.com/","checkedAt":"2026-12-04"}, {"label":"電話","value":"08396-5-0088","sourceUrl":"https://yamaguchikeigetsu.com/","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒754-0122 山口県美祢市美東町真名1071（湯の口温泉）","sourceUrl":"https://yamaguchikeigetsu.com/","checkedAt":"2026-12-04"}, {"label":"電話","value":"08396-5-0088","sourceUrl":"https://yamaguchikeigetsu.com/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"立ち寄り入浴 平日 15:00～20:00（最終受付19:00）／土日祝日 12:00～20:00（最終受付19:00）","sourceUrl":"https://www.tenjukunomori.com/hotspring/","checkedAt":"2026-12-06"}, {"label":"料金","value":"立ち寄り料金 大人1,800円／子供（4〜12歳）900円／3歳以下無料","sourceUrl":"https://www.tenjukunomori.com/hotspring/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"単純弱放射線冷鉱泉（pH9.69）","sourceUrl":"https://www.tenjukunomori.com/hotspring/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"タトゥー、入れ墨の方のご利用はお断りしております","sourceUrl":"https://www.tenjukunomori.com/hotspring/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-aomori-963", "si-aomori-406"], name: "カプセルイン弘前", officialUrl: "http://asahiweb.jp/capsulein.html",
@@ -10978,7 +10978,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "設備", value: "最上階10Fに天然温泉大浴場を完備し、オートロウリュ付きサウナを設置", sourceUrl: "https://dormy-hotels.com/dormyinn/hotels/kofu", checkedAt: "2026-11-26" },
       { label: "営業状況", value: "2025年2月3日にリニューアルオープン", sourceUrl: "https://dormy-hotels.com/dormyinn/hotels/kofu", checkedAt: "2026-11-26" },
       { label: "住所", value: "山梨県甲府市中央1-14-3（〒400-0032）", sourceUrl: "http://www.hotespa.net/hotels/kofu/", checkedAt: "2026-11-30" },
-    ],
+     {"label":"電話","value":"055-226-5489","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/kofu","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"大浴場 15:00～翌10:00（サウナのみ深夜1:00～早朝5:00は利用休止）。営業時間を1時間延長した後の時間","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/kofu/spa","checkedAt":"2026-12-06"}, {"label":"泉質","value":"低張性弱アルカリ性高温泉、ナトリウム塩化物炭酸水素塩泉","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/kofu/spa","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-gifu-ogaki-sauna"], name: "大垣サウナ", officialUrl: "https://www.ogaki-sauna.com/",
@@ -10998,7 +10998,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "営業時間", value: "水曜〜月曜12:00〜21:00（サウナ利用は20:30まで）、定休日は火曜", sourceUrl: "http://saunalab.jp/nagoya/", checkedAt: "2026-11-26" },
       { label: "料金", value: "3時間は平日2,700円・土日祝・特定日3,300円、フリー（平日のみ）4,500円、ナイトサウナ2時間は平日2,000円・土日祝2,500円、小学生500円", sourceUrl: "http://saunalab.jp/nagoya/", checkedAt: "2026-11-26" },
       { label: "利用条件", value: "男女共用サウナと女性専用・男性専用サウナがあり、貸切プランも利用できる", sourceUrl: "http://saunalab.jp/nagoya/", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"愛知県名古屋市中区栄3丁目9-22 グランドビル8F","sourceUrl":"http://saunalab.jp/nagoya/","checkedAt":"2026-12-06"}, {"label":"電話","value":"052-238-2131","sourceUrl":"http://saunalab.jp/nagoya/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["hyogo-user-dkpa17"], name: "private sauna Re:set", officialUrl: "https://reset-sauna.com/",
@@ -11033,7 +11033,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "営業時間", value: "9:30～21:00（最終受付20:30）、定休日は毎週火曜日（祝日の場合は営業）", sourceUrl: "https://www.souyu.co.jp/shisetsu/sayohime", checkedAt: "2026-11-26" },
       { label: "設備", value: "遠赤外線サウナと岩盤浴がある", sourceUrl: "https://www.souyu.co.jp/shisetsu/sayohime", checkedAt: "2026-11-26" },
       { label: "料金", value: "入館料は大人（中学生以上）600円（17:00以降460円）、小人（4歳～小学生）300円（17:00以降230円）、岩盤浴利用料550円", sourceUrl: "https://www.souyu.co.jp/shisetsu/sayohime", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"佐賀県唐津市厳木町牧瀬34-2","sourceUrl":"https://www.souyu.co.jp/shisetsu/sayohime","checkedAt":"2026-12-06"}, {"label":"電話","value":"0955-63-4126","sourceUrl":"https://www.souyu.co.jp/shisetsu/sayohime","checkedAt":"2026-12-06"}, {"label":"定休日","value":"毎週火曜日（祝日の場合は営業）","sourceUrl":"https://www.souyu.co.jp/shisetsu/sayohime","checkedAt":"2026-12-06"}, {"label":"泉質","value":"アルカリ性単純温泉","sourceUrl":"https://www.souyu.co.jp/shisetsu/sayohime","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"脱衣所や浴室でのスマホの使用はご遠慮ください","sourceUrl":"https://www.souyu.co.jp/shisetsu/sayohime","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-oita-787"], name: "さくら温泉", officialUrl: "https://www.fukunoyu.com/sakura-onsen",
@@ -11064,7 +11064,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "利用条件", value: "男性専用で、女性は利用できない", sourceUrl: "https://www.saunahokuou.com/", checkedAt: "2026-11-26" },
       { label: "営業時間", value: "サウナの入館は12:00～21:59が完全予約制（22:00～翌10:00は予約なしで利用可）。10:00～12:00と4:00～5:00は清掃のため浴室・サウナは使えない", sourceUrl: "https://www.saunahokuou.com/", checkedAt: "2026-11-26" },
       { label: "設備", value: "準天然温泉「トゴールの湯」があり、7Fにサウナと露天風呂がある", sourceUrl: "https://www.saunahokuou.com/", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"東京都台東区上野7-2-16","sourceUrl":"https://www.saunahokuou.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"03-3845-8000","sourceUrl":"https://www.saunahokuou.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"ネット予約は3時間コース2,000円（休前日・日曜祝日・特定日は+200円）","sourceUrl":"https://www.saunahokuou.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-nagano-10800"], name: "タビシロサウナ", officialUrl: "https://tabi-shiro.com/sauna/",
@@ -11093,7 +11093,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       { label: "営業時間", value: "10:00 〜22:30（最終受付：22:00）", sourceUrl: "http://yuppo-tomiya.com/", checkedAt: "2026-11-26" },
       { label: "設備", value: "本格的なサウナと水風呂があり、露天風呂・コラーゲン風呂・炭酸風呂など多彩な湯船がある", sourceUrl: "http://yuppo-tomiya.com/", checkedAt: "2026-11-26" },
       { label: "料金", value: "大人入浴回数券（10枚セット）は7,700円（土日使用可、購入日から6か月間利用可）", sourceUrl: "http://yuppo-tomiya.com/", checkedAt: "2026-11-26" },
-    ],
+     {"label":"住所","value":"宮城県富谷市大清水1-32-3","sourceUrl":"http://yuppo-tomiya.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"022-348-0526","sourceUrl":"http://yuppo-tomiya.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"所轄保健所の指導により、館内への飲食物のお持ち込みはご遠慮いただいております","sourceUrl":"http://yuppo-tomiya.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-yamagata-1403", "si-627"], name: "こまつの湯", officialUrl: "http://komatsunoyu.com/",
@@ -11212,7 +11212,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.lafrance.co.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"住所","value":"〒028-3444 岩手県紫波郡紫波町小屋敷字新在家90番地","sourceUrl":"https://www.lafrance.co.jp/access.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"019-673-8555","sourceUrl":"https://www.lafrance.co.jp/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"アルカリ性単純温泉（低張性アルカリ性温泉）","sourceUrl":"https://www.lafrance.co.jp/spa.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -11234,7 +11234,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.youland.jp/",
       "checkedAt": "2026-11-26"
     }
-  , {"label":"住所","value":"〒010-0961 秋田県秋田市八橋イサノ2-16-29","sourceUrl":"https://www.youland.jp/","checkedAt":"2026-12-04"}, {"label":"電話","value":"018-863-7811","sourceUrl":"https://www.youland.jp/","checkedAt":"2026-12-04"}]
+  , {"label":"住所","value":"〒010-0961 秋田県秋田市八橋イサノ2-16-29","sourceUrl":"https://www.youland.jp/","checkedAt":"2026-12-04"}, {"label":"電話","value":"018-863-7811","sourceUrl":"https://www.youland.jp/","checkedAt":"2026-12-04"}, {"label":"利用条件","value":"条例が改正され、7歳以上のお子様の混浴が禁止となりました","sourceUrl":"https://www.youland.jp/pg3033190.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -11264,7 +11264,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://nomekoiyu.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"住所","value":"山梨県北都留郡丹波山村778番地2","sourceUrl":"https://nomekoiyu.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0428-88-0026","sourceUrl":"https://nomekoiyu.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）1,000円（1日）、子供（小学生）500円（1日）、未就学児 無料","sourceUrl":"https://nomekoiyu.com/info/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"硫黄泉（源泉温度44度）","sourceUrl":"https://nomekoiyu.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"入れずみ、タトゥーのある方のご入浴はご遠慮いただいております","sourceUrl":"https://nomekoiyu.com/info/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -11337,7 +11337,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.nakajimagyoza.com/gyozayu",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"住所","value":"京都市東山区団栗通大和大路西入六軒町206-1","sourceUrl":"https://www.nakajimagyoza.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"075-533-4126","sourceUrl":"https://www.nakajimagyoza.com/gyozayu","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -11371,7 +11371,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.daitoyo.co.jp/spa/amza/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"06-6633-1000","sourceUrl":"https://www.daitoyo.co.jp/spa/amza/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"昼12時～翌朝10時（スパ・サウナ）","sourceUrl":"https://www.daitoyo.co.jp/spa/amza/price_guide/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -11402,7 +11402,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.honoyu.jp/rakurakuen",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"082-921-1126","sourceUrl":"https://www.honoyu.jp/rakurakuen","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）平日1,100円／土日祝1,200円／特定日1,300円。小学生 平日550円／土日祝650円","sourceUrl":"https://www.honoyu.jp/rakurakuen/guidel","checkedAt":"2026-12-06"}, {"label":"定休日","value":"不定休（施設点検のため臨時休業する場合があります）","sourceUrl":"https://www.honoyu.jp/rakurakuen/guidel","checkedAt":"2026-12-06"}, {"label":"泉質","value":"含弱放射能-ナトリウム・カルシウム-塩化物強塩温泉（高張性・中性・低温泉）","sourceUrl":"https://www.honoyu.jp/rakurakuen/onsen","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
