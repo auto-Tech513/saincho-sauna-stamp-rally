@@ -57698,7 +57698,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://seagaia.co.jp/hss/108",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"宮崎県宮崎市山崎町浜山（フェニックス・シーガイア・リゾートの所在地）","sourceUrl":"https://seagaia.co.jp/access","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"湯屋「新月」は改装工事のため、2026年10月1日から2027年1月31日まで営業を休止しています","sourceUrl":"https://seagaia.co.jp/hss/108","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57748,7 +57748,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://mahorano-yu.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"午前10時から21時（受付は20時30分まで）","sourceUrl":"https://mahorano-yu.com","checkedAt":"2026-12-06"}, {"label":"電話","value":"0556-22-7227","sourceUrl":"https://mahorano-yu.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57776,7 +57776,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/gifu",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"岐阜県岐阜市吉野町6丁目31番","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/gifu","checkedAt":"2026-12-06"}, {"label":"電話","value":"058-267-5489","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/gifu","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57804,7 +57804,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.centurion-hotel.com/izumo",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"島根県出雲市今市町2081","sourceUrl":"https://www.centurion-hotel.com/izumo","checkedAt":"2026-12-06"}, {"label":"電話","value":"0853-21-8050","sourceUrl":"https://www.centurion-hotel.com/izumo","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57862,7 +57862,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://saunakai.com",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"営業時間","value":"24時間営業","sourceUrl":"https://saunakai.com","checkedAt":"2026-12-05"}]
+    , {"label":"営業時間","value":"24時間営業","sourceUrl":"https://saunakai.com","checkedAt":"2026-12-05"}, {"label":"住所","value":"広島市中区大手町1丁目8-18 本通木本ビル","sourceUrl":"https://saunakai.com","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"24時間営業です","sourceUrl":"https://saunakai.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58024,7 +58024,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.omaruyama.jp",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"〒329-1412 栃木県さくら市喜連川5445-1","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}, {"label":"電話","value":"028-686-6688","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}]
+    , {"label":"住所","value":"〒329-1412 栃木県さくら市喜連川5445-1","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}, {"label":"電話","value":"028-686-6688","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}, {"label":"住所","value":"栃木県さくら市喜連川5445-1","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}, {"label":"電話","value":"028-686-6688","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58152,7 +58152,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.matuyasensen.co.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"福井県あわら市舟津31-24","sourceUrl":"http://www.matuyasensen.co.jp","checkedAt":"2026-12-06"}, {"label":"電話","value":"0776-77-2560","sourceUrl":"http://www.matuyasensen.co.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58280,7 +58280,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://mizunuma-village.jp",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"電話","value":"050-1726-8227（当日の予約受付の電話としてサウナページに表示）","sourceUrl":"https://mizunuma-village.jp/sauna","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰りTONTTUサウナは1名 平日3,500円〜・土日祝4,000円〜。日帰りMONTBLANCサウナは貸切 平日9,500円〜・土日祝14,000円〜。日帰りTAPIOサウナ・VIHTAサウナは貸切 平日10,500円〜・土日祝15,500円〜","sourceUrl":"https://mizunuma-village.jp/sauna","checkedAt":"2026-12-06"}]
+    , {"label":"電話","value":"050-1726-8227（当日の予約受付の電話としてサウナページに表示）","sourceUrl":"https://mizunuma-village.jp/sauna","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰りTONTTUサウナは1名 平日3,500円〜・土日祝4,000円〜。日帰りMONTBLANCサウナは貸切 平日9,500円〜・土日祝14,000円〜。日帰りTAPIOサウナ・VIHTAサウナは貸切 平日10,500円〜・土日祝15,500円〜","sourceUrl":"https://mizunuma-village.jp/sauna","checkedAt":"2026-12-06"}, {"label":"電話","value":"050-1726-8227（当日のご予約用）","sourceUrl":"https://mizunuma-village.jp/sauna","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰りプラン 1名様 平日 3,500円〜・土日祝 4,000円〜。貸切 平日 9,500円〜／10,500円〜・土日祝 14,000円〜／15,500円〜（サウナの種類により異なる）","sourceUrl":"https://mizunuma-village.jp/sauna","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58308,7 +58308,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yuniiku.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"定休日","value":"水曜日（祝日の場合は翌日）","sourceUrl":"https://yuniiku.jp","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）850円（土日祝 1,000円）／小人（3歳〜小学生以下）500円（土日祝 700円）","sourceUrl":"https://yuniiku.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58336,7 +58336,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.candeohotels.com/ja/nagasaki",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"長崎市銅座町3番12号","sourceUrl":"https://www.candeohotels.com/ja/nagasaki","checkedAt":"2026-12-06"}, {"label":"電話","value":"095-829-3300","sourceUrl":"https://www.candeohotels.com/ja/nagasaki","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58386,7 +58386,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://extol-takamatsu.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"香川県高松市古馬場町10-1","sourceUrl":"https://extol-takamatsu.com","checkedAt":"2026-12-06"}, {"label":"電話","value":"087-813-2666","sourceUrl":"https://extol-takamatsu.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58476,7 +58476,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.hotel-okura.com",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"営業時間","value":"大浴場 16:00～23:00／大浴場内サウナ 16:00～23:00・6:30～9:00（朝はサウナ＆シャワーのみ利用可。月曜日の朝は設備点検のため休館）","sourceUrl":"https://www.hotel-okura.com/facilities/","checkedAt":"2026-12-05"}]
+    , {"label":"営業時間","value":"大浴場 16:00～23:00／大浴場内サウナ 16:00～23:00・6:30～9:00（朝はサウナ＆シャワーのみ利用可。月曜日の朝は設備点検のため休館）","sourceUrl":"https://www.hotel-okura.com/facilities/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"日帰り入浴 朝 6:30～9:00（火曜～日曜・最終受付8:00。朝はサウナとシャワーのみ、月曜日の朝は設備点検のため休み）／夕方 16:00～23:00（毎日・最終受付22:30）","sourceUrl":"https://www.hotel-okura.com/plan/%e3%82%b5%e3%82%a6%e3%83%8a%e5%a4%a7%e6%b5%b4%e5%a0%b4/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"宿泊者以外でもサウナ＆大浴場を利用して頂けます（日帰り入浴）","sourceUrl":"http://www.hotel-okura.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58504,7 +58504,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yukusa-ohsumi.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"0994-31-8193","sourceUrl":"https://yukusa-ohsumi.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
