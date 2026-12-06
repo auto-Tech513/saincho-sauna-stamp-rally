@@ -8996,7 +8996,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "バドガシュタインラドン222鉱石の湯、電気風呂、泡風呂、薬湯、水風呂、低温・高温の2種類のサウナ、ラジウム岩盤浴（別料金）", "http://gokouyu.net/"),
       factNov14("水風呂", "2階に水風呂あり", "http://gokouyu.net/"),
       factNov14("利用条件", "京都府浴場組合加盟の銭湯。岩盤浴は別料金。軽食コーナーあり", "http://gokouyu.net/"),
-    ],
+     {"label":"住所","value":"京都市下京区黒門通り五条上ル柿本町590-12","sourceUrl":"https://www.gokouyu.net/annai/","checkedAt":"2026-12-06"}, {"label":"電話","value":"075-812-1126","sourceUrl":"https://www.gokouyu.net/annai/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"平日 14:30〜24:30／日曜 7:00〜24:00／祝日 11:00〜24:00（変更の場合があります）","sourceUrl":"https://www.gokouyu.net/annai/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"毎週月曜日、第3火曜日","sourceUrl":"https://www.gokouyu.net/annai/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人 550円、中学生 400円（身分証要）、小学生 200円、乳幼児 100円","sourceUrl":"https://www.gokouyu.net/annai/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["kyoto-user-1a97bp3"], name: "壬生温泉 はなの湯", officialUrl: "https://hanano-yu.jp/",
@@ -9145,7 +9145,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "大浴場 15:00～翌3:00 / 6:00～9:00", "https://hpdsp.jp/hotel-cargo/facility"),
       factNov14("設備", "9Fに男女別大浴場と信楽焼の露天風呂（男女各1）。公式サイトの浴場情報ではサウナは男女とも設置なし", "https://hpdsp.jp/hotel-cargo/hot_spring"),
       factNov14("利用条件", "大浴場は宿泊者が無料で利用可能。日帰り入浴の案内は公式サイトに記載なし。チェックイン15:00～／チェックアウト～10:00", "https://hpdsp.jp/hotel-cargo/facility"),
-    ],
+     {"label":"住所","value":"〒541-0059 大阪府大阪市中央区博労町2-6-3","sourceUrl":"https://hpdsp.jp/hotel-cargo/","checkedAt":"2026-12-06"}, {"label":"電話","value":"06-6251-1066","sourceUrl":"https://hpdsp.jp/hotel-cargo/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["osaka-user-u0b57v"], name: "KUDOCHI sauna 大阪心斎橋店", officialUrl: "https://kudochi-sauna.com/shinsaibashi/",
@@ -9176,7 +9176,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "一棟貸切サウナ＆スパ。サウナ、水風呂、スパルーム全てに映像アートを用意。専属セラピストによるリラクゼーション施術を好きなタイミングで利用可能", "https://mente-salon.com/"),
       factNov14("水風呂", "水風呂あり（サウナ・水風呂・スパルームを一棟貸切で利用可能）", "https://mente-salon.com/"),
       factNov14("利用条件", "最大6名まで利用可能な一棟貸切。オールインクルーシブ制。女性は貸切利用時のみ可", "https://mente-salon.com/salon/umeda/"),
-    ],
+     {"label":"住所","value":"〒553-0003 大阪府大阪市福島区福島3丁目13-12","sourceUrl":"https://mente-salon.com/salon/hanare/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"10:00〜24:00","sourceUrl":"https://mente-salon.com/salon/hanare/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"不定休","sourceUrl":"https://mente-salon.com/salon/hanare/","checkedAt":"2026-12-06"}, {"label":"料金","value":"貸切プラン（1人あたり）2.5時間（一般）33,000円／3.5時間（一般）42,350円","sourceUrl":"https://mente-salon.com/salon/hanare/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["osaka-user-7xb7zf"], name: "MENTE 梅田店", officialUrl: "https://mente-salon.com/salon/umeda/",
@@ -9247,7 +9247,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "大浴場（男性3階・女性2階とも）利用時間 17:00～翌朝9:30", "https://hotel-j-ship.com/hot_spring"),
       factNov14("設備", "ジャグジー付き大浴場（男性3階・女性2階）、女性専用完全個室シャワールーム、コインランドリー（洗濯機1回300円・乾燥機30分100円）", "https://hotel-j-ship.com/hot_spring"),
       factNov14("利用条件", "大浴場は宿泊者のみ利用可。チェックイン16時／チェックアウト10時。フェイスタオルとバスタオルは1泊につき1セット無料。デザインタトゥーの方も大浴場を利用可", "https://hotel-j-ship.com/hot_spring"),
-    ],
+     {"label":"住所","value":"〒556-0017 大阪府大阪市浪速区湊町2-2-14","sourceUrl":"https://hotel-j-ship.com/access","checkedAt":"2026-12-06"}, {"label":"電話","value":"06-7167-1171","sourceUrl":"https://hotel-j-ship.com/access","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["osaka-user-120inyk"], name: "グランドサウナ心斎橋", officialUrl: "https://www.grand-sauna.com/shinsaibashi/",
@@ -9439,7 +9439,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "日〜金曜日 6:00〜25:00（24:00受付締め切り）・土曜日 8:00〜25:00（24:00受付締め切り）", "https://www.hinatanoyu.com/"),
       factNov14("定休日", "年中無休（施設管理・維持のための休館あり）", "https://www.hinatanoyu.com/"),
       factNov14("設備", "天然温泉で7種類の浴槽（炭酸泉・満天の湯・天の壺湯・なごみの湯等）とサウナ室。ビル9階の屋上露天風呂", "https://www.hinatanoyu.com/"),
-    ],
+     {"label":"住所","value":"大阪市淀川区三国本町1丁目6番15 ドルチェヴィータ新大阪9F","sourceUrl":"https://www.hinatanoyu.com/shinosaka/","checkedAt":"2026-12-06"}, {"label":"電話","value":"06-7504-6853","sourceUrl":"https://www.hinatanoyu.com/shinosaka/","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"リニューアル工事のため臨時休業中（期間は1月13日〜3月初旬頃）","sourceUrl":"https://www.hinatanoyu.com/shinosaka/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["osaka-user-1n2rhb7"], name: "天然温泉 延羽の湯 鶴橋店", officialUrl: "https://www.nobuta123.co.jp/nobehatsuruhashi/",
@@ -9498,7 +9498,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "バレルサウナ（約100℃、セルフロウリュ可、アロマ水使用可）、デッキチェア、ラウンジ、シャワーブース付きパウダールーム", "https://dotonbori-sauna.com/en/pages/facilities"),
       factNov14("水風呂", "国内ヒノキ製の水風呂（水温は季節に応じて調整）", "https://dotonbori-sauna.com/en/pages/facilities"),
       factNov14("利用条件", "屋上1フロアを1組で貸切る完全プライベート制で、男女一緒に利用可。サウナ後は併設旅館・大和屋本店の大浴場を無料・時間無制限で利用可", "https://dotonbori-sauna.com/en/pages/facilities"),
-    ],
+     {"label":"住所","value":"〒542-0082 大阪市中央区島之内2-17-4 大和屋本店内","sourceUrl":"https://dotonbori-sauna.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"06-6210-3377","sourceUrl":"https://dotonbori-sauna.com/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"8:00〜24:30","sourceUrl":"https://dotonbori-sauna.com/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://dotonbori-sauna.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"1名利用 90分制 8,000円（税込）／2名利用 90分制 15,000円（税込）","sourceUrl":"https://dotonbori-sauna.com/pages/services-and-pricing","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["osaka-user-49wea8"], name: "入船温泉", officialUrl: "http://www.irihune.co.jp/",
@@ -9655,7 +9655,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "大人500円・中人（小学生）200円・小人（未就学児）100円（神戸市の銭湯入浴料金据え置き支援の対象施設、2026年3月1日〜2027年3月31日。通常の兵庫県上限は大人570円）", "https://www.city.kobe.lg.jp/a84140/kenko/health/hygiene/sento/shien.html"),
       factNov14("営業時間", "14:00〜23:00（最終受付22:20）", "https://www.city.kobe.lg.jp/documents/2127/20260216192037.pdf"),
       factNov14("定休日", "木曜日", "https://www.city.kobe.lg.jp/documents/2127/20260216192037.pdf"),
-    ],
+     {"label":"住所","value":"〒650-0011 神戸市中央区下山手通8-1-24","sourceUrl":"https://hyogo1010.com/sento_list/kobe-tsukasayu","checkedAt":"2026-12-06"}, {"label":"電話","value":"078-341-7085","sourceUrl":"https://hyogo1010.com/sento_list/kobe-tsukasayu","checkedAt":"2026-12-06"}, {"label":"設備","value":"サウナ（高温・有料、男湯のみ）、ジェット、水風呂、電気風呂、露天風呂","sourceUrl":"https://hyogo1010.com/sento_list/kobe-tsukasayu","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["hyogo-user-17owoba"], name: "ときわ湯", officialUrl: "",
@@ -9664,7 +9664,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "大人500円・中人（小学生）200円・小人（未就学児）100円（神戸市の銭湯入浴料金据え置き支援の対象施設、2026年3月1日〜2027年3月31日。通常の兵庫県上限は大人570円）", "https://www.city.kobe.lg.jp/a84140/kenko/health/hygiene/sento/shien.html"),
       factNov14("営業時間", "16:00〜23:00（問い合わせは15:00以降）", "https://www.city.kobe.lg.jp/documents/2127/20260216192037.pdf"),
       factNov14("定休日", "土曜日", "https://www.city.kobe.lg.jp/documents/2127/20260216192037.pdf"),
-    ],
+     {"label":"住所","value":"〒658-0046 神戸市東灘区御影本町8-9-19","sourceUrl":"https://hyogo1010.com/sento_list/kobe-tokiwayu","checkedAt":"2026-12-06"}, {"label":"電話","value":"078-841-0357（問合せは15:00以降）","sourceUrl":"https://hyogo1010.com/sento_list/kobe-tokiwayu","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["hyogo-user-46nfyf"], name: "ネスタリゾート神戸 天然温泉 十界の湯", officialUrl: "https://nesta.co.jp/",
@@ -9684,7 +9684,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "香りの湯 11:00～22:00（受付終了 21:00）", "https://parchez.co.jp/"),
       factNov14("定休日", "休館日は公式サイトで都度案内（確認時点で11月17日・12月1日・12月15日が休館日として掲示）", "https://parchez.co.jp/"),
       factNov14("設備", "天然温泉の流水風呂（瀬戸内海を一望できる展望風呂）", "https://parchez.co.jp/"),
-    ],
+     {"label":"住所","value":"〒656-1501 兵庫県淡路市尾崎3025-1","sourceUrl":"https://parchez.co.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0799-85-1126（香りの湯）","sourceUrl":"https://parchez.co.jp/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（12歳以上）800円、小人（3歳以上12歳未満）450円","sourceUrl":"https://www.parchez.co.jp/spa/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"弱アルカリ性の単純温泉","sourceUrl":"https://www.parchez.co.jp/spa/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["hyogo-user-n0qmv5"], name: "みのたにグリーンスポーツホテル 銀河の湯", officialUrl: "https://en.kobe-glamping.com/activities/hot-spring/",
@@ -9708,13 +9708,13 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["hyogo-user-1790s0s"], name: "月光園 鴻朧館", officialUrl: "http://www.gekkoen.co.jp/",
+    ids: ["hyogo-user-1790s0s"], name: "月光園 鴻朧館", officialUrl: "https://kouroukan.com/",
     features: ["温泉付き", "外気あり", "貸切可", "宿泊可", "サ飯あり"],
     facts: [
       factNov14("料金", "日帰りコース（食事付き・税込）寛8,800円・和13,200円・雅18,150円。入湯税お一人様75円を別途頂戴", "https://ssl.gekkoen.co.jp/kourokan/dayplan.html"),
       factNov14("利用条件", "日帰り利用可（食事付き日帰りコース。お部屋のご利用はなし）。貸切風呂は要予約", "https://ssl.gekkoen.co.jp/kourokan/dayplan.html"),
       factNov14("設備", "自家泉源の金泉を源泉掛け流しで提供。貸切テーマ風呂3種（檜風呂・洞窟風呂・ワイン風呂）。姉妹館「游月山荘」の温泉も利用可", "https://ssl.gekkoen.co.jp/kourokan/dayplan.html"),
-    ],
+     {"label":"住所","value":"〒651-1401 兵庫県神戸市北区有馬町318","sourceUrl":"https://kouroukan.com/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム-塩化物泉（純度100%）","sourceUrl":"https://kouroukan.com/onsen/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"入浴時間 6:00～8:00／9:00～24:00","sourceUrl":"https://kouroukan.com/onsen/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["hyogo-user-fvv4rv"], name: "三田天然温泉 寿ノ湯", officialUrl: "https://kotobuki-yu.com/",
@@ -9761,13 +9761,13 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["hyogo-user-1il2ira"], name: "神戸ハーバーランド温泉 万葉倶楽部", officialUrl: "https://www.manyo.co.jp/kobe/eng/fee-schedule/",
+    ids: ["hyogo-user-1il2ira"], name: "神戸ハーバーランド温泉 万葉倶楽部", officialUrl: "https://www.manyo.co.jp/kobe/",
     features: ["温泉付き", "貸切可", "宿泊可", "タオルレンタルあり"],
     facts: [
       factNov14("料金", "マル得セット入館料 大人（中学生以上）2,950円・小学生1,310円・幼児（3歳〜未就学児）1,070円（税込、大人は入湯税75円別途）。朝風呂（5:00〜9:00）は大人1,500円", "https://www.manyo.co.jp/kobe/eng/fee-schedule/"),
       factNov14("営業時間", "24時間・年中無休（大浴場は清掃のため毎日2:00〜5:00利用不可）。滞在は朝5:00〜翌3:00までで、3:00以降は深夜料金が必要", "https://www.manyo.co.jp/kobe/eng/fee-schedule/"),
       factNov14("設備", "岩盤浴（10:00〜翌1:00、一般1,200円・有料会員960円）、貸切家族風呂（1時間2,860円・要予約）", "https://www.manyo.co.jp/kobe/eng/fee-schedule/"),
-    ],
+     {"label":"住所","value":"〒650-0044 兵庫県神戸市中央区東川崎町1-8-1 プロメナ神戸","sourceUrl":"https://www.manyo.co.jp/kobe/","checkedAt":"2026-12-06"}, {"label":"電話","value":"078-371-4126","sourceUrl":"https://www.manyo.co.jp/kobe/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["hyogo-user-10dqxag"], name: "神戸みなと温泉 蓮", officialUrl: "https://ren-onsen.jp/",
@@ -9776,7 +9776,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "日帰り入館料 平日2,715円・土日祝3,155円（消費税・入湯税込）", "https://ren-onsen.jp/"),
       factNov14("利用条件", "日帰り利用可（日帰り温泉プランあり）。日帰り温泉は12歳以上のご利用に限る", "https://ren-onsen.jp/"),
       factNov14("利用条件", "大きさを問わず、刺青・タトゥーがあるお客様のご利用は不可", "https://ren-onsen.jp/"),
-    ],
+     {"label":"住所","value":"〒650-0041 神戸市中央区新港町1-1","sourceUrl":"https://ren-onsen.jp/access/","checkedAt":"2026-12-06"}, {"label":"電話","value":"078-381-7000（代表）","sourceUrl":"https://ren-onsen.jp/access/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["hyogo-user-14m6zk6"], name: "神戸レディススパ", officialUrl: "https://www.kobe-sauna.co.jp/ladies-floor/",
@@ -9864,7 +9864,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "10:00～22:00（受付時間は21:00まで）", "https://www.76-2401.com/yokatan/spa_information/"),
       factNov14("定休日", "毎週月曜日（月曜祝日の場合は翌火曜日休館）", "https://www.76-2401.com/yokatan/"),
       factNov14("設備", "幸の湯（岩造り）＝ドライサウナ・水風呂、福の湯（木造り）＝スチームサウナ・水風呂。大浴場・源泉風呂・露天風呂・家族風呂・足湯（10時から18時まで）あり", "https://www.76-2401.com/yokatan/spa_information/"),
-    ],
+     {"label":"住所","value":"〒673-1114 兵庫県三木市吉川町吉安222","sourceUrl":"https://www.76-2401.com/yokatan/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0794-72-2601","sourceUrl":"https://www.76-2401.com/yokatan/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"炭酸泉","sourceUrl":"https://www.76-2401.com/yokatan/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）800円（税込）","sourceUrl":"https://www.76-2401.com/yokatan/fee/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["hyogo-user-1lou3ff"], name: "美健SPA 湯櫻（SPAキセラ川西）", officialUrl: "https://spa-kisela-kawanishi.jp/",
