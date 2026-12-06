@@ -38870,7 +38870,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://sambo-saun.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"料金","value":"3時間 3,300円。3時間貸切 29,700円","sourceUrl":"https://sambo-saun.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"水着での混浴。タトゥーOK。予約は30日前から受け付け","sourceUrl":"https://sambo-saun.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -38978,7 +38978,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.candeohotels.com/ja/kumamoto-shinshigai/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"スカイスパ 15:00〜翌11:00（サウナは2:00〜6:00は利用不可）","sourceUrl":"https://www.candeohotels.com/ja/kumamoto-shinshigai/skyspa/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴 平日 大人1,400円／小人700円、土日祝 大人1,600円／小人800円","sourceUrl":"https://www.candeohotels.com/ja/kumamoto-shinshigai/offers/skyspa_visitor_kumamoto/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"タトゥーのある方はタトゥーカバーシールをご利用ください（日帰り入浴のご利用はお断り）。おむつの取れていないお子様のご利用はご遠慮ください。7歳以上は男女別のご利用","sourceUrl":"https://www.candeohotels.com/ja/kumamoto-shinshigai/skyspa/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -39111,7 +39111,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://wanibase.com/biwako-sauna/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"利用条件","value":"現地、現金決済のみ","sourceUrl":"https://wanibase.com/tentsauna-yoyaku/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -39209,7 +39209,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://safi-spa.com/maiko/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"メンズサウナ 14:00～24:00、ラグジュアリーバス 15:00～24:00","sourceUrl":"https://safi-spa.com/maiko/price/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -39265,7 +39265,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.bankokuya.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"女性 14:00〜0:00／男性 朝5:00～10:00。サウナ 5:00〜9:30／15:00～22:00","sourceUrl":"https://www.bankokuya.jp/spa/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム・カルシウム-塩化物・硫酸塩温泉（旧泉質名：含石膏-食塩泉）","sourceUrl":"https://www.bankokuya.jp/spa/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -39376,7 +39376,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.isobesuzume.co.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"泉質","value":"鉄（2）-ナトリウム-塩化物・炭酸水素塩強塩温泉","sourceUrl":"https://www.isobesuzume.co.jp/hotspring/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"大浴場 15:00～25:00／5:00～10:00。サウナ 15:00～24:00","sourceUrl":"https://www.isobesuzume.co.jp/hotspring/","checkedAt":"2026-12-06"}, {"label":"設備","value":"大浴場、露天風呂、サウナ、洗い場","sourceUrl":"https://www.isobesuzume.co.jp/hotspring/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -39407,7 +39407,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.sanrakuen.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"泉質","value":"炭酸水素塩泉・炭酸鉄泉","sourceUrl":"https://www.sanrakuen.com/spa/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"6:00～9:30、14:00～24:00（男女の入れ替えはありません）","sourceUrl":"https://www.sanrakuen.com/spa/","checkedAt":"2026-12-06"}, {"label":"設備","value":"大浴場（内湯）・露天風呂","sourceUrl":"https://www.sanrakuen.com/spa/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -39438,7 +39438,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://yumurayanagiya.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"泉質","value":"低張性弱アルカリ性泉、食塩泉、ナトリウム・カルシウム塩化物泉","sourceUrl":"https://yumurayanagiya.com/onsen.php","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"檜風呂及びサウナについては、設備の老朽化等の理由により、修理・改良等を繰り返しておりますが、ご利用いただけない場合がございます","sourceUrl":"https://yumurayanagiya.com/onsen.php","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -39505,7 +39505,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.riversidehotel.co.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"10:00～23:00","sourceUrl":"http://www.riversidehotel.co.jp/hot-spring/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"第1火曜日","sourceUrl":"http://www.riversidehotel.co.jp/hot-spring/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム-塩化物泉","sourceUrl":"http://www.riversidehotel.co.jp/hot-spring/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"入れ墨・タトゥー・タトゥーシール・ボディペイント等をされている方の浴場入室は固くお断りします","sourceUrl":"http://www.riversidehotel.co.jp/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -39865,7 +39865,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.cinqmale.co.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"日帰り 10:30～21:00（受付20:00迄）。宿泊 15:00～23:00／6:00～9:00","sourceUrl":"https://www.cinqmale.co.jp/hot_spring","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）平日800円、土日祝1,000円、特定営業日1,100円","sourceUrl":"https://www.cinqmale.co.jp/hot_spring","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム-炭酸水素塩・塩化物温泉（弱アルカリ性・高温泉）","sourceUrl":"https://www.cinqmale.co.jp/hot_spring","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"入れ墨・タトゥー（シール類を含む）のある方のご利用はお断りしております。県の条例により、8歳以上または120cm以上のお子様の混浴はできません","sourceUrl":"https://www.cinqmale.co.jp/hot_spring","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -39896,7 +39896,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.hotelmonterey.co.jp/okinawa",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"総合スパ施設「ブルーリーフ」8:00〜23:00（最終入場22:30）","sourceUrl":"https://www.hotelmonterey.co.jp/okinawa/pdf/okinawa_info2020.pdf","checkedAt":"2026-12-06"}, {"label":"料金","value":"ブルーリーフ 1日フリーパス 宿泊者 高校生以上1,500円／小中学生750円／未就学 無料。ビジター 大人3,000円／小人1,500円","sourceUrl":"https://www.hotelmonterey.co.jp/okinawa/pdf/okinawa_info2020.pdf","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -39928,7 +39928,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://koganeyu.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"日帰り入浴 6:00-9:00（最終受付8:30）、10:00-23:00（最終受付22:00）","sourceUrl":"https://koganeyu.jp/price/","checkedAt":"2026-12-06"}, {"label":"料金","value":"おとな1,270円／こども500円／0〜3歳 0円","sourceUrl":"https://koganeyu.jp/price/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"単純硫黄泉（弱アルカリ性）","sourceUrl":"https://koganeyu.jp/toji1883/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"おとなは中学生以上、こどもは4歳〜小学生。小学生以上または身長120cm以上のお子さまは各男女別の浴場をご利用ください","sourceUrl":"https://koganeyu.jp/price/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -40307,7 +40307,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.livemax-resort.com/hiroshima/miyahamaonsen-ocean",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"日帰り温泉 8:00～11:00（受付終了10:30）、15:00～24:00（受付終了22:00）","sourceUrl":"https://www.livemax-resort.com/hiroshima/miyahamaonsen-ocean/hotspring/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り温泉 一般（タオルセット付）大人1,600円／子供1,300円","sourceUrl":"https://www.livemax-resort.com/hiroshima/miyahamaonsen-ocean/hotspring/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"単純弱放射能低温泉","sourceUrl":"https://www.livemax-resort.com/hiroshima/miyahamaonsen-ocean/hotspring/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"子供料金は4歳～12歳まで、0歳～3歳は無料、大人料金は13歳～","sourceUrl":"https://www.livemax-resort.com/hiroshima/miyahamaonsen-ocean/hotspring/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
