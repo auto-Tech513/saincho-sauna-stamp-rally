@@ -48502,7 +48502,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://sau-naga.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒380-0921 長野県長野市栗田653-45","sourceUrl":"https://sau-naga.com/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休（年末年始・法定点検日を除く）","sourceUrl":"https://sau-naga.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"水着・ポンチョ着用可能","sourceUrl":"https://sau-naga.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48568,7 +48568,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://joshuya-unnojuku.jp/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"長野県東御市本海野845","sourceUrl":"https://joshuya-unnojuku.jp/","checkedAt":"2026-12-05"}]
+  , {"label":"住所","value":"長野県東御市本海野845","sourceUrl":"https://joshuya-unnojuku.jp/","checkedAt":"2026-12-05"}, {"label":"電話","value":"050-3556-1030（受付時間 9:00〜17:00）","sourceUrl":"https://joshuya-unnojuku.jp/contact","checkedAt":"2026-12-06"}, {"label":"料金","value":"DAY USE（日帰り・火水木限定）基本料金 2名様 4時間 17,600円（税込）","sourceUrl":"https://joshuya-unnojuku.jp/day_use","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"原則、水着を着てサウナをご利用ください","sourceUrl":"https://joshuya-unnojuku.jp/day_use","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48852,7 +48852,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.sauna-routine.com",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒460-0002 愛知県名古屋市中区丸の内2丁目1-30","sourceUrl":"https://www.sauna-routine.com","checkedAt":"2026-12-06"}, {"label":"電話","value":"052-253-5777","sourceUrl":"https://www.sauna-routine.com","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"会員制サウナで、事前予約が必要です","sourceUrl":"https://www.sauna-routine.com","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48880,7 +48880,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://rakuspa.com/kanda/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"03-5207-2683","sourceUrl":"https://rakuspa.com/kanda/","checkedAt":"2026-12-06"}, {"label":"料金","value":"銭湯コース 3時間600円（税込）。サウナコース 平日1,290円（税込）・休日1,390円（税込）で3時間","sourceUrl":"https://rakuspa.com/kanda/guide/course.php","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"暴力団、並びにその関係者とみなされる方、入墨（タトゥー）及び泥酔の方は、ご入館を固くお断りします","sourceUrl":"https://rakuspa.com/kanda/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48902,7 +48902,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.kikishiretoko.co.jp/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"0152-24-2104（お問い合わせ・予約の受付は平日10:00〜18:00）","sourceUrl":"https://www.kikishiretoko.co.jp/","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"0152-24-2104（お問い合わせ・予約の受付は平日10:00〜18:00）","sourceUrl":"https://www.kikishiretoko.co.jp/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"大浴場 男性 15:00～24:00／女性 翌朝5:00～9:30","sourceUrl":"https://www.kikishiretoko.co.jp/onsen/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴 大人1名様 2,200円（税込）","sourceUrl":"https://www.kikishiretoko.co.jp/onsen/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム-塩化物・炭酸水素塩温泉（中性等張性高温泉）","sourceUrl":"https://www.kikishiretoko.co.jp/onsen/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"繁忙期や混雑時は予告なく入浴の受付をお断りすることがございます","sourceUrl":"https://www.kikishiretoko.co.jp/onsen/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48930,7 +48930,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.naraya-cafe.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"神奈川県足柄下郡箱根町宮ノ下404-13","sourceUrl":"https://naraya-cafe.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0460-82-1259","sourceUrl":"https://naraya-cafe.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"貸切サウナ 平日 1人6,000円（ネット予約制・1枠2時間）","sourceUrl":"https://naraya-cafe.com/sauna","checkedAt":"2026-12-06"}, {"label":"泉質","value":"単純温泉（弱アルカリ性・低張性・高温泉）※足湯の温泉分析書による","sourceUrl":"https://naraya-cafe.com/wp-content/uploads/2014/07/seibun_bunseki.pdf","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"男女兼用サウナのため裸ではご利用いただけません","sourceUrl":"https://naraya-cafe.com/sauna","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48952,7 +48952,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.kameya-net.com/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"0235-75-2301","sourceUrl":"https://www.kameya-net.com/","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"0235-75-2301","sourceUrl":"https://www.kameya-net.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"大浴場 チェックイン～24:00／翌5:00～10:00","sourceUrl":"https://www.kameya-net.com/spa/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム・カルシウム-塩化物温泉","sourceUrl":"https://www.kameya-net.com/spa/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナのご利用には、ご予約が必要です","sourceUrl":"https://www.kameya-net.com/sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -48980,7 +48980,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://tanakasauna.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"利用条件","value":"水着着用必須（カップル利用可能）。本施設は民泊事業に基づく利用となります","sourceUrl":"https://tanakasauna.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49018,7 +49018,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://rokusauna.com/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"埼玉県さいたま市中央区円阿弥5丁目8-40","sourceUrl":"https://rokusauna.com/shop/kantou/saitama/omiya-yono/","checkedAt":"2026-12-04"}, {"label":"料金","value":"80分 1名4,500円・2名7,650円・3名10,200円／100分 1名5,000円・2名8,420円・3名11,000円／120分 1名5,500円・2名8,900円・3名12,200円","sourceUrl":"https://rokusauna.com/shop/kantou/saitama/omiya-yono/","checkedAt":"2026-12-04"}]
+  , {"label":"住所","value":"埼玉県さいたま市中央区円阿弥5丁目8-40","sourceUrl":"https://rokusauna.com/shop/kantou/saitama/omiya-yono/","checkedAt":"2026-12-04"}, {"label":"料金","value":"80分 1名4,500円・2名7,650円・3名10,200円／100分 1名5,000円・2名8,420円・3名11,000円／120分 1名5,500円・2名8,900円・3名12,200円","sourceUrl":"https://rokusauna.com/shop/kantou/saitama/omiya-yono/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"月-金 11:20～24:20（最終入室22:20）／土日祝 9:00〜26:00（最終入室24:00）","sourceUrl":"https://rokusauna.com/shop/kantou/saitama/omiya-yono/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"個室サウナは完全予約制です。電話予約や直接ご来店されてもご予約できませんので、事前のご予約をお願いいたします","sourceUrl":"https://rokusauna.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49242,7 +49242,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://kikka-hirado.com/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"0950-22-7056","sourceUrl":"https://kikka-hirado.com/","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"0950-22-7056","sourceUrl":"https://kikka-hirado.com/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"サウナは宿泊者専用で、当館ご宿泊のお客様は無料でご利用いただけます。水着の着用をお願いしております。1部屋につき60分～90分1枠のサウナ利用が可能です","sourceUrl":"https://kikka-hirado.com/faq/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49318,7 +49318,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://dogrun-spa.com/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"佐賀県佐賀市富士町小副川2619-1","sourceUrl":"https://dogrun-spa.com/access/","checkedAt":"2026-12-04"}, {"label":"料金","value":"バレルサウナ 宿泊者 8,000円（割引中は5,000円）／デイユース 10,000円（人数・時間は関係なし。宿泊・デイユースのオプション利用料）","sourceUrl":"https://dogrun-spa.com/バレルサウナ/","checkedAt":"2026-12-04"}]
+  , {"label":"住所","value":"佐賀県佐賀市富士町小副川2619-1","sourceUrl":"https://dogrun-spa.com/access/","checkedAt":"2026-12-04"}, {"label":"料金","value":"バレルサウナ 宿泊者 8,000円（割引中は5,000円）／デイユース 10,000円（人数・時間は関係なし。宿泊・デイユースのオプション利用料）","sourceUrl":"https://dogrun-spa.com/バレルサウナ/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"デイユースのご利用時間 午前11時から午後5時まで","sourceUrl":"https://dogrun-spa.com/lien-dayuse/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"アルカリ性単純温泉（温度は38～40度）","sourceUrl":"https://dogrun-spa.com/faq/","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"原則として冬期の営業を予定しておりません（公式FAQ）","sourceUrl":"https://dogrun-spa.com/faq/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
