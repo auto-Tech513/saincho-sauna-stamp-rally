@@ -6087,7 +6087,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["外気あり", "温泉付き"],
     facts: [
       factNov14("設備", "宮古島の地下から湧き出る源泉をそのまま利用した大浴場と露天風呂。大浴場にはサウナも完備し、打たせ湯、寝湯、ジャグジーもある", "https://miyakojima-onsen.co.jp/index.html"),
-     {"label":"営業時間","value":"平日/土日祝日 10:00〜20:00 （最終受付 19:00）／定休日 第3水曜日","sourceUrl":"https://miyakojima-onsen.co.jp/index.html","checkedAt":"2026-12-04"}],
+     {"label":"営業時間","value":"平日/土日祝日 10:00〜20:00 （最終受付 19:00）／定休日 第3水曜日","sourceUrl":"https://miyakojima-onsen.co.jp/index.html","checkedAt":"2026-12-04"}, {"label":"定休日","value":"第3水曜日","sourceUrl":"https://miyakojima-onsen.co.jp/index.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-hokkaido-98"], name: "吹上温泉保養センター 白銀荘", officialUrl: "http://kamifurano-hokkaido.com/",
@@ -9737,7 +9737,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       { label: "営業状況", value: "浴室内天井の修繕工事のため11月5日より臨時休業していたが、11月22日より営業を再開した（公式サイトの重要なお知らせで2026年12月6日に確認）", sourceUrl: "http://www.morinoyu.com/", checkedAt: "2026-12-06" },
       factNov14("料金", "2026年3月19日より 大人570円・中人200円・小人100円、入浴・サウナ750円（公式サイトの料金改定のお知らせ）", "http://www.morinoyu.com/kakakukaitei_26.html"),
-    ],
+     {"label":"設備","value":"サウナ（95℃～100℃）・水風呂（18℃）","sourceUrl":"http://www.morinoyu.com/facility.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["hyogo-user-1r3y3aw"], name: "神戸クアハウス", officialUrl: "https://kobe-kua-house.com/", status: "suspended",
@@ -88357,7 +88357,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://setouchi.by-onko-chishin.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"089-977-9500","sourceUrl":"https://setouchi.by-onko-chishin.com/faq/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -92967,7 +92967,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.kanazawa-machiya-inn.com/jp/accommodations/kanata/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"050-3786-2009（ご予約・お問い合わせ）","sourceUrl":"https://www.kanazawa-machiya-inn.com/jp/faq/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -93554,7 +93554,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "si-79261"
     ],
     "name": "湯宿 皿山",
-    "officialUrl": "https://www.yoshidaya-net.jp/howto/detail.php?id=27",
+    "officialUrl": "https://www.yoshidaya-web.com/sarayama",
     "features": [],
     "facts": [
       {
@@ -93569,7 +93569,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.yoshidaya-web.com/howto/detail.php?id=221",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"〒843-0304 佐賀県嬉野市嬉野町大字岩屋川内甲338-1","sourceUrl":"https://www.yoshidaya-web.com/sarayama/access","checkedAt":"2026-12-06"}, {"label":"電話","value":"0954-42-0188","sourceUrl":"https://www.yoshidaya-web.com/sarayama/access","checkedAt":"2026-12-06"}, {"label":"泉質","value":"「嬉野温泉」重曹泉（ナトリウム-炭酸水素塩・塩化物泉）","sourceUrl":"https://www.yoshidaya-web.com/sarayama/onsen","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
