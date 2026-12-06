@@ -155834,7 +155834,67 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       }
     ]
   }
-
+,
+  {
+    "ids": [
+      "si-30541"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "サウナは夏季限定で屋外プールサイドにあるフィンランド式トレーラーサウナ（セルフロウリュ）のみです（有料）。大浴場にサウナはありません",
+        "sourceUrl": "https://www.akiu-rantei.com/faq.html",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "住所",
+        "value": "〒982-0241 宮城県仙台市太白区秋保町湯元字木戸保7-1",
+        "sourceUrl": "https://www.akiu-rantei.com/faq.html",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "電話",
+        "value": "0570-040-707（受付時間9:00～18:00）",
+        "sourceUrl": "https://www.akiu-rantei.com/faq.html",
+        "checkedAt": "2026-12-06"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-71494"
+    ],
+    "features": [
+      "テントサウナ"
+    ],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "テントサウナ（常時、スタッフが薪入れと温度管理を行います）。温泉入浴付き・タオル完備で、無料の水着レンタル（男女別）があります",
+        "sourceUrl": "https://skcc.tatemono-golf.com/cms/wp-content/uploads/2026/07/1d2234202d63487e73834544d39769d9.pdf",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "営業時間",
+        "value": "テントサウナ 11:00-18:00（2時間制）",
+        "sourceUrl": "https://skcc.tatemono-golf.com/cms/wp-content/uploads/2026/07/1d2234202d63487e73834544d39769d9.pdf",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "料金",
+        "value": "テントサウナ：2人様から、1人3,400円（税込）",
+        "sourceUrl": "https://skcc.tatemono-golf.com/cms/wp-content/uploads/2026/07/1d2234202d63487e73834544d39769d9.pdf",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "利用条件",
+        "value": "定員4名まで、グループでの貸切で利用できます。ご予約はお電話でお願いします",
+        "sourceUrl": "https://skcc.tatemono-golf.com/cms/wp-content/uploads/2026/07/1d2234202d63487e73834544d39769d9.pdf",
+        "checkedAt": "2026-12-06"
+      }
+    ]
+  }
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
