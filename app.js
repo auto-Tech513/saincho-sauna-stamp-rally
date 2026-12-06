@@ -873,6 +873,8 @@ let japanMapMarkup = "";
 let checkinTimer = 0;
 let pendingVisitLogShare = null;
 let pendingVisitLogShareObjectUrl = "";
+let pendingSummaryShare = null;
+let pendingSummaryShareObjectUrl = "";
 
 const el = {
   main: document.querySelector(".main"),
@@ -927,6 +929,7 @@ const el = {
   conquestMap: document.querySelector("#conquestMap"),
   conquestList: document.querySelector("#conquestList"),
   visitLogSummary: document.querySelector("#visitLogSummary"),
+  diagnosisPanel: document.querySelector("#diagnosisPanel"),
   profileForm: document.querySelector("#profileForm"),
   profileNickname: document.querySelector("#profileNickname"),
   profileEmail: document.querySelector("#profileEmail"),
@@ -1019,6 +1022,13 @@ const el = {
   closeVisitLogShareButton: document.querySelector("#closeVisitLogShareButton"),
   shareVisitLogImageButton: document.querySelector("#shareVisitLogImageButton"),
   downloadVisitLogImageButton: document.querySelector("#downloadVisitLogImageButton"),
+  summaryShareDialog: document.querySelector("#summaryShareDialog"),
+  summaryShareTitle: document.querySelector("#summaryShareTitle"),
+  summaryShareImage: document.querySelector("#summaryShareImage"),
+  summaryShareStatus: document.querySelector("#summaryShareStatus"),
+  closeSummaryShareButton: document.querySelector("#closeSummaryShareButton"),
+  shareSummaryImageButton: document.querySelector("#shareSummaryImageButton"),
+  downloadSummaryImageButton: document.querySelector("#downloadSummaryImageButton"),
 };
 
 init();
@@ -1646,6 +1656,15 @@ function bindEvents() {
       settings.hideVisitLogCosts = !visitLogCostsHidden();
       saveSettings();
       renderVisitLogSummary();
+      renderDiagnosis();
+      return;
+    }
+    if (button.dataset.action === "share-conquest-card") {
+      openConquestShareCard();
+      return;
+    }
+    if (button.dataset.action === "share-month-card") {
+      openMonthShareCard(button.dataset.month || "");
       return;
     }
     if (button.dataset.action === "first-steps-passport") {
@@ -2020,6 +2039,13 @@ function bindEvents() {
   el.closeVisitLogShareButton?.addEventListener("click", closeVisitLogShareDialog);
   el.shareVisitLogImageButton?.addEventListener("click", shareVisitLogImage);
   el.downloadVisitLogImageButton?.addEventListener("click", downloadVisitLogShareImage);
+  el.closeSummaryShareButton?.addEventListener("click", closeSummaryShareDialog);
+  el.shareSummaryImageButton?.addEventListener("click", shareSummaryImage);
+  el.downloadSummaryImageButton?.addEventListener("click", downloadSummaryShareImage);
+  el.summaryShareDialog?.addEventListener("cancel", (event) => {
+    event.preventDefault();
+    closeSummaryShareDialog();
+  });
   el.visitLogShareDialog?.addEventListener("cancel", (event) => {
     event.preventDefault();
     closeVisitLogShareDialog();
@@ -2654,6 +2680,7 @@ function renderAll() {
   if (activeView === "Stats") {
     renderStats();
     renderVisitLogSummary();
+    renderDiagnosis();
     renderShopPanel();
     return;
   }
@@ -4846,7 +4873,7 @@ function renderVisitLogSummary() {
       ${shownMonths.map((key) => {
         const [year, month] = key.split("-");
         const monthSummary = summarizeVisitLogs(entries.filter((log) => log.date.startsWith(key)));
-        return `<article class="visit-log-month"><h5>${escapeHtml(year)}年${Number(month)}月</h5><div class="visit-log-period-grid">${renderVisitLogPeriodRows(monthSummary)}</div></article>`;
+        return `<article class="visit-log-month"><h5>${escapeHtml(year)}年${Number(month)}月</h5><div class="visit-log-period-grid">${renderVisitLogPeriodRows(monthSummary)}</div><button class="visit-log-share-button" type="button" data-action="share-month-card" data-month="${escapeAttr(key)}">この月のまとめを画像で共有</button></article>`;
       }).join("")}
       ${monthKeys.length > shownMonths.length ? `<p class="visit-log-monthly-note">直近${shownMonths.length}か月分を表示しています（記録のある月は全${monthKeys.length}か月）。</p>` : ""}
     </div>
@@ -4945,6 +4972,591 @@ function clearVisitLogSharePreview() {
   if (pendingVisitLogShareObjectUrl) URL.revokeObjectURL(pendingVisitLogShareObjectUrl);
   pendingVisitLogShareObjectUrl = "";
   pendingVisitLogShare = null;
+}
+
+// まとめカード（都道府県制覇・月ごと）の共有基盤。サ活ログ共有と同じ流れ（プレビュー→共有/コピー/保存）で、
+// カードに入れるのは集計値だけにし、施設名・メモなどの個別記録は含めない。
+async function openSummaryShare({ heading, fileName, shareTitle, shareText, trackKind, createImage }) {
+  if (!el.summaryShareDialog || !el.summaryShareImage) {
+    showToast("共有画像を作成できませんでした");
+    return;
+  }
+  clearSummarySharePreview();
+  el.summaryShareTitle.textContent = heading;
+  el.summaryShareImage.removeAttribute("src");
+  el.summaryShareImage.alt = `${heading}の共有画像`;
+  el.summaryShareStatus.textContent = "共有画像を作成しています";
+  el.shareSummaryImageButton.disabled = true;
+  el.downloadSummaryImageButton.disabled = true;
+  if (typeof el.summaryShareDialog.showModal === "function") el.summaryShareDialog.showModal();
+  else el.summaryShareDialog.setAttribute("open", "");
+  try {
+    const blob = await createImage();
+    pendingSummaryShareObjectUrl = URL.createObjectURL(blob);
+    pendingSummaryShare = { blob, fileName, shareTitle, shareText, trackKind };
+    el.summaryShareImage.src = pendingSummaryShareObjectUrl;
+    el.summaryShareStatus.textContent = "この画像だけが共有されます。端末内の他の記録は含みません。";
+    el.shareSummaryImageButton.disabled = false;
+    el.downloadSummaryImageButton.disabled = false;
+    track("summary_share_preview", { kind: trackKind });
+  } catch (error) {
+    console.error(error);
+    el.summaryShareStatus.textContent = "画像を作成できませんでした。再度お試しください。";
+    showToast("共有画像を作成できませんでした");
+  }
+}
+
+async function shareSummaryImage() {
+  if (!pendingSummaryShare) return;
+  const { blob, fileName, shareTitle, shareText, trackKind } = pendingSummaryShare;
+  const file = new File([blob], fileName, { type: "image/png" });
+  const shareData = { title: shareTitle, text: shareText, files: [file] };
+  if (navigator.share && (!navigator.canShare || navigator.canShare({ files: [file] }))) {
+    try {
+      await navigator.share(shareData);
+      track("share", { method: `webshare_${trackKind}_card` });
+      return;
+    } catch (error) {
+      if (error?.name === "AbortError") return;
+    }
+  }
+  if (navigator.clipboard && window.ClipboardItem) {
+    try {
+      await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
+      track("share", { method: `clipboard_${trackKind}_card` });
+      showToast("カード画像をコピーしました");
+      return;
+    } catch {
+      // Image clipboard support varies by browser; saving is the reliable fallback.
+    }
+  }
+  downloadSummaryShareImage();
+}
+
+function downloadSummaryShareImage() {
+  if (!pendingSummaryShare || !pendingSummaryShareObjectUrl) return;
+  const link = document.createElement("a");
+  link.href = pendingSummaryShareObjectUrl;
+  link.download = pendingSummaryShare.fileName;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  track("share", { method: `download_${pendingSummaryShare.trackKind}_card` });
+  showToast("カード画像を保存しました");
+}
+
+function closeSummaryShareDialog() {
+  if (el.summaryShareDialog?.open) el.summaryShareDialog.close();
+  else el.summaryShareDialog?.removeAttribute("open");
+  clearSummarySharePreview();
+}
+
+function clearSummarySharePreview() {
+  if (pendingSummaryShareObjectUrl) URL.revokeObjectURL(pendingSummaryShareObjectUrl);
+  pendingSummaryShareObjectUrl = "";
+  pendingSummaryShare = null;
+}
+
+function getConquestData() {
+  const visitedTotal = Object.keys(state.visited).length;
+  const countsByPref = countVisitedByPrefecture();
+  const wishlistPrefs = new Set();
+  for (const id of Object.keys(state.wishlist || {})) {
+    const facility = getFacilityById(id);
+    if (facility?.prefecture) wishlistPrefs.add(facility.prefecture);
+  }
+  const visitedPrefCount = PREFECTURES.filter((pref) => (countsByPref[pref.name] || 0) > 0).length;
+  return { visitedTotal, countsByPref, wishlistPrefs, visitedPrefCount };
+}
+
+function openConquestShareCard() {
+  const data = getConquestData();
+  openSummaryShare({
+    heading: "都道府県制覇カードを画像で共有",
+    fileName: `saincho-conquest-${getLocalDateInputValue()}.png`,
+    shareTitle: "都道府県制覇 | サ印帳",
+    shareText: `都道府県制覇 ${data.visitedPrefCount}/47。記録したサウナは${data.visitedTotal}件。`,
+    trackKind: "conquest",
+    createImage: () => createConquestShareImage(data),
+  });
+}
+
+function openMonthShareCard(monthKey) {
+  const entries = getVisitLogEntries().filter((log) => log.date.startsWith(monthKey));
+  if (!entries.length) {
+    showToast("共有する月の記録を確認できませんでした");
+    return;
+  }
+  const [year, month] = monthKey.split("-");
+  const summary = summarizeVisitLogs(entries);
+  openSummaryShare({
+    heading: `${Number(year)}年${Number(month)}月のまとめを画像で共有`,
+    fileName: `saincho-log-${monthKey}.png`,
+    shareTitle: `${Number(year)}年${Number(month)}月のサ活まとめ | サ印帳`,
+    shareText: `${Number(year)}年${Number(month)}月は${summary.count}回、${summary.sets}セット。`,
+    trackKind: "month",
+    createImage: () => createMonthShareImage(monthKey, entries, summary),
+  });
+}
+
+function getVisitLogEntries() {
+  return Object.entries(state.visitLogs)
+    .flatMap(([facilityId, logs]) => logs.map((log) => ({ facilityId, ...log })))
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)) || String(b.createdAt).localeCompare(String(a.createdAt)));
+}
+
+// 共有カード共通のヘッダー（サ活ログの共有画像と同じ構成）。画像が読めない環境では色面で代替する。
+async function drawSummaryCardBase(context, tagline) {
+  const headerImage = await loadCanvasImage(new URL("/assets/saincho-header-ritual.webp", location.origin).href).catch(() => null);
+  const appIcon = await loadCanvasImage(new URL("/icons/saincho-icon-1024.png", location.origin).href).catch(() => null);
+  context.fillStyle = "#F2EBDD";
+  context.fillRect(0, 0, 1080, 1350);
+  if (headerImage) drawCanvasImageCover(context, headerImage, 0, 0, 1080, 300);
+  else {
+    context.fillStyle = "#122421";
+    context.fillRect(0, 0, 1080, 300);
+  }
+  context.fillStyle = "rgba(7, 17, 15, 0.62)";
+  context.fillRect(0, 0, 1080, 300);
+  if (appIcon) {
+    drawCanvasRoundedRect(context, 56, 54, 124, 124, 24, "#FFF9EE");
+    context.drawImage(appIcon, 64, 62, 108, 108);
+  }
+  context.fillStyle = "#FFFFFF";
+  context.font = '800 30px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+  context.fillText("SAUNA STAMP RALLY", 210, 94);
+  context.font = '900 62px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+  context.fillText("サ印帳", 208, 166);
+  context.fillStyle = "#F5D661";
+  context.font = '800 26px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+  context.fillText(tagline, 208, 214);
+  drawCanvasRoundedRect(context, 46, 258, 988, 990, 30, "#FFFDF8");
+}
+
+function drawSummaryCardFooter(context) {
+  context.fillStyle = "#52615D";
+  context.font = '700 22px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+  context.fillText("自分に合う入り方を、次の一湯へ。", 92, 1292);
+  context.fillStyle = "#007F77";
+  context.font = '800 22px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+  context.fillText("saincho-sauna-stamp-rally.pages.dev", 92, 1324);
+}
+
+function canvasToPngBlob(canvas) {
+  return new Promise((resolve, reject) => canvas.toBlob((blob) => blob ? resolve(blob) : reject(new Error("canvas-encode-failed")), "image/png", 0.92));
+}
+
+function drawCanvasTile(context, x, y, size, radius, fillStyle, strokeStyle) {
+  const r = Math.min(radius, size / 2);
+  context.beginPath();
+  context.moveTo(x + r, y);
+  context.arcTo(x + size, y, x + size, y + size, r);
+  context.arcTo(x + size, y + size, x, y + size, r);
+  context.arcTo(x, y + size, x, y, r);
+  context.arcTo(x, y, x + size, y, r);
+  context.closePath();
+  context.fillStyle = fillStyle;
+  context.fill();
+  if (strokeStyle) {
+    context.strokeStyle = strokeStyle;
+    context.lineWidth = 2;
+    context.stroke();
+  }
+}
+
+async function createConquestShareImage(data) {
+  const canvas = document.createElement("canvas");
+  canvas.width = 1080;
+  canvas.height = 1350;
+  const context = canvas.getContext("2d");
+  if (!context) throw new Error("canvas-unavailable");
+  await drawSummaryCardBase(context, "行った県を、塗っていく。");
+
+  context.fillStyle = "#D9402E";
+  context.font = '900 24px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+  context.fillText("CONQUEST MAP", 92, 322);
+  context.fillStyle = "#12201E";
+  context.font = '900 52px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+  context.fillText("都道府県制覇", 92, 392);
+
+  const stats = [
+    { label: "塗った都道府県", value: `${data.visitedPrefCount} / 47`, fill: "#E64A37", text: "#FFFFFF", sub: "#FFE9E4" },
+    { label: "記録したサウナ", value: `${data.visitedTotal} 件`, fill: "#F2E5C9", text: "#12201E", sub: "#52615D" },
+  ];
+  stats.forEach((stat, index) => {
+    const x = 92 + index * 448;
+    drawCanvasRoundedRect(context, x, 430, 428, 120, 20, stat.fill);
+    context.fillStyle = stat.sub;
+    context.font = '800 23px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+    context.fillText(stat.label, x + 24, 472);
+    context.fillStyle = stat.text;
+    context.font = '900 46px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+    context.fillText(stat.value, x + 24, 528);
+  });
+
+  // タイルマップは制覇ビュー（renderConquest）と同じ配置・同じ3状態で描く
+  const grid = new Map(CONQUEST_TILE_LAYOUT.map(([name, x, y]) => [`${x},${y}`, name]));
+  const tile = 48;
+  const gap = 5;
+  const originX = Math.round((1080 - (13 * tile + 12 * gap)) / 2);
+  const originY = 600;
+  for (let y = 0; y <= 10; y++) {
+    for (let x = 0; x < 13; x++) {
+      const name = grid.get(`${x},${y}`);
+      if (!name) continue;
+      const fullName = tilePrefectureName(name);
+      const count = data.countsByPref[fullName] || 0;
+      const stamped = count > 0;
+      const wishlist = !stamped && data.wishlistPrefs.has(fullName);
+      const px = originX + x * (tile + gap);
+      const py = originY + y * (tile + gap);
+      drawCanvasTile(context, px, py, tile, 8, stamped ? "#D9402E" : wishlist ? "#DFF2EF" : "#EFE9DA", stamped ? null : wishlist ? "#007F77" : "#D9D2C2");
+      context.fillStyle = stamped ? "#FFFFFF" : wishlist ? "#0B5A52" : "#8A8378";
+      context.textAlign = "center";
+      if (stamped) {
+        context.font = '900 20px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+        context.fillText(name[0], px + tile / 2, py + 23);
+        context.font = '800 13px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+        context.fillText(String(count), px + tile / 2, py + 42);
+      } else {
+        context.font = '900 21px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+        context.fillText(name[0], px + tile / 2, py + 31);
+      }
+      context.textAlign = "left";
+    }
+  }
+
+  const legend = [
+    { fill: "#D9402E", stroke: null, label: "訪問済み" },
+    { fill: "#DFF2EF", stroke: "#007F77", label: "行きたい施設がある県" },
+    { fill: "#EFE9DA", stroke: "#D9D2C2", label: "未訪問" },
+  ];
+  let legendX = 92;
+  context.font = '700 20px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+  for (const item of legend) {
+    drawCanvasTile(context, legendX, 1204, 18, 4, item.fill, item.stroke);
+    context.fillStyle = "#52615D";
+    context.fillText(item.label, legendX + 26, 1220);
+    legendX += 26 + context.measureText(item.label).width + 34;
+  }
+
+  drawSummaryCardFooter(context);
+  return canvasToPngBlob(canvas);
+}
+
+async function createMonthShareImage(monthKey, entries, summary) {
+  const canvas = document.createElement("canvas");
+  canvas.width = 1080;
+  canvas.height = 1350;
+  const context = canvas.getContext("2d");
+  if (!context) throw new Error("canvas-unavailable");
+  await drawSummaryCardBase(context, "ひと月のサ活を、一枚に。");
+  const [year, month] = monthKey.split("-");
+
+  context.fillStyle = "#D9402E";
+  context.font = '900 24px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+  context.fillText("MONTHLY LOG", 92, 322);
+  context.fillStyle = "#12201E";
+  context.font = '900 52px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+  context.fillText(`${Number(year)}年${Number(month)}月のまとめ`, 92, 392);
+
+  const metrics = [
+    { label: "サ活の回数", value: `${summary.count}回`, fill: "#E64A37", text: "#FFFFFF", sub: "#FFE9E4" },
+    { label: "セット数 合計", value: `${summary.sets}`, fill: "#DFF2EF", text: "#12201E", sub: "#52615D" },
+    { label: "サウナ時間 合計", value: `${summary.saunaMinutes}分`, fill: "#F2E5C9", text: "#12201E", sub: "#52615D" },
+  ];
+  metrics.forEach((metric, index) => {
+    const x = 92 + index * 300;
+    drawCanvasRoundedRect(context, x, 430, 276, 150, 20, metric.fill);
+    context.fillStyle = metric.sub;
+    context.font = '800 23px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+    context.fillText(metric.label, x + 24, 473);
+    context.fillStyle = metric.text;
+    context.font = '900 44px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+    context.fillText(metric.value, x + 24, 538);
+  });
+
+  const slotTotal = VISIT_LOG_TIME_SLOTS.reduce((sum, slot) => sum + summary.slots[slot], 0);
+  drawCanvasRoundedRect(context, 92, 640, 896, 150, 20, "#EDF4F1");
+  context.fillStyle = "#52615D";
+  context.font = '800 23px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+  context.fillText("時間帯の回数", 116, 683);
+  context.fillStyle = "#12201E";
+  context.font = '900 42px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+  context.fillText(slotTotal
+    ? VISIT_LOG_TIME_SLOTS.map((slot) => `${VISIT_LOG_TIME_SLOT_LABELS[slot]} ${summary.slots[slot]}回`).join(" · ")
+    : "時間帯の記録なし", 116, 748);
+
+  // 金額は「記録がある月」かつ「金額を表示中」のときだけ載せる。非表示中・未記録の月は金額に一切触れない
+  const showCosts = !visitLogCostsHidden() && summary.costCount > 0;
+  if (showCosts) {
+    drawCanvasRoundedRect(context, 92, 850, 896, 150, 20, "#F2E5C9");
+    context.fillStyle = "#52615D";
+    context.font = '800 23px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+    context.fillText("使った金額", 116, 893);
+    context.fillStyle = "#12201E";
+    context.font = '900 38px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+    context.fillText(`合計 ${formatYen(summary.costTotal)} · 1回あたり平均 ${formatYen(summary.costAverage)}`, 116, 958);
+  } else {
+    const distinct = new Set(entries.map((log) => log.facilityId)).size;
+    const averageSets = (entries.reduce((sum, log) => sum + log.sets, 0) / entries.length).toFixed(1);
+    drawCanvasRoundedRect(context, 92, 850, 896, 150, 20, "#EDF4F1");
+    context.fillStyle = "#52615D";
+    context.font = '800 23px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+    context.fillText("記録した施設", 116, 893);
+    context.fillStyle = "#12201E";
+    context.font = '900 42px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+    context.fillText(`${distinct}施設 · 平均 ${averageSets} セット`, 116, 958);
+  }
+
+  const perFacility = new Map();
+  for (const log of entries) perFacility.set(log.facilityId, (perFacility.get(log.facilityId) || 0) + 1);
+  const topEntry = [...perFacility.entries()].sort((a, b) => b[1] - a[1])[0];
+  const topFacility = topEntry ? getFacilityById(topEntry[0]) : null;
+  if (topFacility) {
+    context.fillStyle = "#52615D";
+    context.font = '800 22px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+    context.fillText("今月の最多訪問", 92, 1085);
+    context.fillStyle = "#12201E";
+    context.font = '900 32px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+    drawCanvasWrappedText(context, `${topFacility.name}（${topEntry[1]}回）`, 92, 1132, 896, 44, 1);
+  }
+
+  drawSummaryCardFooter(context);
+  return canvasToPngBlob(canvas);
+}
+
+// 巡り方診断：記録（押印とサ活ログ）から傾向を最大3文で示す。読み取り専用で、保存処理には触れない。
+// 割合ベースの文は母数を確保できた軸だけが出る。金額の軸は金額表示がオフのとき出さない。
+function shareWariText(share) {
+  if (share >= 0.995) return "すべて";
+  return `約${Math.max(1, Math.round(share * 10))}割`;
+}
+
+function buildDiagnosis() {
+  const entries = getVisitLogEntries();
+  const stamps = Object.keys(state.visited).length;
+  const basis = Math.max(stamps, entries.length);
+  if (!basis) return { basis, remaining: 0, sentences: [] };
+  if (basis < 5) return { basis, remaining: 5 - basis, sentences: [] };
+
+  const today = getLocalDateInputValue();
+  const daysBetween = (from, to) => Math.round((Date.parse(to) - Date.parse(from)) / 86400000);
+
+  // 軸1：よく行く地域（都道府県）。分母は都道府県が特定できた押印数
+  let axis1 = null;
+  const prefCounts = countVisitedByPrefecture();
+  const prefEntries = Object.entries(prefCounts).filter(([, count]) => count > 0).sort((a, b) => b[1] - a[1]);
+  const stampedPrefsTotal = prefEntries.reduce((sum, [, count]) => sum + count, 0);
+  if (stampedPrefsTotal >= 5 && prefEntries.length) {
+    const [topName, topCount] = prefEntries[0];
+    const topShare = topCount / stampedPrefsTotal;
+    const prefKinds = prefEntries.length;
+    if (topShare >= 0.6) {
+      axis1 = `${topName}での記録が全体の${shareWariText(topShare)}を占めています。地元エリアを中心に巡る傾向が見られます。`;
+    } else if (prefKinds >= 8 && topShare < 0.4) {
+      axis1 = `これまで${prefKinds}都道府県に足跡があります。地域を絞らず、広い範囲を巡る傾向が見られます。`;
+    } else if (topShare >= 0.4 && prefKinds >= 2 && prefKinds <= 5) {
+      const others = prefEntries.slice(1, 3).map(([name]) => name).join("や");
+      axis1 = `${topName}を拠点に、${others}にも足を伸ばしています。拠点を持ちながら周辺を開拓していく巡り方のようです。`;
+    } else if (prefKinds >= 3 && prefKinds <= 7 && topShare < 0.4) {
+      axis1 = `記録は${prefKinds}都道府県に広がっています。一か所に偏らず、少しずつ範囲を広げているようです。`;
+    }
+  }
+
+  // 軸2：市区町村の広がり。市区町村が特定できる押印が7割以上あるときだけ使う
+  let axis2 = null;
+  const cityCounts = new Map();
+  const citiesByPref = new Map();
+  let cityKnown = 0;
+  for (const id of Object.keys(state.visited)) {
+    const facility = getFacilityById(id);
+    if (!facility?.city) continue;
+    cityKnown += 1;
+    cityCounts.set(facility.city, (cityCounts.get(facility.city) || 0) + 1);
+    if (facility.prefecture) {
+      if (!citiesByPref.has(facility.prefecture)) citiesByPref.set(facility.prefecture, new Set());
+      citiesByPref.get(facility.prefecture).add(facility.city);
+    }
+  }
+  if (stamps > 0 && cityKnown >= 5 && cityKnown / stamps >= 0.7) {
+    const topCity = [...cityCounts.entries()].sort((a, b) => b[1] - a[1])[0];
+    const topPrefCities = prefEntries.length ? (citiesByPref.get(prefEntries[0][0])?.size || 0) : 0;
+    if (topCity && topCity[1] / cityKnown >= 0.5) {
+      axis2 = `記録の中心は${topCity[0]}です。同じエリアの施設をじっくり巡る傾向が見られます。`;
+    } else if (topPrefCities >= 5) {
+      axis2 = `${prefEntries[0][0]}の中でも${topPrefCities}つの市区町村に足跡が広がっています。県内を面で開拓していく巡り方のようです。`;
+    } else if (cityCounts.size >= 15) {
+      axis2 = `市区町村では${cityCounts.size}か所を踏破しています。点ではなく面で広がっていく記録です。`;
+    }
+  }
+
+  // 軸3：時間帯。分母は時間帯が選ばれた記録のみ。記録率が半分未満なら軸ごと出さない
+  let axis3 = null;
+  const slotEntries = entries.filter((log) => VISIT_LOG_TIME_SLOTS.includes(log.timeSlot));
+  if (entries.length >= 5 && slotEntries.length >= 3 && slotEntries.length / entries.length >= 0.5) {
+    const slotCounts = { morning: 0, daytime: 0, night: 0 };
+    for (const log of slotEntries) slotCounts[log.timeSlot] += 1;
+    const [topSlot, topSlotCount] = Object.entries(slotCounts).sort((a, b) => b[1] - a[1])[0];
+    const topSlotShare = topSlotCount / slotEntries.length;
+    if (topSlotShare >= 0.4) {
+      if (topSlot === "morning") axis3 = `時間帯を記録した${slotEntries.length}件では、朝が${shareWariText(topSlotShare)}と多めです。朝から動くスタイルの傾向が見られます。`;
+      else if (topSlot === "daytime") axis3 = `時間帯を記録した${slotEntries.length}件では、昼が${shareWariText(topSlotShare)}と中心です。日中のすきま時間に組み込む巡り方の傾向が見られます。`;
+      else axis3 = `時間帯を記録した${slotEntries.length}件では、夜が${shareWariText(topSlotShare)}と多めです。一日の締めくくりに寄せるスタイルの傾向が見られます。`;
+    } else {
+      axis3 = "朝・昼・夜に記録が分散しています。時間帯を固定せず、そのときの予定に合わせて巡っているようです。";
+    }
+  }
+
+  // 軸4：頻度・継続（4-4の始めたては受け皿として最後に回す）
+  let axis4 = null;
+  let axis4Fallback = null;
+  if (entries.length) {
+    const dates = [...new Set(entries.map((log) => log.date))].sort();
+    const firstDate = dates[0];
+    const lastDate = dates[dates.length - 1];
+    const spanDays = daysBetween(firstDate, lastDate);
+    const recent30 = entries.filter((log) => {
+      const age = daysBetween(log.date, today);
+      return age >= 0 && age <= 30;
+    }).length;
+    let restarted = false;
+    for (let i = 1; i < dates.length; i++) {
+      const gap = daysBetween(dates[i - 1], dates[i]);
+      const age = daysBetween(dates[i], today);
+      if (gap >= 60 && age >= 0 && age <= 30) restarted = true;
+    }
+    if (recent30 >= 8) {
+      axis4 = `直近1か月で${recent30}件の記録があります。ペースの上がっている時期のようです。`;
+    } else if (restarted) {
+      axis4 = "少し間隔が空いたあと、最近また記録が増えてきました。再開のタイミングのようです。";
+    } else if (spanDays >= 90) {
+      const months = spanDays / 30.44;
+      const average = entries.length / months;
+      if (average >= 2 && average <= 7) {
+        axis4 = `記録は${Math.round(months)}か月にわたり、月${Math.round(average)}件ほどのペースが続いています。無理のない周期で続ける巡り方の傾向が見られます。`;
+      }
+    }
+    if (!axis4 && (entries.length < 5 || spanDays < 31)) {
+      axis4Fallback = "記録は始まったばかりです。これから巡り方が形になっていく段階です。";
+    }
+  }
+
+  // 軸5：金額。金額表示がオフのとき、記録率が半分未満のとき、母数が3件未満のときは出さない
+  let axis5 = null;
+  if (!visitLogCostsHidden() && entries.length >= 5) {
+    const costEntries = entries.filter((log) => visitLogCostTotal(log) !== null);
+    if (costEntries.length >= 3 && costEntries.length / entries.length >= 0.5) {
+      const sums = { admission: 0, food: 0, other: 0 };
+      for (const log of costEntries) {
+        for (const key of VISIT_LOG_COST_KEYS) sums[key] += Number(log.costs[key]) || 0;
+      }
+      const total = sums.admission + sums.food + sums.other;
+      if (total > 0) {
+        const average = total / costEntries.length;
+        if (sums.admission / total >= 0.8) {
+          axis5 = `金額を記録した${costEntries.length}件では、1回あたり平均${formatYen(average)}ほどで、中心は入館料です。シンプルに通う傾向が見られます。`;
+        } else if ((sums.food + sums.other) / total >= 0.25) {
+          axis5 = "入館料に加えて、飲食などの支出も記録されています。施設での滞在全体を楽しむ巡り方の傾向が見られます。";
+        } else {
+          axis5 = `金額を記録した${costEntries.length}件では、1回あたり平均${formatYen(average)}ほどです。極端に寄らない金額感の記録が続いています。`;
+        }
+      }
+    }
+  }
+
+  // 軸6：セット数とサウナ時間（6-4の標準型は受け皿として最後に回す）
+  let axis6 = null;
+  let axis6Fallback = null;
+  if (entries.length >= 5) {
+    const averageSets = entries.reduce((sum, log) => sum + (Number(log.sets) || 0), 0) / entries.length;
+    const averageMinutes = entries.reduce((sum, log) => sum + (Number(log.saunaMinutes) || 0), 0) / entries.length;
+    if (averageSets >= 3.5) {
+      axis6 = `1回あたりの平均セット数は${averageSets.toFixed(1)}セットと多めです。1回の訪問でしっかり入る傾向が見られます。`;
+    } else if (averageSets <= 2.5 && averageMinutes <= 7) {
+      axis6 = `1回あたりの平均セット数は${averageSets.toFixed(1)}セットで、サウナ時間も短めです。短時間で切り上げる軽快な巡り方の傾向が見られます。`;
+    } else if (averageMinutes >= 12) {
+      axis6 = `サウナ時間は1セット平均${Math.round(averageMinutes)}分と長めです。時間をかけて過ごす滞在型の傾向が見られます。`;
+    } else {
+      axis6Fallback = "セット数・サウナ時間とも平均的な範囲で記録が続いています。安定した入り方の傾向が見られます。";
+    }
+  }
+
+  // 軸7：リピートと新規開拓（サ活ログの施設別件数から）
+  let axis7 = null;
+  if (entries.length >= 5) {
+    const perFacility = new Map();
+    for (const log of entries) perFacility.set(log.facilityId, (perFacility.get(log.facilityId) || 0) + 1);
+    const distinct = perFacility.size;
+    const repeatShare = (entries.length - distinct) / entries.length;
+    if (repeatShare >= 0.5) {
+      const [topId, topCount] = [...perFacility.entries()].sort((a, b) => b[1] - a[1])[0];
+      const facility = getFacilityById(topId);
+      if (facility) axis7 = `同じ施設への再訪が多めです。最多は${facility.name}で${topCount}回。気に入った施設を軸にする巡り方の傾向が見られます。`;
+    } else if (distinct / entries.length >= 0.7) {
+      axis7 = "初めての施設の割合が高めです。まだ行っていない施設を次々に開拓する巡り方の傾向が見られます。";
+    } else {
+      axis7 = "再訪と新しい施設の開拓が半々ほどです。軸を持ちながら範囲も広げる巡り方のようです。";
+    }
+  }
+
+  // 軸8：曜日（受け皿は置かない）
+  let axis8 = null;
+  if (entries.length >= 5) {
+    let weekend = 0;
+    for (const log of entries) {
+      const [y, m, d] = log.date.split("-").map(Number);
+      const day = new Date(y, m - 1, d).getDay();
+      if (day === 0 || day === 6) weekend += 1;
+    }
+    const weekendShare = weekend / entries.length;
+    if (weekendShare >= 0.5) {
+      axis8 = `記録は土日が${shareWariText(weekendShare)}と多めです。週末にまとめて巡る傾向が見られます。`;
+    } else if (1 - weekendShare >= 0.7) {
+      axis8 = "平日の記録が中心です。日常の流れの中に組み込んだ巡り方の傾向が見られます。";
+    }
+  }
+
+  // 組み合わせ：地域 → 時間帯または頻度 → セット数または金額 → 市区町村・リピート・曜日の順に最大3文
+  const ordered = [
+    axis1,
+    axis3 || axis4,
+    axis6 || axis5,
+    axis2,
+    axis7,
+    axis8,
+    axis3 ? axis4 : null,
+    axis6 ? axis5 : null,
+    axis4Fallback,
+    axis6Fallback,
+  ].filter(Boolean);
+  return { basis, remaining: 0, sentences: ordered.slice(0, 3) };
+}
+
+function renderDiagnosis() {
+  if (!el.diagnosisPanel) return;
+  const { basis, remaining, sentences } = buildDiagnosis();
+  if (!basis) {
+    el.diagnosisPanel.innerHTML = "";
+    el.diagnosisPanel.hidden = true;
+    return;
+  }
+  el.diagnosisPanel.hidden = false;
+  const head = `<div class="panel-head"><div><p class="eyebrow">DIAGNOSIS</p><h3>巡り方診断</h3></div></div>`;
+  if (!sentences.length) {
+    el.diagnosisPanel.innerHTML = `${head}<p class="diagnosis-lead">${remaining
+      ? `あと${remaining}件の記録で、あなたの巡り方の傾向が見られるようになります（現在の記録は${basis}件）。施設への押印やサ活ログを残してみてください。`
+      : `現在の記録は${basis}件です。もう少し記録がたまると、巡り方の傾向がはっきりしてきます。`}</p>`;
+    return;
+  }
+  const costNote = visitLogCostsHidden()
+    ? `<p class="diagnosis-note">金額は非表示中のため、金額の傾向は診断に含めていません。</p>`
+    : "";
+  el.diagnosisPanel.innerHTML = `
+    ${head}
+    <p class="diagnosis-note">あなたの記録の傾向から読み取った目安です。記録が増えると内容も変わります。</p>
+    <ul class="diagnosis-list">${sentences.map((sentence) => `<li>${escapeHtml(sentence)}</li>`).join("")}</ul>
+    ${costNote}`;
 }
 
 async function createVisitLogShareImage(facility, log) {

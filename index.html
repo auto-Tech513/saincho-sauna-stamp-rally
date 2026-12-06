@@ -537,6 +537,7 @@
             <button type="button" data-action="scroll-panel" data-target="wishlistPanel">行きたい</button>
             <button type="button" data-action="scroll-panel" data-target="favoritesPanel">お気に入り</button>
             <button type="button" data-action="scroll-panel" data-target="visitLogSummary">サ活ログ</button>
+            <button type="button" data-action="scroll-panel" data-target="diagnosisPanel">巡り方診断</button>
             <button type="button" data-action="scroll-panel" data-target="leaderboardPanel">ランキング</button>
             <button type="button" data-action="scroll-panel" data-target="backupTitle">バックアップ</button>
           </nav>
@@ -565,6 +566,7 @@
           </section>
 
           <section class="visit-log-summary" id="visitLogSummary" aria-label="自分用サ活ログ"></section>
+          <section class="diagnosis-panel" id="diagnosisPanel" aria-label="巡り方診断" hidden></section>
           <section class="leaderboard-panel" id="leaderboardPanel" aria-label="サ印ランキング">
             <div class="panel-head">
               <div>
@@ -675,6 +677,9 @@
             <span><i class="legend-dot conquest-dot-stamped"></i>訪問済み</span>
             <span><i class="legend-dot conquest-dot-wishlist"></i>行きたい施設がある県</span>
             <span><i class="legend-dot conquest-dot-unvisited"></i>未訪問</span>
+          </div>
+          <div class="conquest-share-actions">
+            <button class="secondary-button" type="button" data-action="share-conquest-card">制覇カードを画像で共有</button>
           </div>
           <h3 class="conquest-list-title">都道府県別の訪問数</h3>
           <div class="conquest-list" id="conquestList"></div>
@@ -1282,6 +1287,26 @@
       <div class="visit-log-share-actions">
         <button class="facility-native-share-button" id="shareVisitLogImageButton" type="button" disabled>画像を共有</button>
         <button class="secondary-button" id="downloadVisitLogImageButton" type="button" disabled>画像を保存</button>
+      </div>
+    </dialog>
+
+    <dialog class="visit-log-share-dialog summary-share-dialog" id="summaryShareDialog" aria-labelledby="summaryShareTitle">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow">SHARE CARD</p>
+          <h2 id="summaryShareTitle">まとめカードを画像で共有</h2>
+        </div>
+        <button class="icon-button" id="closeSummaryShareButton" type="button" aria-label="共有画像を閉じる">
+          <span class="icon-close" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="visit-log-share-preview">
+        <img id="summaryShareImage" width="1080" height="1350" alt="まとめカードの共有画像" />
+      </div>
+      <p id="summaryShareStatus" role="status" aria-live="polite">共有画像を作成しています</p>
+      <div class="visit-log-share-actions">
+        <button class="facility-native-share-button" id="shareSummaryImageButton" type="button" disabled>画像を共有</button>
+        <button class="secondary-button" id="downloadSummaryImageButton" type="button" disabled>画像を保存</button>
       </div>
     </dialog>
 

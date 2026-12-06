@@ -12153,3 +12153,46 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
   color: var(--ink-soft);
   font-size: var(--text-xs);
 }
+
+/* 第4段階：シェアカード導線と巡り方診断（既存トークンのみ使用） */
+.conquest-share-actions {
+  margin: 14px 0 4px;
+}
+.visit-log-month .visit-log-share-button {
+  margin-top: 10px;
+}
+.diagnosis-panel {
+  margin-top: 16px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-m);
+  background: rgba(255, 255, 255, .96);
+}
+.diagnosis-lead {
+  margin: 0;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+.diagnosis-note {
+  margin: 0 0 10px;
+  color: var(--ink-soft);
+  font-size: var(--text-xs);
+  line-height: 1.6;
+}
+.diagnosis-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.diagnosis-list li {
+  padding: 12px 14px;
+  border-radius: var(--radius-m);
+  background: var(--accent-soft);
+  line-height: 1.7;
+}
+.diagnosis-panel .diagnosis-note:last-child {
+  margin: 10px 0 0;
+}
