@@ -57114,7 +57114,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://menuma-kominka.com/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"024-572-7460","sourceUrl":"https://menuma-kominka.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"プライベートサウナ貸切プラン 20,000円〜（3時間貸切）","sourceUrl":"https://menuma-kominka.com/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"貸切プラン 1部 11:00~14:00／2部 15:00~18:00","sourceUrl":"https://menuma-kominka.com/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57142,7 +57142,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotel-nishiyama.com/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"6:00～9:00、13:00～23:00（ご宿泊の方は無料です）","sourceUrl":"https://www.hotel-nishiyama.com/?page_id=9","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴＆サウナ 700円（11枚綴り回数券 7,000円）","sourceUrl":"https://www.hotel-nishiyama.com/?page_id=9","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57260,7 +57260,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.nagashima-onsen.co.jp/hanamizuki/index.html",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"〒511-1192 三重県桑名市長島町浦安333番地","sourceUrl":"https://www.nagashima-onsen.co.jp/hanamizuki/hotels/access.html","checkedAt":"2026-12-05"}]
+    , {"label":"住所","value":"〒511-1192 三重県桑名市長島町浦安333番地","sourceUrl":"https://www.nagashima-onsen.co.jp/hanamizuki/hotels/access.html","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"庭園風呂 瀧の湯はホテル花水木ご宿泊者様専用大浴場です","sourceUrl":"https://www.nagashima-onsen.co.jp/hanamizuki/spa/index.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57288,7 +57288,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.mountain-cottage-ichinotani.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"テントサウナ 一泊二日 8,000円＋tax（4人まで）。5名以降は1名につき2,000円＋tax","sourceUrl":"https://mountain-cottage-ichinotani.com/option/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"テントサウナは宿泊だけでなく日帰りでのご利用も可能です。水着はご持参ください","sourceUrl":"https://mountain-cottage-ichinotani.com/option/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57436,14 +57436,14 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/kobemotomachi",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 15:00～翌朝10:00（サウナのみ1:00～5:00利用停止）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/kobemotomachi/spa","checkedAt":"2026-12-06"}, {"label":"泉質","value":"単純温泉（低張性-弱アルカリ性-低温泉）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/kobemotomachi/spa","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"当ホテルでは、刺青・タトゥー等をされている方のご入浴はお断りしております","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/kobemotomachi/spa","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
       "si-hokkaido-80811"
     ],
     "name": "ザ・センチュリオンサウナレスト&ステイ札幌",
-    "officialUrl": "https://www.centurion-hotel.com/sapporo",
+    "officialUrl": "https://www.centurion-hotel.com/sapporo/",
     "features": [],
     "facts": [
       {
@@ -57554,7 +57554,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://toretore.com/yu",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"営業時間","value":"AM9:00～PM11:00（最終入館PM10:30）","sourceUrl":"https://toretore.com/yu/price.html","checkedAt":"2026-12-04"}, {"label":"料金","value":"入館料（ご入浴料金を含む）大人（中学生以上）980円・小人（3才～小学生以下）500円。爽汗房（岩盤浴）は大人1,000円で別途","sourceUrl":"https://toretore.com/yu/price.html","checkedAt":"2026-12-04"}]
+    , {"label":"営業時間","value":"AM9:00～PM11:00（最終入館PM10:30）","sourceUrl":"https://toretore.com/yu/price.html","checkedAt":"2026-12-04"}, {"label":"料金","value":"入館料（ご入浴料金を含む）大人（中学生以上）980円・小人（3才～小学生以下）500円。爽汗房（岩盤浴）は大人1,000円で別途","sourceUrl":"https://toretore.com/yu/price.html","checkedAt":"2026-12-04"}, {"label":"泉質","value":"含硫黄‐ナトリウム‐塩化物・炭酸水素塩泉","sourceUrl":"https://toretore.com/yu/furo.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナ（桧のサウナ）はお子さまのご利用は安全上、ご遠慮いただいております","sourceUrl":"https://toretore.com/yu/furo.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57598,7 +57598,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://amanekhotels.jp/beppu/news/744/",
         "checkedAt": "2026-12-06"
       }
-    ]
+    , {"label":"電話","value":"0977-76-5565（アマネクイン別府）","sourceUrl":"https://amanekhotels.jp/beppu","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"大浴場 6:00～10:00／15:00～24:00","sourceUrl":"https://amanekhotels.jp/beppu/onsen/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"炭酸水素塩温泉","sourceUrl":"https://amanekhotels.jp/beppu/onsen/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57626,7 +57626,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.nobuta123.co.jp/nobehahabikino",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"入泉料 大人（中学生以上）1,000円～・小人（小学生以下）550円～。岩盤浴 大人950円～","sourceUrl":"https://www.nobuta123.co.jp/nobehahabikino","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休（施設点検日は除く）","sourceUrl":"https://www.nobuta123.co.jp/nobehahabikino","checkedAt":"2026-12-06"}, {"label":"電話","value":"072-950-1126（代表）","sourceUrl":"https://www.nobuta123.co.jp/nobehahabikino","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57654,7 +57654,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/osakatanimachi",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 15:00～翌10:00（サウナのみ深夜1:00～早朝5:00は利用休止）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/osakatanimachi/spa","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ラドン温泉","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/osakatanimachi/spa","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"当ホテルでは、刺青・タトゥー等をされている方のご入浴はお断りしております","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/osakatanimachi/spa","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
