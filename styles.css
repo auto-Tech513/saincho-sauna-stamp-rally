@@ -11902,3 +11902,164 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 .se-tdlg .achievement-card p.eyebrow { opacity: 1; }
 .se-tdlg .primary-button { background: var(--primary); border-color: var(--primary); color: #fff; border-radius: 999px; min-height: 48px; padding: 0 26px; justify-self: center; }
 .se-tdlg .achievement-close { width: 44px; height: 44px; border-radius: 50%; color: var(--cream); background: rgb(255 250 242 / 0.12); }
+
+/* 都道府県制覇ビュー（第1段階）：タイルマップと県別訪問数。色・余白は既存トークンのみを使う */
+.conquest-lead {
+  margin: 0 0 14px;
+  color: var(--ink-soft);
+  font-size: var(--text-md);
+}
+.conquest-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.conquest-stat {
+  padding: 14px;
+  background: #fff;
+  border: var(--hairline);
+  border-radius: var(--radius-m);
+}
+.conquest-stat span {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 700;
+}
+.conquest-stat strong {
+  display: block;
+  font-size: 30px;
+  line-height: 1;
+}
+.conquest-stat strong small {
+  font-size: 15px;
+  color: var(--ink-soft);
+}
+.conquest-map {
+  display: grid;
+  grid-template-columns: repeat(13, minmax(0, 1fr));
+  gap: 4px;
+  padding: 14px;
+  background: var(--washi);
+  border: var(--hairline);
+  border-radius: var(--radius-m);
+}
+.conquest-tile {
+  position: relative;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--ink-soft);
+}
+.conquest-tile-name-full {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+.conquest-tile-name-short {
+  display: none;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+}
+.conquest-tile-count {
+  position: absolute;
+  right: 3px;
+  bottom: 2px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+}
+.conquest-tile-stamped {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.conquest-tile-wishlist {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+.conquest-tile-empty {
+  background: transparent;
+  border: 0;
+}
+.conquest-legend {
+  margin: 10px 0 18px;
+  color: var(--ink-soft);
+  opacity: 1;
+}
+.conquest-legend .legend-dot {
+  border: 1px solid var(--line);
+}
+.conquest-dot-stamped { background: var(--accent); }
+.conquest-dot-wishlist { background: var(--primary-soft); }
+.conquest-dot-unvisited { background: #fff; }
+.conquest-list-title {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+}
+.conquest-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.conquest-row {
+  display: grid;
+  align-content: center;
+  gap: 4px;
+  min-height: 56px;
+  padding: 10px 12px;
+  font: inherit;
+  text-align: left;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  cursor: pointer;
+}
+.conquest-row strong {
+  font-size: 14px;
+}
+.conquest-row span {
+  color: var(--muted);
+  font-size: var(--text-xs);
+}
+.conquest-row-visited {
+  border-color: var(--accent);
+}
+.conquest-row-visited > span {
+  color: var(--accent);
+}
+.conquest-row .conquest-row-total {
+  color: var(--muted);
+}
+.conquest-note {
+  margin-top: 12px;
+  color: var(--ink-soft);
+  font-size: var(--text-xs);
+}
+@media (max-width: 1400px) {
+  .conquest-tile-name-full { font-size: 11px; }
+}
+/* 1024〜1279px は本文カラムが細く、3文字の県名が升に入らないため1文字表記に切り替える（モバイルと同じ扱い） */
+@media (min-width: 641px) and (max-width: 1279px) {
+  .conquest-tile-name-full { display: none; }
+  .conquest-tile-name-short { display: block; }
+  .conquest-tile-count { display: none; }
+}
+@media (max-width: 640px) {
+  .conquest-map { gap: 3px; padding: 10px; }
+  .conquest-tile-name-full { display: none; }
+  .conquest-tile-name-short { display: block; }
+  .conquest-tile-count { display: none; }
+  .conquest-list { grid-template-columns: minmax(0, 1fr); }
+}

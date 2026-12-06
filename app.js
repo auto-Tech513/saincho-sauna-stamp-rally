@@ -553,6 +553,11 @@ const VIEW_META = {
     title: "サ印ランキング TOP10 | サ印帳",
     description: "サ印帳のサ印数ランキング、訪問県、称号、行きたい候補を確認。サウナ仲間と記録を共有できます。",
   },
+  Conquest: {
+    path: "/conquest/",
+    title: "都道府県制覇 | サ印帳",
+    description: "サ印帳で押印したサウナのある都道府県をタイルマップで塗りつぶし、県ごとの訪問数を確認できます。",
+  },
   Gear: {
     path: "/gear/",
     title: "サウナグッズ30選 | サ印帳 Gear",
@@ -914,6 +919,9 @@ const el = {
   statsGrid: document.querySelector("#statsGrid"),
   prefBoard: document.querySelector("#prefBoard"),
   japanMap: document.querySelector("#japanMap"),
+  conquestSummary: document.querySelector("#conquestSummary"),
+  conquestMap: document.querySelector("#conquestMap"),
+  conquestList: document.querySelector("#conquestList"),
   visitLogSummary: document.querySelector("#visitLogSummary"),
   profileForm: document.querySelector("#profileForm"),
   profileNickname: document.querySelector("#profileNickname"),
@@ -1762,6 +1770,13 @@ function bindEvents() {
     const button = event.target.closest("[data-prefecture]");
     if (!button) return;
     selectedPrefecture = button.dataset.prefecture;
+    setView("Explore");
+  });
+
+  el.conquestList?.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-conquest-prefecture]");
+    if (!button) return;
+    selectedPrefecture = button.dataset.conquestPrefecture;
     setView("Explore");
   });
 
@@ -2626,6 +2641,10 @@ function renderAll() {
     renderStats();
     renderVisitLogSummary();
     renderShopPanel();
+    return;
+  }
+  if (activeView === "Conquest") {
+    renderConquest();
     return;
   }
   if (activeView === "Gear") {
@@ -3665,6 +3684,7 @@ const MENU_HERE_NAMES = {
   Facility: "施設詳細",
   Passport: "サ印（押印帳）",
   Stats: "サ活の記録",
+  Conquest: "都道府県制覇",
   Gear: "Gear",
   Stay: "サウナ合宿先",
   Contact: "掲載・お問い合わせ",
@@ -5100,6 +5120,61 @@ async function renderJapanMap() {
     title.textContent = `${pref.name} ${visited}/${total}湯`;
     if (!title.parentNode) node.prepend(title);
   });
+}
+
+// 都道府県制覇ビュー（第1段階）：押印のある都道府県をタイルマップで塗り、県ごとの訪問数を並べる。
+// state.visited は読み取り専用で使い、保存データの形式には一切触らない。
+// 升の配置はホームの制覇マップ（renderTileMap）と同一にして、利用者が覚えた並びを変えない。
+const CONQUEST_TILE_LAYOUT = [["北海道",12,0],["青森",12,1],["秋田",11,2],["岩手",12,2],["山形",11,3],["宮城",12,3],["石川",8,4],["富山",9,4],["新潟",10,4],["福島",11,4],["島根",3,5],["鳥取",4,5],["兵庫",5,5],["京都",6,5],["福井",7,5],["岐阜",8,5],["長野",9,5],["群馬",10,5],["栃木",11,5],["茨城",12,5],["山口",2,6],["広島",3,6],["岡山",4,6],["大阪",5,6],["奈良",6,6],["滋賀",7,6],["愛知",8,6],["山梨",9,6],["埼玉",10,6],["東京",11,6],["千葉",12,6],["佐賀",1,7],["福岡",2,7],["愛媛",3,7],["香川",4,7],["和歌山",5,7],["三重",6,7],["静岡",8,7],["神奈川",10,7],["長崎",0,8],["熊本",1,8],["大分",2,8],["高知",3,8],["徳島",4,8],["鹿児島",1,9],["宮崎",2,9],["沖縄",0,10]];
+
+function renderConquest() {
+  if (!el.conquestSummary || !el.conquestMap || !el.conquestList) return;
+  const visitedTotal = Object.keys(state.visited).length;
+  const countsByPref = countVisitedByPrefecture();
+  const candidatesByPref = countEligibleFacilitiesByPrefecture();
+  const wishlistPrefs = new Set();
+  for (const id of Object.keys(state.wishlist || {})) {
+    const facility = getFacilityById(id);
+    if (facility?.prefecture) wishlistPrefs.add(facility.prefecture);
+  }
+  const visitedPrefCount = PREFECTURES.filter((pref) => (countsByPref[pref.name] || 0) > 0).length;
+
+  el.conquestSummary.innerHTML = `
+    <div class="conquest-stat">
+      <span>塗った都道府県</span>
+      <strong>${visitedPrefCount}<small> / 47</small></strong>
+    </div>
+    <div class="conquest-stat">
+      <span>記録したサウナ</span>
+      <strong>${visitedTotal}<small> 件</small></strong>
+    </div>`;
+
+  const grid = new Map(CONQUEST_TILE_LAYOUT.map(([name, x, y]) => [`${x},${y}`, name]));
+  let html = "";
+  for (let y = 0; y <= 10; y++) {
+    for (let x = 0; x < 13; x++) {
+      const name = grid.get(`${x},${y}`);
+      if (!name) { html += `<span class="conquest-tile conquest-tile-empty" aria-hidden="true"></span>`; continue; }
+      // 升は短い県名（「東京」）、集計は施設の正式名（「東京都」）で数えているため、正式名に直して照合する（renderTileMap と同じ扱い）
+      const fullName = tilePrefectureName(name);
+      const count = countsByPref[fullName] || 0;
+      const cls = count > 0 ? "conquest-tile-stamped" : wishlistPrefs.has(fullName) ? "conquest-tile-wishlist" : "conquest-tile-unvisited";
+      const label = count > 0 ? `訪問済み ${count}件` : cls === "conquest-tile-wishlist" ? "行きたい施設がある" : "未訪問";
+      html += `<span class="conquest-tile ${cls}" title="${escapeAttr(fullName)}：${label}"><span class="conquest-tile-name-full">${escapeHtml(name)}</span><span class="conquest-tile-name-short" aria-hidden="true">${escapeHtml(name[0])}</span>${count > 0 ? `<span class="conquest-tile-count">${count}</span>` : ""}</span>`;
+    }
+  }
+  el.conquestMap.innerHTML = html;
+  el.conquestMap.setAttribute("aria-label", `制覇マップ：47都道府県のうち${visitedPrefCount}都道府県で押印済み、記録したサウナは${visitedTotal}件`);
+
+  el.conquestList.innerHTML = PREFECTURES.map((pref) => {
+    const count = countsByPref[pref.name] || 0;
+    const total = candidatesByPref[pref.name] || 0;
+    return `
+      <button class="conquest-row${count > 0 ? " conquest-row-visited" : ""}" type="button" data-conquest-prefecture="${escapeAttr(pref.name)}">
+        <strong>${escapeHtml(pref.name)}</strong>
+        <span>${count > 0 ? `訪問済み ${count}件` : "未訪問"}<span class="conquest-row-total">（対象 ${total}件）</span></span>
+      </button>`;
+  }).join("");
 }
 
 function renderPromotionCopyGrid() {

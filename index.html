@@ -661,6 +661,26 @@
           </details>
           </section>
 
+        <section class="view" id="viewConquest" aria-label="都道府県制覇">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">CONQUEST</p>
+              <h2>都道府県制覇</h2>
+            </div>
+          </div>
+          <p class="conquest-lead">行ったサウナのある都道府県が朱に染まります。47都道府県すべてを塗るのが全国制覇です。</p>
+          <div class="conquest-summary" id="conquestSummary"></div>
+          <div class="conquest-map" id="conquestMap" role="img" aria-label="都道府県制覇マップ"></div>
+          <div class="tile-map-legend conquest-legend" aria-label="地図の凡例">
+            <span><i class="legend-dot conquest-dot-stamped"></i>訪問済み</span>
+            <span><i class="legend-dot conquest-dot-wishlist"></i>行きたい施設がある県</span>
+            <span><i class="legend-dot conquest-dot-unvisited"></i>未訪問</span>
+          </div>
+          <h3 class="conquest-list-title">都道府県別の訪問数</h3>
+          <div class="conquest-list" id="conquestList"></div>
+          <p class="conquest-note">県名を選ぶと、その県の施設一覧（探す）を開きます。記録はこの端末の中だけに保存されています。</p>
+        </section>
+
         <section class="view" id="viewGear" aria-label="Gear">
           <div class="section-title">
             <div>
@@ -1107,6 +1127,7 @@
         <ul class="mb-list">
             <li><button type="button" class="mb-item" data-menu-view="Passport" data-menu-key="Passport"><span class="mb-item-name">サ印（押印帳）</span><span class="mb-item-desc">押した印を全県・県別にめくる</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
             <li><button type="button" class="mb-item" data-menu-view="Stats" data-menu-key="Stats"><span class="mb-item-name">サ活の記録</span><span class="mb-item-desc">押印数・県マスター・称号を見る</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
+            <li><button type="button" class="mb-item" data-menu-view="Conquest" data-menu-key="Conquest"><span class="mb-item-name">都道府県制覇</span><span class="mb-item-desc">塗った県と訪問数をタイルマップで見る</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
             <li><button type="button" class="mb-item" data-menu-view="Stats" data-menu-target="wishlistPanel"><span class="mb-item-name">行きたい</span><span class="mb-item-desc">次に行きたい施設の控え</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
             <li><button type="button" class="mb-item" data-menu-view="Stats" data-menu-target="favoritesPanel"><span class="mb-item-name">お気に入り</span><span class="mb-item-desc">気に入った施設の一覧</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
             <li><button type="button" class="mb-item" data-menu-view="Stats" data-menu-target="visitLogSummary"><span class="mb-item-name">サ活ログ</span><span class="mb-item-desc">セット数・時間・体感の自分用ログ</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
