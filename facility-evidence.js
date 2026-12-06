@@ -5824,7 +5824,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "大浴場、サウナは男女とも24時間利用可能（宿泊者）", "http://gloria-oita.com/facility"),
       factNov14("設備", "男女別天然温泉大浴場（内湯 男1・女1）とサウナ（男1・女1）。大分市中心部の地下より湧く天然温泉100%かけ流し", "http://gloria-oita.com/facility"),
       {"label":"利用条件","value":"宿泊のお客様はチェックアウトまで24時間入り放題。日帰り入浴（一般利用）も可能","sourceUrl":"http://gloria-oita.com/hot_spring","checkedAt":"2026-12-06"},
-    ],
+     {"label":"住所","value":"大分県大分市寿町11-31","sourceUrl":"http://gloria-oita.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"097-534-6421","sourceUrl":"http://gloria-oita.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"一般（2時間）男900円、女500円（消費税込）","sourceUrl":"http://gloria-oita.com/hot_spring","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-oita-3857", "si-oita-3875"], name: "別府温泉 杉乃井ホテル　大展望露天風呂 棚湯", officialUrl: "https://www.suginoi-hotel.com/facilities/tanayu.html",
@@ -5833,7 +5833,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "5段からなる湯船を棚田状に広げた大展望露天風呂「棚湯」。水着で入れる屋外型温泉アクアガーデン併設", "https://www.suginoi-hotel.com/facilities/tanayu.html"),
       factNov14("設備", "2023年7月1日の棚湯リニューアルでサウナエリアを拡充。サウナ室をロウリュウサウナに改修し、アロマ水による自動ロウリュウと光の演出を実施", "https://suginoi.orixhotelsandresorts.com/uploads/2023/06/release20230606.pdf"),
       factNov14("水風呂", "水風呂を新規設置し、外気浴スペースと一体化", "https://suginoi.orixhotelsandresorts.com/uploads/2023/06/release20230606.pdf"),
-    ],
+     {"label":"住所","value":"〒874-0822 大分県別府市観海寺1","sourceUrl":"https://www.suginoi-hotel.com/facilities/tanayu.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"0977-78-8888（予約センター）","sourceUrl":"https://www.suginoi-hotel.com/facilities/tanayu.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-miyazaki-867"], name: "カプセルルーム＆サウナ・マリノーヴァ", officialUrl: "https://www.hotel-marix.co.jp/marix/marinova/",
@@ -5922,7 +5922,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "一般入浴 大人600円、子供（小学生以下）300円、乳児（3歳未満）無料。一日入浴 大人1,000円、子供500円、乳児無料", "http://f-kamou.com/spa"),
       factNov14("営業時間", "露天風呂付き大浴場 8:00～20:00（入浴受付は19:00まで）", "http://f-kamou.com/spa"),
       factNov14("設備", "3つの源泉をミックスした源泉かけ流しの天然温泉（炭酸水素塩泉、pH7.83の弱アルカリ性）。大浴場には高温・低温の湯、サウナがあり、大露天風呂には信楽焼の湯船の殿湯・姫湯", "http://f-kamou.com/spa"),
-    ],
+     {"label":"住所","value":"〒899-5307 鹿児島県姶良市蒲生町久末434-1","sourceUrl":"http://f-kamou.com/spa","checkedAt":"2026-12-06"}, {"label":"電話","value":"0120-52-1218","sourceUrl":"http://f-kamou.com/spa","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-kagoshima-916"], name: "ふれあいセンターわくわく川辺", officialUrl: "https://wakuwakukawanabe.jimdosite.com/",
@@ -5954,7 +5954,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "大人（12歳以上）460円、中人（6歳以上）150円、小人（6歳未満）80円。入浴レンタルセット（タオル・バスタオル・シャンプー等）350円", "https://asikari-spa.com/"),
       factNov14("営業時間", "6:00〜24:00", "https://asikari-spa.com/"),
       factNov14("設備", "源泉かけ流しのひのき風呂・露天風呂・つぼ湯、ミストサウナ、ジャグジーなどの機能風呂。併設のお食事処あり", "https://asikari-spa.com/"),
-    ],
+     {"label":"住所","value":"鹿児島県鹿児島市若葉町45-1","sourceUrl":"https://asikari-spa.com/access/","checkedAt":"2026-12-06"}, {"label":"電話","value":"099-229-0800","sourceUrl":"https://asikari-spa.com/access/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム炭酸水素塩泉","sourceUrl":"https://asikari-spa.com/spa/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-kagoshima-907"], name: "一本桜温泉センター", status: "suspended", officialUrl: "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-51.php",
@@ -5994,7 +5994,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "14:00〜22:30", "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-48.php"),
       factNov14("定休日", "毎週月曜日", "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-48.php"),
       factNov14("設備", "サウナ・水風呂・うたせ・電気風呂・ジェットバス・気泡浴・鍵付きロッカー・マッサージ機・コインランドリー。大浴槽は麦飯石を利用した人工温泉", "https://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-48.php"),
-    ],
+     {"label":"住所","value":"〒890-0071 鹿児島県鹿児島市三和町64-16","sourceUrl":"https://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-48.php","checkedAt":"2026-12-06"}, {"label":"電話","value":"099-252-8330","sourceUrl":"https://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-48.php","checkedAt":"2026-12-06"}, {"label":"泉質","value":"人工温泉","sourceUrl":"https://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-48.php","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-kagoshima-908"], name: "郡元温泉", officialUrl: "http://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-52.php",
@@ -6003,7 +6003,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "5:30〜22:30", "http://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-52.php"),
       factNov14("定休日", "第2・第4木曜日（祝日の場合翌日）", "http://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-52.php"),
       factNov14("設備", "サウナ・水風呂・うたせ・電気風呂・ジェットバス・気泡浴・ジャグジー・寝風呂・岩風呂・浮風呂。泉質は塩化物泉", "http://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-52.php"),
-    ],
+     {"label":"住所","value":"〒890-0069 鹿児島県鹿児島市南郡元町3-1","sourceUrl":"https://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-52.php","checkedAt":"2026-12-06"}, {"label":"電話","value":"099-255-9357","sourceUrl":"https://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-52.php","checkedAt":"2026-12-06"}, {"label":"泉質","value":"塩化物泉","sourceUrl":"https://www.kagoshima-onsen1010.net/sento-map/kagoshima/korimoto/post-52.php","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-kagoshima-4556"], name: "古民家村家族湯 天空", officialUrl: "https://kazokuyu-tenku.com/",
@@ -6039,7 +6039,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "6:00〜22:00", "https://www.kagoshima-onsen1010.net/upload/files/kagoshimasentomap-2303a.pdf"),
       factNov14("定休日", "第2月曜日（祝日の場合第3月曜日）", "https://www.kagoshima-onsen1010.net/upload/files/kagoshimasentomap-2303a.pdf"),
       factNov14("設備", "サウナ・水風呂・うたせ・電気風呂・超音波・気泡浴・岩風呂・家族湯・休憩室。泉質は単純温泉（組合発行の銭湯地図の設備記号による）", "https://www.kagoshima-onsen1010.net/upload/files/kagoshimasentomap-2303a.pdf"),
-    ],
+     {"label":"住所","value":"〒891-0141 鹿児島県鹿児島市谷山中央6-35-20","sourceUrl":"https://www.kagoshima-onsen1010.net/sento-map/kagoshima/taniyama/post-53.php","checkedAt":"2026-12-06"}, {"label":"電話","value":"099-260-1010","sourceUrl":"https://www.kagoshima-onsen1010.net/sento-map/kagoshima/taniyama/post-53.php","checkedAt":"2026-12-06"}, {"label":"泉質","value":"単純泉","sourceUrl":"https://www.kagoshima-onsen1010.net/sento-map/kagoshima/taniyama/post-53.php","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-kagoshima-876"], name: "前田温泉 カジロが湯", officialUrl: "http://maedasangyo.com/",
@@ -6159,7 +6159,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "平日1時間1,300円から（時間制）", "https://everyday-sauna-tokyo.com/home"),
       factNov14("営業時間", "本館サウナ 6:00〜翌4:00（4:00〜6:00は清掃時間）。別館はなれは24時間営業", "https://everyday-sauna-tokyo.com/home"),
       factNov14("設備", "薪火サウナ、ケロ材を使用した「ケロ蒸喜乱舞」、瞑想特化型の蒸気サウナなど5種類のサウナ室を完備", "https://everyday-sauna-tokyo.com/home"),
-    ],
+     {"label":"住所","value":"〒261-0026 千葉県千葉市美浜区幕張西2丁目1-4","sourceUrl":"https://everyday-sauna-tokyo.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"043-239-7733","sourceUrl":"https://everyday-sauna-tokyo.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-nagano-46909"], name: "SAUNA TEN \"Birch and cloud forest\"", officialUrl: "https://koumi.gateauxkingdom.com/spa/sauna",
@@ -6787,7 +6787,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["温泉付き", "宿泊可"],
     facts: [
       factNov14("設備", "天然温泉を完備", "https://iconia.co.jp/hotel-mystays-premier-sapporo-park-hokkaido/"),
-     {"label":"住所","value":"〒064-0809 北海道札幌市中央区南9条西2-2-10","sourceUrl":"https://iconia.co.jp/hotel-mystays-premier-sapporo-park-hokkaido/","checkedAt":"2026-12-04"}, {"label":"電話","value":"011-512-3456","sourceUrl":"https://iconia.co.jp/hotel-mystays-premier-sapporo-park-hokkaido/","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒064-0809 北海道札幌市中央区南9条西2-2-10","sourceUrl":"https://iconia.co.jp/hotel-mystays-premier-sapporo-park-hokkaido/","checkedAt":"2026-12-04"}, {"label":"電話","value":"011-512-3456","sourceUrl":"https://iconia.co.jp/hotel-mystays-premier-sapporo-park-hokkaido/","checkedAt":"2026-12-04"}, {"label":"泉質","value":"ナトリウム塩化物冷鉱泉（温泉「パークサイド・スパ」）","sourceUrl":"https://iconia.co.jp/hotel-mystays-premier-sapporo-park-hokkaido/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"15:00〜25:00（入場は24:30まで）／5:30〜10:00（入場は9:30まで）","sourceUrl":"https://iconia.co.jp/onsen-hotel-mystays-premier-sapporo-park-hokkaido","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-hotel-routeinn-01"], name: "ルートイングランティア東海 Spa & Relaxation", officialUrl: "https://www.hotel-grantia.co.jp/tokai/", address: "〒476-0003 愛知県東海市荒尾町丸根1-21", city: "東海市",
@@ -7019,7 +7019,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "大浴場 15:00 - 25:00、6:00 - 9:00", "https://corp.gardenhotels.co.jp/pdf/MGH_News_20190618.pdf"),
       factNov14("設備", "最上階13階の大浴場「Roof Top Living Bath」。人工温泉の内湯や人工炭酸泉の露天風呂に加え、寝湯やスチームサウナを設けている", "https://corp.gardenhotels.co.jp/pdf/MGH_News_20190618.pdf"),
       factNov14("利用条件", "大浴場は宿泊者専用（日帰り入浴は不可）", "https://corp.gardenhotels.co.jp/pdf/MGH_News_20190618.pdf"),
-    ],
+     {"label":"住所","value":"〒812-0011 福岡県福岡市博多区博多駅前2-8-15","sourceUrl":"https://www.gardenhotels.co.jp/fukuoka-gion/","checkedAt":"2026-12-06"}, {"label":"電話","value":"092-414-3131","sourceUrl":"https://www.gardenhotels.co.jp/fukuoka-gion/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-tokyo-suehiroyu"], name: "すえひろ湯", officialUrl: "https://suehiroyu.tokyo/",
@@ -7076,7 +7076,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label":"料金","value":"大人550円（2026年11月10日付の入浴料金変更のお知らせによる現行料金。旧料金は大人490円だった）","sourceUrl":"https://notsuke-tai.com/index.html","checkedAt":"2026-12-06"},
       factNov14("営業時間", "11:00～22:00（受付終了時間21:30）", "https://notsuke-tai.com/index.html"),
       factNov14("定休日", "無休（年末年始は営業時間が変更になるため要問合せ）", "https://notsuke-tai.com/index.html"),
-    ],
+     {"label":"住所","value":"北海道北見市ひかり野3丁目2-4","sourceUrl":"https://notsuke-tai.com/index.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"0157-69-4126","sourceUrl":"https://notsuke-tai.com/index.html","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム一硫酸塩・塩化物泉","sourceUrl":"https://notsuke-tai.com/index.html","checkedAt":"2026-12-06"}, {"label":"設備","value":"遠赤外線の効果で身体の芯まで温まるサウナ","sourceUrl":"https://notsuke-tai.com/bath.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-iwate-68"], name: "一関温泉 山桜 桃の湯", officialUrl: "https://www.momonoyu.co.jp/",
