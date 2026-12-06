@@ -7657,7 +7657,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ids: ["st-yamaguchi-3653", "si-3631"], name: "海眺の宿 あいお荘", officialUrl: "http://www.aioso.com/spa/", status: "suspended",
     features: [],
     facts: [
-      factNov14("営業状況", "休館中（山口市所有の国民宿舎秋穂荘。指定管理者の解散に伴い2026年8月31日で営業を終え、9月1日から当分の間利用休止。山口市と運営者が会見で発表）", "https://newsdig.tbs.co.jp/articles/tys/2850012?display=1"),
+      {"label":"営業状況","value":"運営会社の（株）あいおは、令和8年8月31日をもって「海眺の宿あいお荘」の運営業務を終了した（公式サイトの令和8年8月1日付のお知らせ）。再開・後継運営者の告知はない","sourceUrl":"http://www.aioso.com/","checkedAt":"2026-12-06"},
       {"label":"住所","value":"〒754-1101 山口県山口市秋穂東768-13","sourceUrl":"http://www.aioso.com/spa/","checkedAt":"2026-12-04"}, {"label":"電話","value":"083-984-2201","sourceUrl":"http://www.aioso.com/spa/","checkedAt":"2026-12-04"}],
   },
   {
@@ -69461,9 +69461,9 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "営業時間",
-        "value": "営業時間は9時～17時です。",
-        "sourceUrl": "https://www.ono-kankou.jp/spot/urarakan",
-        "checkedAt": "2026-11-29"
+        "value": "令和8年4月1日から営業時間を変更。3月から11月は正午から午後9時（最終受付午後8時30分）、12月から2月は正午から午後7時（最終受付午後6時30分。12月31日・1月2日・1月3日は午後5時まで）",
+        "sourceUrl": "http://www.city.ono.fukui.jp/kanko/kanko-joho/guide/urarakan.html",
+        "checkedAt": "2026-12-06"
       }
     ]
   },
