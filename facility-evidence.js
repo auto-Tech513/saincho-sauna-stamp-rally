@@ -10521,7 +10521,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: [],
     facts: [
       { label: "設備", value: "サウナとマッサージを完備", sourceUrl: "http://hananoyu-hiburan.com/", checkedAt: "2026-11-22" },
-    ],
+     {"label":"住所","value":"〒802-0064 福岡県北九州市小倉北区片野4丁目1-8 フィオレンティーナ2階","sourceUrl":"https://hananoyu-hiburan.com/access/","checkedAt":"2026-12-06"}, {"label":"電話","value":"093-921-5626","sourceUrl":"https://hananoyu-hiburan.com/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"6:00〜深夜1:00（最終受付 24:00）","sourceUrl":"https://hananoyu-hiburan.com/guide/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://hananoyu-hiburan.com/guide/","checkedAt":"2026-12-06"}, {"label":"料金","value":"入浴料：大人800円／子供（3歳以上小学生以下）380円","sourceUrl":"https://hananoyu-hiburan.com/charge/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-miyagi-capsule-spa-replus"], name: "Capsule & Spa Re.Plus", officialUrl: "https://capsulespa-replus.com/",
