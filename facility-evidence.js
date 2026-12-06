@@ -53822,7 +53822,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   {"ids":["si-7602"],"name":"レフ熊本 by ベッセルホテルズ","officialUrl":"https://www.vessel-hotel.jp/ref/kumamoto","features":[],"facts":[{"label":"住所","value":"〒860-0803 熊本県熊本市中央区新市街7番2号","sourceUrl":"https://www.vessel-hotel.jp/ref/kumamoto","checkedAt":"2026-11-29"},{"label":"設備","value":"ドライサウナとミストサウナがある大浴場を備える","sourceUrl":"https://www.vessel-hotel.jp/ref/kumamoto","checkedAt":"2026-11-29"},{"label":"電話","value":"096-328-7777","sourceUrl":"https://www.vessel-hotel.jp/ref/kumamoto","checkedAt":"2026-11-29"}]},
   {"ids":["si-12891"],"name":"THIRD石垣島 プライベートサウナ","officialUrl":"https://sauna.hotelthird.com","features":[],"facts":[{"label":"設備","value":"海が一望できるプライベートサウナ「ChillholicSauna」。石垣島にたった一つのサウナ付きスイートルームで、全面ガラス張りのサウナから石垣の海を眺められる。サウナ室は100℃まで上がる","sourceUrl":"https://sauna.hotelthird.com","checkedAt":"2026-11-29"}, {"label":"住所","value":"〒907-0012 沖縄県石垣市美崎町4-7（HOTEL THIRD ISHIGAKI 内）","sourceUrl":"https://sauna.hotelthird.com/dayuse","checkedAt":"2026-12-06"}, {"label":"電話","value":"098-083-6366","sourceUrl":"https://sauna.hotelthird.com/dayuse","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"13:00〜20:00（1回の利用は120分）","sourceUrl":"https://sauna.hotelthird.com/dayuse","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り利用は1〜2名30,000円・3名33,300円・4名36,600円（税込）。最大4名まで、1日最大2組","sourceUrl":"https://sauna.hotelthird.com/dayuse","checkedAt":"2026-12-06"}]},
   {"ids":["si-fukui-80703"],"name":"さんくさうな","officialUrl":"https://sankusauna.com","features":[],"facts":[{"label":"住所","value":"〒915-0076 福井県越前市国府1丁目124-3","sourceUrl":"https://sankusauna.com","checkedAt":"2026-11-29"},{"label":"営業時間","value":"土・日曜10:00-23:00（最終受付22:00）","sourceUrl":"https://sankusauna.com","checkedAt":"2026-11-29"},{"label":"設備","value":"フィンランド式バレルサウナ専門店","sourceUrl":"https://sankusauna.com","checkedAt":"2026-11-29"},{"label":"電話","value":"0778-67-7371","sourceUrl":"https://sankusauna.com","checkedAt":"2026-11-29"}]},
-  {"ids":["si-tottori-11328"],"name":"ペンションあすか","officialUrl":"https://www.instagram.com/asuka.2637","features":[],"facts":[{"label":"設備","value":"完全貸切サウナの宿。鳥取県産レッドシリカ使用の本格サウナがあり、ジャグジー＆外気浴スペースを完備。オーガニック料理で心身を整える宿とされる","sourceUrl":"https://www.instagram.com/asuka.2637","checkedAt":"2026-11-29"}]},
+  {"ids":["si-tottori-11328"],"name":"ペンションあすか","officialUrl":"https://daisen-asuka.com/","features":[],"facts":[{"label":"設備","value":"完全貸切サウナの宿。鳥取県産レッドシリカ使用の本格サウナがあり、ジャグジー＆外気浴スペースを完備。オーガニック料理で心身を整える宿とされる","sourceUrl":"https://www.instagram.com/asuka.2637","checkedAt":"2026-11-29"}, {"label":"住所","value":"〒689-4213 鳥取県西伯郡伯耆町金屋谷1692-4","sourceUrl":"https://daisen-asuka.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0859-52-3900","sourceUrl":"https://daisen-asuka.com/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"日帰りサウナ（2時間貸切制）の開始時刻は8:00〜・10:30〜・13:00〜・15:30〜・18:00〜・20:30〜","sourceUrl":"https://daisen-asuka.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰りサウナ：1名利用4,800円/人、2〜10名3,500円/人（税込）","sourceUrl":"https://daisen-asuka.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"日帰りサウナは2時間貸切制です","sourceUrl":"https://daisen-asuka.com/","checkedAt":"2026-12-06"}]},
   {"ids":["st-shiga-4436"],"name":"サウナあど川","officialUrl":"http://www.adogawasportscenter.com/rest/index.html","features":[],"facts":[{"label":"設備","value":"サウナあど川のご案内ページがある施設。スポーツでいい汗をかいたあとはサウナがいちばん、と案内されている","sourceUrl":"http://www.adogawasportscenter.com/rest/index.html","checkedAt":"2026-11-29"}, {"label":"住所","value":"〒520-1221 滋賀県高島市安曇川町青柳1838","sourceUrl":"http://www.adogawasportscenter.com/company.html","checkedAt":"2026-12-04"}, {"label":"電話","value":"0740-32-3000","sourceUrl":"http://www.adogawasportscenter.com/company.html","checkedAt":"2026-12-04"}]},
   {"ids":["si-2951"],"name":"三興湯","officialUrl":"http://bccweb.bai.ne.jp/sankouyu/index.html","features":[],"facts":[{"label":"住所","value":"兵庫県尼崎市武庫之里2-30-18","sourceUrl":"http://bccweb.bai.ne.jp/sankouyu/index.html","checkedAt":"2026-11-29"},{"label":"設備","value":"ラドン風呂・ラドンスチーム・遠赤外線サウナ・高温サウナ・水風呂がある大型公衆浴場。大型露天風呂完備で駐車場60台駐車可能。ヒマラヤ岩塩を軟水とミックスした岩塩軟水風呂を提供","sourceUrl":"http://bccweb.bai.ne.jp/sankouyu/index.html","checkedAt":"2026-11-29"},{"label":"電話","value":"06-6431-1887","sourceUrl":"http://bccweb.bai.ne.jp/sankouyu/index.html","checkedAt":"2026-11-29"}]},
   {"ids":["si-84072"],"name":"しずの湯 相模原","officialUrl":"https://shizunoyu.com/","features":[],"facts":[{"label":"住所","value":"〒252-0001 神奈川県座間市相模が丘3丁目67-10（小田急小田原線「小田急相模原駅」より徒歩約12分、無料駐車場12台まで）","sourceUrl":"https://shizunoyu.com/","checkedAt":"2026-11-29"},{"label":"営業時間","value":"月・火曜13:00-23:30、水・木・金曜13:00-26:00、土・日・祝9:00-26:00。レディースデーは15:00-25:00。最終入館は閉店時刻の30分前","sourceUrl":"https://shizunoyu.com/","checkedAt":"2026-11-29"},{"label":"料金","value":"一律1,480円（タオル込）。24:00以降の精算は深夜料金として+500円","sourceUrl":"https://shizunoyu.com/","checkedAt":"2026-11-29"},{"label":"設備","value":"サウナ室がある","sourceUrl":"https://shizunoyu.com/","checkedAt":"2026-11-29"},{"label":"利用条件","value":"男性専用施設（レディースデーを除く）。レディースデーは毎月開催日が異なる","sourceUrl":"https://shizunoyu.com/","checkedAt":"2026-11-29"}]},
@@ -59845,7 +59845,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://capsule-plus.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"〒220-0004 神奈川県横浜市西区北幸2-1-5","sourceUrl":"https://capsule-plus.jp/yokohama","checkedAt":"2026-12-06"}, {"label":"電話","value":"050-1807-3375","sourceUrl":"https://capsule-plus.jp/yokohama","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"サウナ・大浴場 15:00〜翌11:00（11:00〜15:00は館内清掃時間）","sourceUrl":"https://capsule-plus.jp/yokohama","checkedAt":"2026-12-06"}, {"label":"料金","value":"大浴場・サウナのみの利用は90分プラン1,000円（夜間・土日祝1,200円）、180分プラン1,500円（夜間・土日祝1,700円）","sourceUrl":"https://capsule-plus.jp/yokohama","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"大浴場・サウナは男性専用です（女性向けに個室シャワーブースを用意）。6歳以上からご利用いただけます","sourceUrl":"https://capsule-plus.jp/yokohama","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -69192,7 +69192,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.seiryuen.jp/onsen/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"長野県下伊那郡松川町大島2784-1","sourceUrl":"https://seiryuen.jp/dayuse/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0265-36-2000","sourceUrl":"https://seiryuen.jp/dayuse/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"日帰り温泉 10:00〜20:00（20:30退館）","sourceUrl":"https://seiryuen.jp/dayuse/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）600円／3歳以上小学生まで300円","sourceUrl":"https://seiryuen.jp/dayuse/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"肌にやさしい無色透明のアルカリ性単純温泉","sourceUrl":"https://seiryuen.jp/dayuse/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"小学生以下の方はサウナはご利用いただけません","sourceUrl":"https://seiryuen.jp/dayuse/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -98104,7 +98104,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.morino-hotel.com/hot_spring/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"〒034-0303 青森県十和田市法量字焼山36番20","sourceUrl":"http://www.morino-hotel.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0176-70-5000","sourceUrl":"http://www.morino-hotel.com/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"泉質は、さらりとしていて湯触りがやわらか","sourceUrl":"http://www.morino-hotel.com/","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"2026年11月23日〜2027年3月31日（予定）は冬季休館","sourceUrl":"http://www.morino-hotel.com/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -107745,7 +107745,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://do-c.jp/stay-services",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"利用条件","value":"サウナは日帰りのご利用も可能です（予約不要）","sourceUrl":"https://do-c.jp/locations/tokyo","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
