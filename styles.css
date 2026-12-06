@@ -12063,3 +12063,93 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
   .conquest-tile-count { display: none; }
   .conquest-list { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* サ活ログ詳細記録（第2・3段階）：時間帯・金額の任意記録と月ごと／全期間の集計。色は既存トークンのみを使う */
+.activity-optional-note {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: var(--text-xs);
+  line-height: 1.6;
+}
+.visit-log-detail-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.visit-log-slot {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  line-height: 1.6;
+  background: var(--primary-soft);
+  color: var(--ink);
+}
+.visit-log-slot-night {
+  background: var(--accent);
+  color: #fff;
+}
+.visit-log-cost {
+  font-weight: 700;
+}
+.visit-log-cost-toggle {
+  min-height: 44px;
+  padding: 6px 14px;
+  border: var(--hairline);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  cursor: pointer;
+}
+.visit-log-period,
+.visit-log-monthly {
+  margin-top: 18px;
+}
+.visit-log-period h4,
+.visit-log-monthly h4 {
+  margin: 0 0 8px;
+  font-size: var(--text-md);
+}
+.visit-log-period-range {
+  margin: 0 0 10px;
+  color: var(--ink-soft);
+  font-size: var(--text-xs);
+}
+.visit-log-period-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.visit-log-period-grid div {
+  display: grid;
+  gap: 2px;
+  padding: 12px 14px;
+  background: #eef6f2;
+  border-radius: var(--radius-m);
+  min-width: 0;
+}
+.visit-log-period-grid strong {
+  font-size: 1.05rem;
+  overflow-wrap: anywhere;
+}
+.visit-log-period-grid span {
+  color: var(--ink-soft);
+  font-size: var(--text-xs);
+}
+.visit-log-month {
+  margin-top: 12px;
+}
+.visit-log-month h5 {
+  margin: 0 0 8px;
+  font-size: var(--text-sm, 0.9rem);
+}
+.visit-log-monthly-note {
+  margin: 10px 0 0;
+  color: var(--ink-soft);
+  font-size: var(--text-xs);
+}

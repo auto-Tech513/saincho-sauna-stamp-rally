@@ -17,6 +17,10 @@ const SHARED_FACILITIES_ENDPOINT = "./api/facilities";
 const REVIEWS_ENDPOINT = "./api/reviews";
 const CONTACT_ENDPOINT = "./api/contact";
 const PROFILE_KEY = "saincho-profile-v1";
+const VISIT_LOG_TIME_SLOTS = ["morning", "daytime", "night"];
+const VISIT_LOG_TIME_SLOT_LABELS = { morning: "朝", daytime: "昼", night: "夜" };
+const VISIT_LOG_COST_KEYS = ["admission", "food", "other"];
+const VISIT_LOG_COST_LABELS = { admission: "入館料", food: "飲食", other: "その他" };
 const RANKING_ENDPOINT = "./api/ranking";
 const COMMUNITY_ENDPOINT = "./api/community";
 const PUSH_ENDPOINT = "./api/push";
@@ -1638,6 +1642,12 @@ function bindEvents() {
       dismissBackupHint();
       return;
     }
+    if (button.dataset.action === "toggle-visit-log-costs") {
+      settings.hideVisitLogCosts = !visitLogCostsHidden();
+      saveSettings();
+      renderVisitLogSummary();
+      return;
+    }
     if (button.dataset.action === "first-steps-passport") {
       dismissFirstSteps();
       track("first_steps_click", { choice: "passport" });
@@ -1721,7 +1731,11 @@ function bindEvents() {
     if (button.dataset.action === "edit-activity") {
       const log = (state.visitLogs[facility.id] || []).find(item => item.id === button.dataset.logId);
       if (log) {
-        activityDrafts.set(facility.id, { ...createActivityDraft(facility, { fresh: true }), ...log, text: log.note, logId: log.id, recordVisit: true });
+        activityDrafts.set(facility.id, {
+          ...createActivityDraft(facility, { fresh: true }), ...log, text: log.note, logId: log.id, recordVisit: true,
+          timeSlot: log.timeSlot || "",
+          costAdmission: log.costs?.admission ?? "", costFood: log.costs?.food ?? "", costOther: log.costs?.other ?? "",
+        });
         facilityDetailTab = "note";
         renderFacilityDetail();
         el.main.scrollTo({ top: 0, behavior: "instant" });
@@ -4567,6 +4581,7 @@ function createActivityDraft(facility, { fresh = false } = {}) {
   return {
     text: fresh ? "" : (memoDrafts[facility.id] ?? state.facilityMemos[facility.id]?.text ?? ""),
     date: getLocalDateInputValue(), sets: "3", saunaMinutes: "8", waterMinutes: "1", restMinutes: "8", feeling: "4",
+    timeSlot: "", costAdmission: "", costFood: "", costOther: "",
     recordVisit: false, publish: false, rating: "5", nickname: profile.nickname || "", logId: "", createdAt: "",
   };
 }
@@ -4587,6 +4602,9 @@ function renderActivityNotebook(facility) {
         <legend>今回のサ活</legend>
         <label class="activity-date"><span>訪問日</span><input type="date" name="date" value="${escapeAttr(draft.date)}" required /></label>
         ${[["sets","セット数",1,8,1],["saunaMinutes","サウナ（分）",1,40,1],["waterMinutes","水風呂（分）",0,10,0.5],["restMinutes","休憩（分）",0,40,1],["feeling","体感（1〜5）",1,5,1]].map(([name,label,min,max,step]) => `<label><span>${label}</span><input type="number" inputmode="${step === 0.5 ? "decimal" : "numeric"}" name="${name}" min="${min}" max="${max}" step="${step}" required value="${escapeAttr(String(draft[name]))}" /></label>`).join("")}
+        <label><span>時間帯（任意）</span><select name="timeSlot">${[["","選択しない"],["morning","朝"],["daytime","昼"],["night","夜"]].map(([value,label]) => `<option value="${value}" ${draft.timeSlot === value ? "selected" : ""}>${label}</option>`).join("")}</select></label>
+        ${[["costAdmission","入館料（円・任意）"],["costFood","飲食（円・任意）"],["costOther","その他（円・任意）"]].map(([name,label]) => `<label><span>${label}</span><input type="number" inputmode="numeric" name="${name}" min="0" max="999999" step="1" value="${escapeAttr(String(draft[name] ?? ""))}" placeholder="空欄なら記録しない" /></label>`).join("")}
+        <p class="activity-optional-note">時間帯と金額は任意です。空欄のまま保存でき、記録した金額は「記録」画面の集計でだけ使います（公開しません）。</p>
       </fieldset>
       <label class="notebook-toggle"><input type="checkbox" name="publish" ${draft.publish ? "checked" : ""} /><span>この感想を口コミとして公開する</span></label>
       <fieldset class="activity-public" ${!draft.publish ? "hidden disabled" : ""}>
@@ -4600,15 +4618,27 @@ function renderActivityNotebook(facility) {
     </form>
     ${memo ? `<details class="facility-disclosure"><summary>保存済みメモの管理</summary><p>${escapeHtml(memo.text)}</p><button class="tiny-undo-button" type="button" data-action="delete-note" data-id="${id}">メモを削除</button></details>` : ""}
     <details class="facility-disclosure activity-history"><summary>保存済みのサ活（${logs.length}件）</summary>
-      <div class="visit-log-list">${logs.length ? logs.map(log => `<article><strong>${escapeHtml(log.date)} · ${log.sets}セット · 体感${log.feeling}/5</strong><p>サウナ${log.saunaMinutes}分 / 水風呂${log.waterMinutes}分 / 休憩${log.restMinutes}分</p>${log.note ? `<p class="visit-log-note">${escapeHtml(log.note)}</p>` : ""}<div class="visit-log-actions"><button type="button" data-action="edit-activity" data-id="${id}" data-log-id="${escapeAttr(log.id)}">編集</button><button class="visit-log-share-button" type="button" data-action="share-visit-log" data-id="${id}" data-log-id="${escapeAttr(log.id)}">画像で共有</button><button class="tiny-undo-button" type="button" data-action="delete-visit-log" data-id="${id}" data-log-id="${escapeAttr(log.id)}">削除</button></div></article>`).join("") : "<p>保存済みの訪問記録はありません。</p>"}</div>
+      <div class="visit-log-list">${logs.length ? logs.map(log => `<article><strong>${escapeHtml(log.date)} · ${log.sets}セット · 体感${log.feeling}/5</strong><p>サウナ${log.saunaMinutes}分 / 水風呂${log.waterMinutes}分 / 休憩${log.restMinutes}分</p>${renderVisitLogDetailLine(log)}${log.note ? `<p class="visit-log-note">${escapeHtml(log.note)}</p>` : ""}<div class="visit-log-actions"><button type="button" data-action="edit-activity" data-id="${id}" data-log-id="${escapeAttr(log.id)}">編集</button><button class="visit-log-share-button" type="button" data-action="share-visit-log" data-id="${id}" data-log-id="${escapeAttr(log.id)}">画像で共有</button><button class="tiny-undo-button" type="button" data-action="delete-visit-log" data-id="${id}" data-log-id="${escapeAttr(log.id)}">削除</button></div></article>`).join("") : "<p>保存済みの訪問記録はありません。</p>"}</div>
     </details>`;
+}
+
+// 金額は全て任意：入力された項目だけを内訳として返す。全て空なら null（未記録）にする
+function buildVisitLogCostsFromDraft(draft) {
+  const costs = {};
+  for (const [field, key] of [["costAdmission", "admission"], ["costFood", "food"], ["costOther", "other"]]) {
+    const raw = String(draft[field] ?? "").trim();
+    if (raw === "") continue;
+    const amount = Number(raw);
+    if (Number.isFinite(amount) && amount >= 0) costs[key] = amount;
+  }
+  return Object.keys(costs).length ? costs : null;
 }
 
 function rememberActivityDraft(form) {
   const previous = activityDrafts.get(form.dataset.activityForm) || {};
   const value = name => form.elements.namedItem(name)?.value || "";
   const draft = { ...previous, dirty: true };
-  for (const name of ["text", "date", "sets", "saunaMinutes", "waterMinutes", "restMinutes", "feeling", "nickname", "rating"]) draft[name] = value(name);
+  for (const name of ["text", "date", "sets", "saunaMinutes", "waterMinutes", "restMinutes", "feeling", "timeSlot", "costAdmission", "costFood", "costOther", "nickname", "rating"]) draft[name] = value(name);
   draft.recordVisit = Boolean(form.elements.namedItem("recordVisit")?.checked);
   draft.publish = Boolean(form.elements.namedItem("publish")?.checked);
   activityDrafts.set(form.dataset.activityForm, draft);
@@ -4643,7 +4673,10 @@ async function saveActivityNote(facility, button) {
   if (draft.recordVisit) {
     draft.logId ||= createClientId();
     draft.createdAt ||= now;
-    const log = normalizeVisitLog({ ...draft, id: draft.logId, note: text, createdAt: draft.createdAt });
+    const log = normalizeVisitLog({
+      ...draft, id: draft.logId, note: text, createdAt: draft.createdAt,
+      costs: buildVisitLogCostsFromDraft(draft), timeSlot: draft.timeSlot || "",
+    });
     state.visitLogs[facility.id] = [log, ...(previousLogs || []).filter(item => item.id !== log.id)].slice(0, 24);
   }
   try { saveState(); } catch {
@@ -4717,6 +4750,73 @@ function deleteVisitLog(facility, logId) {
   showToast("サ活ログを削除しました");
 }
 
+function formatYen(amount) {
+  return `¥${Math.round(Number(amount) || 0).toLocaleString("ja-JP")}`;
+}
+
+function visitLogCostsHidden() {
+  return settings.hideVisitLogCosts === true;
+}
+
+// 履歴1件分の「時間帯・金額」表示。記録のない項目・非表示設定の金額は何も出さない（旧データの表示は従来どおり）
+function renderVisitLogDetailLine(log) {
+  const parts = [];
+  if (log.timeSlot && VISIT_LOG_TIME_SLOT_LABELS[log.timeSlot]) {
+    parts.push(`<span class="visit-log-slot visit-log-slot-${escapeAttr(log.timeSlot)}">${VISIT_LOG_TIME_SLOT_LABELS[log.timeSlot]}</span>`);
+  }
+  const total = visitLogCostTotal(log);
+  if (total !== null && !visitLogCostsHidden()) {
+    const breakdown = VISIT_LOG_COST_KEYS
+      .filter((key) => log.costs[key] !== undefined)
+      .map((key) => `${VISIT_LOG_COST_LABELS[key]} ${formatYen(log.costs[key])}`)
+      .join(" / ");
+    parts.push(`<span class="visit-log-cost">合計 ${formatYen(total)}${breakdown ? `（${breakdown}）` : ""}</span>`);
+  }
+  return parts.length ? `<p class="visit-log-detail-line">${parts.join("")}</p>` : "";
+}
+
+// 集計：金額の平均は「金額を記録したログ」だけを分母にする（未記録を0円として混ぜない）
+function summarizeVisitLogs(logs) {
+  const summary = {
+    count: logs.length,
+    sets: 0,
+    saunaMinutes: 0,
+    costTotal: 0,
+    costCount: 0,
+    slots: { morning: 0, daytime: 0, night: 0 },
+  };
+  for (const log of logs) {
+    summary.sets += Number(log.sets) || 0;
+    summary.saunaMinutes += Number(log.saunaMinutes) || 0;
+    const total = visitLogCostTotal(log);
+    if (total !== null) {
+      summary.costTotal += total;
+      summary.costCount += 1;
+    }
+    if (VISIT_LOG_TIME_SLOTS.includes(log.timeSlot)) summary.slots[log.timeSlot] += 1;
+  }
+  summary.costAverage = summary.costCount ? summary.costTotal / summary.costCount : null;
+  return summary;
+}
+
+function renderVisitLogPeriodRows(summary, { showCount = true } = {}) {
+  const hidden = visitLogCostsHidden();
+  const slotText = VISIT_LOG_TIME_SLOTS
+    .map((slot) => `${VISIT_LOG_TIME_SLOT_LABELS[slot]} ${summary.slots[slot]}回`)
+    .join(" · ");
+  const costText = hidden
+    ? "金額は非表示中"
+    : summary.costCount
+      ? `合計 ${formatYen(summary.costTotal)} · 1回あたり平均 ${formatYen(summary.costAverage)}（金額を記録した${summary.costCount}回分）`
+      : "金額の記録なし";
+  return `
+    ${showCount ? `<div><strong>${summary.count}回</strong><span>サ活の回数</span></div>` : ""}
+    <div><strong>${summary.sets}セット</strong><span>セット数 合計</span></div>
+    <div><strong>${summary.saunaMinutes}分</strong><span>サウナ時間 合計</span></div>
+    <div><strong>${escapeHtml(costText)}</strong><span>使った金額</span></div>
+    <div><strong>${escapeHtml(slotText)}</strong><span>時間帯の回数</span></div>`;
+}
+
 function renderVisitLogSummary() {
   if (!el.visitLogSummary) return;
   const entries = Object.entries(state.visitLogs)
@@ -4728,9 +4828,28 @@ function renderVisitLogSummary() {
   }
   const averageSets = (entries.reduce((sum, log) => sum + log.sets, 0) / entries.length).toFixed(1);
   const averageFeeling = (entries.reduce((sum, log) => sum + log.feeling, 0) / entries.length).toFixed(1);
+  const allSummary = summarizeVisitLogs(entries);
+  const monthKeys = [...new Set(entries.map((log) => log.date.slice(0, 7)))].sort().reverse();
+  const shownMonths = monthKeys.slice(0, 6);
+  const firstDate = entries[entries.length - 1].date;
+  const lastDate = entries[0].date;
   el.visitLogSummary.innerHTML = `
-    <div class="panel-head"><div><p class="eyebrow">PRIVATE LOG</p><h3>サ活ログ</h3></div><span>${entries.length}回</span></div>
+    <div class="panel-head"><div><p class="eyebrow">PRIVATE LOG</p><h3>サ活ログ</h3></div><span>${entries.length}回</span><button type="button" class="visit-log-cost-toggle" data-action="toggle-visit-log-costs" aria-pressed="${visitLogCostsHidden()}">${visitLogCostsHidden() ? "金額を表示" : "金額を隠す"}</button></div>
     <div class="visit-log-metrics"><div><strong>${averageSets}</strong><span>平均セット</span></div><div><strong>${averageFeeling}</strong><span>平均体感 / 5</span></div></div>
+    <div class="visit-log-period">
+      <h4>これまでのまとめ</h4>
+      <p class="visit-log-period-range">${escapeHtml(firstDate)} 〜 ${escapeHtml(lastDate)} の記録</p>
+      <div class="visit-log-period-grid">${renderVisitLogPeriodRows(allSummary)}</div>
+    </div>
+    <div class="visit-log-monthly">
+      <h4>月ごとのまとめ</h4>
+      ${shownMonths.map((key) => {
+        const [year, month] = key.split("-");
+        const monthSummary = summarizeVisitLogs(entries.filter((log) => log.date.startsWith(key)));
+        return `<article class="visit-log-month"><h5>${escapeHtml(year)}年${Number(month)}月</h5><div class="visit-log-period-grid">${renderVisitLogPeriodRows(monthSummary)}</div></article>`;
+      }).join("")}
+      ${monthKeys.length > shownMonths.length ? `<p class="visit-log-monthly-note">直近${shownMonths.length}か月分を表示しています（記録のある月は全${monthKeys.length}か月）。</p>` : ""}
+    </div>
     <div class="visit-log-recent">${entries.slice(0, 5).map((log) => {
       const facility = getFacilityById(log.facilityId);
       return `<article class="visit-log-recent-item">
@@ -8005,10 +8124,27 @@ function normalizeVisitLogs(value) {
   }).filter(([, logs]) => logs.length));
 }
 
+// 金額の内訳は任意記録：数値として有効な項目だけを残し、1つも無ければキー自体を持たない（未記録と0円を区別する）
+function normalizeVisitLogCosts(value) {
+  if (!isPlainObject(value)) return null;
+  const costs = {};
+  for (const key of VISIT_LOG_COST_KEYS) {
+    const amount = Number(value[key]);
+    if (Number.isFinite(amount) && amount >= 0) costs[key] = Math.min(999999, Math.round(amount));
+  }
+  return Object.keys(costs).length ? costs : null;
+}
+
+function visitLogCostTotal(log) {
+  if (!log?.costs) return null;
+  return VISIT_LOG_COST_KEYS.reduce((sum, key) => sum + (Number(log.costs[key]) || 0), 0);
+}
+
 function normalizeVisitLog(value) {
   if (!value || typeof value !== "object") return null;
   const date = typeof value.date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value.date) ? value.date : "";
   if (!date) return null;
+  const costs = normalizeVisitLogCosts(value.costs);
   return {
     id: typeof value.id === "string" && value.id ? value.id.slice(0, 80) : createClientId(),
     date,
@@ -8017,6 +8153,8 @@ function normalizeVisitLog(value) {
     waterMinutes: Math.max(0, Math.min(10, Number(value.waterMinutes) || 0)),
     restMinutes: Math.max(0, Math.min(40, Number(value.restMinutes) || 0)),
     feeling: Math.max(1, Math.min(5, Math.round(Number(value.feeling) || 3))),
+    ...(costs ? { costs } : {}),
+    ...(VISIT_LOG_TIME_SLOTS.includes(value.timeSlot) ? { timeSlot: value.timeSlot } : {}),
     note: typeof value.note === "string" ? value.note.trim().slice(0, 280) : "",
     createdAt: typeof value.createdAt === "string" ? value.createdAt : new Date().toISOString(),
   };
@@ -8105,9 +8243,9 @@ function loadSettings() {
   try {
     const stored = localStorage.getItem(SETTINGS_KEY) || localStorage.getItem(LEGACY_SETTINGS_KEY);
     const value = JSON.parse(stored);
-    return { vibration: value?.vibration !== false };
+    return { vibration: value?.vibration !== false, hideVisitLogCosts: value?.hideVisitLogCosts === true };
   } catch {
-    return { vibration: true };
+    return { vibration: true, hideVisitLogCosts: false };
   }
 }
 
