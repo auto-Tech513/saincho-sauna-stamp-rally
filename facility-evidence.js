@@ -3745,7 +3745,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["温泉付き", "サ飯あり"],
     facts: [
       factNov14("設備", "タワーサウナ（段差ごとに三段階の温度）、岩盤浴（翡翠房・ゲルマニウム房・岩塩房）、炭酸泉・露天風呂・シルク湯", "https://www.magonoyu.com/"),
-    ],
+     {"label":"住所","value":"岐阜県関市倉知516番地 マーゴシネマ館東","sourceUrl":"https://www.magonoyu.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0575-21-4126","sourceUrl":"https://www.magonoyu.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-gifu-ogaki-yunoshiro"], name: "大垣天然温泉 湯の城", officialUrl: "https://www.p-castle.co.jp/yunoshiroogaki/",
@@ -155806,7 +155806,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-06"
       }
     ]
-  },
+  }
+,
 
 ];
 
