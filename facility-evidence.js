@@ -26427,7 +26427,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://ofurocafe-hareniwanoyu.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"048-533-2614","sourceUrl":"https://ofurocafe-hareniwanoyu.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"フリータイム入館 大人（中学生以上）通常料金1,580円／会員料金1,380円。深夜追加料金1,540円","sourceUrl":"https://ofurocafe-hareniwanoyu.com/information","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"泥酔者、タトゥ、イレズミのある方の入館、在館はお断りいたします","sourceUrl":"https://ofurocafe-hareniwanoyu.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -26492,7 +26492,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.timesspa-resta.jp/access.html",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"03-5979-8924","sourceUrl":"http://www.timesspa-resta.jp/access.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"一般入館（11:00～のご利用）タイムズクラブ会員2,650円／一般料金3,150円","sourceUrl":"http://www.timesspa-resta.jp/guide.html","checkedAt":"2026-12-06"}, {"label":"設備","value":"フィンランドサウナ（定員約30名、アウフグースイベントあり）、炭酸泉","sourceUrl":"http://www.timesspa-resta.jp/facility/spa.html","checkedAt":"2026-12-06"}, {"label":"定休日","value":"不定休","sourceUrl":"http://www.timesspa-resta.jp/access.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"最終入館時間は7:30（日曜、連休最終日は21:30）","sourceUrl":"http://www.timesspa-resta.jp/guide.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -26609,7 +26609,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.hyva-sauna.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"利用条件","value":"ご利用時間は2時間、1日4枠の予約制。当館は水着着用、男女共用サウナです","sourceUrl":"https://www.hyva-sauna.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -26820,7 +26820,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.hanano-yu.net/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0172-49-7311","sourceUrl":"http://www.hanano-yu.net/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"単純温泉","sourceUrl":"http://www.hanano-yu.net/hotspring.html","checkedAt":"2026-12-06"}, {"label":"設備","value":"赤外線サウナ（遠赤外線）、水風呂","sourceUrl":"http://www.hanano-yu.net/hotspring.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"シャンプー・リンス・ボディシャンプーは備え付けがございませんので、ご持参いただくか館内の販売品をご利用ください","sourceUrl":"http://www.hanano-yu.net/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -26912,7 +26912,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://yaotome.in.net/",
       "checkedAt": "2026-11-26"
     }
-  , {"label":"電話","value":"0235-73-3811","sourceUrl":"https://yaotome.in.net/access/","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"0235-73-3811","sourceUrl":"https://yaotome.in.net/access/","checkedAt":"2026-12-05"}, {"label":"泉質","value":"ナトリウム・カルシウム-硫酸塩温泉（低張性弱アルカリ性）","sourceUrl":"https://yaotome.in.net/onsen/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -38129,7 +38129,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.miyakoyuttari.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"日帰り入浴 10:00〜21:00（最終受付20:30）","sourceUrl":"http://www.miyakoyuttari.jp/higaeri/index.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"入浴料 大人（中学生以上）800円／小人（小学生）300円／幼児 無料（令和8年4月1日改定）","sourceUrl":"http://www.miyakoyuttari.jp/higaeri/index.html","checkedAt":"2026-12-06"}, {"label":"設備","value":"和風・洋風のお風呂にそれぞれ電気風呂・高温風呂・ジェットバス等5種類のお風呂とサウナ","sourceUrl":"http://www.miyakoyuttari.jp/higaeri/index.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -38159,7 +38159,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.tatsunoyu.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"大浴場「水明の湯」11:00～翌9:30（9:20最終入場）","sourceUrl":"https://www.tatsunoyu.jp/spa/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴 大人（中学生以上）800円／小人（小学生以上）500円／幼児（3歳以上）300円","sourceUrl":"https://www.tatsunoyu.jp/daytrip/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"アルカリ性単純泉と塩化物泉の2種類","sourceUrl":"https://www.tatsunoyu.jp/spa/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"1月1・2日は日帰り入浴休業日","sourceUrl":"https://www.tatsunoyu.jp/daytrip/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"毎週水曜日は、設備点検のため13時頃からの営業となります","sourceUrl":"https://www.tatsunoyu.jp/daytrip/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -38189,7 +38189,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.kouunsou.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"お風呂の利用時間は14時から翌朝9時まで一晩中利用可（宿泊者）","sourceUrl":"https://www.kouunsou.com/faq","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"ペットのご宿泊、ご入館は一切お断りしております（盲導犬や介助犬などの補助犬は除きます）","sourceUrl":"https://www.kouunsou.com/faq","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -38257,7 +38257,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://hotel-yagi.co.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"自家源泉掛け流しの天然温泉は24時間入浴可能","sourceUrl":"https://hotel-yagi.co.jp/onsen/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青が広い範囲にわたるお客様は、他のお客様からご意見やご要望があった場合には入浴をご遠慮いただくことがございます。刺青を入れているお客様は事前にフロントにてお知らせください","sourceUrl":"https://hotel-yagi.co.jp/onsen/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -38292,7 +38292,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "st-tottori-3596"
   ],
   "name": "湯喜望 白扇",
-  "officialUrl": "https://www.yukibou-hakusen.jp/",
+  "officialUrl": "https://kaike-hakusen.com/",
   "features": [
     "温泉付き",
     "宿泊可"
@@ -38316,7 +38316,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.yukibou-hakusen.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"6:00～9:00、15:00～24:00","sourceUrl":"https://kaike-hakusen.com/hotspring","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム・カルシウム-塩化物泉（源泉温度63.4℃）","sourceUrl":"https://kaike-hakusen.com/hotspring","checkedAt":"2026-12-06"}, {"label":"設備","value":"男性用バレルサウナ（2026年新設）、女性用アロマスチームサウナ","sourceUrl":"https://kaike-hakusen.com/hotspring","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"日帰り入浴は行っておりません","sourceUrl":"https://kaike-hakusen.com/hotspring","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -38520,7 +38520,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://kochi-annexhotel.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"展望風呂・サウナ 15:00～1:00","sourceUrl":"http://kochi-annexhotel.com/bath/index.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
