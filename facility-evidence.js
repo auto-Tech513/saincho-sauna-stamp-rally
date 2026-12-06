@@ -42385,7 +42385,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "住所", "value": "青森市野沢川部（平屋を貸し切るベースサウナ）", "sourceUrl": "https://unitedaomori.site/united-aomori/experience-sauna-car/united-aomori-base-sauna/", "checkedAt": "2026-11-27"},
       {"label": "料金", "value": "2時間制。一組あたり税込 1名利用3,000円／2名利用5,000円／3名利用6,000円", "sourceUrl": "https://unitedaomori.site/united-aomori/experience-sauna-car/united-aomori-base-sauna/", "checkedAt": "2026-11-27"},
       {"label": "設備", "value": "地下水を使う人数分のタライ水風呂、カーポート下での外気浴と室内での内気浴、ヒバをふんだんに使用した浴室のシャワーを備える", "sourceUrl": "https://unitedaomori.site/united-aomori/experience-sauna-car/united-aomori-base-sauna/", "checkedAt": "2026-11-27"},
-    ],
+     {"label":"営業時間","value":"貸切サウナ 2時間制で1日4枠（9:00-11:00／11:30-13:30／14:00-16:00／16:30-18:30）","sourceUrl":"https://unitedaomori.site/united-aomori/experience-sauna-car/united-aomori-base-sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"未就学児は無料で同行していただけます。駐車場は台数に限りがありますので、乗り合わせてご来場下さい","sourceUrl":"https://unitedaomori.site/united-aomori/experience-sauna-car/united-aomori-base-sauna/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-61363"], name: "5yukuri", officialUrl: "https://5yukuri.jp/",
@@ -42445,7 +42445,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "住所", "value": "〒904-1201 沖縄県国頭郡金武町字金武10907", "sourceUrl": "https://www.asbostayhotel.com/", "checkedAt": "2026-11-27"},
       {"label": "営業時間", "value": "チェックイン15:00／チェックアウト10:00", "sourceUrl": "https://www.asbostayhotel.com/", "checkedAt": "2026-11-27"},
       {"label": "設備", "value": "加水なしの天然温泉、露天風呂、ジャグジー、サウナと水風呂", "sourceUrl": "https://www.asbostayhotel.com/hotspring/", "checkedAt": "2026-11-27"},
-    ],
+     {"label":"泉質","value":"ナトリウム塩化物強塩泉（源泉「ギンバル温泉」）","sourceUrl":"https://www.asbostayhotel.com/hotspring/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴 大人2,000円／小人（12歳未満）1,000円／幼児（3歳未満）無料（タオル付き）","sourceUrl":"https://www.asbostayhotel.com/hotspring/","checkedAt":"2026-12-06"}, {"label":"電話","value":"098-989-4797","sourceUrl":"https://www.asbostayhotel.com/law/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-79432"], name: "GYU-YA VILLA", officialUrl: "https://sauna.gyuya-villa.com/about-using-the-sauna/",
@@ -42545,7 +42545,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "住所", "value": "〒460-0003 愛知県名古屋市中区錦3-17-3", "sourceUrl": "https://hotrockin-sauna.com/", "checkedAt": "2026-11-27"},
       {"label": "料金", "value": "ソロ利用（1名）9,000円〜。グループ利用（2〜6名）15,000円〜（6名で貸切なら1人あたり2,500円）", "sourceUrl": "https://hotrockin-sauna.com/", "checkedAt": "2026-11-27"},
       {"label": "利用条件", "value": "店舗まるごと貸切サウナで、完全事前予約制（事前決済）。錦三丁目で深夜営業", "sourceUrl": "https://hotrockin-sauna.com/", "checkedAt": "2026-11-27"},
-    ],
+     {"label":"電話","value":"052-211-7008","sourceUrl":"https://hotrockin-sauna.com/","checkedAt":"2026-12-06"}, {"label":"設備","value":"サウナ室・水風呂・ととのいスペース・シャワー室（すべてのエリアを最大6名で貸し切り）","sourceUrl":"https://hotrockin-sauna.com/about/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"完全予約制の貸切サウナで、営業時間は予約に応じて営業","sourceUrl":"https://hotrockin-sauna.com/about/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-81596"], name: "COVO USHIMADO コヴォ牛窓", officialUrl: "https://covo-ushimado.com/",
@@ -42554,7 +42554,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "住所", "value": "〒701-4303 岡山県瀬戸内市牛窓町鹿忍7195-1", "sourceUrl": "https://covo-ushimado.com/", "checkedAt": "2026-11-27"},
       {"label": "設備", "value": "瀬戸内の海を望む電気式のプライベートサウナ。セルフロウリュ、海風を感じる外気浴、水風呂を備える", "sourceUrl": "https://covo-ushimado.com/", "checkedAt": "2026-11-27"},
       {"label": "営業時間", "value": "チェックイン14:00、チェックアウト10:00（1日2組限定の一棟貸しヴィラ）", "sourceUrl": "https://covo-ushimado.com/", "checkedAt": "2026-11-27"},
-    ],
+     {"label":"利用条件","value":"必ず水着を着用のうえご利用ください","sourceUrl":"https://covo-ushimado.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-81694"], name: "Earthing MIYAMA", officialUrl: "https://earthing-miyama.jp/",
@@ -42611,7 +42611,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       {"label": "設備", "value": "テラスに越前の海を望むプライベートサウナとジャグジーバスを備えた一棟貸し宿", "sourceUrl": "https://bluesquare-echizen.com/", "checkedAt": "2026-11-27"},
       {"label": "営業時間", "value": "チェックイン14:00〜（無人チェックインのため何時でも可）／チェックアウト10:00", "sourceUrl": "https://bluesquare-echizen.com/", "checkedAt": "2026-11-27"},
-     {"label":"住所","value":"福井県福井市南菅生町25-1-1","sourceUrl":"https://bluesquare-echizen.com/","checkedAt":"2026-12-05"}],
+     {"label":"住所","value":"福井県福井市南菅生町25-1-1","sourceUrl":"https://bluesquare-echizen.com/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"ペットは禁止とさせていただいております","sourceUrl":"https://bluesquare-echizen.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-83777"], name: "BAYFRONT VILLA TAMATE", officialUrl: "https://www.tokushima-private-villa.com/",
@@ -42620,7 +42620,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "設備", "value": "ヴィラの横に国産バレルサウナを設置し、水風呂と、ととのいチェアを完備。潮風を感じながら外気浴ができる", "sourceUrl": "https://www.tokushima-private-villa.com/", "checkedAt": "2026-11-27"},
       {"label": "営業時間", "value": "サウナはチェックインから夜午後11時まで利用でき、朝も利用できる", "sourceUrl": "https://www.tokushima-private-villa.com/", "checkedAt": "2026-11-27"},
       {"label": "利用条件", "value": "1日1組限定の1棟貸切プライベートヴィラ。サウナ利用時は水着やサウナ着を持参して着用（サウナポンチョのレンタル1着500円あり）", "sourceUrl": "https://www.tokushima-private-villa.com/", "checkedAt": "2026-11-27"},
-    ],
+     {"label":"住所","value":"〒774-0023 徳島県阿南市橘町幸田92-2（チェックイン場所は同敷地内のベイサイドホテル龍宮）","sourceUrl":"https://www.tokushima-private-villa.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0884-27-2946（受付時間 8:00～23:00）","sourceUrl":"https://www.tokushima-private-villa.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-8988"], name: "SORA RINKU / 泉南温泉 SORAの湯", officialUrl: "https://sora-rinku.com/facility/stay/",
@@ -42819,7 +42819,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "営業時間", "value": "入浴時間：大浴場・露天風呂 15:00～24:00／5:00～10:00、サウナ 15:00～24:00／7:00～10:00", "sourceUrl": "https://www.ooedoonsen.jp/taoya-nikkokirifuri/onsen/", "checkedAt": "2026-11-27"},
       {"label": "設備", "value": "標高約1,000mの露天風呂(インフィニティ温泉)と大浴場があり、大浴場ではサウナも楽しめる。水風呂も備える", "sourceUrl": "https://www.ooedoonsen.jp/taoya-nikkokirifuri/onsen/", "checkedAt": "2026-11-27"},
       {"label": "利用条件", "value": "入れ墨・タトゥーのある方は、当館指定のカバーシール(有料)で完全に覆える場合に限り大浴場を利用できる", "sourceUrl": "https://www.ooedoonsen.jp/taoya-nikkokirifuri/onsen/", "checkedAt": "2026-11-27"},
-    ],
+     {"label":"泉質","value":"ナトリウム・カルシウム-塩化物・炭酸水素塩泉（低張性・中性・冷鉱泉）※露天風呂のもの。内湯は温泉ではありません","sourceUrl":"https://www.ooedoonsen.jp/taoya-nikkokirifuri/onsen/","checkedAt":"2026-12-06"}, {"label":"住所","value":"〒321-1421 栃木県日光市所野1535-1","sourceUrl":"https://www.ooedoonsen.jp/taoya-nikkokirifuri/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-3822"], name: "メルキュール佐賀唐津リゾート", officialUrl: "https://mercure-sagakaratsu-resort.jp/spa/",
@@ -42829,15 +42829,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "料金", "value": "宿泊者は無料", "sourceUrl": "https://mercure-sagakaratsu-resort.jp/spa/", "checkedAt": "2026-11-27"},
       {"label": "設備", "value": "2階に大浴場とサウナ、リラクゼーションラウンジを備える。大浴場は沸かし湯", "sourceUrl": "https://mercure-sagakaratsu-resort.jp/spa/", "checkedAt": "2026-11-27"},
       {"label": "利用条件", "value": "入れ墨・タトゥーは8cm×10cmのカバーシール2枚で隠せる場合のみ入浴できる(カバーシールはフロントで販売)", "sourceUrl": "https://mercure-sagakaratsu-resort.jp/spa/", "checkedAt": "2026-11-27"},
-    ],
-  },
-  {
-    ids: ["si-3972"], name: "大江戸温泉物語 Premium 西海橋", officialUrl: "https://www.ooedoonsen.jp/saikaibashi/onsen/",
-    features: ["温泉付き", "水風呂あり"],
-    facts: [
-      {"label": "営業時間", "value": "入浴時間：大浴場・露天風呂 15:00～24:00／5:00～10:00、サウナ 15:00～24:00／7:00～10:00", "sourceUrl": "https://www.ooedoonsen.jp/saikaibashi/onsen/", "checkedAt": "2026-11-27"},
-      {"label": "設備", "value": "男女大浴場それぞれにドライサウナがあり、女性大浴場には岩盤浴もある。水風呂は男性のみ。大村湾を望むインフィニティ温泉(露天風呂)", "sourceUrl": "https://www.ooedoonsen.jp/saikaibashi/onsen/", "checkedAt": "2026-11-27"},
-      {"label": "利用条件", "value": "入れ墨・タトゥーのある方は、当館指定のカバーシール(有料)で完全に覆える場合に限り大浴場を利用できる", "sourceUrl": "https://www.ooedoonsen.jp/saikaibashi/onsen/", "checkedAt": "2026-11-27"},
     ],
   },
   {
@@ -110519,7 +110510,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   },
   {
     "ids": [
-      "st-nagasaki-3952"
+      "st-nagasaki-3952",
+      "si-3972"
     ],
     "name": "大江戸温泉物語Premium 西海橋",
     "officialUrl": "https://www.ooedoonsen.jp/saikaibashi/",
@@ -110548,6 +110540,24 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "value": "日帰り入浴は大人 平日800円・土日祝1,600円・繁忙日1,800円（小学生580円・1,160円・1,310円、幼児380円・760円・860円、3歳未満無料）。日帰りの営業時間は7:00～10:00、15:00～24:00（最終受付22:00）",
         "sourceUrl": "https://www.ooedoonsen.jp/saikaibashi/day_trip/",
         "checkedAt": "2026-12-01"
+      },
+      {
+        "label": "利用条件",
+        "value": "入れ墨・タトゥーのある方は、当館指定のカバーシール(有料)で完全に覆える場合に限り大浴場を利用できる",
+        "sourceUrl": "https://www.ooedoonsen.jp/saikaibashi/onsen/",
+        "checkedAt": "2026-11-27"
+      },
+      {
+        "label": "泉質",
+        "value": "ナトリウム・マグネシウム-塩化物強塩温泉（高張性・中性・低温泉）",
+        "sourceUrl": "https://www.ooedoonsen.jp/saikaibashi/onsen/",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "住所",
+        "value": "〒859-3451 長崎県佐世保市針尾東町2523-1",
+        "sourceUrl": "https://www.ooedoonsen.jp/saikaibashi/",
+        "checkedAt": "2026-12-06"
       }
     ]
   },
