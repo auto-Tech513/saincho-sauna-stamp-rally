@@ -652,5 +652,23 @@
     "og": "/assets/news/karinnoyu-yuzu-toji-buro-2026-og.png",
     "thumb": "/assets/news/karinnoyu-yuzu-toji-buro-2026-thumb.webp",
     "generatedAt": "2026-12-05"
+  },
+  "ozone-yunoshiro-16th-anniversary-2026": {
+    "hero": "/assets/news/ozone-yunoshiro-16th-anniversary-2026-hero.webp",
+    "og": "/assets/news/ozone-yunoshiro-16th-anniversary-2026-og.png",
+    "thumb": "/assets/news/ozone-yunoshiro-16th-anniversary-2026-thumb.webp",
+    "generatedAt": "2026-12-06"
+  },
+  "suisyun-hattori-yuzu-toji-2026": {
+    "hero": "/assets/news/suisyun-hattori-yuzu-toji-2026-hero.webp",
+    "og": "/assets/news/suisyun-hattori-yuzu-toji-2026-og.png",
+    "thumb": "/assets/news/suisyun-hattori-yuzu-toji-2026-thumb.webp",
+    "generatedAt": "2026-12-06"
+  },
+  "tochigi-yurutto-digital-stamp-rally-2026": {
+    "hero": "/assets/news/tochigi-yurutto-digital-stamp-rally-2026-hero.webp",
+    "og": "/assets/news/tochigi-yurutto-digital-stamp-rally-2026-og.png",
+    "thumb": "/assets/news/tochigi-yurutto-digital-stamp-rally-2026-thumb.webp",
+    "generatedAt": "2026-12-06"
   }
 }
