@@ -4304,8 +4304,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("水風呂", "水風呂を完備（完全個室・外気浴スペースあり）", "https://sauna-moya.jp/"),
       factNov14("利用条件", "会員制・事前予約制のプライベートサウナ。異性同士の同室利用は不可。会員の同伴者は会員登録不要", "https://sauna-moya.jp/"),
           {"label":"住所","value":"名古屋市中村区亀島2丁目13番1号","sourceUrl":"https://sauna-moya.jp","checkedAt":"2026-11-29"},
-      {"label":"営業時間","value":"10時〜25時","sourceUrl":"https://sauna-moya.jp","checkedAt":"2026-11-29"},
-      {"label":"定休日","value":"不定休","sourceUrl":"https://sauna-moya.jp","checkedAt":"2026-11-29"},
       {"label":"設備","value":"テーマの異なる4室の完全個室プライベートサウナで、水風呂・外気浴もある","sourceUrl":"https://sauna-moya.jp","checkedAt":"2026-11-29"},
       {"label":"利用条件","value":"会員制および事前予約が必要","sourceUrl":"https://sauna-moya.jp","checkedAt":"2026-11-29"},
  {"label":"電話","value":"052-433-7366","sourceUrl":"https://sauna-moya.jp/","checkedAt":"2026-12-02"}],
@@ -57748,7 +57746,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://mahorano-yu.com",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"営業時間","value":"午前10時から21時（受付は20時30分まで）","sourceUrl":"https://mahorano-yu.com","checkedAt":"2026-12-06"}, {"label":"電話","value":"0556-22-7227","sourceUrl":"https://mahorano-yu.com","checkedAt":"2026-12-06"}]
+    , {"label":"営業時間","value":"午前10時から21時（受付は20時30分まで）","sourceUrl":"https://mahorano-yu.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57776,7 +57774,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/gifu",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"岐阜県岐阜市吉野町6丁目31番","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/gifu","checkedAt":"2026-12-06"}, {"label":"電話","value":"058-267-5489","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/gifu","checkedAt":"2026-12-06"}]
+    , {"label":"住所","value":"岐阜県岐阜市吉野町6丁目31番","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/gifu","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -57804,7 +57802,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.centurion-hotel.com/izumo",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"島根県出雲市今市町2081","sourceUrl":"https://www.centurion-hotel.com/izumo","checkedAt":"2026-12-06"}, {"label":"電話","value":"0853-21-8050","sourceUrl":"https://www.centurion-hotel.com/izumo","checkedAt":"2026-12-06"}]
+    , {"label":"住所","value":"島根県出雲市今市町2081","sourceUrl":"https://www.centurion-hotel.com/izumo","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58024,7 +58022,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.omaruyama.jp",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"〒329-1412 栃木県さくら市喜連川5445-1","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}, {"label":"電話","value":"028-686-6688","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}, {"label":"住所","value":"栃木県さくら市喜連川5445-1","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}, {"label":"電話","value":"028-686-6688","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}]
+    , {"label":"住所","value":"〒329-1412 栃木県さくら市喜連川5445-1","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}, {"label":"電話","value":"028-686-6688","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}, {"label":"住所","value":"栃木県さくら市喜連川5445-1","sourceUrl":"http://www.omaruyama.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58152,7 +58150,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.matuyasensen.co.jp",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"福井県あわら市舟津31-24","sourceUrl":"http://www.matuyasensen.co.jp","checkedAt":"2026-12-06"}, {"label":"電話","value":"0776-77-2560","sourceUrl":"http://www.matuyasensen.co.jp","checkedAt":"2026-12-06"}]
+    , {"label":"住所","value":"福井県あわら市舟津31-24","sourceUrl":"http://www.matuyasensen.co.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58308,7 +58306,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yuniiku.jp",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"定休日","value":"水曜日（祝日の場合は翌日）","sourceUrl":"https://yuniiku.jp","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）850円（土日祝 1,000円）／小人（3歳〜小学生以下）500円（土日祝 700円）","sourceUrl":"https://yuniiku.jp","checkedAt":"2026-12-06"}]
+    , {"label":"料金","value":"大人（中学生以上）850円（土日祝 1,000円）／小人（3歳〜小学生以下）500円（土日祝 700円）","sourceUrl":"https://yuniiku.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58336,7 +58334,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.candeohotels.com/ja/nagasaki",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"長崎市銅座町3番12号","sourceUrl":"https://www.candeohotels.com/ja/nagasaki","checkedAt":"2026-12-06"}, {"label":"電話","value":"095-829-3300","sourceUrl":"https://www.candeohotels.com/ja/nagasaki","checkedAt":"2026-12-06"}]
+    , {"label":"住所","value":"長崎市銅座町3番12号","sourceUrl":"https://www.candeohotels.com/ja/nagasaki","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58386,7 +58384,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://extol-takamatsu.com",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"香川県高松市古馬場町10-1","sourceUrl":"https://extol-takamatsu.com","checkedAt":"2026-12-06"}, {"label":"電話","value":"087-813-2666","sourceUrl":"https://extol-takamatsu.com","checkedAt":"2026-12-06"}]
+    , {"label":"住所","value":"香川県高松市古馬場町10-1","sourceUrl":"https://extol-takamatsu.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -58504,7 +58502,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yukusa-ohsumi.jp",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"電話","value":"0994-31-8193","sourceUrl":"https://yukusa-ohsumi.jp","checkedAt":"2026-12-06"}]
+    ]
   },
   {
     "ids": [
@@ -58761,7 +58759,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://kamenoi-hotels.com/aomorimakado/onsen/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"青森県上北郡野辺地町湯沢9","sourceUrl":"https://kamenoi-hotels.com/aomorimakado/onsen/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -59369,7 +59367,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://tanosauna.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"利用条件","value":"タノサウナは予約制です（予約ページにてご予約をお願いします）","sourceUrl":"https://tanosauna.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -59469,7 +59467,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://spaseare-gion.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"広島県広島市安佐南区祇園3丁目2-2（イオンモール広島祇園内）","sourceUrl":"https://spaseare-gion.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -60071,7 +60069,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.aquapark-niigata.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"施設全体 10:00～22:00／プール・入浴 10:00～21:30（季節により営業時間及び休館日が異なります）","sourceUrl":"https://www.aquapark-niigata.jp/opening-hours/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -60213,7 +60211,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.urbanhotel.co.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"利用条件","value":"大浴場「つくばの湯」は、2026年4月1日より一般のお客様への開放を開始しました","sourceUrl":"https://www.urbanhotel.co.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -60264,7 +60262,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://oshiba.jp/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"0265-76-2614","sourceUrl":"https://oshiba.jp/","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"リニューアル工事のため、2026年7月16日から2027年1月31日まで休館中です（リニューアルオープンは2027年2月1日予定）。バレルサウナも工事準備のため運用休止中です","sourceUrl":"https://oshiba.jp/pages/41/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -71327,7 +71325,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.seaside.karatsu.saga.jp/",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"設備","value":"東館の浴場に展望露天風呂・展望内湯・ドライサウナ（95℃前後、水風呂が隣接）とスティームサウナ（アロマミスト）がある。スパラウンジにはアロマヒーリングサウナ・リクライニングサウナ・アイスサウナ・岩盤浴の4室","sourceUrl":"https://www.seaside.karatsu.saga.jp/","checkedAt":"2026-11-29"}, {"label":"利用条件","value":"東館の日帰り入浴はしていない（日帰り入浴は西館展望浴場で受付）。利用はチェックイン後からチェックアウトまで","sourceUrl":"https://www.seaside.karatsu.saga.jp/","checkedAt":"2026-11-29"}, {"label":"住所","value":"佐賀県唐津市東唐津4-182","sourceUrl":"https://www.seaside.karatsu.saga.jp/","checkedAt":"2026-11-29"}, {"label":"電話","value":"0955-75-3300","sourceUrl":"https://www.seaside.karatsu.saga.jp/","checkedAt":"2026-11-29"}]
+    , {"label":"設備","value":"東館の浴場に展望露天風呂・展望内湯・ドライサウナ（95℃前後、水風呂が隣接）とスティームサウナ（アロマミスト）がある。スパラウンジにはアロマヒーリングサウナ・リクライニングサウナ・アイスサウナ・岩盤浴の4室","sourceUrl":"https://www.seaside.karatsu.saga.jp/","checkedAt":"2026-11-29"}, {"label":"利用条件","value":"東館の日帰り入浴はしていない（日帰り入浴は西館展望浴場で受付）。利用はチェックイン後からチェックアウトまで","sourceUrl":"https://www.seaside.karatsu.saga.jp/","checkedAt":"2026-11-29"}]
   },
   {
     "ids": [
