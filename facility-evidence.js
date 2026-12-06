@@ -7955,7 +7955,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "9:00～25:00（全日）", "https://www.yurakirari.com/yura/tsuchiura/"),
       factNov14("料金", "￥350～￥950（公式サイト表示の価格帯）", "https://www.yurakirari.com/yura/tsuchiura/"),
       factNov14("設備", "天然温泉、露天風呂、高濃度炭酸泉（1,000ppm）、ロウリュウサウナ", "https://www.yurakirari.com/yura/tsuchiura/"),
-    ],
+     {"label":"住所","value":"〒300-0053 茨城県土浦市真鍋新町20-43","sourceUrl":"https://www.yurakirari.com/yura/tsuchiura/access.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"029-825-1526","sourceUrl":"https://www.yurakirari.com/yura/tsuchiura/access.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青・タトゥー・タトゥーシール、泥酔の方のご入館は固くお断り致します。入浴料の返金は致しません","sourceUrl":"https://www.yurakirari.com/yura/tsuchiura/fee.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-gunma-1594"], name: "テルメテルメ", officialUrl: "https://www.hotelvillage.co.jp/therme",
@@ -7975,7 +7975,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "入館料 大人 平日900円／土日祝1,000円、子ども400円（3歳～小学生）", "https://www.fantasy.co.jp/company/wp-content/uploads/2026/05/FINAL_20260526_OYUGIWA_niiza.pdf"),
       factNov14("営業時間", "9:00～25:00（最終受付24:30）。レストラン10:00～23:00（ラストオーダー22:30）", "https://www.fantasy.co.jp/company/wp-content/uploads/2026/05/FINAL_20260526_OYUGIWA_niiza.pdf"),
       factNov14("設備", "天然温泉、新設のロウリュサウナ（フィンランド産サウナストーン採用）、レストラン、キッズコーナー「お子さま広場」。3と7のつく日は「熱波の日」としてスタッフの熱波イベントを開催", "https://www.fantasy.co.jp/company/wp-content/uploads/2026/05/FINAL_20260526_OYUGIWA_niiza.pdf"),
-     ],
+      {"label":"住所","value":"〒352-0022 埼玉県新座市本多2-1-5","sourceUrl":"https://www.fantasy.co.jp/oyugiwa/niizaonsen/access/","checkedAt":"2026-12-06"}, {"label":"電話","value":"048-481-0313","sourceUrl":"https://www.fantasy.co.jp/oyugiwa/niizaonsen/access/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://www.fantasy.co.jp/oyugiwa/niizaonsen/use/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"泥酔者、入墨・タトゥー・シールペイントのある方、暴力団及びその関係者とみなされる方の入館は固くお断りします","sourceUrl":"https://www.fantasy.co.jp/oyugiwa/niizaonsen/use/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-saitama-1697"], name: "春日部温泉 湯楽の里", officialUrl: "https://www.yurakirari.com/yura/kasukabe/",
@@ -7984,7 +7984,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "大人（中学生以上）平日1,050円・土・休日1,150円、こども（4歳～小学生）平日430円・土・休日530円（3歳以下無料）、カード入館回数券10回分9,400円、いずれも税込", "https://www.yurakirari.com/yura/kasukabe/fee.html"),
       factNov14("営業時間", "9時～深夜1時（最終受付24時30分）", "https://www.yurakirari.com/yura/kasukabe/"),
       factNov14("設備", "天然温泉、露天風呂、高濃度炭酸泉、ロウリュウサウナ、お食事処", "https://www.yurakirari.com/yura/kasukabe/"),
-    ],
+     {"label":"住所","value":"埼玉県春日部市小渕105-1","sourceUrl":"https://www.yurakirari.com/kasukabe/access/","checkedAt":"2026-12-06"}, {"label":"電話","value":"048-755-4126","sourceUrl":"https://www.yurakirari.com/kasukabe/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"含よう素ーナトリウムー塩化物強塩温泉（高張性・中性・高温泉）","sourceUrl":"https://www.yurakirari.com/kasukabe/onsen/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青・タトゥー・タトゥーシール、泥酔の方のご入館は固くお断りいたします。入館料の返金はいたしません","sourceUrl":"https://www.yurakirari.com/kasukabe/fee/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-chiba-1753"], name: "船橋温泉 湯楽の里", officialUrl: "https://www.yurakirari.com/funabashi/",
@@ -8009,7 +8009,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["宿泊可"],
     facts: [
       factNov14("利用条件", "日帰り入浴の受付あり（公式サイト新着情報に2026.03.24付『日帰り料金改定のお知らせ』を掲載）", "https://www.centurion-hotel.com/ueno-sta/"),
-     {"label":"住所","value":"〒110-0005 東京都台東区上野6-8-16","sourceUrl":"https://www.centurion-hotel.com/ueno-sta/access/","checkedAt":"2026-12-04"}, {"label":"電話","value":"03-5846-8560","sourceUrl":"https://www.centurion-hotel.com/ueno-sta/access/","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒110-0005 東京都台東区上野6-8-16","sourceUrl":"https://www.centurion-hotel.com/ueno-sta/access/","checkedAt":"2026-12-04"}, {"label":"電話","value":"03-5846-8560","sourceUrl":"https://www.centurion-hotel.com/ueno-sta/access/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"日帰り入浴は24時間利用可（深夜2時〜4時は清掃のため利用不可）","sourceUrl":"https://www.centurion-hotel.com/ueno-sta/spend/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴 90分1,200円／3時間1,500円","sourceUrl":"https://www.centurion-hotel.com/ueno-sta/spend/","checkedAt":"2026-12-06"}, {"label":"設備","value":"内湯（人工ラジウム温泉、バイブラ・ジェット付）／サウナ室（100～104度）／水風呂 ジェット付（14～16度）／基本アメニティ完備","sourceUrl":"https://www.centurion-hotel.com/ueno-sta/spend/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-kanagawa-1977"], name: "天然温泉・満天の湯", officialUrl: "https://mantennoyu.com/",
@@ -8018,7 +8018,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "朝6時から営業", "https://mantennoyu.com/"),
       factNov14("設備", "タワーサウナ（毎時間加湿するオートロウリュ）、スチーム塩サウナ（50度）、天然温泉の露天岩風呂・壺湯・シルクの湯、内湯（和漢炭酸湯・日替わり風呂・各種ジェットバス）", "https://mantennoyu.com/ofuro/"),
       factNov14("水風呂", "満天名物、ミントが香る水風呂", "https://mantennoyu.com/ofuro/"),
-    ],
+     {"label":"住所","value":"神奈川県横浜市保土ケ谷区上星川3丁目1-1","sourceUrl":"https://mantennoyu.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"045-370-4126","sourceUrl":"https://mantennoyu.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人 平日（一般）1,100円／土日祝・特定日（一般）1,200円","sourceUrl":"https://mantennoyu.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青、タトゥーのある方（芸術性・施術方法・名称を問わず、ボディーペイント・シール含む）のご入館は固くお断りいたします","sourceUrl":"https://mantennoyu.com/guide/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-niigata-2075"], name: "ひすいの湯", officialUrl: "https://hisuinoyu.com/",
@@ -8027,7 +8027,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "12:00～22:00（受付終了21:30）、年中無休", "https://hisuinoyu.com/"),
       factNov14("料金", "昼（12:00～16:00）大人（中学生以上）1,000円・子供（3才以上）550円／夜（16:00～22:00）大人800円・子供500円。レンタルタオルセット200円、浴衣200円", "https://hisuinoyu.com/"),
       factNov14("設備", "フォッサマグナから湧き出る化石海水型温泉の日帰り温泉施設。温水プール（12:00～21:00）併設。個室『明星』（風呂・TV・トイレ付）2時間3,000円、個室『黒姫』（TV付）3時間3,000円", "https://hisuinoyu.com/"),
-    ],
+     {"label":"住所","value":"新潟県糸魚川市大野298-1","sourceUrl":"https://hisuinoyu.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"025-553-2222","sourceUrl":"https://hisuinoyu.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-niigata-4277"], name: "みつけ健幸の湯 ほっとぴあ", officialUrl: "http://www.hotpia.jp/",
@@ -8084,7 +8084,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "月〜金 10:00 - 21:00、土・日 10:00 - 21:00", "https://coubic.com/roku_sauna"),
       factNov14("設備", "ヒノキを使った円形の本格フィンランド式プライベートサウナ（金沢駅徒歩8分、マンション2階の一室）", "https://coubic.com/roku_sauna"),
       factNov14("利用条件", "予約制の部屋貸切。同性でのご利用のみ（異性でのご利用は出来ません）。ご予約は2週間先まで受け付け", "https://coubic.com/roku_sauna"),
-    ],
+     {"label":"住所","value":"石川県金沢市六枚町2-2 スクエアコート2階","sourceUrl":"https://coubic.com/roku_sauna","checkedAt":"2026-12-06"}, {"label":"電話","value":"076-221-0069","sourceUrl":"https://coubic.com/roku_sauna","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-ishikawa-2231"], name: "法師", officialUrl: "http://ho-shi.co.jp/",
@@ -8173,7 +8173,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "宿泊価格（税込・1泊）シングル¥4,000-～/人、グループ¥6,000-～/室、個室¥9,900-～/人 ※土日祝前日などは変動する場合あり", "https://capsuleinn-shizuoka.jp/"),
       factNov14("利用条件", "チェックイン16:00～24:00、チェックアウト10:00まで。全館禁煙、専用駐車場なし（近隣コインパーキング利用）。18歳未満のみの宿泊は親権者の同意書が必要", "https://capsuleinn-shizuoka.jp/"),
       factNov14("設備", "シャワールーム（6F）は16時～翌朝10時まで利用可能。無料サービス：館内着、バスタオル、フェイスタオル、シャンプー類、歯ブラシ、ドライヤー等", "https://capsuleinn-shizuoka.jp/"),
-    ],
+     {"label":"住所","value":"〒422-8067 静岡県静岡市駿河区南町2-24","sourceUrl":"https://capsuleinn-shizuoka.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"054-284-5551（受付時間 10:00〜24:00）","sourceUrl":"https://capsuleinn-shizuoka.jp/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-shizuoka-thermal-climb-fuji"], name: "Thermal Climb Studio FUJI", officialUrl: "https://www.sauna-club.jp/",
@@ -8240,7 +8240,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "別邸の全5室にプライベートサウナと檜風呂を完備し、茶のロウリュが楽しめる", "https://craftinn-waraku.jp/room/"),
       factNov14("水風呂", "客室「和」には広々とした檜の水風呂があり、外気浴も可能", "https://craftinn-waraku.jp/room-a/"),
       factNov14("利用条件", "一棟貸しの宿泊施設。サウナは別邸客室のプライベートサウナで、公式サイトに日帰り入浴の案内はない", "https://craftinn-waraku.jp/room/"),
-    ],
+     {"label":"住所","value":"静岡県静岡市駿河区丸子3375-1","sourceUrl":"https://craftinn-waraku.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"050-5530-4338（フロント）","sourceUrl":"https://craftinn-waraku.jp/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-shizuoka-izumi-sauna"], name: "泉サウナ", officialUrl: "https://coubic.com/izumi_sauna",
@@ -8346,7 +8346,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["宿泊可"],
     facts: [
       factNov14("利用条件", "男性専用大浴場・サウナ設備あり。宿泊者およびマンスリーアパート利用者が利用可能（公式トップ記載）", "http://www.heal-in8.com/"),
-     {"label":"住所","value":"〒510-0076 三重県四日市市堀木一丁目4-12","sourceUrl":"http://www.heal-in8.com/access.html","checkedAt":"2026-12-04"}, {"label":"電話","value":"059-355-3332","sourceUrl":"http://www.heal-in8.com/access.html","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"〒510-0076 三重県四日市市堀木一丁目4-12","sourceUrl":"http://www.heal-in8.com/access.html","checkedAt":"2026-12-04"}, {"label":"電話","value":"059-355-3332","sourceUrl":"http://www.heal-in8.com/access.html","checkedAt":"2026-12-04"}, {"label":"設備","value":"サウナ、水風呂も完備（サウナは夜の部のみ開放。大浴場は男性のみ）","sourceUrl":"http://www.heal-in8.com/accommodation.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-mie-himorogien"], name: "ひもろぎ苑", officialUrl: "https://hi-mo.jp/",
@@ -8354,7 +8354,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("設備", "尾高高原の1000坪を超える敷地にあるリラクゼーション施設。施設内にサウナ「sauna華」、古民家風カフェいろり、山のほぐし処 楽尚庵", "https://hi-mo.jp/"),
       factNov14("利用条件", "完全貸切のプライベート空間。時間貸しプランは3種（公式トップ）", "https://hi-mo.jp/"),
-     {"label":"住所","value":"三重県三重郡菰野町杉谷2302-1","sourceUrl":"https://himorogien.com","checkedAt":"2026-12-05"}],
+     {"label":"住所","value":"三重県三重郡菰野町杉谷2302-1","sourceUrl":"https://himorogien.com","checkedAt":"2026-12-05"}, {"label":"料金","value":"サウナ貸切デイプラン（3時間）大人1名5,500円（税込）","sourceUrl":"https://hi-mo.jp/menu_post/sauna/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"サウナ貸切デイプラン 午前の部 9時～12時／午後の部 13時～16時","sourceUrl":"https://hi-mo.jp/menu_post/sauna/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["manual-mie-hoshinoyu"], name: "ほしの湯", officialUrl: "http://www.hoshinoyu.net/",
@@ -8414,7 +8414,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "9:00～25:00（全日）", "http://www.mantennoyu.net/"),
       factNov14("設備", "13種類のお風呂（シルク風呂・巨岩風呂・高濃度炭酸泉など）と高温スタジアムサウナ（遠赤外線）を完備。お食事処あり", "http://www.mantennoyu.net/hotspring/"),
       factNov14("水風呂", "水風呂と冷水風呂あり", "http://www.mantennoyu.net/hotspring/"),
-    ],
+     {"label":"住所","value":"〒510-0807 三重県四日市市末永町12-1","sourceUrl":"http://www.mantennoyu.net/","checkedAt":"2026-12-06"}, {"label":"電話","value":"059-330-4126","sourceUrl":"http://www.mantennoyu.net/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人 700円～、子供 300円～","sourceUrl":"http://www.mantennoyu.net/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休（臨時の休館日は別途告知）","sourceUrl":"http://www.mantennoyu.net/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["shiga-user-1f8g7z5"], name: "BY THE BIWAKO", officialUrl: "https://go2iza.com/iza/btb/",
