@@ -50630,7 +50630,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://soraen.jp",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"利用条件","value":"予約制の完全貸切施設となっております。水着（Tシャツ短パン可）のご用意をお願いします","sourceUrl":"https://soraen.jp","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50658,7 +50658,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://makidesauna.jp",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0829-55-0261","sourceUrl":"https://makidesauna.jp","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"当施設のご利用は中学生以上のお客様に限らせていただいております。妊娠中の方、持病をお持ちの方、生理中の方のサウナのご利用はお断りさせていただいております","sourceUrl":"https://makidesauna.jp","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50680,7 +50680,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://setonite.jp",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"0863-33-1888","sourceUrl":"https://setonite.jp","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"0863-33-1888","sourceUrl":"https://setonite.jp","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"サウナは宿泊者専用で、時間帯による事前予約制（有料）です。日帰り利用（ご宿泊者以外のご利用）はできません","sourceUrl":"https://setonite.jp/qa","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50730,7 +50730,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://granmirage.jp/spa_balnage/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"富山県魚津市吉島1-1-20（ホテルグランミラージュ9F）","sourceUrl":"https://granmirage.jp/spa_balnage/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0765-24-4411","sourceUrl":"https://granmirage.jp/spa_balnage/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休（当施設メンテナンスの場合には、お休みをいただきます）","sourceUrl":"https://granmirage.jp/spa_balnage/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"男女混合でのご利用の場合は水着着用でご利用ください。11歳以下のお子様は、保護者同伴でのご利用をお願いしております","sourceUrl":"https://granmirage.jp/spa_balnage/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50790,7 +50790,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://rosevillage.jp",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"〒529-1851 滋賀県甲賀市信楽町長野1532-2","sourceUrl":"https://rosevillage.jp","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"チェックイン15:00～17:00／チェックアウト8:00～11:00の間","sourceUrl":"https://rosevillage.jp","checkedAt":"2026-12-04"}]
+  , {"label":"住所","value":"〒529-1851 滋賀県甲賀市信楽町長野1532-2","sourceUrl":"https://rosevillage.jp","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"チェックイン15:00～17:00／チェックアウト8:00～11:00の間","sourceUrl":"https://rosevillage.jp","checkedAt":"2026-12-04"}, {"label":"電話","value":"0748-83-0031","sourceUrl":"https://rosevillage.jp","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50846,7 +50846,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://hole37.com",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"050-1722-9161","sourceUrl":"https://hole37.com","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"050-1722-9161","sourceUrl":"https://hole37.com","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"1日2組限定のサウナ付きグランピング施設です","sourceUrl":"https://hole37.com","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50918,7 +50918,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.j-hibikino.com/luonto",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"営業時間","value":"日帰り入浴の利用可能時間 13:00～15:00／15:00～21:00（概ね3時間）","sourceUrl":"https://www.j-hibikino.com/luonto","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"水着を必ず着用し、ご利用ください。お一人でのご利用はご遠慮ください","sourceUrl":"https://www.j-hibikino.com/luonto","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50950,7 +50950,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://ooo-sauna.com",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"東京都中央区東日本橋3-9-2","sourceUrl":"https://ooo-sauna.com/tokyo.html","checkedAt":"2026-12-04"}, {"label":"料金","value":"シカクの部屋（最大6名）110分 ¥11,000～／120分 ¥15,000～。サンカクの部屋（最大3名）90分 ¥7,000～／120分 ¥9,000～（いずれも2名まで同一料金、3名以上は1名追加ごとに¥3,000）","sourceUrl":"https://ooo-sauna.com/tokyo.html","checkedAt":"2026-12-04"}]
+  , {"label":"住所","value":"東京都中央区東日本橋3-9-2","sourceUrl":"https://ooo-sauna.com/tokyo.html","checkedAt":"2026-12-04"}, {"label":"料金","value":"シカクの部屋（最大6名）110分 ¥11,000～／120分 ¥15,000～。サンカクの部屋（最大3名）90分 ¥7,000～／120分 ¥9,000～（いずれも2名まで同一料金、3名以上は1名追加ごとに¥3,000）","sourceUrl":"https://ooo-sauna.com/tokyo.html","checkedAt":"2026-12-04"}, {"label":"利用条件","value":"電話でのご予約はご利用できません。お支払いは事前決済となります","sourceUrl":"https://ooo-sauna.com/tokyo.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50978,7 +50978,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://suimu.tamakiya.com",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"営業時間","value":"日帰り入浴 13:00～17:30最終受付（日により異なる場合があります）","sourceUrl":"https://suimu.tamakiya.com","checkedAt":"2026-12-06"}, {"label":"泉質","value":"塩化物泉（約1200万年前の地中に閉じ込められた海水が源泉で、高い塩分濃度が特徴です）","sourceUrl":"https://suimu.tamakiya.com","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51000,7 +51000,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://retreat37.jimdosite.com",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"〒949-2112 新潟県妙高市関川字イモリ池2264-27","sourceUrl":"https://retreat37.jimdosite.com/","checkedAt":"2026-12-05"}]
+  , {"label":"住所","value":"〒949-2112 新潟県妙高市関川字イモリ池2264-27","sourceUrl":"https://retreat37.jimdosite.com/","checkedAt":"2026-12-05"}, {"label":"営業状況","value":"現在、日帰りサウナは予約不可です（公式サイト）","sourceUrl":"https://retreat37.jimdosite.com","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51066,7 +51066,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.domupcamp-nasu.com",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0287-73-8883","sourceUrl":"https://www.domupcamp-nasu.com","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"キャンプ場利用者は無料で50分の貸切り利用ができます","sourceUrl":"https://www.domupcamp-nasu.com","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"「MORINEAL VILLAGE」としてリニューアルオープンしました。サウナデイユースのみ先行オープンとし、宿泊利用は10月頃から予約受付予定です（公式サイト）","sourceUrl":"https://www.domupcamp-nasu.com","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51094,7 +51094,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://hakuba-zekkeisauna.com/sauna/rooftop.html",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0261-85-4010（白馬ハイランドホテルの番号。受付は同ホテルのフロント）","sourceUrl":"https://hakuba-zekkeisauna.com/sauna/rooftop.html","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"10:30～12:30／13:00～15:00／15:30～17:30（2時間毎の予約制）","sourceUrl":"https://hakuba-zekkeisauna.com/sauna/rooftop.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"最大5名様まで。高校生以上のみ利用可能","sourceUrl":"https://hakuba-zekkeisauna.com/sauna/rooftop.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
