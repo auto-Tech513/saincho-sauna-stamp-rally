@@ -562,6 +562,11 @@ const VIEW_META = {
     title: "都道府県制覇 | サ印帳",
     description: "サ印帳で押印したサウナのある都道府県をタイルマップで塗りつぶし、県ごとの訪問数を確認できます。",
   },
+  Map: {
+    path: "/map/",
+    title: "ピン地図 | サ印帳",
+    description: "座標を確認できた全国のサウナ施設を地図のピンで表示。訪問済み・行きたい施設を色分けし、ピンから施設ページへ移動できます。",
+  },
   Gear: {
     path: "/gear/",
     title: "サウナグッズ30選 | サ印帳 Gear",
@@ -819,6 +824,10 @@ let communityEvents = [];
 let communityConfigured = null;
 let rankingConfigured = null;
 let toastTimer = 0;
+let celebrationTimer = 0;
+let onboardingIndex = 0;
+// 「都道府県制覇を開く」の達成は保存キーを持たないため、このセッション内で開いたかどうかだけを覚える
+let conquestOpenedThisSession = false;
 let rankingSyncTimer = 0;
 let rankingPollTimer = 0;
 let searchRenderTimer = 0;
@@ -1030,6 +1039,21 @@ const el = {
   closeSummaryShareButton: document.querySelector("#closeSummaryShareButton"),
   shareSummaryImageButton: document.querySelector("#shareSummaryImageButton"),
   downloadSummaryImageButton: document.querySelector("#downloadSummaryImageButton"),
+  settingsOnboardingButton: document.querySelector("#settingsOnboardingButton"),
+  onboardingDialog: document.querySelector("#onboardingDialog"),
+  onboardingStep: document.querySelector("#onboardingStep"),
+  onboardingTitle: document.querySelector("#onboardingTitle"),
+  onboardingBody: document.querySelector("#onboardingBody"),
+  onboardingDots: document.querySelector("#onboardingDots"),
+  onboardingCount: document.querySelector("#onboardingCount"),
+  onboardingNextButton: document.querySelector("#onboardingNextButton"),
+  onboardingSkipButton: document.querySelector("#onboardingSkipButton"),
+  beginnerChecklist: document.querySelector("#beginnerChecklist"),
+  beginnerChecklistProgress: document.querySelector("#beginnerChecklistProgress"),
+  beginnerChecklistItems: document.querySelector("#beginnerChecklistItems"),
+  celebration: document.querySelector("#celebration"),
+  celebrationTitle: document.querySelector("#celebrationTitle"),
+  celebrationBody: document.querySelector("#celebrationBody"),
 };
 
 init();
@@ -1082,6 +1106,7 @@ async function init() {
   }
   resumeActiveCheckin();
   checkNearbyOnLaunch();
+  maybeShowOnboarding();
   window.addEventListener("popstate", (event) => {
     if ((/^\/guide\/[^/]+\/$/.test(location.pathname) || /^\/news\/[^/]+\/$/.test(location.pathname)) && !document.getElementById("ssrContent")) {
       location.reload();
@@ -1686,6 +1711,16 @@ function bindEvents() {
       el.searchInput.focus({ preventScroll: true });
       return;
     }
+    if (button.dataset.action === "beginner-step") {
+      const step = button.dataset.step || "";
+      const view = button.dataset.viewTarget || "";
+      track("beginner_checklist_click", { step });
+      if (view && VIEW_META[view]) setView(view);
+      if (step === "stamp" || step === "wishlist") {
+        el.facilityList?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      return;
+    }
     if (button.dataset.action === "open-filter-wishlist") {
       openExploreWithFilter("wishlist");
       return;
@@ -2000,6 +2035,23 @@ function bindEvents() {
     setView("Explore");
     findNearbySaunas({ announce: true });
   });
+  el.settingsOnboardingButton?.addEventListener("click", () => {
+    closeSettingsDialog();
+    openOnboarding();
+  });
+  el.onboardingNextButton?.addEventListener("click", () => {
+    if (onboardingIndex >= ONBOARDING_SLIDES.length - 1) {
+      closeOnboarding();
+      return;
+    }
+    onboardingIndex += 1;
+    renderOnboardingSlide();
+  });
+  el.onboardingSkipButton?.addEventListener("click", closeOnboarding);
+  el.onboardingDialog?.addEventListener("cancel", () => {
+    // Escで閉じたときも「表示済み」にする（閉じるボタンと同じ扱い）
+    markOnboardingSeen();
+  });
 
   el.resetButton.addEventListener("click", resetLocalRecords);
 
@@ -2197,6 +2249,7 @@ function openFacilityDetail(facility) {
 }
 
 function applyActiveView(view) {
+  if (view === "Conquest") conquestOpenedThisSession = true;
   scrollTopBeforeViewChange = Math.round(el.main?.scrollTop || 0);
   hideSearchSuggestions();
   document.body.dataset.activeView = view.toLowerCase();
@@ -2694,6 +2747,10 @@ function renderAll() {
     renderConquest();
     return;
   }
+  if (activeView === "Map") {
+    renderPinMap();
+    return;
+  }
   if (activeView === "Gear") {
     renderGearPage();
     return;
@@ -2931,6 +2988,7 @@ function openCompareDialog() {
 
 function renderExplore() {
   updateFirstStepsCard();
+  renderBeginnerChecklist();
   renderNewsRail();
   document.body.classList.toggle("has-search-query", Boolean(searchTerm.trim()));
   if (searchTerm.trim()) el.exploreExtras.open = false;
@@ -3732,6 +3790,7 @@ const MENU_HERE_NAMES = {
   Passport: "サ印（押印帳）",
   Stats: "サ活の記録",
   Conquest: "都道府県制覇",
+  Map: "ピン地図",
   Gear: "Gear",
   Stay: "サウナ合宿先",
   Contact: "掲載・お問い合わせ",
@@ -4473,6 +4532,138 @@ function dismissBackupHint() {
     // 保存できない環境では今回の表示だけ閉じる
   }
   if (el.backupHint) el.backupHint.hidden = true;
+}
+
+// ===== 第7段階：初回ウォークスルー／はじめのチェックリスト／セレブレーション =====
+const ONBOARDING_SLIDES = [
+  {
+    step: "WELCOME",
+    title: "ようこそ、サ印帳へ",
+    body: "行ったサウナに「サ印」を押して集めていく、無料・登録不要の記録帳です。記録はこの端末の中だけに保存され、外部に送信されることはありません。",
+  },
+  {
+    step: "SEARCH",
+    title: "サウナを探す",
+    body: "ホームの検索や都道府県・特徴の絞り込みで、全国のサウナ候補から探せます。気になる施設は「行きたい」「お気に入り」に入れておけます。",
+  },
+  {
+    step: "STAMP",
+    title: "押印して、記録する",
+    body: "訪れた施設のページで「押印する」を押すと、サ印が貯まります。サ活ログではセット数・時間・体感も残せます。",
+  },
+  {
+    step: "CONQUEST",
+    title: "都道府県制覇を楽しむ",
+    body: "押したサ印は都道府県ごとにタイルマップへ塗られていきます。1つの県の対象施設をすべて巡ると、その県のマスター認定です。",
+  },
+];
+
+function hasUserRecords() {
+  return Object.keys(state.visited).length > 0
+    || Object.keys(state.visitLogs).length > 0
+    || Object.keys(state.wishlist).length > 0
+    || Object.keys(state.favorites).length > 0
+    || Object.keys(state.facilityMemos).length > 0
+    || Object.keys(state.facilityReviews).length > 0
+    || state.customFacilities.length > 0;
+}
+
+function markOnboardingSeen() {
+  if (settings.onboardingSeen) return;
+  settings.onboardingSeen = true;
+  saveSettings();
+}
+
+// 初回だけ自動表示する。記録が既にある利用者は「初回ではない」ので出さず、表示済みに寄せて以後も出ないようにする。
+function maybeShowOnboarding() {
+  if (settings.onboardingSeen) return;
+  if (isArticleRoute()) return;
+  if (hasUserRecords()) {
+    markOnboardingSeen();
+    return;
+  }
+  openOnboarding();
+}
+
+function openOnboarding() {
+  if (!el.onboardingDialog) return;
+  onboardingIndex = 0;
+  renderOnboardingSlide();
+  if (typeof el.onboardingDialog.showModal === "function") {
+    if (!el.onboardingDialog.open) el.onboardingDialog.showModal();
+  } else {
+    el.onboardingDialog.setAttribute("open", "");
+  }
+}
+
+function renderOnboardingSlide() {
+  const slide = ONBOARDING_SLIDES[onboardingIndex];
+  if (!slide) return;
+  if (el.onboardingStep) el.onboardingStep.textContent = slide.step;
+  if (el.onboardingTitle) el.onboardingTitle.textContent = slide.title;
+  if (el.onboardingBody) el.onboardingBody.textContent = slide.body;
+  if (el.onboardingCount) el.onboardingCount.textContent = `${onboardingIndex + 1} / ${ONBOARDING_SLIDES.length}`;
+  if (el.onboardingDots) {
+    el.onboardingDots.innerHTML = ONBOARDING_SLIDES.map((_, index) => (
+      `<span class="onboarding-dot${index === onboardingIndex ? " onboarding-dot-active" : ""}"></span>`
+    )).join("");
+  }
+  if (el.onboardingNextButton) {
+    el.onboardingNextButton.textContent = onboardingIndex >= ONBOARDING_SLIDES.length - 1 ? "はじめる" : "次へ";
+  }
+}
+
+function closeOnboarding() {
+  markOnboardingSeen();
+  if (!el.onboardingDialog) return;
+  if (typeof el.onboardingDialog.close === "function") el.onboardingDialog.close();
+  else el.onboardingDialog.removeAttribute("open");
+}
+
+function getBeginnerChecklistItems() {
+  const totalLogs = Object.values(state.visitLogs).reduce((count, logs) => count + (Array.isArray(logs) ? logs.length : 0), 0);
+  return [
+    { key: "stamp", label: "最初のサ印を押す", done: Object.keys(state.visited).length > 0, view: "Explore" },
+    { key: "log", label: "サ活ログを付ける", done: totalLogs > 0, view: "Passport" },
+    { key: "wishlist", label: "行きたいリストに1件入れる", done: Object.keys(state.wishlist).length > 0, view: "Explore" },
+    { key: "conquest", label: "都道府県制覇を開く", done: conquestOpenedThisSession, view: "Conquest" },
+  ];
+}
+
+function renderBeginnerChecklist() {
+  if (!el.beginnerChecklist || !el.beginnerChecklistItems) return;
+  const items = getBeginnerChecklistItems();
+  const remaining = items.filter((item) => !item.done);
+  if (!remaining.length) {
+    el.beginnerChecklist.hidden = true;
+    return;
+  }
+  el.beginnerChecklist.hidden = false;
+  if (el.beginnerChecklistProgress) {
+    el.beginnerChecklistProgress.textContent = `${items.length - remaining.length}/${items.length} 達成`;
+  }
+  el.beginnerChecklistItems.innerHTML = remaining.map((item) => `
+    <button type="button" class="beginner-checklist-item" data-action="beginner-step" data-step="${escapeAttr(item.key)}" data-view-target="${escapeAttr(item.view)}">
+      <span class="beginner-checklist-box" aria-hidden="true"></span>
+      <span class="beginner-checklist-label">${escapeHtml(item.label)}</span>
+      <span class="beginner-checklist-go" aria-hidden="true">→</span>
+    </button>`).join("");
+}
+
+// 最初の押印と県マスターのときだけ出す、操作を妨げない短時間の祝福表示（自動で消える）
+function showCelebration({ title, body }) {
+  if (!el.celebration) return;
+  if (el.celebrationTitle) el.celebrationTitle.textContent = title || "";
+  if (el.celebrationBody) el.celebrationBody.textContent = body || "";
+  el.celebration.hidden = false;
+  el.celebration.classList.remove("is-visible");
+  void el.celebration.offsetWidth;
+  el.celebration.classList.add("is-visible");
+  clearTimeout(celebrationTimer);
+  celebrationTimer = window.setTimeout(() => {
+    el.celebration.classList.remove("is-visible");
+    el.celebration.hidden = true;
+  }, 1900);
 }
 
 const FIRST_STEPS_KEY = "saincho-first-steps-dismissed-v1";
@@ -5914,6 +6105,124 @@ function renderConquest() {
   }).join("");
 }
 
+// ピン地図（/map/）: 座標のある施設を Leaflet + OpenStreetMap で表示する。
+// Leaflet は地図ビューを初めて開いたときだけ CDN から読み込む（初期表示を重くしない）。
+const LEAFLET_CSS_URL = "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css";
+const LEAFLET_JS_URL = "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js";
+let leafletLoadPromise = null;
+let pinMap = null;
+let pinMapLayer = null;
+let pinMapSignature = "";
+
+function loadLeaflet() {
+  if (window.L) return Promise.resolve(window.L);
+  if (leafletLoadPromise) return leafletLoadPromise;
+  leafletLoadPromise = new Promise((resolve, reject) => {
+    const css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = LEAFLET_CSS_URL;
+    css.integrity = "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=";
+    css.crossOrigin = "";
+    document.head.appendChild(css);
+    const script = document.createElement("script");
+    script.src = LEAFLET_JS_URL;
+    script.integrity = "sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";
+    script.crossOrigin = "";
+    script.onload = () => (window.L ? resolve(window.L) : reject(new Error("leaflet-missing")));
+    script.onerror = () => {
+      leafletLoadPromise = null;
+      reject(new Error("leaflet-load-failed"));
+    };
+    document.head.appendChild(script);
+  });
+  return leafletLoadPromise;
+}
+
+function getPinMapFacilities() {
+  return getFacilities().filter((facility) => {
+    const lat = Number(facility.lat);
+    const lng = Number(facility.lng);
+    return Number.isFinite(lat) && Number.isFinite(lng) && lat >= 20 && lat <= 46 && lng >= 122 && lng <= 154;
+  });
+}
+
+async function renderPinMap() {
+  const canvas = document.querySelector("#pinMapCanvas");
+  const status = document.querySelector("#pinMapStatus");
+  const count = document.querySelector("#pinMapCount");
+  const fallback = document.querySelector("#pinMapFallback");
+  if (!canvas) return;
+  const facilities = getPinMapFacilities();
+  if (count) count.textContent = `${facilities.length.toLocaleString("ja-JP")}件`;
+  let L;
+  try {
+    L = await loadLeaflet();
+  } catch {
+    if (status) status.textContent = "地図を読み込めませんでした。";
+    if (fallback) fallback.hidden = false;
+    return;
+  }
+  if (activeView !== "Map") return;
+  if (fallback) fallback.hidden = true;
+  const styles = getComputedStyle(document.documentElement);
+  const visitedColor = styles.getPropertyValue("--accent").trim() || "#b73528";
+  const wishlistColor = styles.getPropertyValue("--gold").trim() || "#f0c84b";
+  const plainColor = styles.getPropertyValue("--primary").trim() || "#006d64";
+  const colorFor = (facility) => (state.visited[facility.id] ? visitedColor : state.wishlist[facility.id] ? wishlistColor : plainColor);
+  if (!pinMap) {
+    pinMap = L.map(canvas, { renderer: L.canvas(), scrollWheelZoom: false });
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noreferrer\">OpenStreetMap</a> contributors",
+      maxZoom: 18,
+    }).addTo(pinMap);
+    pinMapLayer = L.layerGroup().addTo(pinMap);
+    pinMap.on("popupopen", (event) => {
+      const button = event.popup.getElement()?.querySelector("[data-pin-facility]");
+      if (!button) return;
+      button.addEventListener("click", () => {
+        const facility = getFacilityById(button.dataset.pinFacility);
+        if (facility) openFacilityDetail(facility);
+      });
+    });
+    if (facilities.length) {
+      pinMap.fitBounds(L.latLngBounds(facilities.map((facility) => [Number(facility.lat), Number(facility.lng)])), { padding: [12, 12] });
+    } else {
+      pinMap.setView([37.5, 138.0], 5);
+    }
+  }
+  requestAnimationFrame(() => pinMap?.invalidateSize());
+  // 訪問・行きたいの状態が変わったときだけピンを作り直す（renderAll のたびに全件再構築しない）
+  const signature = `${facilities.length}:${Object.keys(state.visited).length}:${Object.keys(state.wishlist).length}`;
+  if (signature === pinMapSignature) {
+    if (status) status.hidden = true;
+    return;
+  }
+  pinMapSignature = signature;
+  pinMapLayer.clearLayers();
+  for (const facility of facilities) {
+    const approx = facility.geoLevel === "oaza";
+    const color = colorFor(facility);
+    const marker = L.circleMarker([Number(facility.lat), Number(facility.lng)], {
+      radius: approx ? 5 : 4,
+      color,
+      weight: approx ? 1 : 1.5,
+      opacity: approx ? 0.55 : 0.9,
+      fillColor: color,
+      fillOpacity: approx ? 0.25 : 0.75,
+    });
+    marker.bindPopup(`
+      <div class="pin-popup">
+        <strong>${escapeHtml(facility.name)}</strong>
+        <span>${escapeHtml(getFacilityAreaLabel(facility) || facility.prefecture || "")}</span>
+        ${state.visited[facility.id] ? "<em>訪問済み</em>" : state.wishlist[facility.id] ? "<em>行きたい</em>" : ""}
+        ${approx ? "<em>おおよその位置</em>" : ""}
+        <button class="secondary-button pin-popup-button" type="button" data-pin-facility="${escapeAttr(facility.id)}">施設ページを見る</button>
+      </div>`);
+    marker.addTo(pinMapLayer);
+  }
+  if (status) status.hidden = true;
+}
+
 function renderPromotionCopyGrid() {
   if (!el.promotionCopyGrid) return;
   el.promotionCopyGrid.innerHTML = PROMOTION_COPY_OPTIONS.map((item, index) => `
@@ -6101,6 +6410,7 @@ function renderAboutPage() {
           <li>閉店・臨時休業・開業予定・要確認・一般利用できない施設は押印と県マスターの対象外にし、訪問済み施設と混同させません。</li>
           <li>営業時間、料金、休館日は変動するため、訪問前の公式確認を案内します。</li>
         </ol>
+        <p>施設の座標（ピン地図）は『位置参照情報』（国土交通省、令和7年版）を編集・加工して利用しています。大字・町丁目レベルの代表点は「おおよその位置」として区別して表示します。</p>
         <p>カタログ確認日: ${escapeHtml(reviewedAt)} / 方針更新日: ${escapeHtml(methodologyAt)}</p>
         <p>カタログ確認日は、台帳全体を棚卸しした基準日です。その後も施設ごとに確認・更新を続けており、各施設の最新の確認日は施設ページとカードに表示しています。</p>
       </section>
@@ -7173,17 +7483,30 @@ function stampFacility(facility) {
   const prefMastered = !wasPrefMastered && isPrefectureMastered(facility.prefecture);
   showToast(`${facility.name} を押印。今日の余韻は${aroma}`);
   if (prefMastered) {
+    // 県マスターのときだけ短い祝福を先に出し、既存の認定ダイアログはその後に続ける
+    showCelebration({
+      title: `${facility.prefecture}マスター達成！`,
+      body: `${facility.prefecture}の対象施設をすべて巡りました。`,
+    });
     window.setTimeout(() => showAchievement({
       eyebrow: "PREFECTURE MASTER",
       title: `${facility.prefecture}のマスターサウナー認定`,
       body: "開業予定・要確認を除くサ印をすべて集めました。",
-    }), 220);
+    }), 2000);
   } else if (afterTitle.count > beforeTitle.count) {
+    // 最初の押印のときだけ短い祝福を先に出す（称号ダイアログはその後に続ける）。それ以外の称号獲得では出さない
+    const isFirstStamp = beforeVisitedTotal === 0;
+    if (isFirstStamp) {
+      showCelebration({
+        title: "はじめてのサ印！",
+        body: "サ印帳の最初の一湯です。ここから全国を巡っていきましょう。",
+      });
+    }
     window.setTimeout(() => showAchievement({
       eyebrow: "NEW TITLE",
       title: `${afterTitle.title} 認定`,
       body: `${afterVisitedTotal}湯のサ印を集めました。次の一湯がまた近づいています。`,
-    }), 220);
+    }), isFirstStamp ? 2000 : 220);
   }
 }
 
@@ -8626,6 +8949,18 @@ async function copyAiConsultSummary() {
   }
 }
 
+// 読み込みエラーの気づきを強める小さな揺れ（prefers-reduced-motion では CSS 側で無効化）
+function shakeBackupPanel() {
+  const panel = document.querySelector("#backupPanel");
+  if (!panel) return;
+  panel.classList.remove("is-shaking");
+  void panel.offsetWidth;
+  panel.classList.add("is-shaking");
+  panel.addEventListener("animationend", () => panel.classList.remove("is-shaking"), { once: true });
+  // アニメーション無効時（prefers-reduced-motion）は animationend が来ないため、時間でも外す
+  window.setTimeout(() => panel.classList.remove("is-shaking"), 450);
+}
+
 function setBackupStatus(message) {
   const status = document.querySelector("#backupStatus");
   if (status) status.textContent = message;
@@ -8776,6 +9111,7 @@ async function importState(event) {
     showToast("記録を読み込みました");
   } catch (error) {
     setBackupStatus(committed ? "記録の保存は完了しましたが、画面を更新できませんでした。ページを開き直してください。" : `読み込みませんでした。現在の記録は保持しています。${error instanceof SyntaxError ? "JSONの形式を確認してください。" : error.message}`);
+    if (!committed) shakeBackupPanel();
     showToast(committed ? "保存済みです。画面を開き直してください" : "読み込みに失敗しました。現在の記録は保持しています");
   } finally {
     event.target.value = "";
@@ -8989,9 +9325,9 @@ function loadSettings() {
   try {
     const stored = localStorage.getItem(SETTINGS_KEY) || localStorage.getItem(LEGACY_SETTINGS_KEY);
     const value = JSON.parse(stored);
-    return { vibration: value?.vibration !== false, hideVisitLogCosts: value?.hideVisitLogCosts === true };
+    return { vibration: value?.vibration !== false, hideVisitLogCosts: value?.hideVisitLogCosts === true, onboardingSeen: value?.onboardingSeen === true };
   } catch {
-    return { vibration: true, hideVisitLogCosts: false };
+    return { vibration: true, hideVisitLogCosts: false, onboardingSeen: false };
   }
 }
 

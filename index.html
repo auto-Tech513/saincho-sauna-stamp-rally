@@ -341,6 +341,14 @@
             </div>
           </div>
 
+          <section class="beginner-checklist" id="beginnerChecklist" hidden aria-label="はじめの4つ">
+            <div class="beginner-checklist-head">
+              <h3 class="beginner-checklist-title">はじめの4つ</h3>
+              <span class="beginner-checklist-progress" id="beginnerChecklistProgress"></span>
+            </div>
+            <div class="beginner-checklist-items" id="beginnerChecklistItems"></div>
+          </section>
+
           <section class="news-rail" id="newsRail" hidden aria-label="サウニュ〜（サウナニュース）新着"></section>
 
           <section class="book-stamps" id="bookStamps" aria-label="最近のサ印">
@@ -693,10 +701,34 @@
           </div>
           <div class="conquest-share-actions">
             <button class="secondary-button" type="button" data-action="share-conquest-card">制覇カードを画像で共有</button>
+            <button class="secondary-button" type="button" data-open-view="Map">ピン地図で見る</button>
           </div>
           <h3 class="conquest-list-title">都道府県別の訪問数</h3>
           <div class="conquest-list" id="conquestList"></div>
           <p class="conquest-note">県名を選ぶと、その県の施設一覧（探す）を開きます。記録はこの端末の中だけに保存されています。</p>
+        </section>
+
+        <section class="view" id="viewMap" aria-label="ピン地図">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">MAP</p>
+              <h2>ピン地図</h2>
+            </div>
+            <span class="count-badge" id="pinMapCount"></span>
+          </div>
+          <p class="pin-map-lead">座標を確認できた施設を地図のピンで表示します。ピンを選ぶと施設の概要と施設ページへの導線が出ます。</p>
+          <div class="pin-map-frame">
+            <div class="pin-map-canvas" id="pinMapCanvas" role="application" aria-label="施設のピン地図"></div>
+            <p class="pin-map-status" id="pinMapStatus" role="status">地図を読み込んでいます…</p>
+          </div>
+          <div class="tile-map-legend pin-map-legend" aria-label="地図の凡例">
+            <span><i class="legend-dot pin-dot-visited"></i>訪問済み</span>
+            <span><i class="legend-dot pin-dot-wishlist"></i>行きたい</span>
+            <span><i class="legend-dot pin-dot-plain"></i>その他</span>
+            <span><i class="legend-dot pin-dot-approx"></i>おおよその位置</span>
+          </div>
+          <p class="pin-map-note">「おおよその位置」のピンは大字・町丁目レベルの代表点で、実際の場所とずれる場合があります。座標は『位置参照情報』（国土交通省、令和7年版）を編集・加工して利用しています。訪問前の確認は施設の公式情報をご覧ください。</p>
+          <p class="pin-map-fallback" id="pinMapFallback" hidden>地図を表示できませんでした。<button class="text-link-button" type="button" data-open-view="Explore">施設一覧（探す）で見る</button></p>
         </section>
 
         <section class="view" id="viewGear" aria-label="Gear">
@@ -1136,6 +1168,7 @@
         <h3 class="mb-section-head" id="mbSec01"><span class="mb-no">01</span><span class="mb-section-name">サウナを探す</span><span class="mb-en" aria-hidden="true">SEARCH</span></h3>
         <ul class="mb-list">
             <li><button type="button" class="mb-item" data-menu-view="Explore" data-menu-key="Explore"><span class="mb-item-name">サウナを探す（ホーム）</span><span class="mb-item-desc">施設名・県・特徴で全国から探す</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
+            <li><button type="button" class="mb-item" data-menu-view="Map" data-menu-key="Map"><span class="mb-item-name">ピン地図</span><span class="mb-item-desc">座標のある施設を地図のピンで見る</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
             <li><button type="button" class="mb-item" id="settingsNearbyButton"><span class="mb-item-name">現在地から近くを探す</span><span class="mb-item-desc">2km以内の候補を端末内で探す</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
             <li><button type="button" class="mb-item" data-menu-view="Add" data-menu-key="Add"><span class="mb-item-name">施設を追加</span><span class="mb-item-desc">掲載のない施設を自分の帳面に加える</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
         </ul>
@@ -1176,6 +1209,7 @@
         <h3 class="mb-section-head" id="mbSec05"><span class="mb-no">05</span><span class="mb-section-name">サ印帳について</span><span class="mb-en" aria-hidden="true">ABOUT</span></h3>
         <ul class="mb-list">
             <li><button type="button" class="mb-item" data-menu-view="StampRally" data-menu-key="StampRally"><span class="mb-item-name">スタンプラリーの始め方</span><span class="mb-item-desc">探す・押印・振り返りの3つの手順</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
+            <li><button type="button" class="mb-item" id="settingsOnboardingButton"><span class="mb-item-name">使い方をもう一度見る</span><span class="mb-item-desc">初回の案内を4枚のカードで見直す</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
             <li><button type="button" class="mb-item" data-menu-view="Goshuin" data-menu-key="Goshuin"><span class="mb-item-name">サウナ御朱印とサ印の違い</span><span class="mb-item-desc">公式の御朱印・記念印とは別の個人記録</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
             <li><button type="button" class="mb-item" data-menu-view="About" data-menu-key="About"><span class="mb-item-name">運営・データ方針</span><span class="mb-item-desc">施設データの確認基準と広告方針</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
             <li><button type="button" class="mb-item" data-menu-view="Contact" data-menu-key="Contact"><span class="mb-item-name">掲載・お問い合わせ</span><span class="mb-item-desc">広告掲載・内容修正・権利の連絡</span><span class="mb-item-go" aria-hidden="true"></span></button></li>
@@ -1283,6 +1317,20 @@
       </div>
     </dialog>
 
+    <dialog class="onboarding-dialog" id="onboardingDialog" aria-labelledby="onboardingTitle">
+      <div class="onboarding-card">
+        <p class="eyebrow" id="onboardingStep">WELCOME</p>
+        <h2 id="onboardingTitle">ようこそ、サ印帳へ</h2>
+        <p id="onboardingBody"></p>
+        <div class="onboarding-dots" id="onboardingDots" aria-hidden="true"></div>
+        <p class="onboarding-count" id="onboardingCount"></p>
+        <div class="onboarding-actions">
+          <button class="ghost-button" id="onboardingSkipButton" type="button">閉じる</button>
+          <button class="primary-button" id="onboardingNextButton" type="button">次へ</button>
+        </div>
+      </div>
+    </dialog>
+
     <dialog class="visit-log-share-dialog" id="visitLogShareDialog" aria-labelledby="visitLogShareTitle">
       <div class="dialog-head">
         <div>
@@ -1335,6 +1383,10 @@
     </dialog>
 
     <button class="back-to-top" id="backToTop" type="button" aria-label="このページの先頭へ戻る" hidden><span class="back-to-top-arrow" aria-hidden="true">↑</span><span class="back-to-top-label">トップへ</span></button>
+    <div class="celebration" id="celebration" role="status" aria-live="polite" hidden>
+      <p class="celebration-title" id="celebrationTitle"></p>
+      <p class="celebration-body" id="celebrationBody"></p>
+    </div>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <script type="module" src="./app.js?v=20260712-nearby-logshare-v3"></script>
   </body>
