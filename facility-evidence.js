@@ -53915,7 +53915,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://greenrichhotels.jp/miyazaki-tachibanadori",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"宮崎県宮崎市橘通東3丁目1番2号","sourceUrl":"https://greenrichhotels.jp/miyazaki-tachibanadori","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -53937,7 +53937,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://gridshotel.com/morioka",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"〒020-0033 岩手県盛岡市盛岡駅前北通3番6号","sourceUrl":"https://gridshotel.com/morioka","checkedAt":"2026-12-05"}]
+    , {"label":"住所","value":"〒020-0033 岩手県盛岡市盛岡駅前北通3番6号","sourceUrl":"https://gridshotel.com/morioka","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"大浴場 15:00～25:00／5:30～9:30","sourceUrl":"https://gridshotel.com/morioka/facilities/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -54009,7 +54009,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.41-26.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"埼玉県入間市春日町1-11-10","sourceUrl":"https://www.41-26.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"04-2966-4126","sourceUrl":"https://www.41-26.com/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://www.41-26.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"泥酔者、暴力団関係者、いれずみ、タトゥー（シール・ヘナを含む）のある方、皮膚などに疾患のある方、他に伝染するご病気の方のご入場は一切お断りいたしております。異性の混浴は6歳のお子様までと埼玉県条例にて定められております","sourceUrl":"https://www.41-26.com/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -54247,7 +54247,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.chikara-u.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"京都市伏見区竹田青池町130","sourceUrl":"https://chikara-u.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"入浴料 大人（中学生以上）平日 850円／土・日・祝 950円。岩盤浴は女性専用（中学生以上の女性が対象）で平日・土日祝ともに600円（入浴料別途）","sourceUrl":"https://chikara-u.com/price/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"営業は年中無休ですが、年に1～2回メンテナンスの為、休業させて頂くことがございます","sourceUrl":"https://chikara-u.com/faq/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"泉質はナトリウム-炭酸水素塩・塩化物温泉です（京都城陽温泉からタンクローリーで運ぶ運び湯）","sourceUrl":"https://chikara-u.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青・タトゥー（フェイクタトゥー）・泥酔・暴力団関係者の方のご入場は固くお断りいたします","sourceUrl":"https://chikara-u.com/price/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -54463,7 +54463,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://irago-ocean-resort.com/hot_spring/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"愛知県田原市日出町骨山1460-36","sourceUrl":"https://irago-ocean-resort.com/hot_spring/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"日帰り利用 13:00～23:00（22:00最終入場）。宿泊者は5:00～10:00／13:00～24:00。施設メンテナンスのため営業時間の変更・完全休業日の場合があります","sourceUrl":"https://irago-ocean-resort.com/hot_spring/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"源泉名 伊良湖温泉（愛知県）、泉質 ナトリウム・カルシウム-塩化物温泉（低張性・弱アルカリ性・低温泉）","sourceUrl":"https://irago-ocean-resort.com/hot_spring/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青・TATOOのある御客様の入浴をお断りいたしております。愛知県条例において、8歳以上のお子様との混浴はお断りいたしております","sourceUrl":"https://irago-ocean-resort.com/hot_spring/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -54491,7 +54491,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://aichi1010.jp/page/detail/l/33",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"愛知県名古屋市中区大須3-37-20","sourceUrl":"https://aichi1010.jp/page/detail/l/33","checkedAt":"2026-12-06"}, {"label":"電話","value":"052-241-2658","sourceUrl":"https://aichi1010.jp/page/detail/l/33","checkedAt":"2026-12-06"}, {"label":"定休日","value":"火曜日","sourceUrl":"https://aichi1010.jp/page/detail/l/33","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -54513,7 +54513,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.nanko-camp.com/2026/05/19/%e4%ba%88%e7%b4%84%e3%83%bb%e3%81%8a%e5%95%8f%e3%81%84%e5%90%88%e3%82%8f%e3%81%9b%e3%81%ae%e9%9b%bb%e8%a9%b1%e7%95%aa%e5%8f%b7%e3%81%8c%e5%a4%89%e3%82%8f%e3%82%8a%e3%81%be%e3%81%99/",
         "checkedAt": "2026-12-05"
       }
-    , {"label":"住所","value":"〒679-5227 兵庫県佐用郡佐用町船越222","sourceUrl":"https://www.nanko-camp.com","checkedAt":"2026-12-05"}]
+    , {"label":"住所","value":"〒679-5227 兵庫県佐用郡佐用町船越222","sourceUrl":"https://www.nanko-camp.com","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"フィンランド式サウナの使用時間 9時から15時まで","sourceUrl":"https://www.nanko-camp.com/wp-content/uploads/2024/08/889112335d759364535d50c13444546b.pdf","checkedAt":"2026-12-06"}, {"label":"料金","value":"間伐材活用体験棟（フィンランド式サウナ、定員4人）1回 5,000円（薪代金は別途）","sourceUrl":"https://www.nanko-camp.com/wp-content/uploads/2024/08/889112335d759364535d50c13444546b.pdf","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年末年始（12月29日～翌年1月3日）","sourceUrl":"https://www.nanko-camp.com/q_a/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"予約サイトより要事前予約。ペットの入村はできません。ただし、介助犬、盲導犬の場合は事前にご連絡お願いします","sourceUrl":"https://www.nanko-camp.com/wp-content/uploads/2024/08/889112335d759364535d50c13444546b.pdf","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -54575,7 +54575,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://super-sentou.com/shop-information/yao-onsen",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"072-976-4126","sourceUrl":"https://super-sentou.com/shop-information/yao-onsen","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"平日・土・日・祝 10時～25時（最終受付24時）。岩盤浴は10時～24時（最終受付23時）","sourceUrl":"https://super-sentou.com/shop-information/yao-onsen","checkedAt":"2026-12-06"}, {"label":"料金","value":"ご入浴 大人（中学生以上）900円。3才以下は無料です","sourceUrl":"https://super-sentou.com/shop-information/yao-onsen","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"暴力団並びにその関係者とみなされる方、刺青（タトゥー・タトゥーシールを含む）のある方、及びペット連れの方のご入場はお断りいたします。7歳以上または身長120cm以上の男女混浴はお断りしております。岩盤浴のみのご利用はできません","sourceUrl":"https://super-sentou.com/shop-information/yao-onsen","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -54622,25 +54622,25 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "si-6054"
     ],
     "name": "アパホテル 富山駅前",
-    "officialUrl": "http://www.apahotel.com/hotel/hokuriku/02_toyama-ekimae/index.html",
+    "officialUrl": "https://www.apahotel.com/hotel/hokuriku/toyama/toyama-ekimae/",
     "features": [],
     "facts": [
       {
         "label": "住所",
         "value": "富山県富山市明輪町88-2",
-        "sourceUrl": "http://www.apahotel.com/hotel/hokuriku/02_toyama-ekimae/index.html",
+        "sourceUrl": "https://www.apahotel.com/hotel/hokuriku/toyama/toyama-ekimae/",
         "checkedAt": "2026-11-29"
       },
       {
         "label": "営業時間",
         "value": "大浴殿「玄要の湯」は6:00～9:00と15:00～24:00",
-        "sourceUrl": "http://www.apahotel.com/hotel/hokuriku/02_toyama-ekimae/index.html",
+        "sourceUrl": "https://www.apahotel.com/hotel/hokuriku/toyama/toyama-ekimae/",
         "checkedAt": "2026-11-29"
       },
       {
         "label": "設備",
         "value": "大浴殿・露天風呂・サウナ・水風呂を完備",
-        "sourceUrl": "http://www.apahotel.com/hotel/hokuriku/02_toyama-ekimae/index.html",
+        "sourceUrl": "https://www.apahotel.com/hotel/hokuriku/toyama/toyama-ekimae/",
         "checkedAt": "2026-11-29"
       }
     ]
@@ -54705,35 +54705,35 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.sunhofu.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 早朝5:00～10:00／夕方16:00～2:00。フィンランドサウナ 16:00～24:00","sourceUrl":"https://www.sunhofu.jp/spa/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"泥酔・紋入り・暴力団関係者の方のご入館はお断りします","sourceUrl":"https://www.sunhofu.jp/spa/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
       "si-6779"
     ],
     "name": "カンデオホテルズ福山",
-    "officialUrl": "https://www.candeohotels.com/fukuyama",
+    "officialUrl": "https://www.candeohotels.com/ja/hiroshima-fukuyama/",
     "features": [],
     "facts": [
       {
         "label": "住所",
         "value": "広島県福山市御船町2-8-20",
-        "sourceUrl": "https://www.candeohotels.com/fukuyama",
+        "sourceUrl": "https://www.candeohotels.com/ja/hiroshima-fukuyama/",
         "checkedAt": "2026-11-29"
       },
       {
         "label": "設備",
         "value": "最上階に展望露天風呂・サウナを備える",
-        "sourceUrl": "https://www.candeohotels.com/fukuyama",
+        "sourceUrl": "https://www.candeohotels.com/ja/hiroshima-fukuyama/",
         "checkedAt": "2026-11-29"
       },
       {
         "label": "電話",
         "value": "084-932-7500",
-        "sourceUrl": "https://www.candeohotels.com/fukuyama",
+        "sourceUrl": "https://www.candeohotels.com/ja/hiroshima-fukuyama/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"スカイスパ 15:00〜翌11:00。サウナは2:00〜6:00の間はご利用いただけません","sourceUrl":"https://www.candeohotels.com/ja/hiroshima-fukuyama/skyspa","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰りビジター料金 スタンダードパッケージ（15～23時、最終受付22時）平日 大人1,200円・小人600円／土日祝 大人1,400円・小人700円。朝湯（6～11時）平日 大人1,000円・小人500円。中学生以上は大人料金（18歳未満は保護者同伴のみ）となります","sourceUrl":"https://www.candeohotels.com/ja/hiroshima-fukuyama/offers/skyspa_visitor_fukuyama/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青、タトゥーのある方のご利用はお断りしております。場合により注意をさせていただくことがあります。7歳以上は男女別のご利用とさせていただきます","sourceUrl":"https://www.candeohotels.com/ja/hiroshima-fukuyama/skyspa","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
