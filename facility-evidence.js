@@ -2230,12 +2230,12 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["st-gumma-1633"], name: "アパホテル〈高崎駅前〉", officialUrl: "https://www.apahotel.com/hotel/shutoken/01_takasaki-ekimae/",
+    ids: ["st-gumma-1633"], name: "アパホテル〈高崎駅前〉", officialUrl: "https://www.apahotel.com/hotel/shutoken/takasaki-ekimae/",
     features: ["温泉付き", "宿泊可"],
     facts: [
-      factNov14("料金", "大浴殿は宿泊者無料。入浴のみの日帰り利用は不可で、日帰りは客室付き「湯ったり日帰りプラン」シングル4,000円～", "https://www.apahotel.com/hotel/shutoken/01_takasaki-ekimae/"),
-      factNov14("営業時間", "大浴殿 6:00～10:00／15:00～25:00", "https://www.apahotel.com/hotel/shutoken/01_takasaki-ekimae/"),
-      factNov14("設備", "天然温泉大浴殿「玄要の湯」に露天風呂とサウナあり", "https://www.apahotel.com/hotel/shutoken/01_takasaki-ekimae/"),
+      factNov14("料金", "大浴殿は宿泊者無料。入浴のみの日帰り利用は不可で、日帰りは客室付き「湯ったり日帰りプラン」シングル4,000円～", "https://www.apahotel.com/hotel/shutoken/takasaki-ekimae/"),
+      factNov14("営業時間", "大浴殿 6:00～10:00／15:00～25:00", "https://www.apahotel.com/hotel/shutoken/takasaki-ekimae/"),
+      factNov14("設備", "天然温泉大浴殿「玄要の湯」に露天風呂とサウナあり", "https://www.apahotel.com/hotel/shutoken/takasaki-ekimae/"),
       factNov14("利用条件", "大浴場は宿泊者・日帰りプラン利用者・契約に基づき許可された者のみ。入れ墨（タトゥー）は原則入場不可（ホテル指定のシールで覆える場合を除く）", "https://www.apahotel.com/agreement/"),
     ],
   },
@@ -55464,28 +55464,28 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "manual-fukushima-oyado-furaibo"
     ],
     "name": "おやど風来坊",
-    "officialUrl": "https://furaibou.com/",
+    "officialUrl": "https://www.flybow.jp/",
     "features": [],
     "facts": [
       {
         "label": "住所",
         "value": "福島県耶麻郡北塩原村大字桧原字曽原山1096-461",
-        "sourceUrl": "https://furaibou.com/",
+        "sourceUrl": "https://www.flybow.jp/",
         "checkedAt": "2026-11-29"
       },
       {
         "label": "設備",
         "value": "磐梯山一望の貸切プライベートサウナを備える一棟貸しの宿",
-        "sourceUrl": "https://furaibou.com/",
+        "sourceUrl": "https://www.flybow.jp/",
         "checkedAt": "2026-11-29"
       },
       {
         "label": "電話",
         "value": "0241-32-3077",
-        "sourceUrl": "https://furaibou.com/",
+        "sourceUrl": "https://www.flybow.jp/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"貸切サウナ 1名様利用時 4,500円／2名様利用時 7,000円／3名様利用時 9,500円／4名様以上 12,000円","sourceUrl":"https://www.flybow.jp/sauna","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"すべて予約制となります。定員は6名様です。おやどにご宿泊されないお客さまも大歓迎です","sourceUrl":"https://www.flybow.jp/sauna","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55598,22 +55598,22 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "si-1261"
     ],
     "name": "アパホテル 高崎駅前",
-    "officialUrl": "http://www.apahotel.com/hotel/shutoken/01_takasaki-ekimae/index.html",
+    "officialUrl": "https://www.apahotel.com/hotel/shutoken/takasaki-ekimae/",
     "features": [],
     "facts": [
       {
         "label": "設備",
         "value": "天然温泉大浴殿内にサウナがある",
-        "sourceUrl": "http://www.apahotel.com/hotel/shutoken/01_takasaki-ekimae/index.html",
+        "sourceUrl": "https://www.apahotel.com/hotel/shutoken/takasaki-ekimae/",
         "checkedAt": "2026-11-29"
       },
       {
         "label": "住所",
         "value": "群馬県高崎市八島町232-8",
-        "sourceUrl": "http://www.apahotel.com/hotel/shutoken/01_takasaki-ekimae/index.html",
+        "sourceUrl": "https://www.apahotel.com/hotel/shutoken/takasaki-ekimae/",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"営業時間","value":"大浴殿・サウナ 6:00～10:00／15:00～翌1:00","sourceUrl":"http://www.apahotel.com/hotel/shutoken/01_takasaki-ekimae/index.html","checkedAt":"2026-12-05"}]
+    , {"label":"営業時間","value":"大浴殿・サウナ 6:00～10:00／15:00～翌1:00","sourceUrl":"https://www.apahotel.com/hotel/shutoken/takasaki-ekimae/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"温泉のみのご利用はお断りしております（大浴殿「玄要の湯」はご宿泊者様無料）","sourceUrl":"https://www.apahotel.com/hotel/shutoken/takasaki-ekimae/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55641,7 +55641,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://longface3150.wixsite.com/hitorijime-sauna",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"90分 5,500円（税込）／120分 12,750円（税込）","sourceUrl":"https://longface3150.wixsite.com/hitorijime-sauna","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"当施設はおひとりの時間を最高なお時間にしていただくため、1名様でのご利用のみとなっております","sourceUrl":"https://longface3150.wixsite.com/hitorijime-sauna","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55669,7 +55669,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.rosco.tokyo",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"24時間営業。女性は午前9時〜午前10時、男性は午前10時〜午前11時は清掃のため浴室はご利用いただけません","sourceUrl":"https://www.rosco.tokyo","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"タトゥー・刺青のある方は、デザインや大きさの大小にかかわらず、ご入館をお断りしております","sourceUrl":"https://www.rosco.tokyo","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55685,7 +55685,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.kuraya-onsen.jp",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"営業時間","value":"午前10時〜午後10時（最終受付 午後9時）・定休日 第4水曜日（祝日の場合は翌日）","sourceUrl":"http://www.kuraya-onsen.jp","checkedAt":"2026-12-04"}, {"label":"料金","value":"入泉料 大人800円・子人400円（小学生）・幼児無料（小学生未満）","sourceUrl":"http://www.kuraya-onsen.jp","checkedAt":"2026-12-04"}]
+    , {"label":"営業時間","value":"午前10時〜午後10時（最終受付 午後9時）・定休日 第4水曜日（祝日の場合は翌日）","sourceUrl":"http://www.kuraya-onsen.jp","checkedAt":"2026-12-04"}, {"label":"料金","value":"入泉料 大人800円・子人400円（小学生）・幼児無料（小学生未満）","sourceUrl":"http://www.kuraya-onsen.jp","checkedAt":"2026-12-04"}, {"label":"定休日","value":"第4水曜日（祝日の場合は翌日）","sourceUrl":"http://www.kuraya-onsen.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55713,7 +55713,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.oasissauna.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"営業時間 正午12:00～翌AM10:00（最終受付時間 AM9:00）","sourceUrl":"https://www.oasissauna.jp/price/","checkedAt":"2026-12-06"}, {"label":"料金","value":"90分コース 1,980円／3時間コース 2,680円","sourceUrl":"https://www.oasissauna.jp/price/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55741,7 +55741,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://kamakurasentou.wixsite.com/kamakura-sentou/about",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"0467-46-5324","sourceUrl":"http://kamakurasentou.wixsite.com/kamakura-sentou/about","checkedAt":"2026-12-06"}, {"label":"定休日","value":"毎週水曜日。毎月第三水・木は連休","sourceUrl":"http://kamakurasentou.wixsite.com/kamakura-sentou/about","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55961,7 +55961,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://kobe-hananoyu.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"全日 10:00～24:00（最終受付23:20）","sourceUrl":"http://kobe-hananoyu.com/character.html","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休（年数回メンテナンス休業あり）","sourceUrl":"http://kobe-hananoyu.com/character.html","checkedAt":"2026-12-06"}, {"label":"泉質","value":"源泉は地下500mより毎分80L汲み上げる低張性・弱アルカリ性の単純弱放射能冷鉱泉","sourceUrl":"http://kobe-hananoyu.com/character.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -56023,7 +56023,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/kumamoto/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場「六花の湯」15:00～翌10:00（サウナのみ深夜1:00～早朝5:00は利用休止）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/kumamoto/spa","checkedAt":"2026-12-06"}, {"label":"泉質","value":"低張性弱アルカリ性温泉","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/kumamoto/spa","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"当ホテルでは刺青･タトゥー等をされている方のご入浴はお断りしております","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/kumamoto/spa","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -56153,7 +56153,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://hachimanyu.wordpress.com",
         "checkedAt": "2026-11-29"
       }
-    ],
+    , {"label":"営業時間","value":"2026年8月1日以降 午後3時半〜午後11時半","sourceUrl":"https://hachimanyu.wordpress.com/about/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上の方）550円","sourceUrl":"https://hachimanyu.wordpress.com/about/","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"2026年11月7日から臨時休業中です。再開時期は示されていません（公式Aboutページの表示）","sourceUrl":"https://hachimanyu.wordpress.com/about/","checkedAt":"2026-12-06"}],
     "status": "suspended"
   },
   {
@@ -56182,7 +56182,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://namegawa-thermae-yu.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"0493-53-6910（温浴の問い合わせ用）","sourceUrl":"https://namegawa-thermae-yu.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -56232,7 +56232,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://greenrichhotels.jp/hamada",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"島根県浜田市浅井町86-19","sourceUrl":"https://greenrichhotels.jp/hamada","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
