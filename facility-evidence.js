@@ -2601,7 +2601,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["温泉付き", "宿泊可"],
     facts: [
       factNov14("利用条件", "日帰り利用可（日帰りリゾート「湯と遊び」あり）。宿泊も可", "http://www.mikazuki.co.jp/ryugu/"),
-     {"label":"設備","value":"殿方展望大浴場「龍宮の湯」にロウリュウサウナ「ROURYUGU」があり、フィンランド発祥のロウリュウ式サウナで毎時0分にオートロウリュウを楽しめる（男性のみ利用可）","sourceUrl":"https://www.mikazuki.co.jp/ryugujo/yutoasobi/onsen/","checkedAt":"2026-11-30"}],
+     {"label":"設備","value":"殿方展望大浴場「龍宮の湯」にロウリュウサウナ「ROURYUGU」があり、フィンランド発祥のロウリュウ式サウナで毎時0分にオートロウリュウを楽しめる（男性のみ利用可）","sourceUrl":"https://www.mikazuki.co.jp/ryugujo/yutoasobi/onsen/","checkedAt":"2026-11-30"}, {"label":"営業状況","value":"2026年3月20日より当面の間、温泉設備の緊急メンテナンス実施のため、大浴場内の一部浴槽にて使用していた温泉の供給を停止している（なお、大浴場は通常どおり利用可能。再開時期は決まり次第あらためてお知らせするとしている）","sourceUrl":"http://www.mikazuki.co.jp/ryugujo/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-tokyo-4937"], name: "アカサカサウナ", officialUrl: "https://akasakasauna.hacomono.jp/reserve/schedule/1/1/",
@@ -97296,7 +97296,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://musubinotabiyado.airhost.co/ja/houses/754106",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"長崎県長崎市為石町2020","sourceUrl":"https://88myhouse.jp/stay/nagasaki-oto/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
