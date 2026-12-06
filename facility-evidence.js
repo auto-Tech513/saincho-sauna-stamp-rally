@@ -8462,7 +8462,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "1泊2日（2名〜5名）¥68,000~", "https://www.nest-biwako.com/"),
       factNov14("設備", "室内温水プール（30℃）、客室天然温泉、プライベートサウナを完備した1棟貸切ヴィラ（全2棟）", "https://www.nest-biwako.com/"),
       factNov14("利用条件", "定員2〜5名・1棟貸切", "https://www.nest-biwako.com/"),
-    ],
+     {"label":"住所","value":"滋賀県高島市マキノ町新保146-1","sourceUrl":"https://www.nest-biwako.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["shiga-user-123ecqy"], name: "Resoreat Takashima", officialUrl: "https://go2iza.com/tksm_gmb",
@@ -8471,7 +8471,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "宿泊料金 40,000円／泊〜（ヴィラ「蒼-sou」「颯-hayate」）", "https://go2iza.com/tksm_gmb"),
       factNov14("設備", "4人用バレルサウナ（電気ストーブHARVIA）、テラスにジャグジー・水風呂・BBQコンロ・インフィニティチェア・焚き火台・ハンモック", "https://go2iza.com/tksm_gmb"),
       factNov14("利用条件", "1日2組限定の貸別荘（定員最大10名）。チェックイン16:00〜19:00／チェックアウト10:00。禁煙・花火禁止・ペット不可", "https://go2iza.com/tksm_gmb"),
-    ],
+     {"label":"住所","value":"滋賀県高島市今津町浜分38-7","sourceUrl":"https://go2iza.com/tksm_gmb","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["shiga-user-15kywts"], name: "RESORT × SPA Future RESORT", officialUrl: "https://futureresort.net/",
@@ -8491,7 +8491,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "宿泊料金 25,000円／泊〜。BBQコンロ利用は別途4,400円（税込）", "https://go2iza.com/rs-glamping_gmb"),
       factNov14("設備", "バレルサウナ（4人用、電気ストーブHARVIA）、ジャグジー、BBQコンロ、インフィニティチェア（プライベートガーデン）", "https://go2iza.com/rs-glamping_gmb"),
       factNov14("利用条件", "1日2組限定、定員最大6名（ドームテント）。チェックイン16:00〜19:00／チェックアウト10:00。禁煙・花火禁止・ペット不可", "https://go2iza.com/rs-glamping_gmb"),
-    ],
+     {"label":"住所","value":"滋賀県高島市今津町浜分38-11","sourceUrl":"https://go2iza.com/rs-glamping_gmb","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["shiga-user-1a3j9be"], name: "Seas Sauna HIRA", officialUrl: "https://8sauna.jp/",
@@ -8568,7 +8568,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "オートロウリュのタワーサウナ、個室サウナ、男湯限定でセルフロウリュができる瞑想サウナ、女湯限定の薬草ミストサウナ、炭酸泉、薬湯、白湯（男湯限定）", "https://soleil-sauna.jp/sauna-bath/"),
       factNov14("水風呂", "水風呂あり。男湯限定で通常より低温に設定された極冷水風呂もあり", "https://soleil-sauna.jp/sauna-bath/"),
       factNov14("設備", "サウナ・お風呂の後に外気に身をゆだねるととのいスペースあり。館内レストランとリラクゼーションルームを併設", "https://soleil-sauna.jp/sauna-bath/"),
-    ],
+     {"label":"住所","value":"〒526-0834 滋賀県長浜市大辰巳町49","sourceUrl":"https://soleil-sauna.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0749-53-2662","sourceUrl":"https://soleil-sauna.jp/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"9:00〜23:00（最終入館 22:00）","sourceUrl":"https://soleil-sauna.jp/","checkedAt":"2026-12-06"}, {"label":"料金","value":"フリーコース（館内着+タオルセット）大人 会員 平日1,300円／休日1,500円、非会員 平日1,500円／休日1,700円","sourceUrl":"https://soleil-sauna.jp/guidance/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青・タトゥー（シール含む）のある方のご利用はご遠慮ください","sourceUrl":"https://soleil-sauna.jp/guidance/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["shiga-user-1a6n533"], name: "スパリゾート雄琴 あがりゃんせ", officialUrl: "https://www.agaryanse.co.jp/",
@@ -8629,7 +8629,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "入浴料金（税込）一般大人 平日1,300円・土日祝1,600円、甲賀市民 平日1,000円・土日祝1,300円、子供（小学生以下）500円、幼児（3歳未満）無料。岩盤浴530円、家族風呂1時間 外来6,000円", "https://www.diamond-s.co.jp/yappon/charge/"),
       factNov14("営業時間", "12:00～22:00（最終受付21:00）。ご宿泊の方は6:00～9:30、22:00～23:00も利用可", "https://www.diamond-s.co.jp/yappon/"),
       factNov14("設備", "露天岩風呂・大浴場・岩盤浴・サウナ・家族風呂（個室浴2室）あり。泉質はナトリウム-炭酸水素塩冷鉱泉", "https://www.diamond-s.co.jp/yappon/"),
-    ],
+     {"label":"住所","value":"滋賀県甲賀市土山町黒川1711","sourceUrl":"https://www.diamond-s.co.jp/yappon/","checkedAt":"2026-12-06"}, {"label":"電話","value":"050-8882-2678","sourceUrl":"https://www.diamond-s.co.jp/yappon/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウムー炭酸水素塩冷鉱泉","sourceUrl":"https://www.diamond-s.co.jp/yappon/onsen/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["shiga-user-1ibupig"], name: "守山 天然温泉 ほたるの湯", officialUrl: "https://hotarunoyu.jp/",
@@ -8638,7 +8638,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "入館料（一般・税込）大人（中学生以上）平日1,050円・土日祝1,150円、小人（小学生）平日500円・土日祝550円、幼児（3〜5歳）平日290円・土日祝340円、2歳以下無料", "https://hotarunoyu.jp/"),
       factNov14("営業時間", "施設全体 10:00～24:00（最終受付23:30）", "https://hotarunoyu.jp/"),
       factNov14("利用条件", "刺青・タトゥー（シール・ペイント含む）のある方は利用不可。オムツの取れていないお子様やオムツ着用の高齢者は入浴不可", "https://hotarunoyu.jp/"),
-    ],
+     {"label":"泉質","value":"単純温泉（低張泉・弱アルカリ性・低温泉）","sourceUrl":"https://hotarunoyu.jp/guide/guide.html","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"機器トラブルが発生しており、急遽臨時閉店している（公式トップの重要なお知らせ。再開の案内は未確認）","sourceUrl":"https://hotarunoyu.jp/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["shiga-user-1ptudij"], name: "十二坊温泉ゆらら", officialUrl: "http://www.12-yurara.jp/",
@@ -8658,7 +8658,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "入館料（税込）大人（中学生以上）平日900円・土日祝日1,000円、小人（小学生以下）450円、3歳未満無料。レンタルタオルセット280円", "https://tsubakinoyu.jp/"),
       factNov14("営業時間", "施設全体 10:00～23:00（最終受付22:30）", "https://tsubakinoyu.jp/"),
       factNov14("定休日", "年中無休（メンテナンスのため休館する場合あり）", "https://tsubakinoyu.jp/"),
-    ],
+     {"label":"利用条件","value":"刺青やタトゥー（シールペイント含む）のある方のご利用をお断りしております","sourceUrl":"https://tsubakinoyu.jp/guide/guide.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["shiga-user-140ucsy"], name: "蒼の湖邸 BIWAFRONT HIKONE", officialUrl: "https://www.biwa-front.com/",
@@ -8667,7 +8667,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "大浴場「びわ湖温泉 居醒の湯」6:00～11:00（4月～11月は5:00～）/ 15:00～24:00", "https://www.biwa-front.com/hotspring/"),
       factNov14("設備", "自家源泉「びわ湖 松原温泉」（ナトリウム-炭酸水素塩泉、地下約1500m）。深さ110cmの深湯露天風呂、内湯ジェットバス、オートロウリュ導入のサウナ（80～90℃）と水風呂完備", "https://www.biwa-front.com/hotspring/"),
       factNov14("利用条件", "大浴場はご宿泊のお客様は無料で利用可。日帰りでの利用は受け付けていない。入場にはカードキーが必要", "https://www.biwa-front.com/hotspring/"),
-    ],
+     {"label":"住所","value":"滋賀県彦根市松原町1435-91","sourceUrl":"https://www.biwa-front.com/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム-炭酸水素塩泉（低張性-弱アルカリ性-低温泉）。源泉名は「びわ湖 松原温泉」","sourceUrl":"https://www.biwa-front.com/hotspring/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["shiga-user-4llpcp"], name: "大津温泉 おふろcaféびわこ座", officialUrl: "https://ofurocafe-biwakoza.com/",
@@ -8687,7 +8687,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("料金", "大人（中学生以上）月〜木・金1,200円、土日祝1,500円。小学生600円（土日祝700円）、未就学児400円（土日祝500円）。入浴料にレンタルタオル含む", "http://amahanoyu.com/"),
       factNov14("利用条件", "入れ墨・タトゥーのある方は原則入浴不可（月〜木21〜23時、金・土・日・祝22〜24時は入浴可）。3歳未満はベビーバスでの入浴のみ", "http://amahanoyu.com/"),
       factNov14("設備", "七種類のお湯があり、ラジウム温泉を備える。高温サウナでのロウリュウサービスは現在中止（公式お知らせ）", "http://amahanoyu.com/"),
-    ],
+     {"label":"住所","value":"〒523-0808 滋賀県近江八幡市長命寺町68-1","sourceUrl":"http://amahanoyu.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0748-31-1126","sourceUrl":"http://amahanoyu.com/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"月～木 10:00～23:00／金土日祝 10:00～24:00","sourceUrl":"http://amahanoyu.com/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"メンテナンス休業が月に一度、連日である（2026年12月は15日・16日）","sourceUrl":"http://amahanoyu.com/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ラジウム温泉","sourceUrl":"http://amahanoyu.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["shiga-user-1e0rf80", "si-5646"], name: "天然温泉 比良とぴあ", officialUrl: "http://www.hiratopia.com/",
@@ -8879,7 +8879,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "天然温泉（源泉かけ流し・炭酸泉）、露天風呂、高温サウナ、水風呂を完備。お食事処・リラクゼーションあり", "https://ndg.jp/tenzan/"),
       factNov14("水風呂", "水風呂完備", "https://ndg.jp/tenzan/"),
       factNov14("利用条件", "タトゥーのある方は隠しても入浴できず、館内利用は不可。予約は不要（リラクゼーション・宴会は要予約）。駐車場は150台ほどで利用中は無料", "https://ndg.jp/tenzan/"),
-    ],
+     {"label":"住所","value":"〒616-8315 京都市右京区嵯峨野宮ノ元町55-4-7","sourceUrl":"https://ndg.jp/tenzan/","checkedAt":"2026-12-06"}, {"label":"電話","value":"075-882-4126","sourceUrl":"https://ndg.jp/tenzan/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"午前10時～深夜12時（最終受付 午後11時）","sourceUrl":"https://ndg.jp/tenzan/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"毎月第3月曜定休（祝祭日の場合は翌日休）","sourceUrl":"https://ndg.jp/tenzan/","checkedAt":"2026-12-06"}, {"label":"料金","value":"入館料 大人 平日1,200円／土日祝1,300円","sourceUrl":"https://ndg.jp/tenzan/access/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["kyoto-user-b2tgx"], name: "ササウナ SASAUNA Sakura Sauna & Spa Kyoto", officialUrl: "https://sasauna.com/",
@@ -8888,7 +8888,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("設備", "檜を用いたデザイン空間。外気浴スペース（京町家の坪庭がコンセプト）とチルスペースあり。ドリンク飲み放題", "https://sasauna.com/"),
       factNov14("水風呂", "滝と一体化した超低温の水風呂『清水風呂』", "https://sasauna.com/"),
       factNov14("利用条件", "男性専用施設。未就学児は保護者同伴でも利用不可。事前予約は受け付けていない。現金は取り扱わずキャッシュレス決済のみ。ホテル宿泊者以外も利用可。フェイスタオル・サウナマット等が用意され手ぶら利用可", "https://sasauna.com/"),
-    ],
+     {"label":"住所","value":"京都府京都市東山区鞘町一丁目396-1","sourceUrl":"https://sasauna.com/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"8:00～10:00／16:00～21:00","sourceUrl":"https://sasauna.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"1,500円（ドリンク飲み放題付き）","sourceUrl":"https://sasauna.com/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["kyoto-user-hdhyis"], name: "スパ＆ホテル水春 松井山手", officialUrl: "https://suisyun.jp/matsuiyamate/",
@@ -8909,7 +8909,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "大浴場（イーストウィング2階）16:00～25:00／6:00～9:00", "https://www.elcient.com/kyoto/faq/"),
       factNov14("設備", "イーストウィング2階に男女別のサウナ付き大浴場「SPA EL」を完備", "https://www.elcient.com/kyoto/faq/"),
       factNov14("利用条件", "大浴場は宿泊者専用（日帰り入浴不可）で、宿泊者は無料。刺青・タトゥーのある方は入浴不可。タオルは客室から持参", "https://www.elcient.com/kyoto/faq/"),
-    ],
+     {"label":"住所","value":"京都市南区東九条東山王町13","sourceUrl":"https://www.elcient.com/kyoto/","checkedAt":"2026-12-06"}, {"label":"電話","value":"075-672-1100","sourceUrl":"https://www.elcient.com/kyoto/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["kyoto-user-ewlj5"], name: "ホテルモントレ京都 スパ トリニテ", officialUrl: "https://www.hotelmonterey.co.jp/kyoto/spa/",
