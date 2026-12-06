@@ -54919,7 +54919,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://tokoro-hotel.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"利用条件","value":"千葉県いすみ市と養老渓谷の大自然の中にある露天風呂・サウナ付き一組限定の古民家リトリートです。2~7名（お子様を含め8名）","sourceUrl":"https://tokoro-hotel.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -54947,7 +54947,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://lco-resort.club",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"日帰りDAY PLANは11:00〜20:00の間で利用可能。ご宿泊の方は15:00〜22:00、翌朝7:00〜9:00でご利用いただけます（変更の場合あり）","sourceUrl":"https://lco-resort.club","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰りDAY PLAN（サウナ入り放題・3時間）の基本料金 2名様まで 5,500円、3人目以降 +3,000円。土日祝は基本料金に加え、1組につき +3,000円を頂戴いたします","sourceUrl":"https://lco-resort.club/topics/%e3%80%90-%e6%96%b0day-plan%e3%82%b9%e3%82%bf%e3%83%bc%e3%83%88%ef%bc%81-%e3%80%91/","checkedAt":"2026-12-06"}, {"label":"電話","value":"019-688-4016","sourceUrl":"https://lco-resort.club/sauna","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"屋外水風呂とトレーラーハウスの屋外浴槽は、2026年11月20日午前より水抜き作業を実施し、冬季期間中は利用を休止しています。サウナは引き続き通常どおり利用できます","sourceUrl":"https://lco-resort.club/topics/%e5%86%ac%e5%ad%a3%e3%81%ae%e6%b0%b4%e9%a2%a8%e5%91%82%e5%88%a9%e7%94%a8%e4%bc%91%e6%ad%a2%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55049,7 +55049,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.jon-nobi.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"泉質","value":"泉質は「ナトリウム－炭酸水素塩・塩化物温泉」で、きりきず、やけど、慢性皮膚病、虚弱児童、慢性婦人病、神経痛、筋肉痛、関節痛などに適応します","sourceUrl":"http://www.jon-nobi.com/onsen/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"4月～11月 10:00～21:00（受付終了20:30）／12月～3月 10:00～20:00（受付終了19:30）","sourceUrl":"http://www.jon-nobi.com/onsen/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人 900円（税込）、土日祝日 1,000円（税込）。子供（3歳～小学生）550円（税込）、65歳以上 800円（税込）","sourceUrl":"http://www.jon-nobi.com/onsen/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55077,7 +55077,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.ark-21.co.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 AM 6:00～AM 9:00／PM 3:00～深夜12:00（サウナ PM 3:00～PM 10:00）","sourceUrl":"http://www.ark-21.co.jp","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"大浴場のご利用は男性専用です（2024年12月より男性専用となりました）","sourceUrl":"http://www.ark-21.co.jp","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55121,7 +55121,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://greenrichhotels.jp/matsue",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"島根県松江市朝日町493-1（JR松江駅通り）","sourceUrl":"https://greenrichhotels.jp/matsue","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55149,7 +55149,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://onagawadays.jp/sauna-and-cabins/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"営業時間 10:00〜20:00","sourceUrl":"https://onagawadays.jp/sauna-and-cabins/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0225-24-8118（運営会社・女川みらい創造株式会社の「SAUNA&CABINS へのお問い合わせ」の連絡先として掲載）","sourceUrl":"https://onagawadays.jp/sauna-and-cabins/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"安全上の観点から2名様からのご利用となります。男女共用で、水着など着用必須です","sourceUrl":"https://onagawadays.jp/sauna-and-cabins/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55212,28 +55212,28 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "si-hiroshima-6042"
     ],
     "name": "カンデオホテルズ広島八丁堀",
-    "officialUrl": "https://www.candeohotels.com/hiroshima-hatchobori",
+    "officialUrl": "https://www.candeohotels.com/ja/hiroshima-hatchobori/",
     "features": [],
     "facts": [
       {
         "label": "住所",
         "value": "広島県広島市中区八丁堀14-1",
-        "sourceUrl": "https://www.candeohotels.com/hiroshima-hatchobori",
+        "sourceUrl": "https://www.candeohotels.com/ja/hiroshima-hatchobori/",
         "checkedAt": "2026-11-29"
       },
       {
         "label": "設備",
         "value": "最上階のスカイスパに展望露天風呂・サウナを備え、日帰り利用パッケージもある",
-        "sourceUrl": "https://www.candeohotels.com/hiroshima-hatchobori",
+        "sourceUrl": "https://www.candeohotels.com/ja/hiroshima-hatchobori/",
         "checkedAt": "2026-11-29"
       },
       {
         "label": "電話",
         "value": "082-511-1300",
-        "sourceUrl": "https://www.candeohotels.com/hiroshima-hatchobori",
+        "sourceUrl": "https://www.candeohotels.com/ja/hiroshima-hatchobori/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"スカイスパ 15:00〜翌11:00。サウナは2:00〜6:00はご利用いただけません","sourceUrl":"https://www.candeohotels.com/ja/hiroshima-hatchobori/skyspa/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰りビジター料金 スタンダードパッケージ（15～23時）平日 大人1,600円・小人800円／土日祝 大人1,800円・小人900円。朝湯パッケージ（6～11時）平日 大人1,200円・小人600円。中学生以上は大人料金（18歳未満は保護者同伴のみ）となります","sourceUrl":"https://www.candeohotels.com/ja/hiroshima-hatchobori/offers/skyspa_visitor_hiroshima/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"タトゥーのある方は日帰り入浴のご利用をお断りしております","sourceUrl":"https://www.candeohotels.com/ja/hiroshima-hatchobori/offers/skyspa_visitor_hiroshima/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55379,7 +55379,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yutorelo-tsuwano.com",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"〒699-5605 島根県鹿足郡津和野町後田ロ-82-3","sourceUrl":"https://yutorelo-tsuwano.com","checkedAt":"2026-12-05"}]
+    , {"label":"住所","value":"〒699-5605 島根県鹿足郡津和野町後田ロ-82-3","sourceUrl":"https://yutorelo-tsuwano.com","checkedAt":"2026-12-05"}, {"label":"泉質","value":"当館の温泉は、美人の湯とも云われる炭酸水素塩泉と保温・保湿効果の高い塩化物泉を併せ持つ自家源泉です","sourceUrl":"https://yutorelo-tsuwano.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55429,7 +55429,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://hikaluisland-30918.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"熊本県上天草市松島町合津6231 光アイランド","sourceUrl":"https://hikaluisland-30918.com","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"営業時間 10:00 ～ 17:00。施設は完全予約制と明記されています","sourceUrl":"https://hikaluisland-30918.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -55457,7 +55457,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://kuriyama-sakura.com/glamping.html",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"棟内お風呂、サウナの利用時間 15:00～21:00","sourceUrl":"https://kuriyama-sakura.com/glamping.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"棟内お風呂、サウナの利用時は水着着用","sourceUrl":"https://kuriyama-sakura.com/glamping.html","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
