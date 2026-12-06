@@ -61257,7 +61257,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "si-1743"
     ],
     "name": "サウナリゾートオリエンタル上野 (センチュリオンホテル&スパ上野駅前)",
-    "officialUrl": "https://www.centurion-hotel.com/ueno-sta",
+    "officialUrl": "https://www.centurion-hotel.com/ueno-sta/",
     "features": [],
     "facts": [
       {
@@ -61334,7 +61334,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.livemax-resort.com/ishikawa/kagayamashiro",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 午前 6:00～11:00／午後 13:00～24:00（毎週水曜日はメンテナンスのため17時頃まで利用できません）","sourceUrl":"https://www.livemax-resort.com/ishikawa/kagayamashiro/hotspring/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り温泉 一般 大人 1,500円・子供 1,200円（タオルセット付）／大人 1,200円・子供 900円（タオルなし）。子供料金は4歳～12歳、0歳～3歳は無料","sourceUrl":"https://www.livemax-resort.com/ishikawa/kagayamashiro/hotspring/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"カルシウム・ナトリウム─硫酸塩温泉（低張性・弱アルカリ性・高温泉）","sourceUrl":"https://www.livemax-resort.com/ishikawa/kagayamashiro/hotspring/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -61362,7 +61362,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://saunatomizuburo.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"9:00～23:00（最終受付21:00）","sourceUrl":"http://saunatomizuburo.com/sauna","checkedAt":"2026-12-06"}, {"label":"料金","value":"貸切予約（小部屋・90分・9:00～15:30枠の例）4,400円/1名様（追加人数は＋2,200円×人数）。延長は15分/1,100円（予約がない場合に限る）。時間帯・部屋・分数で変動します","sourceUrl":"http://saunatomizuburo.com/sauna","checkedAt":"2026-12-06"}, {"label":"定休日","value":"木曜日","sourceUrl":"http://saunatomizuburo.com/sauna","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"貸切のため、刺青・タトゥーがあっても利用できます。ご利用人数は小部屋最大2名／大部屋最大6名","sourceUrl":"http://saunatomizuburo.com/sauna","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -61486,7 +61486,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.sunpiahachinohe.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場（宿泊者向け）チェックイン～24時／翌朝5時～9時","sourceUrl":"https://www.sunpiahachinohe.jp/hotspring/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム - 塩化物泉（低張性弱アルカリ性冷鉱泉）","sourceUrl":"https://www.sunpiahachinohe.jp/hotspring/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -61514,7 +61514,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.hotel-bpk.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場（宿泊者向け）15:00～23:00／6:00〜9:00","sourceUrl":"http://www.hotel-bpk.com/bath/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -61564,7 +61564,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://cc9.easymyweb.jp/member/you-you-plaza",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"10:00〜21:00（受付終了は20:30）","sourceUrl":"http://www.you-you-plaza.jp/bath/","checkedAt":"2026-12-06"}, {"label":"料金","value":"入館券 一般 1枚310円／回数券11枚3,100円","sourceUrl":"http://www.you-you-plaza.jp/charge/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"月曜日（祝日の場合はその翌日）・年末年始","sourceUrl":"http://www.you-you-plaza.jp/bath/","checkedAt":"2026-12-06"}, {"label":"住所","value":"栃木県栃木市大平町西野田666-1","sourceUrl":"http://www.you-you-plaza.jp/access/","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"入浴設備故障のため、浴室の大浴槽（乾式サウナ側）が2026年11月3日から当面の間利用停止中です","sourceUrl":"http://www.you-you-plaza.jp/bath/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -61738,7 +61738,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://olivean.com",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"営業時間","value":"日帰り温泉 15:00～20:00（最終受付）","sourceUrl":"http://olivean.com/onsen/","checkedAt":"2026-12-04"}, {"label":"料金","value":"日帰り入浴料 大人 1,200円、3歳〜小学生 600円","sourceUrl":"http://olivean.com/onsen/","checkedAt":"2026-12-04"}]
+    , {"label":"営業時間","value":"日帰り温泉 15:00～20:00（最終受付）","sourceUrl":"http://olivean.com/onsen/","checkedAt":"2026-12-04"}, {"label":"料金","value":"日帰り入浴料 大人 1,200円、3歳〜小学生 600円","sourceUrl":"http://olivean.com/onsen/","checkedAt":"2026-12-04"}, {"label":"泉質","value":"アルカリ性単純温泉（源泉温度 25.2度）","sourceUrl":"http://olivean.com/onsen/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0879-65-2311","sourceUrl":"http://olivean.com/access/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青・タトゥー・ファッションタトゥー・タトゥーシール等をされている方のご入浴はご遠慮いただいております（売店のタトゥー隠しシートで完全に隠れる場合は可）","sourceUrl":"http://olivean.com/onsen/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -61770,7 +61770,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.spaland.jp/",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"〒872-1104 大分県豊後高田市城前156-1","sourceUrl":"https://www.spaland.jp/access/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0978-53-4390","sourceUrl":"https://www.spaland.jp/","checkedAt":"2026-12-04"}]
+    , {"label":"住所","value":"〒872-1104 大分県豊後高田市城前156-1","sourceUrl":"https://www.spaland.jp/access/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0978-53-4390","sourceUrl":"https://www.spaland.jp/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"温泉施設 大浴場 10:00～22:00（消灯22:00）","sourceUrl":"https://www.spaland.jp/guidance/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴 大人（中学生以上）400円","sourceUrl":"https://www.spaland.jp/guidance/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"入浴定休日 毎月第2、第4火曜日（除く祭日、8月）。宿泊は年中無休","sourceUrl":"https://www.spaland.jp/guidance/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"炭酸水素塩泉","sourceUrl":"https://www.spaland.jp/spa/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -61798,7 +61798,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.jogakura.com/hotspring/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"日帰り入浴 11:30～15:00（14:30受付終了）／ご宿泊者様 14:00～翌9:00","sourceUrl":"https://www.jogakura.com/hotspring/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴料金 大人1,000円、小学生500円、乳児300円","sourceUrl":"https://www.jogakura.com/hotspring/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -62106,7 +62106,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ooedoonsen.jp/toba-saichoraku/",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"〒517-0015 三重県鳥羽市小浜町城山610","sourceUrl":"https://www.ooedoonsen.jp/toba-saichoraku/","checkedAt":"2026-12-05"}]
+    , {"label":"住所","value":"〒517-0015 三重県鳥羽市小浜町城山610","sourceUrl":"https://www.ooedoonsen.jp/toba-saichoraku/","checkedAt":"2026-12-05"}, {"label":"料金","value":"日帰り入浴 大人 平日900円・土日祝1,200円・繁忙日1,400円","sourceUrl":"https://www.ooedoonsen.jp/toba-saichoraku/day_trip/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"入れ墨・タトゥーのある方は大浴場をご利用いただけません（当館指定のカバーシールで完全に覆える場合に限り利用可）","sourceUrl":"https://www.ooedoonsen.jp/toba-saichoraku/day_trip/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -62214,7 +62214,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://sauna-setup.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"完全予約制の時間枠 8:00〜9:30（90分）／10:00〜12:00／13:00〜15:00／16:00〜18:00／19:00〜21:00／21:30〜23:30（各120分）","sourceUrl":"https://sauna-setup.com","checkedAt":"2026-12-06"}, {"label":"料金","value":"1室貸切（最大4名まで同料金）朝・昼 4,000円／夕方以降 6,000円／貸切（7時間ナイトパック）10,000円（税込）","sourceUrl":"https://sauna-setup.com","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -62400,7 +62400,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://crystalvilla.jp/shirahama",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"電話","value":"0120-803-805（9:00～18:00）","sourceUrl":"https://crystalvilla.jp/shirahama","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"2026年9月30日をもって客室への温泉供給を終了し、10月1日以降は客室露天風呂および内風呂は通常のお湯（沸かし湯）での提供となっています","sourceUrl":"https://crystalvilla.jp/shirahama","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -62460,7 +62460,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://solage.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"日帰り入浴 平日 11:00～22:00（受付21:00まで。火曜日は特別清掃日で16:00～22:00）","sourceUrl":"http://solage.jp/hotspring/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴料金 大人（中学生以上）750円","sourceUrl":"http://solage.jp/hotspring/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム･カルシウム－塩化物･炭酸水素塩泉","sourceUrl":"http://solage.jp/hotspring/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
