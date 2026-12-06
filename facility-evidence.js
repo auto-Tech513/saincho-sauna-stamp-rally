@@ -51200,7 +51200,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://hakuba-zekkeisauna.com/sauna/ao.html",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0261-85-4010","sourceUrl":"https://hakuba-zekkeisauna.com/sauna/ao.html","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"9:30〜19:00（最終入場17:00）。季節・曜日により異なります","sourceUrl":"https://hakuba-zekkeisauna.com/sauna/ao.html","checkedAt":"2026-12-06"}, {"label":"定休日","value":"なし（12月、3月のみ水曜休業）","sourceUrl":"https://hakuba-zekkeisauna.com/sauna/ao.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"高校生以上のみ利用可能","sourceUrl":"https://hakuba-zekkeisauna.com/sauna/ao.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51322,7 +51322,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://minatosauna.jp",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"095-825-7503（フロント電話・24時間受付）","sourceUrl":"https://minatosauna.jp","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"午前2時～4時は浴場清掃のため、大浴場・水風呂ほか、すべてのサウナのご利用が出来ません","sourceUrl":"https://minatosauna.jp","checkedAt":"2026-12-06"}, {"label":"料金","value":"時間延長の場合、追加料金は毎時600円。小学生以下の子供料金 3時間1,200円、追加料金は毎時400円","sourceUrl":"https://minatosauna.jp/saunaspa/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51421,7 +51421,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "si-saga-3929"
   ],
   "name": "うらり武雄 Garden Terrace Spa Reasorts",
-  "officialUrl": "https://hpdsp.jp/uraritakeo",
+  "officialUrl": "https://uraritakeo.jp/",
   "features": [],
   "facts": [
     {
@@ -51430,7 +51430,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://hpdsp.jp/uraritakeo",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"〒843-0021 佐賀県武雄市武雄町大字永島15750-1","sourceUrl":"https://hpdsp.jp/uraritakeo/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0954-27-7717","sourceUrl":"https://hpdsp.jp/uraritakeo/","checkedAt":"2026-12-04"}]
+  , {"label":"住所","value":"〒843-0021 佐賀県武雄市武雄町大字永島15750-1","sourceUrl":"https://hpdsp.jp/uraritakeo/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0954-27-7717","sourceUrl":"https://hpdsp.jp/uraritakeo/","checkedAt":"2026-12-04"}, {"label":"泉質","value":"弱アルカリ単純泉","sourceUrl":"https://uraritakeo.jp/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"うらり武雄では日帰り温泉の営業をしておりません","sourceUrl":"https://uraritakeo.jp/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51506,7 +51506,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://healingdragon-101346.square.site",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"静岡県下田市田牛444-3","sourceUrl":"https://healingdragon-101346.square.site","checkedAt":"2026-12-05"}]
+  , {"label":"住所","value":"静岡県下田市田牛444-3","sourceUrl":"https://healingdragon-101346.square.site","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"10:00−19:00","sourceUrl":"https://healingdragon-101346.square.site","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"完全貸切・1組限定","sourceUrl":"https://healingdragon-101346.square.site","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51612,7 +51612,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://sr-onsen.com",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"定休日","value":"毎週月曜日（月曜日が祝日の場合は営業し、翌日（火曜日）が休業）","sourceUrl":"https://sr-onsen.com","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム塩化物泉","sourceUrl":"https://sr-onsen.com","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"同じ敷地内に新設しゃりき温泉が開設されるため、現在のしゃりき温泉は令和9年1月7日をもって閉館となります（2026年12月4日付の公式お知らせ）","sourceUrl":"https://sr-onsen.com","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51640,7 +51640,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://primenet2010.biz/seifusou",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"泉質","value":"ナトリウム・カルシウム・硫酸塩塩化物泉","sourceUrl":"https://primenet2010.biz/seifusou","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"入浴可能時間 5:30～22:00","sourceUrl":"https://primenet2010.biz/seifusou","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"当館ではクレジットカードをご利用いただけません","sourceUrl":"https://primenet2010.biz/seifusou","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51706,7 +51706,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://hpdsp.jp/hotelmayflower",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"022-262-5411","sourceUrl":"https://hpdsp.jp/hotelmayflower","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"022-262-5411","sourceUrl":"https://hpdsp.jp/hotelmayflower","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"当館2Fに男女別サウナ、浴場がございます。ご宿泊のお客様は無料で御利用いただけます","sourceUrl":"https://hpdsp.jp/hotelmayflower/hot_spring","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51778,7 +51778,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://tsuruoka.hotelinn.jp",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0235-29-5000","sourceUrl":"https://tsuruoka.hotelinn.jp","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"浴場施設 【夕】15:00~24:00／【朝】5:30～9:00","sourceUrl":"https://tsuruoka.hotelinn.jp/facility/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51806,7 +51806,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://editxseven.com/setouchi-shodoshima",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"営業時間","value":"サーマルスパの日帰りプラン 10:00～15:00（最終受付13:30）。2026年8月1日から開始されました","sourceUrl":"https://editxseven.com/setouchi-shodoshima/spotlight/daytrip","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰りプラン（大人）90分 2,000円／フリータイム 3,000円","sourceUrl":"https://editxseven.com/setouchi-shodoshima/spotlight/daytrip","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -51896,7 +51896,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://rakuspa.com/yokohama",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"電話","value":"045-548-4526","sourceUrl":"https://rakuspa.com/yokohama","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
