@@ -46196,7 +46196,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://coco-villa.jp/villa/nasushirakawa/",
         "checkedAt": "2026-11-28"
       }
-    ]
+    , {"label":"住所","value":"栃木県那須郡那須町大字豊原乙1-1855","sourceUrl":"https://coco-villa.jp/villa/nasushirakawa/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -46444,7 +46444,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://coco-villa.jp/",
         "checkedAt": "2026-11-28"
       }
-    ]
+    , {"label":"住所","value":"山梨県南都留郡山中湖村平野1248-104","sourceUrl":"https://coco-villa.jp/villa/yamanakako/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -49368,7 +49368,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://sauna-mizumoto-koumuten.jp/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒910-0804 福井県福井市高木中央1丁目406","sourceUrl":"https://sauna-mizumoto-koumuten.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0120-502-711","sourceUrl":"https://sauna-mizumoto-koumuten.jp/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49397,7 +49397,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "si-88787"
   ],
   "name": "OLL GUESTHOUSE and SAUNA",
-  "officialUrl": "http://airbnb.jp/h/olltoyama",
+  "officialUrl": "https://olltoyama.com/",
   "features": [],
   "facts": [
     {
@@ -49406,7 +49406,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://airbnb.jp/h/olltoyama",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒930-0097 富山県富山市芝園町1-6-12","sourceUrl":"https://olltoyama.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49837,7 +49837,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "si-82078"
   ],
   "name": "Lakehide Konan",
-  "officialUrl": "https://www.instagram.com/lakehide_konan?igsh=MWszcWZiZ3pzMXBpdQ==",
+  "officialUrl": "https://lakehide-konan.com/",
   "features": [],
   "facts": [
     {
@@ -49846,7 +49846,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.instagram.com/lakehide_konan?igsh=MWszcWZiZ3pzMXBpdQ==",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒963-1411 福島県郡山市湖南町舟津小磯4814","sourceUrl":"https://lakehide-konan.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50492,7 +50492,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://guntu.jp",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0120-489-321（予約受付のガンツウデスク）","sourceUrl":"https://guntu.jp","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -155806,8 +155806,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-06"
       }
     ]
-  },
-
+  }
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
