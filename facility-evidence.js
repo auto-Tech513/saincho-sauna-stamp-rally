@@ -50010,7 +50010,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.oceansideranch.com/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"070-2434-1173","sourceUrl":"https://www.oceansideranch.com/","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"070-2434-1173","sourceUrl":"https://www.oceansideranch.com/","checkedAt":"2026-12-05"}, {"label":"料金","value":"オプションのプライベートバレルサウナ お一人様1,650円（税込）","sourceUrl":"https://www.oceansideranch.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50038,7 +50038,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://logsauna.kihata.co.jp",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0597-49-0300（受付時間 10:00～18:00）","sourceUrl":"https://www.mieowase-glamping.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50094,7 +50094,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.potmumhotel.jp/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"011-826-4500（HOTEL/SAUNA の電話として表示）","sourceUrl":"https://www.potmumhotel.jp/","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"011-826-4500（HOTEL/SAUNA の電話として表示）","sourceUrl":"https://www.potmumhotel.jp/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"完全予約制（最大3名まで）","sourceUrl":"https://www.potmumhotel.jp/sauna","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50252,7 +50252,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://ebisugawa-sauna.com",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"075-223-0141","sourceUrl":"https://ebisugawa-sauna.com","checkedAt":"2026-12-06"}, {"label":"料金","value":"2名様まで 7,700円／3名様より追加料金 1名1,650円","sourceUrl":"https://ebisugawa-sauna.com/howtouse","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナに同時に入れる人数は4名様。但し4名以上のご利用も可能です","sourceUrl":"https://ebisugawa-sauna.com/howtouse","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"ぎょうざ湯2は一般開放することになりました。どなたもご利用いただける施設になっております（従来は紹介制。公式お知らせ）","sourceUrl":"https://ebisugawa-sauna.com","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50314,7 +50314,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://fuji-gen.jp/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0555-89-3606","sourceUrl":"https://fuji-gen.jp/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50398,7 +50398,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://yunohara.main.jp/sauna.html",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"0233-45-2215","sourceUrl":"https://yunohara.main.jp/sauna.html","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"0233-45-2215","sourceUrl":"https://yunohara.main.jp/sauna.html","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"18歳未満の方のみでご利用いただくことはできません。但し、中学生以上であれば保護者同伴でご利用いただくことが可能です。飲酒されているお客様の利用はお断りしております","sourceUrl":"https://yunohara.main.jp/sauna.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50426,7 +50426,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://kasamabi.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"03-6811-0945（本社の番号。受付時間 10:00〜17:00・不定休）","sourceUrl":"https://kasamabi.com/scta","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"18歳未満の保護者同伴でない方、医師から入浴を禁じられているお客様、飲酒されているお客様は当施設のご利用をお断りいたします","sourceUrl":"https://kasamabi.com/terms","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50514,7 +50514,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://ms-iriyado.jp/kikutan_sauna/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0226-25-9501（運営施設・南三陸まなびの里いりやどの番号）","sourceUrl":"https://ms-iriyado.jp/kikutan_sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50542,7 +50542,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://ao.kyotoya-alps.net/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"075-525-7575（運営会社・株式会社京と家の番号）","sourceUrl":"https://ao.kyotoya-alps.net/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"サウナのご利用時間は24時間（チェックイン〜アウトの間）","sourceUrl":"https://ao.kyotoya-alps.net/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50574,7 +50574,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://omo-hotels.com/asahikawa/facilities/spa",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"0166-29-2777","sourceUrl":"https://omo-hotels.com/asahikawa/facilities/spa","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"チェックイン 3:00 PM／チェックアウト 11:00 AM","sourceUrl":"https://omo-hotels.com/asahikawa/facilities/spa","checkedAt":"2026-12-04"}]
+  , {"label":"電話","value":"0166-29-2777","sourceUrl":"https://omo-hotels.com/asahikawa/facilities/spa","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"チェックイン 3:00 PM／チェックアウト 11:00 AM","sourceUrl":"https://omo-hotels.com/asahikawa/facilities/spa","checkedAt":"2026-12-04"}, {"label":"住所","value":"〒070-0036 北海道旭川市6条通9丁目","sourceUrl":"https://hoshinoresorts.com/ja/hotels/omo7asahikawa/access/","checkedAt":"2026-12-06"}, {"label":"料金","value":"サウナプラトーは無料（宿泊者専用）","sourceUrl":"https://hoshinoresorts.com/ja/hotels/omo7asahikawa/sp/plateau/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休（ホテル休館日除く）","sourceUrl":"https://hoshinoresorts.com/ja/hotels/omo7asahikawa/sp/plateau/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"ご宿泊のお客様のみご利用いただけます。刺青・タトゥーをされているお客様の利用を制限しておりません","sourceUrl":"https://hoshinoresorts.com/ja/hotels/omo7asahikawa/sp/plateau/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50602,7 +50602,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://sauna.travel/blogs/kyusyu-okinaka/saunaparking-aeonmollmiyazaki",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"設備","value":"国産バレルサウナブランド「ONE SAUNA」プロデュース。2種類のバレルサウナを楽しめます","sourceUrl":"https://sauna.travel/products/sauna-parking-aeon-mallmiyazaki","checkedAt":"2026-12-06"}, {"label":"料金","value":"おひとりさまプラン 2,000円／みんなでサウナプラン 4,800円","sourceUrl":"https://sauna.travel/products/sauna-parking-aeon-mallmiyazaki","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
