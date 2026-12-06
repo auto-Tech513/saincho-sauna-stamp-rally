@@ -7953,7 +7953,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["ロウリュあり", "温泉付き", "外気あり"],
     facts: [
       factNov14("営業時間", "9:00～25:00（全日）", "https://www.yurakirari.com/yura/tsuchiura/"),
-      factNov14("料金", "￥350～￥950（公式サイト表示の価格帯）", "https://www.yurakirari.com/yura/tsuchiura/"),
+      {"label":"料金","value":"大人（中学生以上）平日820円／土休日950円、こども（4歳〜小学生）平日350円／土休日400円、入浴回数券（10枚つづり）7,500円（2026年11月1日改定後の料金）","sourceUrl":"https://www.yurakirari.com/yura/tsuchiura/fee.html","checkedAt":"2026-12-06"},
       factNov14("設備", "天然温泉、露天風呂、高濃度炭酸泉（1,000ppm）、ロウリュウサウナ", "https://www.yurakirari.com/yura/tsuchiura/"),
      {"label":"住所","value":"〒300-0053 茨城県土浦市真鍋新町20-43","sourceUrl":"https://www.yurakirari.com/yura/tsuchiura/access.html","checkedAt":"2026-12-06"}, {"label":"電話","value":"029-825-1526","sourceUrl":"https://www.yurakirari.com/yura/tsuchiura/access.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青・タトゥー・タトゥーシール、泥酔の方のご入館は固くお断り致します。入浴料の返金は致しません","sourceUrl":"https://www.yurakirari.com/yura/tsuchiura/fee.html","checkedAt":"2026-12-06"}],
   },
