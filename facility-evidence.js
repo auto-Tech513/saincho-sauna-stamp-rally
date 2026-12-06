@@ -52834,7 +52834,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://corridorno-yu.jp",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"住所","value":"〒104-0061 東京都中央区銀座7丁目2番18号","sourceUrl":"https://corridorno-yu.jp","checkedAt":"2026-12-06"}, {"label":"電話","value":"03-6263-8772","sourceUrl":"https://corridorno-yu.jp","checkedAt":"2026-12-06"}, {"label":"料金","value":"150分コース 一般2,800円／フリー 一般3,500円","sourceUrl":"https://corridorno-yu.jp","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -52862,7 +52862,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://spablic.com",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"営業時間","value":"午前11時～翌午前8時まで（最終入館は午前6時）","sourceUrl":"https://spablic.com/%E6%96%99%E9%87%91%E3%83%97%E3%83%A9%E3%83%B3/","checkedAt":"2026-12-06"}, {"label":"料金","value":"一般料金 2,300円。入浴+1ドリンク＋休憩 3時間 2,600円／8時間 3,600円","sourceUrl":"https://spablic.com/%E6%96%99%E9%87%91%E3%83%97%E3%83%A9%E3%83%B3/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -52890,7 +52890,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://mrforest.snack.chillnn.com",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"利用条件","value":"小学生以下は無料（中学生以上は大人料金）","sourceUrl":"https://mrforest.snack.chillnn.com","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -52918,7 +52918,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.resorts.co.jp/sansuinaha/hotspring",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"住所","value":"沖縄県那覇市辻2丁目25番-1","sourceUrl":"https://www.resorts.co.jp/sansuinaha/hotspring","checkedAt":"2026-12-06"}, {"label":"電話","value":"050-1722-5762","sourceUrl":"https://www.resorts.co.jp/sansuinaha/hotspring","checkedAt":"2026-12-06"}, {"label":"泉質","value":"含ヨウ素 ナトリウム 塩化物温泉（高張性・弱アルカリ性・低温泉）","sourceUrl":"https://www.resorts.co.jp/sansuinaha/hotspring","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"ご宿泊のお客さまは無料でご利用いただけます。タトゥーをお持ちの方も、申告書をご記入いただければ温泉をご利用いただけます。小学生以上のお子様は混浴ができかねます","sourceUrl":"https://www.resorts.co.jp/sansuinaha/hotspring","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -52946,7 +52946,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://barehaus.com",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"住所","value":"〒526-0244 滋賀県長浜市内保町988-1","sourceUrl":"https://barehaus.com/sauna/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0749-56-1836","sourceUrl":"http://barehaus.com","checkedAt":"2026-12-06"}, {"label":"料金","value":"1名様・各120分利用 平日 非会員2,950円（税込）・会員1,950円（税込）。入会費5,000円（税込／永久会員）","sourceUrl":"https://barehaus.com/sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"水着着用必須。貸切ベースで運営しています","sourceUrl":"https://barehaus.com/sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -52996,7 +52996,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://suneffect.jp",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"料金","value":"デイユース ルーム利用 90分コース 1名〜2名 6,100円/人（2名まで同一料金）・3名 8,100円/人／120分コース 1名〜2名 7,900円/人・3名 10,500円/人","sourceUrl":"https://suneffect.jp/sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"全て完全予約制となります","sourceUrl":"https://suneffect.jp/sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -53040,7 +53040,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.hokushin1987.com/",
       "checkedAt": "2026-11-29"
     }
-  , {"label":"営業時間","value":"9:00～21:00（最終受付 18:15）・不定休","sourceUrl":"https://hokushin1987.com/sauna","checkedAt":"2026-12-05"}]
+  , {"label":"営業時間","value":"9:00～21:00（最終受付 18:15）・不定休","sourceUrl":"https://hokushin1987.com/sauna","checkedAt":"2026-12-05"}, {"label":"定休日","value":"不定休","sourceUrl":"https://hokushin1987.com/sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"三人～四人は120分のご利用になります。女性の方はTシャツの下に着るブラトップまたは水着持参","sourceUrl":"https://hokushin1987.com/sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -53090,7 +53090,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.shiroiya.com",
       "checkedAt": "2026-11-29"
     }
-  , {"label":"電話","value":"027-231-4618","sourceUrl":"https://www.shiroiya.com","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"027-231-4618","sourceUrl":"https://www.shiroiya.com","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"Finland Saunaの利用枠 16:00-17:20／18:00-19:20／21:00-22:20／8:00-9:20","sourceUrl":"https://www.shiroiya.com/en/facility/sauna/","checkedAt":"2026-12-06"}, {"label":"料金","value":"Finland Sauna 80分 1グループ（最大4名）5,000円（税・サービス料込）","sourceUrl":"https://www.shiroiya.com/en/facility/sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"Finland SaunaとHerbal Mist Saunaは宿泊者以外も利用可（Bedroom Saunaは宿泊者限定）。前日までに電話または予約リンクから予約が必要です","sourceUrl":"https://www.shiroiya.com/en/facility/sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -53118,7 +53118,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://midorito-sauna.jp",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"電話","value":"050-7109-5623（公式FAQの当日予約の問い合わせ先）","sourceUrl":"https://midorito-sauna.jp","checkedAt":"2026-12-06"}, {"label":"料金","value":"貸切ACHI²TENT（2.0時間・1〜3名）平日15,600円（5,200円/人）・休日17,100円（5,700円/人）。パブリック（相席）ACHI²TENT ショート（1.5時間）3,200円/人ほか、人数に応じて1名あたり料金が異なります","sourceUrl":"https://midorito-sauna.jp/prices/price-table","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -53252,7 +53252,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://umegashima-drivein.jp",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"電話","value":"054-295-4137","sourceUrl":"https://umegashima-drivein.jp","checkedAt":"2026-12-06"}, {"label":"泉質","value":"強アルカリ単純硫黄泉（梅ケ島コンヤ温泉。温泉分析書 第温150701号より）","sourceUrl":"https://umegashima-drivein.jp/facility/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
