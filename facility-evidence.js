@@ -25342,7 +25342,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://tojiba-sauna.com/",
       "checkedAt": "2026-11-26"
     }
-  , {"label":"営業時間","value":"予約時間 第1部 9:00〜11:00／第2部 11:30〜13:30／第3部 14:00〜16:00／第4部 16:30〜18:30／第5部 19:00〜21:00（120分の予約制）","sourceUrl":"https://tojiba.jp","checkedAt":"2026-12-05"}]
+  , {"label":"営業時間","value":"予約時間 第1部 9:00〜11:00／第2部 11:30〜13:30／第3部 14:00〜16:00／第4部 16:30〜18:30／第5部 19:00〜21:00（120分の予約制）","sourceUrl":"https://tojiba.jp","checkedAt":"2026-12-05"}, {"label":"住所","value":"〒384-0041 長野県小諸市菱平762-2（運営元の菱野温泉 常盤館の所在地。TOJIBAは常盤館から登山電車で上がる施設）","sourceUrl":"https://www.tokiwakan.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0267-22-0516（菱野温泉 常盤館）","sourceUrl":"https://www.tokiwakan.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナのご利用人数は1名様〜6名様まで。ご利用時間は120分の予約制。お子様の利用は小学生以上から（子供料金の設定はなく通常料金）","sourceUrl":"https://tojiba-sauna.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -25373,7 +25373,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.livemax-resort.com/gifu/hidatakayama/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0577-53-3320","sourceUrl":"https://www.livemax-resort.com/gifu/hidatakayama/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"日帰り温泉 6:00～10:00（受付終了9:00）、12:00～24:00（受付終了23:00）","sourceUrl":"https://www.livemax-resort.com/gifu/hidatakayama/daytrip/","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り温泉 一般 大人1,200円／65歳以上1,100円／子供700円。0歳～3歳は無料","sourceUrl":"https://www.livemax-resort.com/gifu/hidatakayama/daytrip/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"アルカリ性単純硫黄温泉（低張性-アルカリ性-低温泉）","sourceUrl":"https://www.livemax-resort.com/gifu/hidatakayama/daytrip/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"子供料金は4歳～12歳まで、大人料金は13歳～。65歳以上料金は身分証の提示が必要","sourceUrl":"https://www.livemax-resort.com/gifu/hidatakayama/daytrip/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -25447,7 +25447,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://viehattava.com",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"料金","value":"VIEsauna（4名まで）1グループあたり20,000円（税込）。テントサウナ（4名まで）1グループあたり15,000円（税込）","sourceUrl":"https://viehattava.com/sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"ネット予約のみ受け付けております（電話での予約はできません）。お支払いはクレジットカード・各種QR決済・電子マネー対応で、現金の取り扱いはありません","sourceUrl":"https://viehattava.com/sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -25481,7 +25481,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://ooo-sauna.com/fukuoka.html",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"利用条件","value":"お支払いは事前決済（クレジットカード）。電話でのご予約は利用できません","sourceUrl":"https://ooo-sauna.com/fukuoka.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -25517,7 +25517,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.mifuneterrace.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"096-202-7708","sourceUrl":"https://www.mifuneterrace.jp/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"入れ墨やタトゥー（タトゥーシールを含む）のある方のご入場は一切お断りいたしております","sourceUrl":"https://www.mifuneterrace.jp/yuzuki.php","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -25547,7 +25547,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://yakushionsen.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"099-254-1437","sourceUrl":"https://yakushionsen.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"入浴料金 大人1人460円。入浴回数券（10枚）4,200円","sourceUrl":"https://yakushionsen.com/information/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://yakushionsen.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -25579,7 +25579,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://ofurocafe-yumoriza.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"059-332-2611","sourceUrl":"https://ofurocafe-yumoriza.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"フリータイムコース 一般 平日1,480円／小人700円／未就学児400円、土日祝 一般1,680円／小人800円／未就学児500円","sourceUrl":"https://ofurocafe-yumoriza.com/information","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"刺青・タトゥのある方、暴力団並びにその関係者とみなされる方の入館は固くお断りしております","sourceUrl":"https://ofurocafe-yumoriza.com/information","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -25809,7 +25809,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://kgh.co.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0288-77-1313","sourceUrl":"https://kgh.co.jp/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"大浴場 15:00～1:00／6:00～9:00","sourceUrl":"https://kgh.co.jp/hotspring/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"大浴場・貸切風呂は宿泊者専用のため、日帰り入浴は行っておりません","sourceUrl":"https://kgh.co.jp/hotspring/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -25900,7 +25900,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.seiryuso.co.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0558-22-1361","sourceUrl":"https://www.seiryuso.co.jp/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"弱アルカリ単純泉（pH8.2）","sourceUrl":"https://www.seiryuso.co.jp/onsen/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"ケロサウナ（プール・ガーデンスパ）14:00～20:00。入浴は清掃時間11:00～14:00を除き利用可","sourceUrl":"https://www.seiryuso.co.jp/pool/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -25930,7 +25930,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.umedasauna-newjapan.jp",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"住所","value":"〒530-0027 大阪府大阪市北区堂山町9-5","sourceUrl":"https://www.umedasauna-newjapan.jp/access/","checkedAt":"2026-12-06"}, {"label":"料金","value":"クイックスパ 1,900円（土・日・祝日2,000円）。モーニングスパ（早朝）2,100円（土・日・祝日2,200円）","sourceUrl":"https://www.umedasauna-newjapan.jp/sauna/price.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"ボディーアート（刺青、タトゥ、ペイントシール等）のある方、感染症の恐れがある方、18歳未満の方、泥酔の方のご利用は固くお断りいたします","sourceUrl":"https://www.umedasauna-newjapan.jp/sauna/price.html","checkedAt":"2026-12-06"}, {"label":"定休日","value":"月曜日8:00〜12:00は館内清掃のため閉店","sourceUrl":"https://www.umedasauna-newjapan.jp","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -26241,7 +26241,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.inazumi.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0974-26-2468","sourceUrl":"https://inazumi.com/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休（営業時間 9:00～17:00）","sourceUrl":"https://inazumi.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"アウトドアサウナ 1人の場合9,000円、2名より1名6,500円","sourceUrl":"https://inazumi.com/sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"当施設のサウナは完全予約制です。男女混合（水着着用）","sourceUrl":"https://inazumi.com/sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -26366,7 +26366,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://morichoryokan.com/",
       "checkedAt": "2026-11-26"
     }
-  , {"label":"電話","value":"0185-47-7716","sourceUrl":"https://morichoryokan.com/","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"0185-47-7716","sourceUrl":"https://morichoryokan.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"デイユースの土蔵サウナ（男性専用）平日（金曜除く）15:00～22:00（20:00最終受付）","sourceUrl":"https://morichoryokan.com/sauna/","checkedAt":"2026-12-06"}, {"label":"料金","value":"デイユースサウナ 一般3,500円／会員3,000円","sourceUrl":"https://morichoryokan.com/sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"蔵サウナの外気浴利用の際は水着やポンチョの着用が必要です（レンタルあり）","sourceUrl":"https://morichoryokan.com/sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -26397,7 +26397,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.hibari-land.jp/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"電話","value":"0248-63-1112","sourceUrl":"https://www.hibari-land.jp/","checkedAt":"2026-12-06"}, {"label":"料金","value":"入浴料90分 大人600円（土曜・日曜・休日及び特定日は700円）／子供300円","sourceUrl":"https://www.hibari-land.jp/facility/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://www.hibari-land.jp/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム-塩化物・硫酸塩温泉（源泉掛け流し）","sourceUrl":"https://www.hibari-land.jp/onsen_sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"当館では以下に該当する方のご入館をお断りしています（万一ご入館された場合はすみやかにご退館いただきます）","sourceUrl":"https://www.hibari-land.jp/facility/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
