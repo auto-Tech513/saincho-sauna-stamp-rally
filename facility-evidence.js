@@ -49346,7 +49346,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://kudochi-sauna.com/fukuoka/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"料金","value":"90分 6,000円／120分 8,000円（VIPルーム 120分 22,000円）","sourceUrl":"https://kudochi-sauna.com/fukuoka/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"完全事前予約制となります。直接ご来店いただいてもご利用いただけません。福岡中洲店につきましてはご家族・ご親戚の方は男女でご利用いただけます","sourceUrl":"https://kudochi-sauna.com/fukuoka/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49444,7 +49444,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://sauna-lohas.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"料金","value":"スタンダードプラン 80分 6,000円／ロングプラン 180分 12,000円","sourceUrl":"http://sauna-lohas.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"完全予約制となっております。個室ですのでタトゥーのある方もご利用頂けます","sourceUrl":"http://sauna-lohas.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49580,7 +49580,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://sauna-breeze.jp/index.html",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"料金","value":"館内利用 90分 通常1,500円・会員1,300円／120分 2,000円・1,700円／180分 2,500円・2,200円。プライベートサウナ室 90分 7,000円・会員6,000円（いずれも税込）","sourceUrl":"https://sauna-breeze.jp/info.html","checkedAt":"2026-12-05"}]
+  , {"label":"料金","value":"館内利用 90分 通常1,500円・会員1,300円／120分 2,000円・1,700円／180分 2,500円・2,200円。プライベートサウナ室 90分 7,000円・会員6,000円（いずれも税込）","sourceUrl":"https://sauna-breeze.jp/info.html","checkedAt":"2026-12-05"}, {"label":"定休日","value":"火曜日","sourceUrl":"https://sauna-breeze.jp/info.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"16歳未満の方のサウナ利用はできません。大小問わず、刺青・タトゥーをされている方（ペイント・シール等を含む）のご入館はお断りしております","sourceUrl":"https://sauna-breeze.jp/index.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49612,7 +49612,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.kameya-net.com/sauna/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"〒997-1201 山形県鶴岡市湯野浜1-5-50","sourceUrl":"https://www.kameya-net.com/sauna/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0235-75-2301","sourceUrl":"https://www.kameya-net.com/sauna/","checkedAt":"2026-12-04"}]
+  , {"label":"住所","value":"〒997-1201 山形県鶴岡市湯野浜1-5-50","sourceUrl":"https://www.kameya-net.com/sauna/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0235-75-2301","sourceUrl":"https://www.kameya-net.com/sauna/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"龍宮殿サウナは男女入替制（チェックイン〜22:00／6:00〜10:00）","sourceUrl":"https://www.kameya-net.com/sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナのご利用には、ご予約が必要です","sourceUrl":"https://www.kameya-net.com/sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49666,7 +49666,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://dot-glamping.com/fujisan/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"利用条件","value":"チェックイン15時〜20時、チェックアウト10時。サウナはチェックイン後の先着順で予約する","sourceUrl":"https://dot-glamping.com/fujisan/faq","checkedAt":"2026-12-05"}]
+  , {"label":"利用条件","value":"チェックイン15時〜20時、チェックアウト10時。サウナはチェックイン後の先着順で予約する","sourceUrl":"https://dot-glamping.com/fujisan/faq","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"15時から21時10分までの45分毎のご利用になります（サウナ貸切プランの方のみ、朝サウナ8時30分から9時30分までご利用可能です）","sourceUrl":"https://dot-glamping.com/fujisan/faq","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49764,7 +49764,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://reserva.be/ohoru2023",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"福岡県久留米市津福今町233-6 サンシェード新堀4","sourceUrl":"https://reserva.be/ohoru2023/about","checkedAt":"2026-12-05"}]
+  , {"label":"住所","value":"福岡県久留米市津福今町233-6 サンシェード新堀4","sourceUrl":"https://reserva.be/ohoru2023/about","checkedAt":"2026-12-05"}, {"label":"定休日","value":"不定休","sourceUrl":"https://reserva.be/ohoru2023/about","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49802,7 +49802,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.futtuvilla.com/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"料金","value":"150,000円〜/1泊","sourceUrl":"https://www.futtuvilla.com/","checkedAt":"2026-12-05"}]
+  , {"label":"料金","value":"150,000円〜/1泊","sourceUrl":"https://www.futtuvilla.com/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"現在はサウナのみのご利用はできません。宿泊を予約していただいたお客様のみご利用できます","sourceUrl":"https://www.futtuvilla.com/oceanview-sauna/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49847,7 +49847,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "si-82080"
   ],
   "name": "SAKURA SPA&",
-  "officialUrl": "https://www.23-1111.com/sauna.html",
+  "officialUrl": "https://23-1111.com/women/",
   "features": [],
   "facts": [
     {
@@ -49856,7 +49856,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.23-1111.com/sauna.html",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"〒880-0805 宮崎県宮崎市橘通東5丁目4番14号","sourceUrl":"https://www.23-1111.com/sauna.html","checkedAt":"2026-12-05"}, {"label":"電話","value":"0985-23-1111","sourceUrl":"https://www.23-1111.com/sauna.html","checkedAt":"2026-12-05"}]
+  , {"label":"住所","value":"〒880-0805 宮崎県宮崎市橘通東5丁目4番14号","sourceUrl":"https://www.23-1111.com/sauna.html","checkedAt":"2026-12-05"}, {"label":"電話","value":"0985-23-1111","sourceUrl":"https://www.23-1111.com/sauna.html","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"日帰り入浴 10:00〜23:00（最終受付22:00／岩盤浴サウナ浴内終了22:30）","sourceUrl":"https://23-1111.com/women/","checkedAt":"2026-12-06"}, {"label":"料金","value":"岩盤浴・サウナ 90分 大人（中学生以上）1,800円・小学生1,000円（2026年2月1日改定の料金表）。宿泊のお客様は無料","sourceUrl":"https://23-1111.com/women/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"未就学児の入店はできません","sourceUrl":"https://23-1111.com/women/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -49972,7 +49972,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://sauna-doty.com/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"〒435-0048 静岡県浜松市中央区上西町1020-33（浜松プラザフレスポ西側1階）","sourceUrl":"https://sauna-doty.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"OPEN 8:00／CLOSE 23:00（最終受付22:00）","sourceUrl":"https://sauna-doty.com/","checkedAt":"2026-12-05"}]
+  , {"label":"住所","value":"〒435-0048 静岡県浜松市中央区上西町1020-33（浜松プラザフレスポ西側1階）","sourceUrl":"https://sauna-doty.com/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"OPEN 8:00／CLOSE 23:00（最終受付22:00）","sourceUrl":"https://sauna-doty.com/","checkedAt":"2026-12-05"}, {"label":"料金","value":"通常個室1名様 60分 3,000円／120分 5,000円","sourceUrl":"https://sauna-doty.com/price","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"ご家族、ご友人同士、カップル、グループでご利用の場合は、水着の着用をお願いします","sourceUrl":"https://sauna-doty.com/price","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
