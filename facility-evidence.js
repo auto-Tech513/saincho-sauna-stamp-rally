@@ -46422,7 +46422,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://hariobeachwalk.com/",
         "checkedAt": "2026-11-28"
       }
-    , {"label":"住所","value":"〒859-3451 長崎県佐世保市針尾東町2374-2","sourceUrl":"https://hariobeachwalk.com/access/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0956-76-7830","sourceUrl":"https://hariobeachwalk.com/access/","checkedAt":"2026-12-04"}]
+    , {"label":"住所","value":"〒859-3451 長崎県佐世保市針尾東町2374-2","sourceUrl":"https://hariobeachwalk.com/access/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0956-76-7830","sourceUrl":"https://hariobeachwalk.com/access/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"8:00～21:30（最終受付20:00）","sourceUrl":"https://hariobeachwalk.com/faq/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"ペット同伴でのご利用はご対応できません","sourceUrl":"https://hariobeachwalk.com/faq/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -46466,7 +46466,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://i3u7.com/",
         "checkedAt": "2026-11-28"
       }
-    ]
+    , {"label":"料金","value":"通常料金（2時間）Room S（定員2名）13,200円／Room M（定員3名）16,500円／Room L（定員6名）19,800円","sourceUrl":"https://i3u7.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"完全個室のプライベートサウナでは、男女での利用が可能です","sourceUrl":"https://i3u7.com/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -46768,7 +46768,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://geekseek.jp/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"利用条件","value":"サウナウエア、水着、着用お願いします。飲酒後の利用、サウナ時の飲酒は禁止です","sourceUrl":"http://geekseek.jp/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -46914,7 +46914,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://kamefuku.com/onsen/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒753-0056 山口県山口市湯田温泉4-5-2","sourceUrl":"https://kamefuku.com/onsen/","checkedAt":"2026-12-06"}, {"label":"電話","value":"083-922-7000","sourceUrl":"https://kamefuku.com/onsen/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"アルカリ性単純温泉（pH値9.01）","sourceUrl":"https://kamefuku.com/onsen/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"感染症の疑いがある方、およびタトゥーのあるお客様のご入浴はご遠慮いただいております","sourceUrl":"https://kamefuku.com/onsen/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -46936,7 +46936,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://cachette-yamanakako.com/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"0555-65-6600（受付 9:00～21:00）","sourceUrl":"https://www.cachette-terre.com/","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"0555-65-6600（受付 9:00～21:00）","sourceUrl":"https://www.cachette-terre.com/","checkedAt":"2026-12-05"}, {"label":"料金","value":"サウナ料金 1名2,500円（4名様～。4名以下でご利用になる場合は4名様料金での対応となります）※宿泊者向けの案内","sourceUrl":"https://cachette-yamanakako.com/sauna.html","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"利用時間 24時間いつでもお好きな時にご利用できます","sourceUrl":"https://cachette-yamanakako.com/sauna.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"必ず水着をご持参の上、着用での利用をお願いします","sourceUrl":"https://cachette-yamanakako.com/sauna.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -47008,7 +47008,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://ledianspa.jp/ebisu/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒150-0022 東京都渋谷区恵比寿南3-1-1 いちご恵比寿グリーングラス1F〜2F","sourceUrl":"https://ledianspa.jp/ebisu/","checkedAt":"2026-12-06"}, {"label":"電話","value":"03-6636-8534","sourceUrl":"https://ledianspa.jp/ebisu/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"7:00〜翌5:00（最終入館 60分前）","sourceUrl":"https://ledianspa.jp/ebisu/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -47030,7 +47030,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://enowa-yufuin.jp/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"電話","value":"0977-28-8310（フロント）","sourceUrl":"https://enowa-yufuin.jp/","checkedAt":"2026-12-05"}]
+  , {"label":"電話","value":"0977-28-8310（フロント）","sourceUrl":"https://enowa-yufuin.jp/","checkedAt":"2026-12-05"}, {"label":"泉質","value":"ナトリウム-塩化物・硫酸塩温泉","sourceUrl":"https://enowa-yufuin.jp/experience","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -47080,7 +47080,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.toyama-glamping.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"076-474-0081（お問合せ、受付時間9:00～18:00）","sourceUrl":"https://www.toyama-glamping.com/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナのご利用には別途料金がかかります。予約時にオプションよりご選択ください","sourceUrl":"https://www.toyama-glamping.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -47164,7 +47164,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://okubiwako-resort.co.jp/smarts/index/98/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0749-89-1083（テントサウナのご予約はお電話のみ）","sourceUrl":"http://okubiwako-resort.co.jp/smarts/index/98/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"ご利用期間は10月1日～6月30日（7〜9月は期間外）","sourceUrl":"http://okubiwako-resort.co.jp/smarts/index/98/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -47192,7 +47192,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://chill-valley.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"050-3479-7120（連絡先、受付時間 10:00〜18:00）","sourceUrl":"https://chill-valley.com/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -47220,7 +47220,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.akanroyalvalley.jp/kielosauna",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"0154-66-3422（阿寒ロイヤルバレイ代表）","sourceUrl":"https://www.akanroyalvalley.jp/kielosauna","checkedAt":"2026-12-06"}, {"label":"料金","value":"2.5時間プラン 基本料金 Public 平日4,000円／土日祝5,000円、Private 平日22,000円／土日祝25,000円（Privateの表示額は4名様までの金額）","sourceUrl":"https://www.akanroyalvalley.jp/kielosauna","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"ご利用料金には水着・タオルのレンタルが含まれます","sourceUrl":"https://www.akanroyalvalley.jp/kielosauna","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
