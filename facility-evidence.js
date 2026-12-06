@@ -40551,7 +40551,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.joyland.jp/contents/spa",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"9:00～26:00（受付終了25:00）","sourceUrl":"https://www.joyland.jp/contents/spa/hours.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）平日900円／土日祝1,000円、小人300円（2026年9月1日改定）","sourceUrl":"https://www.joyland.jp/contents/spa/hours.html","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム-硫酸塩温泉（低張性・アルカリ性・高温泉）とナトリウム・カルシウム-硫酸塩温泉（低張性・アルカリ性・高温泉）の2源泉","sourceUrl":"https://www.joyland.jp/contents/spa/component.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"お身体に刺青（タトゥー）等がある方はご入館いただけません","sourceUrl":"https://www.joyland.jp/contents/spa/notes.html","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -40712,7 +40712,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.oyumusubi.com/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"料金","value":"大人 会員 平日880円／土日祝980円、一般 平日980円／土日祝1,080円。子供（3歳〜小学生）平日600円／土日祝700円","sourceUrl":"https://www.oyumusubi.com/info/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"年に数回の設備メンテナンス休館あり","sourceUrl":"https://www.oyumusubi.com/info/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"当館で販売しているタトゥーシール1枚で隠せる範囲であれば、シールをご購入・貼付のうえご入館いただけます。2Fサウナは小学生以下利用不可","sourceUrl":"https://www.oyumusubi.com/info/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -40849,7 +40849,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "住所", "value": "鹿児島県鹿児島市与次郎1丁目8-5", "sourceUrl": "https://thebarrel.jp/", "checkedAt": "2026-11-26"},
       {"label": "営業時間", "value": "10:00～24:00（最終受付23:00）", "sourceUrl": "https://thebarrel.jp/", "checkedAt": "2026-11-26"},
       {"label": "設備", "value": "バレルサウナ（国内最大直径・最小直径）、セルフロウリュ、水風呂", "sourceUrl": "https://thebarrel.jp/", "checkedAt": "2026-11-26"},
-    ],
+     {"label":"料金","value":"平日 2時間1,000円（税込）／フリー1,500円（税込）。土日祝 2時間1,200円（税込）／フリー1,800円（税込）","sourceUrl":"https://thebarrel.jp/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"飲食物の持込は禁止。フリーの方は一度退館してからの再入浴はできません","sourceUrl":"https://thebarrel.jp/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-fukui-494"], name: "越のゆ鯖江店", officialUrl: "https://www.yu-iwashita.jp/sabae/",
@@ -40868,7 +40868,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "住所", "value": "山梨県南都留郡山中湖村山中1360-83", "sourceUrl": "https://www.mtfuji-hotel.com/", "checkedAt": "2026-11-26"},
       {"label": "電話", "value": "0555-62-2111", "sourceUrl": "https://www.mtfuji-hotel.com/", "checkedAt": "2026-11-26"},
       {"label": "設備", "value": "ロウリュサウナ、満天星の湯（富士山と星空・サウナを楽しめる）", "sourceUrl": "https://www.mtfuji-hotel.com/", "checkedAt": "2026-11-26"},
-    ],
+     {"label":"営業時間","value":"日帰り利用 12:00～16:00（毎週水曜日は14:00～16:00）※受付時間。宿泊者 6:00～10:00／12:00～22:00","sourceUrl":"https://www.mtfuji-hotel.com/spa/onsen.html","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り温泉入浴（タオル付）大人2,500円（税込）／小人1,250円（税込）","sourceUrl":"https://www.mtfuji-hotel.com/spa/dayuse.html","checkedAt":"2026-12-06"}, {"label":"泉質","value":"アルカリ性単純温泉","sourceUrl":"https://www.mtfuji-hotel.com/spa/onsen.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"入墨、タトゥー（ファッション、ワンポイントを含む）、刺青シールの方のご利用はお断り","sourceUrl":"https://www.mtfuji-hotel.com/spa/onsen.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-79453"], name: "アウトドアスペース TAKITSUBO", officialUrl: "https://takitsubo.jimdofree.com/",
@@ -40902,7 +40902,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "住所", "value": "山口県下関市竹崎町2-8-11", "sourceUrl": "http://www.shimonoseki-station-hotel.jp/index.php", "checkedAt": "2026-11-26"},
       {"label": "電話", "value": "083-231-2225", "sourceUrl": "http://www.shimonoseki-station-hotel.jp/index.php", "checkedAt": "2026-11-26"},
       {"label": "設備", "value": "かけ流しの大浴場とサウナ", "sourceUrl": "http://www.shimonoseki-station-hotel.jp/index.php", "checkedAt": "2026-11-26"},
-    ],
+     {"label":"営業時間","value":"大浴場 16:00～翌1:00（7:00～9:30はシャワーのみ利用可）","sourceUrl":"http://www.shimonoseki-station-hotel.jp/spa/index.html","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"ご利用は、ご宿泊者に限ります（無料）。男性専用。泥酔・刺青の方のご入浴はお断りいたします","sourceUrl":"http://www.shimonoseki-station-hotel.jp/spa/index.html","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-tokushima-3695"], name: "剣山木綿麻温泉", officialUrl: "https://www.town.tokushima-tsurugi.lg.jp/docs/3467.html",
@@ -40954,7 +40954,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "営業時間", "value": "月火木 9:00〜23:30／水曜 8:00〜23:00／金土日祝日 8:00〜23:30", "sourceUrl": "https://kinnokame.com/", "checkedAt": "2026-11-26"},
       {"label": "設備", "value": "岩塩ブロックサウナ、生姜水出しロウリュ、生姜もみ出し水風呂", "sourceUrl": "https://kinnokame.com/", "checkedAt": "2026-11-26"},
       {"label": "利用条件", "value": "水曜日以外は男性専用、毎週水曜日はレディースDAY（女性専用）", "sourceUrl": "https://kinnokame.com/", "checkedAt": "2026-11-26"},
-    ],
+     {"label":"住所","value":"東京都港区赤坂4-2-4 赤坂LeeBLD 2F＆3F","sourceUrl":"https://kinnokame.com/user_guide/","checkedAt":"2026-12-06"}, {"label":"料金","value":"サウナ60分 1,900円（税込）／90分 2,600円（税込）／120分 3,100円（税込）","sourceUrl":"https://kinnokame.com/user_guide/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-kanagawa-2147"], name: "RAKU SPA 鶴見", officialUrl: "https://rakuspa.com/tsurumi/",
@@ -40990,7 +40990,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "電話", "value": "019-647-7500", "sourceUrl": "https://yukko-morioka.jp", "checkedAt": "2026-11-26"},
       {"label": "営業時間", "value": "5時00分〜1時00分", "sourceUrl": "https://yukko-morioka.jp", "checkedAt": "2026-11-26"},
       {"label": "設備", "value": "シルク湯、炭酸泉、ジェットバス、露天風呂、サウナ", "sourceUrl": "https://yukko-morioka.jp", "checkedAt": "2026-11-26"},
-    ],
+     {"label":"料金","value":"通常入浴 大人（中学生以上）760円／子供（3歳〜小学生）300円","sourceUrl":"https://yukko-morioka.jp/information/","checkedAt":"2026-12-06"}, {"label":"定休日","value":"不定休","sourceUrl":"https://yukko-morioka.jp/information/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"入れ墨、タトゥーのある方の入浴はお断りしております","sourceUrl":"https://yukko-morioka.jp/information/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-ibaraki-11135"], name: "HARTA SAUNA YUKI-IBARAKI", officialUrl: "https://harta-sauna.soun.co.jp/",
@@ -41021,7 +41021,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "住所", "value": "千葉県八街市吉倉379-2", "sourceUrl": "https://yachimata-villa.com/", "checkedAt": "2026-11-26"},
       {"label": "電話", "value": "043-308-4485", "sourceUrl": "https://yachimata-villa.com/", "checkedAt": "2026-11-26"},
       {"label": "設備", "value": "フィンランド式のロウリュサウナ、水風呂、プール（1日1組限定の一棟貸し）", "sourceUrl": "https://yachimata-villa.com/", "checkedAt": "2026-11-26"},
-    ],
+     {"label":"営業時間","value":"サウナのご利用時間は15:00～22:00／8:00～9:30（宿泊者）","sourceUrl":"https://yachimata-villa.com/service/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナのご利用は水着着用でお願い致します。タオルの貸し出しや販売は行っておりません","sourceUrl":"https://yachimata-villa.com/sauna/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["st-iwate-65"], name: "ゆファミリーレストラン古戦場", officialUrl: "http://kosenjyo.com/",
@@ -42196,7 +42196,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label":"営業状況","value":"白浜町との指定管理者契約の終了に伴い前運営会社による営業は2026年3月22日をもって終了したが、新しい公式サイトで2026年8月1日にプレオープンし、温浴施設を含む営業を再開した（2026年12月6日に確認）","sourceUrl":"https://www.rivage-spa-hikigawa.com/","checkedAt":"2026-12-06"},
       {"label":"住所","value":"〒649-2511 和歌山県西牟婁郡白浜町日置1013-25","sourceUrl":"https://www.rivage-spa-hikigawa.jp/","checkedAt":"2026-11-26"},
       {"label":"電話","value":"0739-52-2370","sourceUrl":"https://www.rivage-spa-hikigawa.jp/","checkedAt":"2026-11-26"},
-    ],
+     {"label":"営業時間","value":"日帰り入浴 平日15:00〜21:00／土日祝12:00〜21:00（最終入浴受付20:00）","sourceUrl":"https://rivage-spa-hikigawa.com/onsen","checkedAt":"2026-12-06"}, {"label":"料金","value":"日帰り入浴 大人（中学生以上）一般1,100円／町民780円","sourceUrl":"https://rivage-spa-hikigawa.com/onsen","checkedAt":"2026-12-06"}, {"label":"泉質","value":"強アルカリ性単純温泉（pH10.2）","sourceUrl":"https://www.rivage-spa-hikigawa.com/","checkedAt":"2026-12-06"}, {"label":"設備","value":"源泉かけ流しの温泉、露天風呂、サウナ、貸切の家族風呂","sourceUrl":"https://rivage-spa-hikigawa.com/onsen","checkedAt":"2026-12-06"}, {"label":"定休日","value":"メンテナンス等により、不定期にお休みをいただく場合がございます","sourceUrl":"https://rivage-spa-hikigawa.com/onsen","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-100746"], name: "ONCRI-KARATSU", officialUrl: "https://oncri-karatsu.com/spa/",
@@ -42224,7 +42224,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: [],
     facts: [
       {"label": "設備", "value": "別棟ヴィラ6棟のすべてでサウナが楽しめ、海を眺めるスパにはインフィニティプールスタイルの温水プールと内湯、サウナを併設", "sourceUrl": "https://kamome-slow-hotel.jp/", "checkedAt": "2026-11-27"},
-     {"label":"住所","value":"兵庫県淡路市郡家字大谷北1111","sourceUrl":"https://kamome-slow-hotel.jp/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0799-85-1900","sourceUrl":"https://kamome-slow-hotel.jp/","checkedAt":"2026-12-04"}],
+     {"label":"住所","value":"兵庫県淡路市郡家字大谷北1111","sourceUrl":"https://kamome-slow-hotel.jp/","checkedAt":"2026-12-04"}, {"label":"電話","value":"0799-85-1900","sourceUrl":"https://kamome-slow-hotel.jp/","checkedAt":"2026-12-04"}, {"label":"利用条件","value":"スパはホテルゲストも、ヴィラゲストもみなさまご利用いただけます","sourceUrl":"https://kamome-slow-hotel.jp/facilities/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-1195"], name: "ANAホリデイ・インリゾート軽井沢", officialUrl: "https://karuizawa.holidayinnresorts.com/facilities/onsen/",
@@ -42299,7 +42299,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "料金", "value": "宿泊者限定サウナ特典 3名まで10,000円、1名追加につき+2,000円（利用人数上限6人まで）", "sourceUrl": "https://lodgecanada1976.com/services", "checkedAt": "2026-11-27"},
       {"label": "設備", "value": "本格的フィンランド式アウトドアサウナ。長野県産の薪ストーブで温度は自由自在、セルフロウリュ可。ととのい椅子で外気浴", "sourceUrl": "https://lodgecanada1976.com/services", "checkedAt": "2026-11-27"},
       {"label": "利用条件", "value": "2時間の貸切利用", "sourceUrl": "https://lodgecanada1976.com/services", "checkedAt": "2026-11-27"},
-    ],
+     {"label":"住所","value":"長野県北安曇郡小谷村千国乙4385","sourceUrl":"https://lodgecanada1976.com/services","checkedAt":"2026-12-06"}, {"label":"電話","value":"0261-82-2737","sourceUrl":"https://lodgecanada1976.com/services","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-37971"], name: "An Eland エランド～グランドーム和歌山白浜", officialUrl: "https://www.wakayama-glamping.com/facility",
@@ -42368,7 +42368,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       {"label": "営業時間", "value": "温泉大浴場＆サウナ 5:30～10:00／12:00～24:00", "sourceUrl": "https://www.appi.co.jp/experience/onsen/hot-spring-public-bath-and-sauna/", "checkedAt": "2026-11-27"},
       {"label": "定休日", "value": "年中無休（ホテルクローズに準ずる。点検や宿泊状況により臨時休業する場合あり）", "sourceUrl": "https://www.appi.co.jp/experience/onsen/hot-spring-public-bath-and-sauna/", "checkedAt": "2026-11-27"},
       {"label": "設備", "value": "ANAクラウンプラザリゾート安比高原本館1階の温泉大浴場とサウナ", "sourceUrl": "https://www.appi.co.jp/experience/onsen/hot-spring-public-bath-and-sauna/", "checkedAt": "2026-11-27"},
-    ],
+     {"label":"電話","value":"0195-73-5010（ホテル予約センター、受付時間9:00〜18:00）","sourceUrl":"https://www.appi.co.jp/experience/onsen/hot-spring-public-bath-and-sauna/","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"ご予約は不要です","sourceUrl":"https://www.appi.co.jp/experience/onsen/hot-spring-public-bath-and-sauna/","checkedAt":"2026-12-06"}],
   },
   {
     ids: ["si-55423"], name: "IHANA フォレストグランピング ヴィラリゾート", officialUrl: "https://www.hiroshima-aki-glamping.com/",
