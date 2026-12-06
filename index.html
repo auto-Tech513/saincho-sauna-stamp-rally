@@ -538,6 +538,7 @@
             <button type="button" data-action="scroll-panel" data-target="favoritesPanel">お気に入り</button>
             <button type="button" data-action="scroll-panel" data-target="visitLogSummary">サ活ログ</button>
             <button type="button" data-action="scroll-panel" data-target="diagnosisPanel">巡り方診断</button>
+            <button type="button" data-action="scroll-panel" data-target="aiConsultPanel">AIに相談</button>
             <button type="button" data-action="scroll-panel" data-target="leaderboardPanel">ランキング</button>
             <button type="button" data-action="scroll-panel" data-target="backupTitle">バックアップ</button>
           </nav>
@@ -567,6 +568,17 @@
 
           <section class="visit-log-summary" id="visitLogSummary" aria-label="自分用サ活ログ"></section>
           <section class="diagnosis-panel" id="diagnosisPanel" aria-label="巡り方診断" hidden></section>
+          <section class="ai-consult-panel" id="aiConsultPanel" aria-label="AIへの相談用まとめ">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">AI CONSULT</p>
+                <h3>AIに相談する</h3>
+              </div>
+            </div>
+            <p class="ai-consult-lead">記録の要約（件数・期間・よく行く施設・都道府県制覇の進み具合・巡り方の傾向）を、AIチャットに貼れる文章でコピーします。金額とメモ本文は含みません。コピーした文章は、お使いのAIチャットにそのまま貼って相談できます。</p>
+            <button class="secondary-button" type="button" data-action="copy-ai-summary">AIに相談する用のまとめをコピー</button>
+            <p class="ai-consult-status" id="aiSummaryStatus" role="status" aria-live="polite"></p>
+          </section>
           <section class="leaderboard-panel" id="leaderboardPanel" aria-label="サ印ランキング">
             <div class="panel-head">
               <div>
@@ -654,10 +666,11 @@
                   <details class="record-backup" id="backupPanel">
             <summary id="backupTitle">記録のバックアップ・復元</summary>
             <p id="backupHelp">記録はこの端末の中だけに保存されています。機種変更のときは、①今の端末で「バックアップを書き出す」→ ②新しい端末で「バックアップを読み込む」の順で引き継げます。ふだんもときどき書き出しておくと、ブラウザのデータ削除などから記録を守れます。読み込みの前には置き換えの確認が入ります。</p>
-            <details><summary>対象データ・注意点</summary><p>押印・行きたい・お気に入り・メモ・サ活ログ・端末内の口コミ控え・自分で追加した施設が対象です。ランキングのログイン情報と公開済みデータの管理権限は移せません。個人の記録を含むためファイルの共有にご注意ください。</p></details>
+            <details><summary>対象データ・注意点</summary><p>押印・行きたい・お気に入り・メモ・サ活ログ・端末内の口コミ控え・自分で追加した施設が対象です。ランキングのログイン情報と公開済みデータの管理権限は移せません。個人の記録を含むためファイルの共有にご注意ください。サ活ログだけを表計算ソフトで開きたいときは「サ活ログをCSVで書き出す」が使えます（CSVには金額とメモも含まれます）。</p></details>
             <div class="backup-actions">
               <button class="secondary-button" id="exportButton" type="button">バックアップを書き出す</button>
               <label class="import-box"><input id="importInput" type="file" accept="application/json,.json" aria-describedby="backupHelp" /><span>バックアップを読み込む</span></label>
+              <button class="secondary-button" id="visitLogCsvButton" type="button">サ活ログをCSVで書き出す</button>
             </div>
             <p id="backupStatus" role="status" aria-live="polite"></p>
           </details>

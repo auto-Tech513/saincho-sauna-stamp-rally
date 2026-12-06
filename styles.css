@@ -12196,3 +12196,92 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 .diagnosis-panel .diagnosis-note:last-child {
   margin: 10px 0 0;
 }
+
+/* 第6段階：AI相談パネル（既存トークンのみ使用） */
+.ai-consult-panel {
+  margin-top: 16px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: rgba(255, 255, 255, .96);
+}
+.ai-consult-lead {
+  margin: 0 0 12px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+.ai-consult-status {
+  margin: 10px 0 0;
+  color: var(--ink-soft);
+  font-size: var(--text-xs);
+  line-height: 1.6;
+}
+
+/* 第6段階：印刷レイアウト。画面表示には影響させない（@media print の中だけ）。
+   記録ビューの要約と都道府県制覇の進捗を紙面向けに出し、ナビ・ボタン類は出さない。 */
+@media print {
+  @page {
+    margin: 12mm;
+  }
+  html,
+  body {
+    height: auto;
+    background: #fff;
+  }
+  .app-shell {
+    display: block;
+    height: auto;
+  }
+  .main {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+  }
+  .rail-left,
+  .topbar,
+  .bottom-nav,
+  .site-foot,
+  .stage-foot,
+  .app-update-notice,
+  .toast,
+  .back-to-top,
+  .settings-scrim,
+  dialog,
+  .stats-chip-nav,
+  .record-backup,
+  .leaderboard-panel,
+  .profile-panel,
+  .shop-panel,
+  .growth-panel,
+  .backup-hint,
+  .title-progress-panel,
+  .visit-log-cost-toggle,
+  .visit-log-share-button,
+  .ai-consult-panel,
+  .mini-button {
+    display: none !important;
+  }
+  .view {
+    display: none !important;
+  }
+  .view-active {
+    display: block !important;
+  }
+  .view-active section,
+  .stats-grid,
+  .pref-board,
+  .conquest-map {
+    break-inside: avoid;
+  }
+  .stat-box,
+  .pref-progress {
+    cursor: default;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

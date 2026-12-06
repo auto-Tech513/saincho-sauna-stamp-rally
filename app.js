@@ -1000,6 +1000,7 @@ const el = {
   resetButton: document.querySelector("#resetButton"),
   exportButton: document.querySelector("#exportButton"),
   importInput: document.querySelector("#importInput"),
+  visitLogCsvButton: document.querySelector("#visitLogCsvButton"),
   clearFilterButton: document.querySelector("#clearFilterButton"),
   installCard: document.querySelector("#installCard"),
   installHint: document.querySelector("#installHint"),
@@ -1667,6 +1668,10 @@ function bindEvents() {
       openMonthShareCard(button.dataset.month || "");
       return;
     }
+    if (button.dataset.action === "copy-ai-summary") {
+      copyAiConsultSummary();
+      return;
+    }
     if (button.dataset.action === "first-steps-passport") {
       dismissFirstSteps();
       track("first_steps_click", { choice: "passport" });
@@ -2000,6 +2005,7 @@ function bindEvents() {
 
   el.exportButton.addEventListener("click", exportState);
   el.importInput.addEventListener("change", importState);
+  el.visitLogCsvButton.addEventListener("click", exportVisitLogsCsv);
   el.clearFilterButton.addEventListener("click", () => {
     selectedPrefecture = "全国";
     renderAll();
@@ -8490,6 +8496,134 @@ function exportState() {
   }
   updateBackupHint();
   setBackupStatus("ダウンロードを開始しました。端末のダウンロード先でJSONファイルを確認してください。");
+}
+
+// 第6段階：サ活ログのCSV書き出し。利用者本人の記録を本人が表計算ソフトで開くためのもので、
+// 列は施設名・日付・セット数・各種時間・時間帯・金額の内訳・体感・メモ（金額とメモを含む唯一の書き出し経路）。
+function csvEscapeCell(value) {
+  const text = value === null || value === undefined ? "" : String(value);
+  return /[",\r\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
+}
+
+function buildVisitLogsCsv() {
+  const header = ["施設名", "日付", "セット数", "サウナ時間（分）", "水風呂時間（分）", "休憩時間（分）", "時間帯", "入館料（円）", "飲食（円）", "その他（円）", "体感（5段階）", "メモ"];
+  const rows = getVisitLogEntries()
+    .slice()
+    .sort((a, b) => String(a.date).localeCompare(String(b.date)) || String(a.createdAt).localeCompare(String(b.createdAt)))
+    .map((log) => {
+      const facility = getFacilityById(log.facilityId);
+      const costs = log.costs || {};
+      return [
+        facility?.name || "施設記録",
+        log.date,
+        log.sets,
+        log.saunaMinutes,
+        log.waterMinutes,
+        log.restMinutes,
+        log.timeSlot ? VISIT_LOG_TIME_SLOT_LABELS[log.timeSlot] || "" : "",
+        costs.admission ?? "",
+        costs.food ?? "",
+        costs.other ?? "",
+        log.feeling,
+        log.note || "",
+      ].map(csvEscapeCell).join(",");
+    });
+  return ["\uFEFF" + header.map(csvEscapeCell).join(","), ...rows].join("\r\n") + "\r\n";
+}
+
+function exportVisitLogsCsv() {
+  const entries = getVisitLogEntries();
+  if (!entries.length) {
+    setBackupStatus("サ活ログがまだありません。施設詳細からサ活ログを残すと、CSVで書き出せます。");
+    showToast("サ活ログがまだありません");
+    return;
+  }
+  const blob = new Blob([buildVisitLogsCsv()], { type: "text/csv;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const anchor = document.createElement("a");
+  anchor.href = url;
+  anchor.download = `saincho-visit-logs-${getLocalDateInputValue()}.csv`;
+  anchor.click();
+  window.setTimeout(() => URL.revokeObjectURL(url), 60000);
+  setBackupStatus(`サ活ログ${entries.length}件をCSVで書き出しました。CSVには金額とメモも含まれます。`);
+  showToast("サ活ログをCSVで書き出しました");
+}
+
+// 第6段階：AI相談用の要約テキスト。外部のAIチャットへ利用者自身が貼るための平文で、
+// 入れるのは施設名と集計値だけ。金額（内訳・合計・平均のいずれも）とメモ本文は常時含めない。
+function buildAiConsultSummaryText() {
+  const entries = getVisitLogEntries();
+  const stamps = Object.keys(state.visited).length;
+  const stampedPrefs = Object.entries(countVisitedByPrefecture())
+    .filter(([, count]) => count > 0)
+    .sort((a, b) => b[1] - a[1]);
+  const mastered = getMasteredPrefectures().length;
+  const lines = [
+    "【サ印帳の記録の要約】",
+    "サウナの記録アプリ「サ印帳」に残した私のサ活記録の要約です。この内容をもとに、次に巡るとよさそうな施設のタイプや、巡り方の工夫について相談に乗ってください。",
+    "",
+    "■ 押印と都道府県制覇",
+    `・押印した施設：${stamps}件`,
+    `・訪問した都道府県：${stampedPrefs.length} / 47県（県マスター認定 ${mastered}県）`,
+  ];
+  if (stampedPrefs.length) {
+    lines.push(`・よく行く都道府県：${stampedPrefs.slice(0, 5).map(([name, count]) => `${name} ${count}件`).join("、")}`);
+  }
+  lines.push("", "■ サ活ログ");
+  if (!entries.length) {
+    lines.push("・サ活ログはまだありません（押印のみ記録しています）。");
+  } else {
+    const dates = entries.map((log) => log.date).sort();
+    lines.push(`・記録件数：${entries.length}件（${dates[0]} 〜 ${dates[dates.length - 1]}）`);
+    const perFacility = new Map();
+    for (const log of entries) perFacility.set(log.facilityId, (perFacility.get(log.facilityId) || 0) + 1);
+    const topFacilities = [...perFacility.entries()]
+      .sort((a, b) => b[1] - a[1])
+      .slice(0, 5)
+      .map(([facilityId, count]) => {
+        const facility = getFacilityById(facilityId);
+        return facility ? `${facility.name} ${count}回` : null;
+      })
+      .filter(Boolean);
+    if (topFacilities.length) lines.push(`・よく行く施設：${topFacilities.join("、")}`);
+    const averageSets = entries.reduce((sum, log) => sum + (Number(log.sets) || 0), 0) / entries.length;
+    const averageMinutes = entries.reduce((sum, log) => sum + (Number(log.saunaMinutes) || 0), 0) / entries.length;
+    const averageFeeling = entries.reduce((sum, log) => sum + (Number(log.feeling) || 0), 0) / entries.length;
+    lines.push(`・1回あたりの平均：${averageSets.toFixed(1)}セット、サウナ時間 ${averageMinutes.toFixed(1)}分、体感 ${averageFeeling.toFixed(1)} / 5`);
+    const slotEntries = entries.filter((log) => VISIT_LOG_TIME_SLOTS.includes(log.timeSlot));
+    if (slotEntries.length) {
+      const slotCounts = { morning: 0, daytime: 0, night: 0 };
+      for (const log of slotEntries) slotCounts[log.timeSlot] += 1;
+      lines.push(`・時間帯（記録した${slotEntries.length}件）：${VISIT_LOG_TIME_SLOTS.map((slot) => `${VISIT_LOG_TIME_SLOT_LABELS[slot]} ${slotCounts[slot]}回`).join("、")}`);
+    }
+    let weekend = 0;
+    for (const log of entries) {
+      const [year, month, day] = log.date.split("-").map(Number);
+      const weekday = new Date(year, month - 1, day).getDay();
+      if (weekday === 0 || weekday === 6) weekend += 1;
+    }
+    lines.push(`・曜日：土日 ${weekend}件、平日 ${entries.length - weekend}件`);
+    lines.push(`・サ活ログのある施設：${perFacility.size}施設（同じ施設への再訪 ${entries.length - perFacility.size}件）`);
+  }
+  lines.push("", "※この要約に金額とメモ本文は含めていません。");
+  return lines.join("\n");
+}
+
+function setAiSummaryStatus(message) {
+  const status = document.querySelector("#aiSummaryStatus");
+  if (status) status.textContent = message;
+}
+
+async function copyAiConsultSummary() {
+  try {
+    await navigator.clipboard.writeText(buildAiConsultSummaryText());
+    setAiSummaryStatus("まとめをコピーしました。お使いのAIチャットに貼って相談できます。");
+    showToast("AI相談用のまとめをコピーしました");
+    track("ai_consult_copy", {});
+  } catch {
+    setAiSummaryStatus("コピーできませんでした。ブラウザのクリップボードの許可を確認してください。");
+    showToast("コピーできませんでした");
+  }
 }
 
 function setBackupStatus(message) {
