@@ -19762,7 +19762,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.shimashimahouse.com/",
       "checkedAt": "2026-11-26"
     }
-  , {"label":"住所","value":"長野県松本市波田3008","sourceUrl":"https://www.shimashimahouse.com/","checkedAt":"2026-12-04"}]
+  , {"label":"住所","value":"長野県松本市波田3008","sourceUrl":"https://www.shimashimahouse.com/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"13:00 - 23:00","sourceUrl":"https://coubic.com/shimashima-sauna","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -50162,7 +50162,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.yutoripark-tamagawa.com/?page_id=31",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"電話","value":"08387-2-1150","sourceUrl":"https://www.yutoripark-tamagawa.com/?page_id=31","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -53738,7 +53738,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   {"ids":["si-ishikawa-889"],"name":"ほっとらんどNANAO","officialUrl":"http://hotland-n.com","features":[],"facts":[{"label":"住所","value":"〒926-0833 石川県七尾市旭町イ部24-1","sourceUrl":"http://hotland-n.com","checkedAt":"2026-11-29"},{"label":"定休日","value":"木曜日","sourceUrl":"http://hotland-n.com","checkedAt":"2026-11-29"},{"label":"設備","value":"露天風呂、ジャグジー、サウナなどがある","sourceUrl":"http://hotland-n.com","checkedAt":"2026-11-29"},{"label":"電話","value":"0767-57-3988","sourceUrl":"http://hotland-n.com","checkedAt":"2026-11-29"}]},
   {"ids":["si-8406"],"name":"クインテッサホテル伊勢志摩 湯とりえ","officialUrl":"http://quintessahotels.com/iseshima","features":[],"facts":[{"label":"住所","value":"三重県志摩市阿児町鵜方1210-1","sourceUrl":"http://quintessahotels.com/iseshima","checkedAt":"2026-11-29"},{"label":"営業時間","value":"大浴場「湯とりえ」6:00～8:00／15:00～23:00","sourceUrl":"http://quintessahotels.com/iseshima","checkedAt":"2026-11-29"},{"label":"料金","value":"入浴料は6:00～8:00：大人500円、15:00～23:00：大人1,000円（宿泊のお客様は無料）","sourceUrl":"http://quintessahotels.com/iseshima","checkedAt":"2026-11-29"},{"label":"設備","value":"天然鉱石イオンの大浴場「湯とりえ」にサウナも完備","sourceUrl":"http://quintessahotels.com/iseshima","checkedAt":"2026-11-29"},{"label":"電話","value":"0599-44-0511","sourceUrl":"http://quintessahotels.com/iseshima","checkedAt":"2026-11-29"}]},
   {"ids":["si-2767"],"name":"京都 竹の郷温泉 万葉の湯","officialUrl":"https://www.manyo.co.jp/kyoto","features":[],"facts":[{"label":"住所","value":"京都府京都市西京区大原野東境谷町2-4","sourceUrl":"https://www.manyo.co.jp/kyoto","checkedAt":"2026-11-29"},{"label":"営業時間","value":"24時間営業 年中無休（サウナは午前3：00〜5：00は清掃のため利用不可）","sourceUrl":"https://www.manyo.co.jp/kyoto","checkedAt":"2026-11-29"},{"label":"設備","value":"95℃のドライサウナと、17度に冷却した天然温泉の水風呂、外気浴（ととのい椅子）がある。温度や設備が異なる9つの浴槽がある","sourceUrl":"https://www.manyo.co.jp/kyoto","checkedAt":"2026-11-29"},{"label":"電話","value":"075-333-4126","sourceUrl":"https://www.manyo.co.jp/kyoto","checkedAt":"2026-11-29"}]},
-  {"ids":["si-1140"],"name":"ぽかぽか御経塚の湯","officialUrl":"https://www.poca-sentou.com/okyouzukanoyu","features":[],"facts":[{"label":"設備","value":"広々としたゆったりスペースのサウナを完備。90度弱の高音乾式サウナとスチームサウナ、水風呂、ドリーム水風呂（寝湯）がある","sourceUrl":"https://www.poca-sentou.com/okyouzukanoyu","checkedAt":"2026-11-29"},{"label":"電話","value":"076-231-6815","sourceUrl":"https://www.poca-sentou.com/okyouzukanoyu","checkedAt":"2026-11-29"}]},
+  {"ids":["si-1140"],"name":"ぽかぽか御経塚の湯","officialUrl":"https://www.poca-sentou.com/okyouzukanoyu","features":[],"facts":[{"label":"設備","value":"広々としたゆったりスペースのサウナを完備。90度弱の高音乾式サウナとスチームサウナ、水風呂、ドリーム水風呂（寝湯）がある","sourceUrl":"https://www.poca-sentou.com/okyouzukanoyu","checkedAt":"2026-11-29"},{"label":"電話","value":"076-231-6815","sourceUrl":"https://www.poca-sentou.com/okyouzukanoyu","checkedAt":"2026-11-29"}, {"label":"住所","value":"〒921-8801 石川県野々市市御経塚4-38","sourceUrl":"https://www.poca-sentou.com/okyouzukanoyu","checkedAt":"2026-12-06"}]},
   {"ids":["si-akita-81169"],"name":"サウナカフェumikko","officialUrl":"https://umikko.com","features":[],"facts":[{"label":"住所","value":"秋田県山本郡八峰町八森字長坂2-1","sourceUrl":"https://umikko.com","checkedAt":"2026-11-29"},{"label":"営業時間","value":"10:30 ～ 16:00（日帰りサウナ 10:30〜16:00 予約不要、貸切サウナ 16:00〜18:00）","sourceUrl":"https://umikko.com","checkedAt":"2026-11-29"},{"label":"定休日","value":"水曜日・木曜日","sourceUrl":"https://umikko.com","checkedAt":"2026-11-29"},{"label":"設備","value":"貸切サウナ（要予約、1日2組限定）と公衆サウナ（予約不要）、カフェ（サウナ利用者以外も利用可）がある","sourceUrl":"https://umikko.com","checkedAt":"2026-11-29"}]},
   {"ids":["si-103252"],"name":"UU ueda ユーユーウエダ","officialUrl":"https://uu-ueda.jp","features":[],"facts":[{"label":"住所","value":"〒386-0002 長野県上田市住吉79-12 UUueda5F","sourceUrl":"https://uu-ueda.jp","checkedAt":"2026-11-29"},{"label":"営業時間","value":"09:00 - 23:00","sourceUrl":"https://uu-ueda.jp","checkedAt":"2026-11-29"},{"label":"設備","value":"2種類のサウナ（自動制御のオートロウリュサウナとセルフロウリュサウナ）があり、ロウリュを体験できる。天然地下水の水風呂、高濃度炭酸泉やシルク水素風呂、天然温泉もある","sourceUrl":"https://uu-ueda.jp","checkedAt":"2026-11-29"}]},
   {"ids":["si-3786"],"name":"ふくの湯 早良店","officialUrl":"https://www.fukunoyu.com/sawara","features":[],"facts":[{"label":"住所","value":"〒814-0032 福岡県福岡市早良区小田部5丁目22番-16号","sourceUrl":"https://www.fukunoyu.com/sawara","checkedAt":"2026-11-29"},{"label":"営業時間","value":"9:00～翌3:00（最終受付 翌2:30）","sourceUrl":"https://www.fukunoyu.com/sawara","checkedAt":"2026-11-29"},{"label":"定休日","value":"年中無休","sourceUrl":"https://www.fukunoyu.com/sawara","checkedAt":"2026-11-29"},{"label":"設備","value":"露天風呂・ジェットバス・塩サウナ・スタジアムサウナがある","sourceUrl":"https://www.fukunoyu.com/sawara","checkedAt":"2026-11-29"},{"label":"水風呂","value":"冷水風呂と外気浴スペース、高温サウナがある","sourceUrl":"https://www.fukunoyu.com/sawara","checkedAt":"2026-11-29"},{"label":"電話","value":"092-833-1126","sourceUrl":"https://www.fukunoyu.com/sawara","checkedAt":"2026-11-29"}]},
@@ -55533,7 +55533,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://shoudoshima-ferry.co.jp",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"利用条件","value":"展望浴室（男性用）は右舷側にあり、一度に5名まで利用できる。プレミア席（全席種）は無料で、自由席は「お風呂＆足湯券」（通常期500円・繁忙期1,000円）を船内ショップで購入すると利用できる。女性用はシャワールーム（無料）のみ（公式サイトの船舶ページ）","sourceUrl":"https://ferry.co.jp/home/ship/ferry-01/","checkedAt":"2026-12-06"}]
+    , {"label":"利用条件","value":"展望浴室（男性用）は右舷側にあり、一度に5名まで利用できる。プレミア席（全席種）は無料で、自由席は「お風呂＆足湯券」（通常期500円・繁忙期1,000円）を船内ショップで購入すると利用できる。女性用はシャワールーム（無料）のみ（公式サイトの船舶ページ）","sourceUrl":"https://ferry.co.jp/home/ship/ferry-01/","checkedAt":"2026-12-06"}, {"label":"料金","value":"自由席の方は、お風呂＆足湯券（通常期500円、繁忙期1000円）を船内ショップでご購入頂くとご利用できます。プレミア席（全席種）の方は無料で利用可能です","sourceUrl":"https://ferry.co.jp/home/ship/ferry-01/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
@@ -70300,7 +70300,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.water-garden-resort.com/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"住所","value":"茨城県神栖市日川3631-1","sourceUrl":"https://www.water-garden-resort.com/access/","checkedAt":"2026-12-06"}]
   },
   {
     "ids": [
