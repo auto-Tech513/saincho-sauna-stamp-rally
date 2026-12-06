@@ -155808,7 +155808,32 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ]
   }
 ,
-
+  {
+    "ids": [
+      "si-47239"
+    ],
+    "features": [],
+    "facts": [
+      {
+        "label": "設備",
+        "value": "バレル富山のサウナはおしゃれで遊び心のあるバレルサウナです。バレルサウナとはサウナ発祥の地フィンランドに古くから伝わる、樽型の形状をしたサウナルームのことを言います",
+        "sourceUrl": "https://barrel-toyama.com/facility",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "住所",
+        "value": "〒939-1835 富山県南砺市立野原東1767",
+        "sourceUrl": "https://barrel-toyama.com/facility",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "label": "利用条件",
+        "value": "サウナのご利用を希望の場合は、別途サウナ利用（有料）のご予約をお願いいたします",
+        "sourceUrl": "https://barrel-toyama.com/price/",
+        "checkedAt": "2026-12-06"
+      }
+    ]
+  }
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
