@@ -4368,11 +4368,13 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ],
   },
   {
-    ids: ["manual-aichi-routine"], name: "個室サウナROUTINE", officialUrl: "https://sauna-routine.com/",
+    ids: ["manual-aichi-routine", "si-54136"], name: "個室サウナROUTINE", officialUrl: "https://sauna-routine.com/",
     features: ["個室", "セルフロウリュ", "ロウリュあり", "水風呂あり", "貸切可"],
     facts: [
-      factNov14("料金", "シングルルーム（1名）60分3,000円・90分4,000円・120分5,000円、グループルーム（最大2名）90分8,000円・120分10,000円、貸切プラン（最大8名）120分35,000円", "https://sauna-routine.com/"),
-      factNov14("営業時間", "6:00～26:00（木曜日は10:00～26:00）。WEB予約は24時間可能", "https://sauna-routine.com/"),
+      { label: "住所", value: "〒460-0002 愛知県名古屋市中区丸の内2丁目1-30", sourceUrl: "https://www.sauna-routine.com", checkedAt: "2026-12-06" },
+      { label: "電話", value: "052-253-5777", sourceUrl: "https://www.sauna-routine.com", checkedAt: "2026-12-06" },
+      { label: "料金", value: "シングルルーム（1名）60分2,500円・90分3,500円（120分プランは廃止。30分延長チケット1,000円）、グループルーム（最大2名）90分6,000円（120分プランは廃止）。2026年12月より公式お知らせで変更", sourceUrl: "https://sauna-routine.com/news/268/", checkedAt: "2026-12-06" },
+      { label: "営業時間", value: "7:00～24:00（木曜日は15:00～24:00、最終予約受付22:45、定休日なし）。2026年12月より公式お知らせで変更", sourceUrl: "https://sauna-routine.com/news/268/", checkedAt: "2026-12-06" },
       factNov14("設備", "個室サウナ（シングルルーム／最大2名のグループルーム）。フィンランド式ロウリュ、水風呂、シャワールーム、リラックススペース、パウダースペース", "https://sauna-routine.com/"),
       factNov14("利用条件", "男性専用の会員制（会員登録無料）。事前WEB予約制で、支払いはクレジットカードのみ。手ぶら利用可（大小タオル・アメニティを用意）", "https://sauna-routine.com/"),
     ],
@@ -48828,34 +48830,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
 },
 {
   "ids": [
-    "si-54136"
-  ],
-  "name": "SAUNA ROUTINE",
-  "officialUrl": "https://www.sauna-routine.com",
-  "features": [],
-  "facts": [
-    {
-      "label": "営業時間",
-      "value": "6:00～26:00（不定休／WEB予約24時間可能）",
-      "sourceUrl": "https://www.sauna-routine.com",
-      "checkedAt": "2026-11-28"
-    },
-    {
-      "label": "料金",
-      "value": "シングルルーム（1名）60分3,000円・90分4,000円・120分5,000円",
-      "sourceUrl": "https://www.sauna-routine.com",
-      "checkedAt": "2026-11-28"
-    },
-    {
-      "label": "設備",
-      "value": "男性会員限定の個室サウナ（名古屋・丸の内）",
-      "sourceUrl": "https://www.sauna-routine.com",
-      "checkedAt": "2026-11-28"
-    }
-  , {"label":"住所","value":"〒460-0002 愛知県名古屋市中区丸の内2丁目1-30","sourceUrl":"https://www.sauna-routine.com","checkedAt":"2026-12-06"}, {"label":"電話","value":"052-253-5777","sourceUrl":"https://www.sauna-routine.com","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"会員制サウナで、事前予約が必要です","sourceUrl":"https://www.sauna-routine.com","checkedAt":"2026-12-06"}]
-},
-{
-  "ids": [
     "si-5454"
   ],
   "name": "RAKU SPA 1010 神田",
@@ -52002,7 +51976,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://seseragionsen.hotstyle.jp",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"電話","value":"0172-55-0777（フッターには0172-37-8888の表示もあります）","sourceUrl":"https://seseragionsen.hotstyle.jp","checkedAt":"2026-12-06"}, {"label":"泉質","value":"日本でも数少ない等張性中性高温泉","sourceUrl":"https://seseragionsen.hotstyle.jp","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -52030,7 +52004,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.yuppura.jp",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"電話","value":"0186-54-2626","sourceUrl":"http://yuppura.jp","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人450円(中学生以上) / 小人 250円","sourceUrl":"https://yuppura.jp/onsen/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"ナトリウム、カルシウム－塩化物泉（高張性、弱アルカリ性、高温泉）","sourceUrl":"https://yuppura.jp/onsen/","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -52240,7 +52214,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.karuizawa.camp",
       "checkedAt": "2026-12-06"
     }
-  ]
+  , {"label":"電話","value":"0267-45-0456","sourceUrl":"http://karuizawa.camp","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"サウナのご予約はデイキャンプにチェックを入れて検索してください。当日予約はお電話にてお受けいたします","sourceUrl":"http://karuizawa.camp","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -52331,7 +52305,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.noniin-hakuba.com",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"電話","value":"0261-72-6113","sourceUrl":"https://noniin-hakuba.com","checkedAt":"2026-12-06"}, {"label":"料金","value":"サウナ利用（最大150分）4,400円（税込）／1名。ご予約は2名様から","sourceUrl":"https://noniin-hakuba.com","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -52359,7 +52333,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://sen-retreat.com/takahara",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"電話","value":"0739-64-0556","sourceUrl":"https://sen-retreat.com/takahara","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -52536,7 +52510,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://tere-saun.com",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"営業時間","value":"サウナ：9:00～23:30","sourceUrl":"https://tere-saun.com","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
@@ -52760,7 +52734,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://suomi.blue/suomi-sauna",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"住所","value":"〒690-0855 島根県松江市浜佐田町816","sourceUrl":"https://suomi.blue","checkedAt":"2026-12-06"}, {"label":"定休日","value":"24時間・年中無休","sourceUrl":"https://suomi.blue","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"お手持ちのスマートフォンが鍵になります","sourceUrl":"https://suomi.blue","checkedAt":"2026-12-06"}]
 },
 {
   "ids": [
