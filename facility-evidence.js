@@ -152000,7 +152000,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotel-ellle.com/types.php",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"利用条件","value":"風俗営業法の定めにより18歳未満の方は利用不可","sourceUrl":"https://www.hotel-ellle.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -152086,7 +152086,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.takinoyu.com/rooms/rooms-1823",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 午前11:30〜午前0:00、午前5:30〜午前10:00（水曜日のメンテナンス時間帯 午前9:00〜午後15:30は利用不可）","sourceUrl":"https://takinoyu.com/spa/bath/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"硫酸塩泉","sourceUrl":"https://takinoyu.com/spa/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -152112,7 +152112,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://totonoibiyori.pref.miyagi.jp/?facility_information=サウナコテージ秋保",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"営業時間","value":"サウナの利用時間は8:00～20:00","sourceUrl":"https://www.chillnn.com/19236991542a0","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -152210,7 +152210,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.itoenhotel.com/sarugakyo/event/detail/7308",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"営業時間","value":"15:00～24:00／翌5:00～10:00","sourceUrl":"https://www.itoenhotel.com/sarugakyo/hotspring/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"カルシウム・ナトリウム-硫酸塩温泉","sourceUrl":"https://www.itoenhotel.com/sarugakyo/hotspring/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"刺青・タトゥーのある方の入浴不可。7歳以上のお子様の男女混浴は不可","sourceUrl":"https://www.itoenhotel.com/sarugakyo/hotspring/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -152362,7 +152362,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://kujakusou.kankou-kawatana.jp/spend",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"料金","value":"日帰り入浴 大人（中学生以上）750円、小人（3歳～小学生）400円（2026年4月1日から）","sourceUrl":"https://kujakusou.kankou-kawatana.jp/%e5%85%a5%e6%b5%b4%e6%96%99%e3%80%90%e6%96%99%e9%87%91%e6%94%b9%e5%ae%9a%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b%e3%80%91%e4%bb%a4%e5%92%8c8%e5%b9%b44%e6%9c%881%e6%97%a5%e3%82%88%e3%82%8a/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -152388,7 +152388,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://ofuroba.my.canva.site/",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"利用条件","value":"完全予約制（前日までに予約が必要）。利用時間は90分","sourceUrl":"https://ofuroba.my.canva.site/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -152805,7 +152805,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yamato-ryokan.jp/hotspring/",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"営業時間","value":"貸切サウナ「無創庵」は全5部制（9:00〜11:00／12:30〜14:30／15:00〜17:00／17:30〜19:30／20:00〜22:00）","sourceUrl":"https://yamato-ryokan.jp/hotspring/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
