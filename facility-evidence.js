@@ -154032,7 +154032,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://aratashi.jp/hotspring/",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"泉質","value":"アルカリ単純泉","sourceUrl":"https://aratashi.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -154202,7 +154202,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://hana-hotel.com/spa",
         "checkedAt": "2026-12-04"
       }
-    , {"label":"住所","value":"〒366-0033 埼玉県深谷市国済寺510-1","sourceUrl":"https://hana-hotel.com/spa","checkedAt":"2026-12-06"}, {"label":"電話","value":"048-570-0015","sourceUrl":"https://hana-hotel.com/spa","checkedAt":"2026-12-06"}]
+    , {"label":"住所","value":"〒366-0033 埼玉県深谷市国済寺510-1","sourceUrl":"https://hana-hotel.com/spa","checkedAt":"2026-12-06"}, {"label":"電話","value":"048-570-0015","sourceUrl":"https://hana-hotel.com/spa","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"10:00 - 24:00","sourceUrl":"https://fukaya-kokusaiji-onsen.jimdofree.com/","checkedAt":"2026-12-07"}, {"label":"定休日","value":"年中無休（点検日を除く）","sourceUrl":"https://fukaya-kokusaiji-onsen.jimdofree.com/","checkedAt":"2026-12-07"}, {"label":"料金","value":"大人（中学生以上）平日800円・土日祝900円（夜割 21時以降は平日730円）","sourceUrl":"https://fukaya-kokusaiji-onsen.jimdofree.com/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"現金のみ。館内への飲食物の持ち込み不可","sourceUrl":"https://fukaya-kokusaiji-onsen.jimdofree.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -154298,7 +154298,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotel-livemax.com/miyagi/tagajo/bath",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"住所","value":"〒985-0874 宮城県多賀城市八幡4-7-52","sourceUrl":"https://www.hotel-livemax.com/miyagi/tagajo/","checkedAt":"2026-12-07"}, {"label":"電話","value":"022-362-3131","sourceUrl":"https://www.hotel-livemax.com/miyagi/tagajo/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -154480,7 +154480,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.parque-net.com/himawari/onsen.html",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"営業時間","value":"日帰り 9:00～23:00（最終受付22:00）、ホテル志摩スペイン村の宿泊者 6:00～23:00（最終受付22:00）","sourceUrl":"https://parque-net.com/himawari/","checkedAt":"2026-12-07"}, {"label":"料金","value":"大人1,400円・小人1,000円（パルケエスパーニャ入園者は大人1,100円・小人800円）","sourceUrl":"https://parque-net.com/himawari/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"アルカリ性単純温泉","sourceUrl":"https://parque-net.com/himawari/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"7歳以上のお子様の混浴不可。泥酔および刺青をしている方は利用不可。館内は禁煙","sourceUrl":"https://parque-net.com/himawari/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -154799,7 +154799,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.maruwa-jp.net/taiheiyo/",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"利用条件","value":"風営法により18歳以上のみ利用可","sourceUrl":"https://www.maruwa-jp.net/taiheiyo/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -154825,7 +154825,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ryusenjinoyu.com/moriyama/furo",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"定休日","value":"年中無休（メンテナンス点検による休館日あり）","sourceUrl":"https://www.ryusenjinoyu.com/moriyama/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
