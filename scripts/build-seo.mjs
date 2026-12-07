@@ -185,6 +185,19 @@ for (const peer of INDEXABLE_FACILITIES) {
 // 出典の生存と期間変更は月1回再確認する（鮮度点検に相乗り）。
 const SAUNA_EVENTS = [
   {
+    id: "saukatsu-rally-8",
+    name: "第8回 サウ活スタンプラリー",
+    organizer: "株式会社名起通信社",
+    officialUrl: "https://sau-katu.meikitsushinsya.com/",
+    area: "東海エリアのサウナ・温泉71店舗",
+    prefecture: "",
+    startDate: "2026-11-01",
+    endDate: "2027-02-28",
+    howTo: "サウ活LINE公式アカウントを友だち登録し、対象店舗のポスターのQRコードを読み取ってスタンプを集めます。ほっこり・いやし・ととのいの3コースがあり、1店舗で1ポイント、3ポイント・5ポイント・コース全店舗の23または24ポイントで抽選に応募できます。応募してもポイントは減りません。",
+    goshuin: false,
+    checkedAt: "2026-12-07",
+  },
+  {
     id: "nifty-ofuro2026",
     name: "おふろへ行こう2026 ニフティ温泉 デジタルスタンプラリー",
     organizer: "ニフティライフスタイル",
@@ -1181,8 +1194,8 @@ function renderEventsSection() {
   const active = SAUNA_EVENTS.filter((event) => !isArchivedEvent(event, today)).sort(byEnd);
   const archived = SAUNA_EVENTS.filter((event) => isArchivedEvent(event, today)).sort((a, b) => b.endDate.localeCompare(a.endDate));
   return `
-    <h2>実在のサウナスタンプラリー・御朱印企画</h2>
-    <p>期間限定のイベント型企画を探している方へ。主催者が公式に期間と対象を公開している主要な企画だけを、公式情報で確認して掲載しています。すべてのイベントを網羅するものではありません。開催状況や参加条件は各主催者の公式情報で確認してください。対象施設へ行った記録は、サ印帳の押印としても残せます。</p>
+    <h2>開催中のサウナスタンプラリー・御朱印企画一覧</h2>
+    <p>期間限定のイベント型企画を探している方へ。主催者が公式に期間と対象を公開している主要な企画だけを、公式情報で確認して掲載しています。各企画の期間、対象、参加方法、特典は主催者の公式情報に基づきます。すべてのイベントを網羅するものではありません。開催状況や参加条件は各主催者の公式情報で確認してください。対象施設へ行った記録は、サ印帳の押印としても残せます。</p>
     <ul class="ssr-list">${active.map(renderEventItem).join("")}</ul>
     ${archived.length ? `<h3>終了した企画</h3>
     <ul class="ssr-list">${archived.map(renderEventItem).join("")}</ul>` : ""}`;
