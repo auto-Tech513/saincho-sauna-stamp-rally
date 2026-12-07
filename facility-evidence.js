@@ -66160,7 +66160,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.heart-herb.co.jp/dashinoyu/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"泉質","value":"ナトリウム・カルシウム－塩化物泉","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-12-07"}, {"label":"住所","value":"秋田県仙北市田沢湖生保内字武蔵野111-8","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"仙北市民と確認できるものを必ず持参すること","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -155035,7 +155035,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.belnatio.com/hotspring",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"営業時間","value":"温泉大浴場（ランチ付き日帰りプラン）グリーンシーズン11:00～17:00／スノーシーズン12:00～17:00","sourceUrl":"https://www.belnatio.com/wp/wp-content/uploads/2025/11/946c674cc4c7199674b9707365b95f80.pdf","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"小学生以下の利用は大人の同伴が必要","sourceUrl":"https://www.belnatio.com/wp/wp-content/uploads/2025/11/946c674cc4c7199674b9707365b95f80.pdf","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -155157,7 +155157,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.angel-g.co.jp/onsen/annex",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"営業時間","value":"本館・蛍の湯は24時間営業","sourceUrl":"https://angel-g.co.jp/onsen/pdf/schedule.pdf","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"刺青やタトゥーのある方は大浴場・プール施設を利用不可。ただし当館指定のシール（65mm×97mm、売店にて販売）2枚以内で覆えるタトゥーであれば、貼ったうえで利用可","sourceUrl":"http://angel-g.co.jp/onsen/index.html","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -155817,7 +155817,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://barrel-toyama.com/price/",
         "checkedAt": "2026-12-06"
       }
-    ]
+    , {"label":"営業時間","value":"9:00～19:00","sourceUrl":"https://barrel-toyama.com/","checkedAt":"2026-12-07"}]
   }
 ,
   {
@@ -155880,7 +155880,48 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       }
     ]
   },
-
+  {
+    "ids": [
+      "st-shizuoka-4835"
+    ],
+    "name": "COCO VILLA 大室山",
+    "officialUrl": "https://coco-villa.jp/villa/omuroyama/",
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "静岡県伊東市富戸1317-412",
+        "sourceUrl": "https://coco-villa.jp/villa/omuroyama/",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "利用条件",
+        "value": "サウナ室内へのスマートフォン・タブレット等の電子機器の持ち込み不可",
+        "sourceUrl": "https://coco-villa.jp/villa/omuroyama/",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "サウナストーブ",
+        "value": "ブロスサウナ",
+        "sourceUrl": "https://coco-villa.jp/villa/omuroyama/",
+        "checkedAt": "2026-10-19"
+      },
+      {
+        "label": "サウナ収容人数",
+        "value": "6名",
+        "sourceUrl": "https://coco-villa.jp/villa/omuroyama/",
+        "checkedAt": "2026-10-19"
+      },
+      {
+        "label": "水風呂収容人数",
+        "value": "1名",
+        "sourceUrl": "https://coco-villa.jp/villa/omuroyama/",
+        "checkedAt": "2026-10-19"
+      }
+    ]
+  }
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
