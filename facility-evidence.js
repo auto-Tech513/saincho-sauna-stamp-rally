@@ -115371,7 +115371,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://fukui-sento.com/arakawayu",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"電話","value":"0776-22-2761","sourceUrl":"https://fukui-sento.com/arakawayu","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -116548,7 +116548,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.shirasawa-kougen.com/oneday.html",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"住所","value":"〒378-0126 群馬県沼田市白沢町上古語父2440","sourceUrl":"http://www.shirasawa-kougen.com/access.html","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -116958,7 +116958,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://nohara-spa.com/sento/steam/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"料金","value":"大人530円、高校生430円、中学生330円、中人（小学生）180円、小人（6歳未満）100円","sourceUrl":"http://nohara-spa.com/2026/04/483/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -117722,7 +117722,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://awaraonsengrandhotel.jp/spa/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"泉質","value":"塩化物泉","sourceUrl":"https://awaraonsengrandhotel.jp/spa/","checkedAt":"2026-12-07"}, {"label":"電話","value":"0776-78-5500","sourceUrl":"https://awaraonsengrandhotel.jp/spa/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -117920,7 +117920,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://monfarm.club/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"住所","value":"長崎県大村市松原3丁目783番地","sourceUrl":"https://monfarm.club/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -117948,7 +117948,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hilton-nagasaki.com/facilities/hot-bath",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"住所","value":"〒850-0058 長崎県長崎市尾上町4-2","sourceUrl":"https://www.hilton-nagasaki.com/info","checkedAt":"2026-12-07"}, {"label":"電話","value":"095-829-5111","sourceUrl":"https://www.hilton-nagasaki.com/info","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
