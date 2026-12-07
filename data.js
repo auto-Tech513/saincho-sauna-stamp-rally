@@ -6162,7 +6162,7 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/4709/",
     "sourceCheckedAt": "2026-12-06",
     "addressCheckedAt": "2026-12-06",
-    "officialUrlSource": "https://saunatime.jp/saunas/4709/",
+    "officialUrlSource": "https://saunatime.jp/saunas/4709/"
   },
   {
     "id": "st-chiba-4807",
@@ -9521,7 +9521,7 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/126/",
     "sourceCheckedAt": "2026-12-06",
     "addressCheckedAt": "2026-12-06",
-    "officialUrlSource": "https://saunatime.jp/saunas/126/",
+    "officialUrlSource": "https://saunatime.jp/saunas/126/"
   },
   {
     "id": "st-fukui-490",
