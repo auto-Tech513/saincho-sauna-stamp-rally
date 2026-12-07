@@ -122222,7 +122222,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yuraranoyu.jp/nara",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業時間","value":"7:00〜深夜0:00（最終受付23:30）","sourceUrl":"https://yuraranoyu.jp/nara/guide","checkedAt":"2026-12-07"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://yuraranoyu.jp/nara/guide","checkedAt":"2026-12-07"}, {"label":"料金","value":"大人 平日850円・土日祝910円、小人 平日390円・土日祝450円、幼児 平日無料","sourceUrl":"https://yuraranoyu.jp/nara/guide","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"7歳以上または身長130cm以上のお子様の混浴不可。泥酔・刺青・タトゥー（フェイクタトゥーを含む）の方、暴力団ならびにその関係者とみなされる方は入館不可","sourceUrl":"https://yuraranoyu.jp/nara/guide","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -122250,7 +122250,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yuraranoyu.jp/oshikuma",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業時間","value":"平日9:00〜深夜0:00、土・日・祝日7:00〜深夜0:00（最終受付23:30）","sourceUrl":"https://yuraranoyu.jp/oshikuma/guide","checkedAt":"2026-12-07"}, {"label":"定休日","value":"年中無休","sourceUrl":"https://yuraranoyu.jp/oshikuma/guide","checkedAt":"2026-12-07"}, {"label":"料金","value":"大人 平日850円・土日祝910円、小人 平日390円・土日祝450円、幼児 平日無料","sourceUrl":"https://yuraranoyu.jp/oshikuma/guide","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"7歳以上または身長130cm以上のお子様の混浴不可。泥酔・刺青・タトゥー（フェイクタトゥーを含む）の方、暴力団ならびにその関係者とみなされる方は入館不可","sourceUrl":"https://yuraranoyu.jp/oshikuma/guide","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -122386,7 +122386,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ikoi-ryokan.com/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業時間","value":"日帰り入浴 8:30〜21:00（最終受付20:30）","sourceUrl":"https://www.ikoi-ryokan.com/english/","checkedAt":"2026-12-07"}, {"label":"料金","value":"日帰り入浴 大人800円","sourceUrl":"https://www.ikoi-ryokan.com/english/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -122498,7 +122498,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://saunawabisabi.com/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"利用条件","value":"利用時間は3時間。水着着用施設（有料レンタルあり）。タトゥーのある方はサイズや場所に関わらずラッシュガードや保護シール等で完全に覆うこと（一部でも露出している状態での入浴は禁止）","sourceUrl":"https://saunawabisabi.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -122526,7 +122526,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://fairy-group.jp/cococool/service/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"電話","value":"022-375-8955","sourceUrl":"https://fairy-group.jp/cococool/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -123040,7 +123040,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://echo-toge.jp/about",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"電話","value":"0238-34-2250（滑川温泉 福島屋）","sourceUrl":"https://echo-toge.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -124395,7 +124395,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.kirakuyu.com/wakayama/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業時間","value":"10:00～25:00（最終受付24:30）","sourceUrl":"https://www.kirakuyu.com/wakayama/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -124732,7 +124732,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://plusone-okayama.com/information/857/",
         "checkedAt": "2026-12-02"
       }
-    , {"label":"住所","value":"〒700-0024 岡山県岡山市北区駅元町21-1 MAISON fossette 2F","sourceUrl":"https://plusone-okayama.com/","checkedAt":"2026-12-05"}]
+    , {"label":"住所","value":"〒700-0024 岡山県岡山市北区駅元町21-1 MAISON fossette 2F","sourceUrl":"https://plusone-okayama.com/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"同性同士のペア利用のみ可能（風営法の規定により男女でのペア利用は不可）","sourceUrl":"https://plusone-okayama.com/information/857/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
