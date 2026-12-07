@@ -6163,7 +6163,6 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-12-06",
     "addressCheckedAt": "2026-12-06",
     "officialUrlSource": "https://saunatime.jp/saunas/4709/",
-    "officialUrl": "http://spa-solani.com/store/80/"
   },
   {
     "id": "st-chiba-4807",
@@ -9523,7 +9522,6 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-12-06",
     "addressCheckedAt": "2026-12-06",
     "officialUrlSource": "https://saunatime.jp/saunas/126/",
-    "officialUrl": "http://only-you.sakura.ne.jp/wp/"
   },
   {
     "id": "st-fukui-490",
