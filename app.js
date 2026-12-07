@@ -10776,6 +10776,10 @@ const PHRASE_JAPANESE = /[\u3040-\u30ff\u3400-\u9fff]/;
 
 function applyPhraseBreak(node) {
   if (!(node instanceof HTMLElement) || node.childElementCount !== 0 || !node.matches(PHRASE_SELECTOR)) return;
+  // 処理済みの文節ラッパー（.ph）自身とその内側は再処理しない。.ph は子孫セレクタ（.book-title-copy span 等）に
+  // 一致しうるため、内側のテキストだけを持つ .ph を再処理すると innerHTML の差し替え→MutationObserver→再処理が
+  // 無限に続き、画面が固まる（2026-12-07 県マスター表示「鳥取県 マスター」で実測・修正）。
+  if (node.closest(".ph")) return;
   const text = node.textContent || "";
   if (text.length > 140 || !PHRASE_JAPANESE.test(text) || node.closest("[contenteditable], textarea, select, svg")) return;
   const html = phraseHtml(text, escapeHtml);
