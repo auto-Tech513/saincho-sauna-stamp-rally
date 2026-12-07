@@ -152952,7 +152952,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://miyatachocafe.com/official/gourmet/s/314891/topics/22926/",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"営業時間","value":"11:00～16:00","sourceUrl":"https://reserva.be/miyatachocafe/reserve?mode=service_staff&search_evt_no=5feJwzMzY3MjECAARVATk","checkedAt":"2026-12-07"}, {"label":"料金","value":"1名利用時 1人3,900円、2〜4名利用時 1人2,900円","sourceUrl":"https://reserva.be/miyatachocafe/reserve?mode=service_staff&search_evt_no=5feJwzMzY3MjECAARVATk","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"1日1組限定（1〜4名）の貸切制で、完全ネット予約制。水着を着用すること","sourceUrl":"https://reserva.be/miyatachocafe/reserve?mode=service_staff&search_evt_no=5feJwzMzY3MjECAARVATk","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -153246,7 +153246,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://notdusy.com/reserve/notbusy",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"定休日","value":"火曜日・水曜日","sourceUrl":"https://notdusy.com/reserve/notbusy","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"男女混合で利用できる屋外サウナ。水着は各自で持参すること","sourceUrl":"https://notdusy.com/reserve/notbusy","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -153292,7 +153292,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotel-livemax.com/hiroshima/hiroshima/bath",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"住所","value":"〒732-0057 広島県広島市東区二葉の里1-1-7","sourceUrl":"https://www.hotel-livemax.com/hiroshima/hiroshima/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -153405,7 +153405,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://warakunoyu.jp/yudokoro.html",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"利用条件","value":"タオル・ボディタオルの備え付けはなし（フロントでレンタル・販売あり、持参も可）。12歳以上は入湯税50円が別途必要。刺青・タトゥー（ファッションタトゥー・シールを含む）の方の入浴不可。大浴場は身長120cm以上または小学2年生から男女別","sourceUrl":"https://warakunoyu.jp/yudokoro.html","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -153587,7 +153587,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.gero-ogawaya.net/hotspring/public_bath",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"利用条件","value":"入れ墨、タトゥーのある方は入浴不可","sourceUrl":"https://gero-ogawaya.net/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -153639,7 +153639,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dormy-hotels.com/resort/hotels/takayama/facilities",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 15:00〜25:00、5:00〜10:00","sourceUrl":"https://dormy-hotels.com/resort/hotels/takayama/hotspring/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"ナトリウム-塩化物泉","sourceUrl":"https://dormy-hotels.com/resort/hotels/takayama/hotspring/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -153737,7 +153737,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.kashiwaya-kawaji.jp/",
         "checkedAt": "2026-12-04"
       }
-    ]
+    , {"label":"泉質","value":"単純泉","sourceUrl":"http://www.kashiwaya-kawaji.jp/","checkedAt":"2026-12-07"}, {"label":"営業状況","value":"日帰り温泉入浴は取り止めている（公式お知らせ 2024年10月28日）","sourceUrl":"http://www.kashiwaya-kawaji.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -153751,7 +153751,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.pure-cottages.jp/concept/sauna",
         "checkedAt": "2026-12-04"
       }
-    , {"label":"住所","value":"〒325-0303 栃木県那須郡那須町高久乙3375","sourceUrl":"https://www.pure-cottages.jp/access","checkedAt":"2026-12-06"}, {"label":"電話","value":"0287-78-1164","sourceUrl":"https://www.pure-cottages.jp/access","checkedAt":"2026-12-06"}]
+    , {"label":"住所","value":"〒325-0303 栃木県那須郡那須町高久乙3375","sourceUrl":"https://www.pure-cottages.jp/access","checkedAt":"2026-12-06"}, {"label":"電話","value":"0287-78-1164","sourceUrl":"https://www.pure-cottages.jp/access","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"大浴場 午前6:00〜10:00／午後13:00～23:00","sourceUrl":"https://www.pure-cottages.jp/facility/","checkedAt":"2026-12-07"}, {"label":"料金","value":"大浴場 外来 大人1,250円・子供800円／宿泊者 大人650円・子供400円","sourceUrl":"https://www.pure-cottages.jp/facility/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
