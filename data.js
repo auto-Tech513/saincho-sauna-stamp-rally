@@ -9,9 +9,9 @@ export const DATASET_META = {
   "lastSourceAuditAt": "2026-12-06",
   "lastSourceAuditScope": "SaunaTime施設別参照ページ293件（2026-12-06照合分）。全施設の営業状況確認を意味しません。",
   "addressEnrichmentScope": "住所取得対象1件、反映0件。全施設の営業確認は未実施。",
-  "geoMergedAt": "2026-12-06T17:03:20.058Z",
+  "geoMergedAt": "2026-12-07T00:20:49.550Z",
   "geoSource": "位置参照情報（国土交通省、令和7年版）を編集・加工して利用",
-  "geoMergedCount": 2169
+  "geoMergedCount": 2171
 };
 
 export const PREFECTURES = [
@@ -2710,8 +2710,6 @@ export const SEED_FACILITIES = [
     "prefecture": "秋田県",
     "address": "〒019-2112 秋田県大仙市刈和野山北ノ沢5−4",
     "addressSource": "SaunaTime参照ページ",
-    "lat": 39.281654,
-    "lng": 140.620439,
     "trait": "onsen",
     "source": "SaunaTime",
     "sourceUrl": "https://saunatime.jp/saunas/1272/",
@@ -2719,7 +2717,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-04",
     "addressCheckedAt": "2026-11-04",
     "officialUrl": "https://yumeria.site/",
-    "officialUrlSource": "https://saunatime.jp/saunas/1272/"
+    "officialUrlSource": "https://saunatime.jp/saunas/1272/",
+    "lat": 39.561995,
+    "lng": 140.374384,
+    "geoLevel": "gaiku",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-akita-1267",
@@ -23784,8 +23786,6 @@ export const SEED_FACILITIES = [
     "prefecture": "愛媛県",
     "address": "〒799-2431 愛媛県松山市北条1180",
     "addressSource": "SaunaTime参照ページ",
-    "lat": 33.827449,
-    "lng": 132.800927,
     "trait": "onsen",
     "tags": [
       "温泉付き"
@@ -23798,7 +23798,11 @@ export const SEED_FACILITIES = [
     "sourceCheckedAt": "2026-11-08",
     "addressCheckedAt": "2026-11-08",
     "officialUrl": "http://www.seapa.jp/",
-    "officialUrlSource": "https://saunatime.jp/saunas/3740/"
+    "officialUrlSource": "https://saunatime.jp/saunas/3740/",
+    "lat": 33.978983,
+    "lng": 132.779623,
+    "geoLevel": "oaza",
+    "geoSource": "位置参照情報（国土交通省）"
   },
   {
     "id": "st-ehime-3788",

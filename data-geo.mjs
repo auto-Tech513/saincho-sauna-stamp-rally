@@ -1,8 +1,10 @@
 // 施設の緯度経度（位置参照情報 国土交通省、令和7年版を編集・加工して作成）
 // 生成: 2026-12-07 / データ整備担当
 // level: "gaiku" = 街区レベル代表点, "oaza" = 大字・町丁目レベル代表点（おおよその位置）
-// 既に座標を持つ施設は含まない。検証で異常が出た県（栃木・新潟・長野・山口・香川）は採用保留のため含まない。
+// 既に座標を持つ施設は含まない（ただし誤りと確認できた座標の是正分は、data.js 側の誤座標を除去したうえで含む）。検証で異常が出た県（栃木・新潟・長野・山口・香川）は採用保留のため含まない。
 export const FACILITY_GEO = {
+  "st-akita-1272": { lat: 39.561995, lng: 140.374384, level: "gaiku", source: "isj-2025" },
+  "st-ehime-3740": { lat: 33.978983, lng: 132.779623, level: "oaza", source: "isj-2025" },
   "fukui-kaihatsu-onsen-sauna-resort-2026": {"lat": 36.086132, "lng": 136.241781, "level": "oaza", "source": "isj-2025"},
   "gunma-private-sauna-zero": {"lat": 36.34261, "lng": 139.011812, "level": "gaiku", "source": "isj-2025"},
   "hyogo-user-10dqxag": {"lat": 34.682224, "lng": 135.192985, "level": "gaiku", "source": "isj-2025"},
