@@ -106391,7 +106391,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://nasu-utopia.jp/sauna",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"0287-73-5333","sourceUrl":"https://nasu-utopia.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -106459,7 +106459,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://asunowa.jp/facility/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"住所","value":"〒918-8001 福井県福井市つくも1丁目3-18","sourceUrl":"https://asunowa.jp/","checkedAt":"2026-12-07"}, {"label":"電話","value":"0776-60-1282","sourceUrl":"https://asunowa.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -106901,7 +106901,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yasuragi-onsen.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"024-953-2611","sourceUrl":"https://yasuragi-onsen.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -106923,7 +106923,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://azumakan.com/sauna/",
         "checkedAt": "2026-11-30"
       }
-    , {"label":"電話","value":"0243-24-2211（受付時間 9:00-19:00、休館日は17:00まで）","sourceUrl":"http://www.azumakan.com/","checkedAt":"2026-12-05"}]
+    , {"label":"電話","value":"0243-24-2211（受付時間 9:00-19:00、休館日は17:00まで）","sourceUrl":"http://www.azumakan.com/","checkedAt":"2026-12-05"}, {"label":"泉質","value":"酸性泉","sourceUrl":"http://www.azumakan.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -107177,7 +107177,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://sanraku.kenhotels.com/kinugawa/spa/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"0288-76-2211","sourceUrl":"https://sanraku.kenhotels.com/kinugawa/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"アルカリ性単純温泉","sourceUrl":"https://sanraku.kenhotels.com/kinugawa/spa/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -107695,7 +107695,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://hotel-o.jp/setsubi.html",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"086-206-2668","sourceUrl":"https://hotel-o.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -107779,7 +107779,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotel-naito.com/spaland/daytrip",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"055-262-7001","sourceUrl":"https://www.hotel-naito.com/spaland/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -107977,7 +107977,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.atamiseaside.com/hotspa/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"0557-82-8111","sourceUrl":"https://www.atamiseaside.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -108005,7 +108005,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yasudaonsen.com/hotspring/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"泉質","value":"含よう素―ナトリウム―塩化物強塩冷鉱泉（高張性中性冷鉱泉）","sourceUrl":"https://yasudaonsen.com/hotspring","checkedAt":"2026-12-07"}, {"label":"電話","value":"0250-68-1555","sourceUrl":"https://yasudaonsen.com/hotspring","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
