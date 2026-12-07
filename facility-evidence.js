@@ -108153,7 +108153,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.super-sento.com/utsunomiya/bath.html",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"028-639-1000","sourceUrl":"http://www.super-sento.com/utsunomiya/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -108357,7 +108357,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotel-sakan.com/hotspring/1st_floor.html",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"電話","value":"0223982233","sourceUrl":"https://www.hotel-sakan.com/hotspring/1st_floor.html","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -108385,7 +108385,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ooedoonsen.jp/nagasaki-seifu/onsen",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"利用条件","value":"入れ墨・タトゥーのある方は大浴場を利用不可。ただし当館指定のカバーシール（有料）を貼って完全覆える場合に限り利用可","sourceUrl":"https://www.ooedoonsen.jp/nagasaki-seifu/onsen","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -108413,7 +108413,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ooedoonsen.jp/unzen-toyokan/onsen",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"泉質","value":"単純酸性温泉（低張性・酸性・高温泉）","sourceUrl":"https://www.ooedoonsen.jp/unzen-toyokan/onsen","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"入れ墨・タトゥーのある方は大浴場を利用不可。ただし当館指定のカバーシール（有料）を貼って完全覆える場合に限り利用可","sourceUrl":"https://www.ooedoonsen.jp/unzen-toyokan/onsen","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -108441,7 +108441,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ooedoonsen.jp/unazuki-gh/onsen",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"泉質","value":"単純温泉（低張性・弱アルカリ性・高温泉）","sourceUrl":"https://www.ooedoonsen.jp/unazuki-gh/onsen","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"入れ墨・タトゥーのある方は大浴場を利用不可。ただし当館指定のカバーシール（有料）を貼って完全覆える場合に限り利用可","sourceUrl":"https://www.ooedoonsen.jp/unazuki-gh/onsen","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -109062,7 +109062,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.ooedoonsen.jp/aizu/day_trip/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場・露天風呂 10:00～24:00、5:00～9:00。サウナ 10:00～24:00、7:00～9:00","sourceUrl":"https://www.ooedoonsen.jp/aizu/onsen","checkedAt":"2026-12-07"}, {"label":"泉質","value":"ナトリウム-塩化物泉（低張性・弱アルカリ性・高温泉）","sourceUrl":"https://www.ooedoonsen.jp/aizu/onsen","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"入れ墨・タトゥーのある方は大浴場を利用不可。ただし当館指定のカバーシール（有料）を貼って完全覆える場合に限り利用可","sourceUrl":"https://www.ooedoonsen.jp/aizu/onsen","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -109933,7 +109933,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.adumaya.co.jp/",
         "checkedAt": "2026-12-01"
       }
-    ]
+    , {"label":"泉質","value":"含硫黄－ナトリウム－炭酸水素塩・塩化物泉","sourceUrl":"http://www.adumaya.co.jp/freepage_24_1.html","checkedAt":"2026-12-07"}, {"label":"営業状況","value":"日帰り入浴はしばらく受け付けていない旨が公式トップに告知されている（温泉ページには日帰り入浴の料金・利用時間が掲載されているが、受付状況は未確定）","sourceUrl":"http://www.adumaya.co.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -111057,7 +111057,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://meito-lucent.com/hotspa/",
         "checkedAt": "2026-12-01"
       }
-    ]
+    , {"label":"泉質","value":"酸性・含硫黄-アルミニウム-硫酸塩・塩化物温泉","sourceUrl":"https://meito-lucent.com/hotspa/","checkedAt":"2026-12-07"}, {"label":"電話","value":"023-694-9135","sourceUrl":"https://meito-lucent.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -111475,7 +111475,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://e-sento.com/%E7%A6%8F%E5%BE%B3%E6%B8%A9%E6%B3%89/",
         "checkedAt": "2026-12-02"
       }
-    , {"label":"営業時間","value":"午後3時～夜11時（毎週月曜日定休）","sourceUrl":"https://e-sento.com/福徳温泉/","checkedAt":"2026-12-05"}]
+    , {"label":"営業時間","value":"午後3時～夜11時（毎週月曜日定休）","sourceUrl":"https://e-sento.com/福徳温泉/","checkedAt":"2026-12-05"}, {"label":"定休日","value":"毎週月曜日","sourceUrl":"https://e-sento.com/%E7%A6%8F%E5%BE%B3%E6%B8%A9%E6%B3%89/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -111794,7 +111794,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://shiratakisan.jp/activity/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"料金","value":"体験料金 3,500円（税込）","sourceUrl":"https://shiratakisan.jp/activity/sauna/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"事前予約が必要。持ち物は水着","sourceUrl":"https://shiratakisan.jp/activity/sauna/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -113219,7 +113219,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.yumiharidaira.com/2026/09/09/毎週土曜日テントサウナ営業中/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"電話","value":"0237-75-2003（月山・弓張平オートキャンプ場 センターハウス）","sourceUrl":"https://www.yumiharidaira.com/2026/09/09/毎週土曜日テントサウナ営業中/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"水着・Tシャツを持参し着用のうえ利用。サウナのみの利用の場合、別途キャンプ場入場料がかかる","sourceUrl":"https://www.yumiharidaira.com/2026/09/09/毎週土曜日テントサウナ営業中/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -114175,7 +114175,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://bunkayokusen.com/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"定休日","value":"水曜日","sourceUrl":"https://bunkayokusen.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -114642,7 +114642,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.city.tokamachi.lg.jp/soshiki/sangyokankobu/kankokoryuka/geijutsusaikikakugakari/gyomu/9104.html",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業時間","value":"3月～11月 11:00～21:00（最終受付20:30）、12月～2月末 11:00～20:00（最終受付19:30）","sourceUrl":"https://www.echigo-tsumari.jp/travelinformation/akashinoyu/","checkedAt":"2026-12-07"}, {"label":"定休日","value":"火曜日・水曜日（祝日を除く）","sourceUrl":"https://www.echigo-tsumari.jp/travelinformation/akashinoyu/","checkedAt":"2026-12-07"}, {"label":"電話","value":"025-752-0117","sourceUrl":"https://www.echigo-tsumari.jp/travelinformation/akashinoyu/","checkedAt":"2026-12-07"}, {"label":"料金","value":"一般800円、小学生400円、シルバー券700円、回数券（12回）8,000円","sourceUrl":"https://www.echigo-tsumari.jp/travelinformation/akashinoyu/","checkedAt":"2026-12-07"}, {"label":"住所","value":"新潟県十日町市本町六の一丁目71-2","sourceUrl":"https://www.echigo-tsumari.jp/travelinformation/akashinoyu/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"体調の優れない方、飲酒をされている方、入れ墨のある方の入浴は不可","sourceUrl":"https://www.echigo-tsumari.jp/travelinformation/akashinoyu/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -114860,7 +114860,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://ogaonsen.jp/access/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"電話","value":"0185332151","sourceUrl":"https://ogaonsen.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
