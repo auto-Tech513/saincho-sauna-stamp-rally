@@ -118530,7 +118530,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.marriott.com/ja/hotels/osajw-jw-marriott-hotel-nara/overview/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"電話","value":"0742-36-6000","sourceUrl":"https://www.marriott.com/ja/hotels/osajw-jw-marriott-hotel-nara/overview/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -118885,7 +118885,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dragonsauna.net/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業状況","value":"2025年8月より一時休業中（公式トップの告知）","sourceUrl":"https://dragonsauna.net/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -118953,7 +118953,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://regionshostel.com/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"電話","value":"0182-35-5539","sourceUrl":"https://regionshostel.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -120388,7 +120388,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.rio-hotels.co.jp/niigata/bath.html",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"利用条件","value":"大浴場「えちご湯」は宿泊者のみ利用可。タトゥー・刺青のある方、泥酔している方は利用不可","sourceUrl":"https://www.rio-hotels.co.jp/niigata/bath.html","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -120496,7 +120496,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://cog-zao.com/institution",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"電話","value":"0224-29-3230","sourceUrl":"https://cog-zao.com/institution","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -120604,7 +120604,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.kaorinoyu.com/%E3%81%94%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"定休日","value":"火曜日・木曜日（祝日の場合は通常営業）、12月31日","sourceUrl":"https://www.kaorinoyu.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -121203,7 +121203,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://conkana.jp/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"電話","value":"0959-72-1348","sourceUrl":"https://conkana.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
