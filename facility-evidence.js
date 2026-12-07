@@ -126248,7 +126248,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://intheoutdoor.co.jp/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"電話","value":"0739-34-3311","sourceUrl":"https://intheoutdoor.co.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -126714,7 +126714,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yufuinbase.jp/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業時間","value":"利用時間は12:00〜21:00の間の6時間以内（テントサウナレンタル・DayCamp）","sourceUrl":"https://yufuinbase.jp/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"水着等は各自で準備すること","sourceUrl":"https://yufuinbase.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
