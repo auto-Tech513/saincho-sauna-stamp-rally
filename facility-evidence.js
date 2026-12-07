@@ -126736,7 +126736,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.sunflower.co.jp/route/facilities/midnight/public/kp.html",
         "checkedAt": "2026-12-02"
       }
-    , {"label":"利用条件","value":"展望浴場のタオル類は持参するか有料レンタル。紳士浴室への女児・婦人浴室への男児の同伴入浴は未就学児のみ","sourceUrl":"https://www.sunflower.co.jp/route/facilities/midnight/public/kp.html","checkedAt":"2026-12-05"}]
+    , {"label":"利用条件","value":"展望浴場のタオル類は持参するか有料レンタル。紳士浴室への女児・婦人浴室への男児の同伴入浴は未就学児のみ","sourceUrl":"https://www.sunflower.co.jp/route/facilities/midnight/public/kp.html","checkedAt":"2026-12-05"}, {"label":"料金","value":"サウナは無料で利用できる（展望浴場に併設）","sourceUrl":"https://sunflower.co.jp/route/facilities/midnight/public/kp.html","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -127202,7 +127202,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.mantenno.com/spa",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"利用条件","value":"花廻湯は時間による男女入れ替え制","sourceUrl":"https://www.mantenno.com/spa","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -127270,7 +127270,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://seinanomori.com/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"利用条件","value":"予約は電話・メールのみ。ロウリュウはできない","sourceUrl":"https://seinanomori.com/field/option/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -127332,7 +127332,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://stay.rakuten.co.jp/awara-onsen/",
         "checkedAt": "2026-12-02"
       }
-    , {"label":"利用条件","value":"無人チェックイン（スマートロック等の IoT を活用し、事前に案内される暗証番号で解錠して入室。チェックイン・チェックアウトの連絡は客室のタブレット端末で手続き）","sourceUrl":"https://stay.rakuten.co.jp/awara-onsen/","checkedAt":"2026-12-05"}]
+    , {"label":"利用条件","value":"無人チェックイン（スマートロック等の IoT を活用し、事前に案内される暗証番号で解錠して入室。チェックイン・チェックアウトの連絡は客室のタブレット端末で手続き）","sourceUrl":"https://stay.rakuten.co.jp/awara-onsen/","checkedAt":"2026-12-05"}, {"label":"泉質","value":"ナトリウム・カルシウム－塩化物泉","sourceUrl":"https://stay.rakuten.co.jp/awara-onsen/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -127600,7 +127600,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.qraud-kochi.jp/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"定休日","value":"水曜日","sourceUrl":"https://www.qraud-kochi.jp/","checkedAt":"2026-12-07"}, {"label":"電話","value":"088-892-1001","sourceUrl":"https://www.qraud-kochi.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -150091,7 +150091,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://yamanashi.k-o-i.jp/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業時間","value":"15:00〜23:00","sourceUrl":"https://yamanashi.k-o-i.jp/koten/isawaonsen/","checkedAt":"2026-12-07"}, {"label":"定休日","value":"毎週月曜日・第4火曜日","sourceUrl":"https://yamanashi.k-o-i.jp/koten/isawaonsen/","checkedAt":"2026-12-07"}, {"label":"電話","value":"055-262-3441","sourceUrl":"https://yamanashi.k-o-i.jp/koten/isawaonsen/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -150118,7 +150118,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://yamanashi.k-o-i.jp/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業時間","value":"14:00〜22:00","sourceUrl":"https://yamanashi.k-o-i.jp/koten/fujionsen/","checkedAt":"2026-12-07"}, {"label":"定休日","value":"水曜日","sourceUrl":"https://yamanashi.k-o-i.jp/koten/fujionsen/","checkedAt":"2026-12-07"}, {"label":"電話","value":"055-235-4255","sourceUrl":"https://yamanashi.k-o-i.jp/koten/fujionsen/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"単純温泉","sourceUrl":"https://yamanashi.k-o-i.jp/koten/fujionsen/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
