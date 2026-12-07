@@ -100934,7 +100934,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.yuugakunosato.com:443/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"10:00～21:00（最終受付20:30）","sourceUrl":"http://www.yuugakunosato.com/bath","checkedAt":"2026-12-07"}, {"label":"料金","value":"大人300円（税込）、中学生以下150円（税込）、3歳未満無料","sourceUrl":"http://www.yuugakunosato.com/bath","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -101134,7 +101134,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.oohira.co.jp/sp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"日帰り入浴 10:30～21:00（清掃時間19:00～19:30）","sourceUrl":"https://www.oohira.co.jp/daytrip/","checkedAt":"2026-12-07"}, {"label":"料金","value":"日帰り入浴料 大人（12才以上）1,000円、子供500円、小学生未満無料","sourceUrl":"https://www.oohira.co.jp/daytrip/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -101162,7 +101162,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.awakan.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"4F大浴場・サウナ 6:00～10:00・15:00～24:00","sourceUrl":"http://www.awakan.jp/pg5018385.html","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -101368,7 +101368,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://totonohouse1201.wixsite.com/my-site",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"料金","value":"1名8,800円、2名9,900円、3名11,000円、4～5名は1名につき3,000円、6～8名は1名につき2,500円","sourceUrl":"https://totonohouse1201.wixsite.com/my-site/plan","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"2名様から予約可能。1名での利用は2名様分の料金","sourceUrl":"https://totonohouse1201.wixsite.com/my-site/plan","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -101470,7 +101470,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://tsumunagi.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"利用条件","value":"サウナ・水風呂・プールの利用時は水着着用（サウナはサウナポンチョでも可）。滞在中はいつでも利用可能","sourceUrl":"https://rutto.jp/room_post/kitaken/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -101755,7 +101755,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.spa-yamagataya.com/access.php",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業状況","value":"日帰り入浴は2026年12月29日～2027年1月3日の期間休止","sourceUrl":"https://www.spa-yamagataya.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -101897,7 +101897,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.harvestclub.com/Un/Hotel/Kw/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 6:00～10:00、15:00～24:00","sourceUrl":"https://www.harvestclub.com/Un/Hotel/Kw/spa.html","checkedAt":"2026-12-07"}, {"label":"泉質","value":"アルカリ性単純温泉（低張性アルカリ性高温泉）","sourceUrl":"https://www.harvestclub.com/Un/Hotel/Kw/spa.html","checkedAt":"2026-12-07"}, {"label":"電話","value":"0288-70-1109","sourceUrl":"https://www.harvestclub.com/Un/Hotel/Kw/spa.html","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -101965,7 +101965,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotespa.net/hotels/tokinoniwa/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"泉質","value":"酸性・含硫黄-アルミニウム-硫酸塩・塩化物温泉","sourceUrl":"https://dormy-hotels.com/resort/hotels/tokinoniwa/hotspring/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -102219,7 +102219,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.fukui-academia.com/access/access/",
         "checkedAt": "2026-12-05"
       }
-    , {"label":"料金","value":"日帰り入浴 1,100円（税込）","sourceUrl":"http://www.fukui-academia.com/institution/bath/","checkedAt":"2026-12-05"}]
+    , {"label":"料金","value":"日帰り入浴 1,100円（税込）","sourceUrl":"http://www.fukui-academia.com/institution/bath/","checkedAt":"2026-12-05"}, {"label":"定休日","value":"毎月最終月曜日（施設休館日）","sourceUrl":"http://www.fukui-academia.com/","checkedAt":"2026-12-07"}, {"label":"営業状況","value":"2026年12月28日（月）及び2027年1月1日（金）～1月3日（日）は休館日（ご宿泊者以外）","sourceUrl":"http://www.fukui-academia.com/institution/bath/index.html","checkedAt":"2026-12-07"}, {"label":"泉質","value":"ナトリウム・カルシウム-硫酸塩・塩化物泉（低張性アルカリ性高温泉）","sourceUrl":"http://www.fukui-academia.com/institution/bath/index.html","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -102269,7 +102269,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://kariyushi-oceanspa.jp/spa/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"海の湯 6:00～9:00（最終入場8:30）、13:00～23:00（最終入場22:30）。毎週水曜日のみ15:00オープン","sourceUrl":"https://kariyushi-oceanspa.jp/facility/uminoyu/","checkedAt":"2026-12-07"}, {"label":"料金","value":"外来 1回 大人2,000円、小人1,000円（小学生）、未就学児は保護者同伴で無料。宿泊者 1回 大人600円・小人300円、1日 大人1,000円・小人500円","sourceUrl":"https://kariyushi-oceanspa.jp/facility/uminoyu/","checkedAt":"2026-12-07"}, {"label":"営業状況","value":"大展望風呂「森の湯」は改装工事のため2026年10月1日～2027年1月31日（予定）営業休止中。海の湯は同期間も営業","sourceUrl":"https://kariyushi-oceanspa.jp/facility/morinoyu/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"6歳以上のお子様の混浴不可。オムツが取れていないお子様は湯船での入浴不可","sourceUrl":"https://kariyushi-oceanspa.jp/facility/uminoyu/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -102297,7 +102297,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://naruto-grandhotel.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"宿泊者 チェックイン～24:00（露天風呂は22:00まで）、朝6:00～9:00。日帰り入浴 12:00～21:00","sourceUrl":"https://naruto-grandhotel.com/roten/","checkedAt":"2026-12-07"}, {"label":"料金","value":"日帰り入浴 大人1,300円（税込）、小人650円（税込、3歳～小学校6年生）、3歳未満無料（タオルなし）","sourceUrl":"https://naruto-grandhotel.com/roten/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -102421,7 +102421,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://www.nagasaki-rch.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"天然温泉「ゆるり」 15:00～23:00、6:00～10:00","sourceUrl":"https://www.nagasaki-rch.jp/retreat-stay/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"弱アルカリ単純泉","sourceUrl":"https://www.nagasaki-rch.jp/retreat-stay/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"ボタニカルガーデンスパ・ガーデンサウナは宿泊者専用。利用時は水着着用","sourceUrl":"https://www.nagasaki-rch.jp/retreat-stay/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -102735,7 +102735,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.zabou-yamanashi.com/room",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 14:00～24:00、5:30～11:00","sourceUrl":"https://www.zabou-yamanashi.com/hotspring","checkedAt":"2026-12-07"}, {"label":"泉質","value":"アルカリ性単純温泉（低張性アルカリ性高温泉）","sourceUrl":"https://www.zabou-yamanashi.com/hotspring","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"男女入替えは日毎で入替え","sourceUrl":"https://www.zabou-yamanashi.com/hotspring","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -103868,7 +103868,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://tatsumiyu.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"定休日","value":"毎週月曜日（月曜日が祝日の場合は営業）","sourceUrl":"https://tatsumiyu.com/faq/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"混浴は満6歳まで。タトゥーは15cm×15cmまで可（刺青は利用不可）。店内は全面禁煙","sourceUrl":"https://tatsumiyu.com/faq/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -103998,7 +103998,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.yukaisoukai.com/zam/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"定休日","value":"年中無休（設備点検・メンテナンスのため年2～3回休館日あり）","sourceUrl":"https://www.yukaisoukai.com/zam/inquiry/faq/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"ナトリウム-塩化物・炭酸水素塩温泉（低張性弱アルカリ性温泉）","sourceUrl":"https://www.yukaisoukai.com/zam/spa/hot-spring/","checkedAt":"2026-12-07"}, {"label":"電話","value":"046-254-1126","sourceUrl":"http://www.yukaisoukai.com/zam/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"刺青（タトゥー・フェイクタトゥー・シール・ボディーペイント含め大小問わず）のある方は入館不可。小学生以下のお子様のサウナ利用は保護者同伴の場合も含め不可","sourceUrl":"https://www.yukaisoukai.com/zam/notice/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -104108,7 +104108,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.kisakata.nemunooka.jp/blank-7",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"定休日","value":"7・8月を除く毎月第3月曜日（祝日の場合翌日）","sourceUrl":"https://www.kisakata.nemunooka.jp/","checkedAt":"2026-12-07"}, {"label":"泉質","value":"ナトリウム－塩化物強塩泉（旧泉質名：強食塩泉）","sourceUrl":"https://www.kisakata.nemunooka.jp/blank-7","checkedAt":"2026-12-07"}, {"label":"住所","value":"秋田県にかほ市象潟町字大塩越73-1","sourceUrl":"https://www.kisakata.nemunooka.jp/","checkedAt":"2026-12-07"}, {"label":"電話","value":"0184-32-5588","sourceUrl":"https://www.kisakata.nemunooka.jp/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -104256,7 +104256,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://pokapoka-takamatsu.com/price/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"定休日","value":"年中無休","sourceUrl":"https://pokapoka-takamatsu.com/price/","checkedAt":"2026-12-07"}, {"label":"住所","value":"〒761-8076 香川県高松市多肥上町1515","sourceUrl":"https://pokapoka-takamatsu.com/","checkedAt":"2026-12-07"}, {"label":"電話","value":"087-888-1126","sourceUrl":"https://pokapoka-takamatsu.com/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"岩盤浴は小学生未満の方は利用不可","sourceUrl":"https://pokapoka-takamatsu.com/price/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -105166,7 +105166,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://takibinoniwa.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"定休日","value":"定休日なし","sourceUrl":"https://takibinoniwa.com/information/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"持ち込みに制限はなく自由に持ち込み可能","sourceUrl":"https://takibinoniwa.com/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -105777,7 +105777,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotel-koushien.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"泉質","value":"弱アルカリ性単純温泉（低張性弱アルカリ性高温泉）","sourceUrl":"https://www.hotel-koushien.jp/spring.html","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -106165,7 +106165,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://13gatsu-ryokan.com/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"泉質","value":"単純温泉・アルカリ性単純高温泉","sourceUrl":"https://13gatsu-ryokan.com/spa/","checkedAt":"2026-12-07"}, {"label":"利用条件","value":"混浴「白猿の湯」は6:00～7:00、11:00～13:00、20:00～22:00が女性専用時間帯。金曜10:00～14:00は清掃のため利用不可","sourceUrl":"https://13gatsu-ryokan.com/spa/","checkedAt":"2026-12-07"}]
   },
   {
     "ids": [
@@ -155879,7 +155879,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-06"
       }
     ]
-  }
+  },
 
 ];
 
