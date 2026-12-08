@@ -694,5 +694,23 @@
     "og": "/assets/news/saukatsu-stamp-rally-8-tokai-2026-og.png",
     "thumb": "/assets/news/saukatsu-stamp-rally-8-tokai-2026-thumb.webp",
     "generatedAt": "2026-12-07"
+  },
+  "ondo-dojo-yuzu-saitama-2026": {
+    "hero": "/assets/news/ondo-dojo-yuzu-saitama-2026-hero.webp",
+    "og": "/assets/news/ondo-dojo-yuzu-saitama-2026-og.png",
+    "thumb": "/assets/news/ondo-dojo-yuzu-saitama-2026-thumb.webp",
+    "generatedAt": "2026-12-08"
+  },
+  "success-sauna-collection-ryusenji-2026": {
+    "hero": "/assets/news/success-sauna-collection-ryusenji-2026-hero.webp",
+    "og": "/assets/news/success-sauna-collection-ryusenji-2026-og.png",
+    "thumb": "/assets/news/success-sauna-collection-ryusenji-2026-thumb.webp",
+    "generatedAt": "2026-12-08"
+  },
+  "tanada-sauna-kamimomi-detox-plan-2026": {
+    "hero": "/assets/news/tanada-sauna-kamimomi-detox-plan-2026-hero.webp",
+    "og": "/assets/news/tanada-sauna-kamimomi-detox-plan-2026-og.png",
+    "thumb": "/assets/news/tanada-sauna-kamimomi-detox-plan-2026-thumb.webp",
+    "generatedAt": "2026-12-08"
   }
 }
