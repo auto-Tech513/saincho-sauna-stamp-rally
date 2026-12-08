@@ -7451,7 +7451,7 @@ function hydrateSearchFromUrl() {
 
 function renderStamp(facility, unlocked) {
   const style = STAMP_STYLES[facility.trait] || STAMP_STYLES.custom;
-  const className = unlocked ? "stamp-art" : "stamp-art locked";
+  const className = (unlocked ? "stamp-art" : "stamp-art locked") + (unlocked && facility.id === justStampedId ? " stamp-art--pressed" : "");
   const inlineStyle = `--stamp-color:${style.color};--stamp-bg:${style.bg};`;
   return `
     <div class="${className}" style="${inlineStyle}" aria-label="${escapeAttr(facility.name)}のスタンプ">
@@ -7459,6 +7459,8 @@ function renderStamp(facility, unlocked) {
     </div>
   `;
 }
+
+let justStampedId = null;
 
 function stampFacility(facility) {
   const status = getFacilityStatus(facility);
@@ -7478,8 +7480,10 @@ function stampFacility(facility) {
   saveState();
   track("stamp_add", { facility_id: facility.id, prefecture: facility.prefecture || "", facility_name: facility.name, ...(activeView === "NewsArticle" ? { via: "news" } : {}) });
   queueRankingSync();
+  justStampedId = facility.id;
   if (settings.vibration && "vibrate" in navigator && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) navigator.vibrate([20, 30, 20]);
   renderAll();
+  justStampedId = null;
   const afterVisitedTotal = beforeVisitedTotal + 1;
   const afterTitle = getCurrentTitle(afterVisitedTotal);
   const prefMastered = !wasPrefMastered && isPrefectureMastered(facility.prefecture);
