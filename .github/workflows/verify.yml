@@ -1,0 +1,27 @@
+name: verify
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: tests
+        run: node --test tests/*.test.mjs
+      - name: build
+        run: node scripts/build-seo.mjs
+      - name: audits
+        run: |
+          node scripts/audit-seo.mjs
+          node scripts/audit-hatena-queue.mjs
+          node scripts/audit-nearby.mjs
+          node scripts/audit-facility-evidence.mjs
