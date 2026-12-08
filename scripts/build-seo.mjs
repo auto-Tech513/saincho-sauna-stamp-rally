@@ -1360,6 +1360,7 @@ function renderSearchIntentSsr(kind) {
     ${isStampRally ? renderEventsSection() : renderGoshuinEventsBlock()}
     <h2>3ステップで始める</h2>
     <ol><li>施設名、県、住所、特徴から候補を探す</li><li>訪問した施設だけを押印する</li><li>サ活ログを残し、次の一湯を選ぶ</li></ol>
+    <p>都道府県から探す場合は「<a href="/pref/">都道府県からサウナを探す</a>」で、県ごとに候補と公式照合の状況を確認できます。</p>
     <h2>よくある質問</h2>
     <dl>${faqs.map(([question, answer]) => `<dt>${escapeHtml(question)}</dt><dd>${escapeHtml(answer)}</dd>`).join("")}</dl>
     <p><a href="/">全国のサウナを探して始める</a> / <a href="/guide/">安全な入り方を確認する</a> / <a href="${otherRoute}">${otherLabel}</a> / <a href="${guideRoute}">${guideLabel}</a> / <a href="${guide2Route}">${guide2Label}</a></p>
