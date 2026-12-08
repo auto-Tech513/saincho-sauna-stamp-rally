@@ -979,6 +979,33 @@ function renderPrefSsr(pref, facilities) {
     }).join("")}</ul>`)
     .join("");
   const regionPeers = PREFECTURES.filter((other) => other.region === pref.region && other.name !== pref.name);
+  const featureTally = new Map();
+  for (const facility of facilities) {
+    for (const feature of facility.features || []) {
+      if (feature === "外気なし") continue;
+      featureTally.set(feature, (featureTally.get(feature) || 0) + 1);
+    }
+  }
+  const topFeatures = [...featureTally.entries()].filter(([, count]) => count >= 3).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ja")).slice(0, 3);
+  const topCities = [...cityGroups.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], "ja")).slice(0, 3);
+  const faqItems = [
+    {
+      q: `${pref.name}にはサウナ施設が何件ありますか？`,
+      a: `サ印帳には${pref.name}の施設が${facilities.length}件掲載されており、うち${withEvidence}件は料金・営業時間などを公式情報で照合済みです。`,
+    },
+    ...(topCities.length ? [{
+      q: `${pref.name}で施設が多い地域はどこですか？`,
+      a: `このページに掲載している施設では、${topCities.map(([city, group]) => `${city}（${group.length}件）`).join("、")}の順に多くなっています。`,
+    }] : []),
+    ...(topFeatures.length ? [{
+      q: `${pref.name}の施設にはどんな特徴のものが多いですか？`,
+      a: `${topFeatures.map(([feature, count]) => `「${feature}」（${count}件）`).join("、")}の特徴が付いた施設が多く掲載されています。`,
+    }] : []),
+  ];
+  const faqBlock = `
+    <h2>${escapeHtml(pref.name)}のサウナに関するよくある質問</h2>
+    ${faqItems.map((item) => `<h3>${escapeHtml(item.q)}</h3>
+    <p>${escapeHtml(item.a)}</p>`).join("\n    ")}`;
   const regionLinks = regionPeers.length ? `
     <h2>${escapeHtml(pref.region)}地方のほかの県</h2>
     <ul class="ssr-list">${regionPeers.map((other) => `<li><a href="/pref/${other.slug}/">${escapeHtml(other.name)}のサウナ</a></li>`).join("")}</ul>` : "";
@@ -1001,6 +1028,15 @@ function renderPrefSsr(pref, facilities) {
           url: `${APP_URL}/facility/${encodeURIComponent(facility.id)}/`,
         })),
       },
+      {
+        "@type": "FAQPage",
+        "@id": `${APP_URL}/pref/${pref.slug}/#faq`,
+        mainEntity: faqItems.map((item) => ({
+          "@type": "Question",
+          name: item.q,
+          acceptedAnswer: { "@type": "Answer", text: item.a },
+        })),
+      },
     ],
   }, null, 2);
   return wrapSsr(`
@@ -1016,6 +1052,7 @@ function renderPrefSsr(pref, facilities) {
     ${renderPrefAwardBlock(pref, facilities)}
     ${renderSameshiBlock({ prefecture: pref.name, city: "" })}
     ${regionLinks}
+    ${faqBlock}
     <p><a href="/">サ印帳トップへ戻る</a></p>
   `, { jsonLd });
 }
