@@ -531,12 +531,12 @@ export const CURATED_FACILITY_EVIDENCE = [
   {
     ids: ["manual-tokyo-ofuronosama-hanakoganei"], name: "おふろの王様 花小金井店", officialUrl: "https://www.ousama2603.com/hanakoganei/",
     address: "〒187-0003 東京都小平市花小金井南町3-9-10", city: "小平市",
-    features: [], status: "suspended",
+    features: [],
     facts: [
       factNov8("営業時間", "入館 9:00～24:00（最終受付23:00）", "https://www.ousama2603.com/hanakoganei/"),
       factNov8("定休日", "年中無休", "https://www.ousama2603.com/hanakoganei/"),
-      { label: "営業状況", value: "2026年4月からリニューアル工事のため休館中。2026年12月9日にリニューアルオープン予定（公式お知らせ）", sourceUrl: "https://www.ousama2603.com/news/680/", checkedAt: "2026-12-06" },
-     {"label":"住所","value":"〒187-0003 東京都小平市花小金井南町3-9-10","sourceUrl":"https://www.ousama2603.com/hanakoganei/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0570-02-2603","sourceUrl":"https://www.ousama2603.com/hanakoganei/","checkedAt":"2026-12-06"}, {"label":"料金","value":"入館料金：平日 大人（中学生以上）会員1,100円・一般1,200円／土・日・祝日 大人 会員1,250円・一般1,320円","sourceUrl":"https://www.ousama2603.com/hanakoganei/","checkedAt":"2026-12-06"}],
+      { label: "営業状況", value: "2026年12月9日にリニューアルオープン（公式お知らせ）。2026年4月からリニューアル工事のため休館していた", sourceUrl: "https://www.ousama2603.com/news/680/", checkedAt: "2026-12-09" },
+     {"label":"住所","value":"〒187-0003 東京都小平市花小金井南町3-9-10","sourceUrl":"https://www.ousama2603.com/hanakoganei/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0570-02-2603","sourceUrl":"https://www.ousama2603.com/hanakoganei/","checkedAt":"2026-12-06"}, {"label":"料金","value":"入館料金：平日 大人（中学生以上）会員1,100円・一般1,200円／土・日・祝日 大人 会員1,250円・一般1,320円","sourceUrl":"https://www.ousama2603.com/hanakoganei/","checkedAt":"2026-12-09"}],
   },
   {
     ids: ["manual-aichi-corona-handa"], name: "天然温泉コロナの湯 半田店", officialUrl: "https://www.korona.co.jp/onsen/han/",
