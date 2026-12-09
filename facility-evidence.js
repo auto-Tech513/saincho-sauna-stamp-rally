@@ -155921,6 +155921,74 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-10-19"
       }
     ]
+  },
+  {
+    "ids": [
+      "st-iwate-1333"
+    ],
+    "name": "APPI温泉パティオ",
+    "officialUrl": "https://www.appi.co.jp/heal/heal-top/",
+    "features": [
+      "温泉付き",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒028-7306 岩手県八幡平市安比高原605-365",
+        "sourceUrl": "https://iwatetabi.jp/?p=87202",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0195-73-6060",
+        "sourceUrl": "https://www.appi.co.jp/heal/heal-top/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "13:00～22:00（最終受付21:30）",
+        "sourceUrl": "https://www.appi.co.jp/heal/heal-top/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 中学生以上1,200円・小学生800円",
+        "sourceUrl": "https://www.appi.co.jp/heal/heal-top/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "単純温泉",
+        "sourceUrl": "https://www.appi.co.jp/heal/heal-top/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "刺青・タトゥーを入れている方の入浴は原則不可（タトゥー隠しシールで隠せる場合は可）",
+        "sourceUrl": "https://www.appi.co.jp/heal/heal-top/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-ibaraki-1673"
+    ],
+    "name": "湯ったり館",
+    "officialUrl": "https://www.city.ryugasaki.ibaraki.jp/kurashi/shisetsu/sonota/housakumura-tyuukan.html",
+    "status": "closed",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "龍ケ崎市が温浴事業の終了を決定し閉館（公式ページ）。指定管理期間の満了をもって令和6年3月31日から休館していた",
+        "sourceUrl": "https://www.city.ryugasaki.ibaraki.jp/kurashi/shisetsu/sonota/housakumura-tyuukan.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
   }
 ];
 
