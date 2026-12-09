@@ -157803,6 +157803,76 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-79741"
+    ],
+    "name": "まるもりホステル",
+    "officialUrl": "https://www.marumori-hostel.com/coloumn",
+    "features": [],
+    "facts": [
+      {
+        "label": "料金",
+        "value": "サウナ料金 3時間 1,000円／人",
+        "sourceUrl": "https://www.marumori-hostel.com/coloumn",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82846"
+    ],
+    "name": "花しぶき",
+    "officialUrl": "https://hanashibuki.com/faq/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "泉質",
+        "value": "ナトリウム塩化物冷鉱泉",
+        "sourceUrl": "https://hanashibuki.com/faq/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5472"
+    ],
+    "name": "立科温泉 権現の湯",
+    "officialUrl": "https://www.town.tateshina.nagano.jp/soshiki/kikaku/onsen/gongennoyu/index.html",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "営業時間",
+        "value": "午前10時～午後9時30分（最終受付午後9時）",
+        "sourceUrl": "https://www.town.tateshina.nagano.jp/soshiki/kikaku/onsen/gongennoyu/index.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-yamanashi-saden"
+    ],
+    "name": "サ電 SADEN",
+    "officialUrl": "https://saden.jp/",
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "利用条件",
+        "value": "水着着用で、男女一緒に利用できる",
+        "sourceUrl": "https://saden.jp/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
   }
 ];
 
