@@ -63206,7 +63206,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotpark.jp",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"〒311-1528 茨城県鉾田市当間220","sourceUrl":"https://www.hotpark.jp/accessmap.htm","checkedAt":"2026-12-04"}, {"label":"電話","value":"0291-34-1211","sourceUrl":"https://www.hotpark.jp/accessmap.htm","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"午前10時～午後9時（お風呂・プール・トレーニングルーム、最終受付 午後8時30分）","sourceUrl":"https://www.hotpark.jp/guide.htm","checkedAt":"2026-12-04"}, {"label":"料金","value":"一般（中学生以上）全館利用 昼間950円・夜間850円／お風呂・トレーニングルーム 昼間850円・夜間750円、高齢者（65歳以上）全館利用550円・お風呂・トレーニングルーム450円、子ども（3歳以上小学生以下）全館利用 昼間550円・夜間450円／お風呂・トレーニングルーム 昼間350円・夜間350円（入湯税込）","sourceUrl":"https://www.hotpark.jp/guide.htm","checkedAt":"2026-12-04"}, {"label":"営業状況","value":"令和8年12月2日（水）～12月9日（水）は機械設備総点検及び設備修繕等のため臨時休館","sourceUrl":"https://www.hotpark.jp/guide.htm","checkedAt":"2026-12-04"}]
+    , {"label":"住所","value":"〒311-1528 茨城県鉾田市当間220","sourceUrl":"https://www.hotpark.jp/accessmap.htm","checkedAt":"2026-12-04"}, {"label":"電話","value":"0291-34-1211","sourceUrl":"https://www.hotpark.jp/accessmap.htm","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"午前10時～午後9時（お風呂・プール・トレーニングルーム、最終受付 午後8時30分）","sourceUrl":"https://www.hotpark.jp/guide.htm","checkedAt":"2026-12-04"}, {"label":"料金","value":"一般（中学生以上）全館利用 昼間950円・夜間850円／お風呂・トレーニングルーム 昼間850円・夜間750円、高齢者（65歳以上）全館利用550円・お風呂・トレーニングルーム450円、子ども（3歳以上小学生以下）全館利用 昼間550円・夜間450円／お風呂・トレーニングルーム 昼間350円・夜間350円（入湯税込）","sourceUrl":"https://www.hotpark.jp/guide.htm","checkedAt":"2026-12-04"}]
   },
   {
     "ids": [
