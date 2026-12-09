@@ -51348,7 +51348,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.asukanoyu.com/",
       "checkedAt": "2026-11-28"
     }
-  ]
+  , {"label":"住所","value":"〒634-0072 奈良県橿原市醍醐町375","sourceUrl":"https://www.souyu.co.jp/shisetsu/asuka","checkedAt":"2026-12-09"}, {"label":"電話","value":"0744-21-1126","sourceUrl":"https://www.souyu.co.jp/shisetsu/asuka","checkedAt":"2026-12-09"}, {"label":"営業時間","value":"10:00～25:00（最終受付24:30）","sourceUrl":"https://www.souyu.co.jp/shisetsu/asuka","checkedAt":"2026-12-09"}, {"label":"定休日","value":"毎月第4火曜日","sourceUrl":"https://www.souyu.co.jp/shisetsu/asuka","checkedAt":"2026-12-09"}, {"label":"料金","value":"大人（中学生以上）850円、小人（3歳～小学生）400円 ※土・日・祝日は50円追加","sourceUrl":"https://www.souyu.co.jp/shisetsu/asuka","checkedAt":"2026-12-09"}, {"label":"泉質","value":"アルカリ性単純温泉","sourceUrl":"https://www.souyu.co.jp/shisetsu/asuka","checkedAt":"2026-12-09"}]
 },
 {
   "ids": [
@@ -65543,7 +65543,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.marriott.co.jp/hotels/hotel-information/fitness-spa-services/tyosi-sheraton-grande-tokyo-bay-hotel/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"利用条件","value":"浴場とサウナ「舞湯」は宿泊客とビジターのいずれも有料で利用可","sourceUrl":"https://www.marriott.com/ja/hotels/tyosi-sheraton-grande-tokyo-bay-hotel/experiences/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -157943,7 +157943,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
-  }
+  },
+
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
