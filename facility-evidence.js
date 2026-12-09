@@ -157494,6 +157494,275 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-829"
+    ],
+    "name": "能登牡蠣の宿 キャッスル真名井",
+    "officialUrl": "https://www.town.anamizu.lg.jp/uploaded/attachment/106439.pdf",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "令和6年能登半島地震で被災し、穴水町の被害・復旧状況カルテでは「未復旧（解体撤去もしくは一部再建を検討中）」と記載されている",
+        "sourceUrl": "https://www.town.anamizu.lg.jp/uploaded/attachment/106439.pdf",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1979"
+    ],
+    "name": "みさかふれあい交流センター みさかの湯",
+    "officialUrl": "https://www.fuefukinoyu.com/misaka",
+    "features": [
+      "温泉付き",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "施設老朽化に伴う改修工事により、令和8年4月1日から約1年間休館する（笛吹市告知）",
+        "sourceUrl": "https://www.city.fuefuki.yamanashi.jp/shisetsu/onsen/misakarinnjikyuukann.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "住所",
+        "value": "山梨県笛吹市御坂町成田2200番地",
+        "sourceUrl": "https://www.fuefukinoyu.com/misaka",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "055-261-6166",
+        "sourceUrl": "https://www.fuefukinoyu.com/misaka",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "大人720円、小学生410円（17:00以降は大人520円、小学生310円）※市外料金",
+        "sourceUrl": "https://www.yamanashi-kankou.jp/kankou/spot/p_8340.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-32092"
+    ],
+    "name": "FUJIYAMA SAUNA倶楽部",
+    "officialUrl": "https://ensplanning.com/food",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "静岡県富士宮市中央町5-1",
+        "sourceUrl": "https://ensplanning.com/food",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-2563"
+    ],
+    "name": "桃山の湯",
+    "officialUrl": "http://momoyamanoyu.nagoya/",
+    "features": [],
+    "facts": [
+      {
+        "label": "電話",
+        "value": "052-878-3726",
+        "sourceUrl": "http://momoyamanoyu.nagoya/custom1.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "泥酔、刺青（タトゥー＆ポイントシール）、暴力団関係者等の入館不可",
+        "sourceUrl": "http://momoyamanoyu.nagoya/concept.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-10289"
+    ],
+    "name": "ぽて湯（梅小路ポテル京都）",
+    "officialUrl": "https://www.potel.jp/kyoto/stay",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒600-8835 京都府京都市下京区観喜寺町15",
+        "sourceUrl": "https://www.potel.jp/kyoto/stay",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "075-284-1100",
+        "sourceUrl": "https://www.potel.jp/kyoto/information/369",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "銭湯のみ利用の方 15:00～20:00（最終受付19:30）",
+        "sourceUrl": "https://www.potel.jp/kyoto/information/486",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）800円",
+        "sourceUrl": "https://www.potel.jp/kyoto/information/486",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "年中無休（施設メンテナンスの為休館の場合あり）",
+        "sourceUrl": "https://www.potel.jp/kyoto/stay",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-82117"
+    ],
+    "name": "海の見える絶景サウナ UMIZETZU SAUNA",
+    "officialUrl": "https://atick.jp/floorguide/sauna/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒625-0080 京都府舞鶴市北吸1049-1（複合施設atick）",
+        "sourceUrl": "https://atick.jp/floorguide",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜18:00",
+        "sourceUrl": "https://atick.jp/floorguide/sauna/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "木曜日",
+        "sourceUrl": "https://atick.jp/floorguide/sauna/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "パブリック利用（個人・相席）100分 5,000円／1名（平日のみ）",
+        "sourceUrl": "https://atick.jp/floorguide/sauna/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "完全予約制・水着着用必須。入れ墨・タトゥーのある方は入場不可",
+        "sourceUrl": "https://atick.jp/floorguide/sauna/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-81713"
+    ],
+    "name": "隠岐シーサイドホテルMIYABI",
+    "officialUrl": "https://miyabi-glamping.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒685-0005 島根県隠岐郡隠岐の島町東郷宮尾14-1",
+        "sourceUrl": "https://miyabi52221-2.com/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "08512-2-3350",
+        "sourceUrl": "https://miyabi52221-2.com/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "バレルサウナ（75℃・120分）宿泊者1,000円／人、ビジター2,500円／人",
+        "sourceUrl": "https://miyabi-glamping.com/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "バレルサウナは宿泊者以外（ビジター）も利用可",
+        "sourceUrl": "https://miyabi-glamping.com/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78894"
+    ],
+    "name": "WINDY FARM ATMOSPHERE",
+    "officialUrl": "https://windyfarm.jp/stay/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒699-0816 島根県出雲市湖陵町大池5-1（代表住所）",
+        "sourceUrl": "https://windyfarm.jp/stay/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "併設ホテルのサウナは宿泊者のみ利用可で、完全時間帯予約制（宿泊予約時にオプションから時間枠を予約）",
+        "sourceUrl": "https://hotel-the-cliff.jp/sauna",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-10225"
+    ],
+    "name": "ふれあいプラザ",
+    "officialUrl": "http://www.dojyokko.ne.jp/~y-shirasagi/public_html_fureai/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒692-0064 島根県安来市古川町848",
+        "sourceUrl": "http://www.dojyokko.ne.jp/~y-shirasagi/public_html_fureai/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0854-28-6477（交流ゾーン）／浴室ゾーンの問い合わせは夢ランドしらさぎ 0854-28-6300",
+        "sourceUrl": "http://www.dojyokko.ne.jp/~y-shirasagi/public_html_fureai/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "浴室部門 午前10時～午後9時（最終受付8時30分）",
+        "sourceUrl": "http://www.dojyokko.ne.jp/~y-shirasagi/public_html_fureai/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日（祝日の場合翌日休館）",
+        "sourceUrl": "http://www.dojyokko.ne.jp/~y-shirasagi/public_html_fureai/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料 一般550円、4歳以上・小学生300円、3歳以下無料",
+        "sourceUrl": "http://www.dojyokko.ne.jp/~y-shirasagi/public_html_fureai/fhigaeri.htm",
+        "checkedAt": "2026-12-09"
+      }
+    ]
   }
 ];
 
