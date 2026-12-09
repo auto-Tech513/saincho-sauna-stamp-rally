@@ -53644,7 +53644,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   {"ids":["si-846"],"name":"なかじま猿田彦温泉いやしの湯","officialUrl":"https://www.nanao-iyashinoyu.com","features":[],"facts":[{"label":"住所","value":"〒929-2214 石川県七尾市中島町小牧ヨ部116","sourceUrl":"https://www.nanao-iyashinoyu.com","checkedAt":"2026-11-29"},{"label":"営業時間","value":"10:30～21:00（入館は20:00まで）","sourceUrl":"https://www.nanao-iyashinoyu.com","checkedAt":"2026-11-29"},{"label":"料金","value":"600円（小人は300円）","sourceUrl":"https://www.nanao-iyashinoyu.com","checkedAt":"2026-11-29"},{"label":"設備","value":"内湯・露天風呂・サウナなど多彩なお風呂が男女別に用意され、サウナルームがある。「箱湯」と「筒湯」の2種類のお風呂は月ごとに男女入れ替え制","sourceUrl":"https://www.nanao-iyashinoyu.com","checkedAt":"2026-11-29"}]},
   {"ids":["si-8847"],"name":"スパ・サンライズ","officialUrl":"https://spa-sunrise.com","features":[],"facts":[{"label":"住所","value":"〒740-0014 山口県岩国市日の出町2-74","sourceUrl":"https://spa-sunrise.com","checkedAt":"2026-11-29"},{"label":"営業時間","value":"温浴 10:00～21:00（最終受付20:30）","sourceUrl":"https://spa-sunrise.com","checkedAt":"2026-11-29"},{"label":"設備","value":"岩国市日の出公園の温浴施設で、お風呂・サウナがある","sourceUrl":"https://spa-sunrise.com","checkedAt":"2026-11-29"}, {"label":"電話","value":"0827-23-1126","sourceUrl":"https://spa-sunrise.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"一般（15歳以上）500円／小学生及び中学生 200円／小学校就学前 無料","sourceUrl":"https://spa-sunrise.com/guide","checkedAt":"2026-12-06"}, {"label":"定休日","value":"毎週水曜日（祝日は営業）。年末年始（12/28～1/4）","sourceUrl":"https://spa-sunrise.com/guide","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"排泄コントロールのできない方は（おむつ・トレーニングパンツ含む）利用できません。タトゥーが入っている方は当館のタトゥーシールを貼って隠れれば入浴可能です","sourceUrl":"https://spa-sunrise.com/guide","checkedAt":"2026-12-06"}, {"label":"営業状況","value":"定期水質検査において、岩風呂内ジャグジーからレジオネラ属菌の検出が確認されたため、令和8年11月27日（金）から当面の間、臨時休館いたします。設備の洗浄・消毒を実施し、再度の水質検査で安全性を確認した後に再開する予定です","sourceUrl":"https://spa-sunrise.com/","checkedAt":"2026-12-06"}]},
   {"ids":["si-9194"],"name":"ことひら温泉 御宿 敷島館","officialUrl":"https://www.hotespa.net/resort/hotellist/shikishimakan/","features":[],"facts":[{"label":"住所","value":"〒766-0001 香川県仲多度郡琴平町川西713-1","sourceUrl":"https://www.hotespa.net/resort/hotellist/shikishimakan/","checkedAt":"2026-11-29"},{"label":"設備","value":"男女それぞれに大きな内風呂と露天風呂、サウナを設えている。趣き異なる4つの貸切風呂は無料で何度でも利用できる","sourceUrl":"https://www.hotespa.net/resort/hotellist/shikishimakan/","checkedAt":"2026-11-29"},{"label":"電話","value":"0877-58-8005（予約専用、10:00～19:00）","sourceUrl":"https://www.hotespa.net/resort/hotellist/shikishimakan/","checkedAt":"2026-11-29"}, {"label":"営業時間","value":"大浴場 15:00～翌10:00（サウナのみ、24:00～5:00はクローズ）。足湯は9:00～16:00（無料）","sourceUrl":"https://dormy-hotels.com/resort/hotels/shikishimakan/hotspring/","checkedAt":"2026-12-06"}, {"label":"泉質","value":"低張性弱アルカリ性冷鉱泉","sourceUrl":"https://dormy-hotels.com/resort/hotels/shikishimakan/hotspring/","checkedAt":"2026-12-06"}]},
-  {"ids":["si-9405"],"name":"PICA Fujiyama","officialUrl":"https://www.pica-resort.jp/fujiyama","features":[],"facts":[{"label":"住所","value":"〒401-0301 山梨県南都留郡富士河口湖町船津6662-10","sourceUrl":"https://www.pica-resort.jp/fujiyama","checkedAt":"2026-11-29"},{"label":"設備","value":"キャンプ場にCAMP SAUNA（サウナ）があり、サウナ付き宿泊プランがある","sourceUrl":"https://www.pica-resort.jp/fujiyama","checkedAt":"2026-11-29"},{"label":"利用条件","value":"チェックイン15:00、チェックアウト10:00。フロントは水曜日8:00～12:00（定休日）、木曜日は定休日","sourceUrl":"https://www.pica-resort.jp/fujiyama","checkedAt":"2026-11-29"}]},
+  {"ids":["si-9405"],"name":"PICA Fujiyama","officialUrl":"https://www.pica-resort.jp/fujiyama","features":[],"facts":[{"label":"住所","value":"〒401-0301 山梨県南都留郡富士河口湖町船津6662-10","sourceUrl":"https://www.pica-resort.jp/fujiyama","checkedAt":"2026-11-29"},{"label":"設備","value":"キャンプ場にCAMP SAUNA（サウナ）があり、サウナ付き宿泊プランがある","sourceUrl":"https://www.pica-resort.jp/fujiyama","checkedAt":"2026-11-29"},{"label":"利用条件","value":"チェックイン15:00、チェックアウト10:00。フロントは水曜日8:00～12:00（定休日）、木曜日は定休日","sourceUrl":"https://www.pica-resort.jp/fujiyama","checkedAt":"2026-11-29"}, {"label":"営業時間","value":"キャンプサウナの時間枠 9:00～10:30／15:00～16:30／17:00～18:30／19:00～20:30（金・土限定）","sourceUrl":"https://www.pica-resort.jp/fujiyama/play/sauna/index.html","checkedAt":"2026-12-09"}]},
   {"ids":["si-95"],"name":"あかん遊久の里 鶴雅","officialUrl":"http://www.tsuruga.com","features":[],"facts":[{"label":"住所","value":"北海道釧路市阿寒町阿寒湖温泉4丁目6番10号","sourceUrl":"http://www.tsuruga.com","checkedAt":"2026-11-29"},{"label":"設備","value":"種類豊富な温泉の他、展望サウナも楽しめる","sourceUrl":"http://www.tsuruga.com","checkedAt":"2026-11-29"}, {"label":"電話","value":"0154-67-4000","sourceUrl":"https://www.tsuruga.com/","checkedAt":"2026-12-05"}, {"label":"料金","value":"日帰り入浴 大人2,500円（税込）／子供1,500円（税込）※4歳～小学6年生まで／幼児500円","sourceUrl":"https://www.tsuruga.com/dayplan/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"日帰り入浴のご利用時間 14:00〜18:00（最終入場15:00まで）","sourceUrl":"https://www.tsuruga.com/dayplan/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"日帰り入浴は繁忙期（GW・お盆・シルバーウィーク・お正月期間）は休業","sourceUrl":"https://www.tsuruga.com/dayplan/","checkedAt":"2026-12-05"}]},
   {"ids":["si-62815"],"name":"ハチ高原THE PARK -SAUNA-","officialUrl":"https://hachi-theparksauna.com","features":[],"facts":[{"label":"住所","value":"〒667-1124 兵庫県養父市丹戸893番2","sourceUrl":"https://hachi-theparksauna.com","checkedAt":"2026-11-29"},{"label":"設備","value":"サウナ小屋（2時間半 完全貸切制）とロシア製3層式テントサウナMORZH MAX（2時間 完全貸切制）があり、水温14℃以下の水風呂を用意している","sourceUrl":"https://hachi-theparksauna.com","checkedAt":"2026-11-29"},{"label":"料金","value":"サウナ料金は16,000円〜（追加は+3,000円/人〜）","sourceUrl":"https://hachi-theparksauna.com","checkedAt":"2026-11-29"}, {"label":"営業時間","value":"SAUNA1（ハチ）朝サウナ 9:30-12:00／昼サウナ 12:30-15:00／夕サウナ 15:30-18:00。SAUNA2（テン）10:00-12:00／13:00-15:00／15:30-17:30。夜サウナは宿泊者のみ","sourceUrl":"https://hachi-theparksauna.com","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"事前予約限定でございます","sourceUrl":"https://hachi-theparksauna.com","checkedAt":"2026-12-06"}]},
   {"ids":["si-fukui-1458"],"name":"かわだ温泉 ラポーゼ かわだ","officialUrl":"https://www.lapause.jp/spa","features":[],"facts":[{"label":"住所","value":"〒916-1235 福井県鯖江市上河内町19-37-2","sourceUrl":"https://www.lapause.jp/spa","checkedAt":"2026-11-29"},{"label":"定休日","value":"毎週火曜日","sourceUrl":"https://www.lapause.jp/spa","checkedAt":"2026-11-29"},{"label":"料金","value":"入浴料金は大人（中学生以上）650円、小人（3歳〜小学6年生）250円。令和7年7月より料金改定","sourceUrl":"https://www.lapause.jp/spa","checkedAt":"2026-11-29"},{"label":"設備","value":"ドライ＆ウエットサウナでは数分に一度、水分をサウナ室内に補給するシステムを採用している","sourceUrl":"https://www.lapause.jp/spa","checkedAt":"2026-11-29"},{"label":"電話","value":"0778-65-0012","sourceUrl":"https://www.lapause.jp/spa","checkedAt":"2026-11-29"}]},
@@ -88667,7 +88667,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://awara.ooedoonsen.jp/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"料金","value":"日帰り入浴 大人 平日900円／土日祝1,300円／繁忙日1,500円","sourceUrl":"https://www.ooedoonsen.jp/awara/day_trip/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -118981,7 +118981,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://oyattosauna.com/service/sauna/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業時間","value":"サウナ営業時間 8:00～23:30（全曜日）","sourceUrl":"https://oyattosauna.com/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -119701,7 +119701,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://ofuronokuni.co.jp/service/13ofuro",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業時間","value":"土日祝 開店8:00〜最終受付23:00（浴室営業は23:40まで）／平日 開店11:00〜24:00","sourceUrl":"https://ofuronokuni.co.jp/info/","checkedAt":"2026-12-09"}, {"label":"定休日","value":"毎月第3月曜日（設備点検のため。第3月曜が祝日の場合は営業）","sourceUrl":"https://ofuronokuni.co.jp/info/","checkedAt":"2026-12-09"}, {"label":"料金","value":"大人（中学生以上）平日950円／土日祝日特別日（年末年始・お盆など）1,100円","sourceUrl":"https://ofuronokuni.co.jp/price/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -121858,7 +121858,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.kc-hotel.com/facilities/index.html",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場利用時間 15:00～24:00／6:00～9:00（サウナは男性大浴場のみ）","sourceUrl":"https://www.kc-hotel.com/faq","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -157971,8 +157971,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     , {"label":"施設営業時間","value":"7:00～21:00（受付20:00まで）8月13日(お盆)・大晦日は7:00～18:00（受付17:00まで）","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-10-19"}, {"label":"休館日","value":"第２・第４水曜日","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-10-19"}, {"label":"料金","value":"大人500円、中学生300円、小学生以下（12歳以下）無料お得な入浴回数券も販売しております。","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-10-19"}]
-  },
-
+  }
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
