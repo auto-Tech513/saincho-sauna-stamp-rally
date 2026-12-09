@@ -3641,6 +3641,50 @@ body {
   cursor: pointer;
 }
 
+.tour-plan-summary {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.tour-plan-group {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.tour-plan-group h4 {
+  color: var(--ink);
+  font-size: 14px;
+  margin: 0;
+}
+
+.tour-plan-row {
+  cursor: default;
+}
+
+.tour-plan-row .tour-plan-num {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: white;
+  font-size: 12px;
+  font-weight: 800;
+  vertical-align: 2px;
+}
+
+.tour-plan-note {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  margin: 0;
+}
+
 .favorite-row div {
   display: grid;
   gap: 3px;

@@ -7,6 +7,7 @@ import {
 } from "./nearby.js";
 import { applyFacilityEvidence, getFacilityEvidence, getVerifiedFeatures, getMissingEvidenceFields, isFitnessFacility, splitPostalCodeFromAddress } from "./facility-evidence.js";
 import { phraseHtml, longestPhraseRun } from "./phrase.js";
+import { buildTourPlan } from "./tour-plan.js";
 
 const STORAGE_KEY = "saincho-state-v1";
 const LEGACY_STORAGE_KEY = "yuincho-state-v1";
@@ -828,6 +829,7 @@ let celebrationTimer = 0;
 let onboardingIndex = 0;
 // 「都道府県制覇を開く」の達成は保存キーを持たないため、このセッション内で開いたかどうかだけを覚える
 let conquestOpenedThisSession = false;
+let tourPlanVisible = false;
 let rankingSyncTimer = 0;
 let rankingPollTimer = 0;
 let searchRenderTimer = 0;
@@ -956,6 +958,8 @@ const el = {
   leaderboardSyncButton: document.querySelector("#leaderboardSyncButton"),
   favoritesList: document.querySelector("#favoritesList"),
   wishlistList: document.querySelector("#wishlistList"),
+  tourPlanPanel: document.querySelector("#tourPlanPanel"),
+  tourPlanBody: document.querySelector("#tourPlanBody"),
   shopGrid: document.querySelector("#shopGrid"),
   questPanel: document.querySelector("#questPanel"),
   gearCategoryStrip: document.querySelector("#gearCategoryStrip"),
@@ -1723,6 +1727,19 @@ function bindEvents() {
     }
     if (button.dataset.action === "open-filter-wishlist") {
       openExploreWithFilter("wishlist");
+      return;
+    }
+    if (button.dataset.action === "build-tour-plan") {
+      tourPlanVisible = !tourPlanVisible;
+      renderTourPlan();
+      if (tourPlanVisible) {
+        track("tour_plan_build", { count: getWishlistFacilities().length });
+        el.tourPlanPanel?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      return;
+    }
+    if (button.dataset.action === "copy-tour-plan") {
+      copyTourPlanText();
       return;
     }
     if (button.dataset.action === "open-filter-favorite") {
@@ -6517,6 +6534,7 @@ function renderWishlistPanel() {
         <span>施設カードの「行きたい」を押すと、ここに残ります。</span>
       </div>
     `;
+    renderTourPlan();
     return;
   }
   el.wishlistList.innerHTML = wishlist.slice(0, 12).map((facility) => `
@@ -6529,6 +6547,63 @@ function renderWishlistPanel() {
       <button class="ghost-button wishlist-panel-remove is-active" type="button" data-action="wishlist" data-id="${escapeAttr(facility.id)}" aria-pressed="true">行きたい済み</button>
     </article>
   `).join("");
+  renderTourPlan();
+}
+
+function getCurrentTourPlan() {
+  return buildTourPlan(getWishlistFacilities(), PREFECTURES.map((pref) => pref.name));
+}
+
+function renderTourPlan() {
+  if (!el.tourPlanPanel || !el.tourPlanBody) return;
+  const wishlist = getWishlistFacilities();
+  el.tourPlanPanel.hidden = !tourPlanVisible || !wishlist.length;
+  if (el.tourPlanPanel.hidden) return;
+  const plan = getCurrentTourPlan();
+  const summary = plan.locatedStops > 1
+    ? `全${plan.totalStops}件・${plan.groups.length}県、移動距離の目安は合計約${Math.round(plan.totalDistanceKm)}km（直線距離）`
+    : `全${plan.totalStops}件・${plan.groups.length}県（座標のある施設が少ないため、距離順は一部のみ）`;
+  el.tourPlanBody.innerHTML = `
+    <p class="tour-plan-summary">${escapeHtml(summary)}</p>
+    ${plan.groups.map((group) => `
+      <div class="tour-plan-group">
+        <h4>${escapeHtml(group.prefecture)}（${group.stops.length}件）</h4>
+        ${group.stops.map((stop, index) => `
+          <article class="favorite-row tour-plan-row">
+            <div>
+              <strong><span class="tour-plan-num">${index + 1}</span><a class="facility-title-link" href="${escapeAttr(getFacilityDetailPath(stop.facility))}">${escapeHtml(stop.facility.name)}</a></strong>
+              <span>${escapeHtml(getFacilityMeta(stop.facility))}${Number.isFinite(stop.legKm) ? ` ・ 前の施設から約${stop.legKm < 10 ? stop.legKm.toFixed(1) : Math.round(stop.legKm)}km` : ""}</span>
+            </div>
+            ${renderMapRouteLink(stop.facility, { compact: true })}
+          </article>
+        `).join("")}
+      </div>
+    `).join("")}
+    <p class="tour-plan-note">県の中では、座標のある施設同士が近くなる順に並べています。距離は直線距離の目安です。</p>
+  `;
+}
+
+function buildTourPlanText() {
+  const plan = getCurrentTourPlan();
+  const lines = ["【サ印帳】行きたい巡回プラン"];
+  for (const group of plan.groups) {
+    lines.push(`■ ${group.prefecture}（${group.stops.length}件）`);
+    group.stops.forEach((stop, index) => {
+      lines.push(`${index + 1}. ${stop.facility.name}`);
+    });
+  }
+  lines.push("https://saincho-sauna-stamp-rally.pages.dev");
+  return lines.join("\n");
+}
+
+async function copyTourPlanText() {
+  try {
+    await navigator.clipboard.writeText(buildTourPlanText());
+    showToast("巡回プランをコピーしました");
+    track("tour_plan_copy", { count: getWishlistFacilities().length });
+  } catch {
+    showToast("コピーできませんでした");
+  }
 }
 
 function renderSameshiPage() {
