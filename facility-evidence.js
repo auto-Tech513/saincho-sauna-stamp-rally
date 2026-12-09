@@ -156558,7 +156558,231 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       }
     ]
   },
-
+  {
+    "ids": [
+      "si-6351"
+    ],
+    "name": "一の俣温泉グランドホテル",
+    "officialUrl": "https://ichinomata.co.jp/grand/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒750-0403 山口県下関市豊田町一の俣",
+        "sourceUrl": "https://ichinomata.co.jp/grand/spa/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "083-768-0321",
+        "sourceUrl": "https://ichinomata.co.jp/grand/spa/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 8:00～21:00（最終受付20:00）。土曜日・祝日・GW・お盆・年末年始は8:00～17:00（最終受付16:00）",
+        "sourceUrl": "https://ichinomata.co.jp/grand/spa/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "日帰り入浴 大人1,150円、3歳以上～小学生600円",
+        "sourceUrl": "https://ichinomata.co.jp/grand/spa/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3802"
+    ],
+    "name": "オーベルジュ内子",
+    "officialUrl": "https://auberge-uchiko.com/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "電話",
+        "value": "0893-44-6565",
+        "sourceUrl": "https://auberge-uchiko.com/free/onsen",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "日帰り入浴 11:00～20:30（最終入場20:00）",
+        "sourceUrl": "https://auberge-uchiko.com/free/onsen",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日",
+        "sourceUrl": "https://auberge-uchiko.com/free/onsen",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "町外大人1,000円、町外子供（3～12才）500円、町内大人600円、町内子供400円、町内高齢者（65才～）400円",
+        "sourceUrl": "https://auberge-uchiko.com/free/onsen",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "入れ墨・タトゥーの入っている方や泥酔されている方のご利用はお断り",
+        "sourceUrl": "https://auberge-uchiko.com/free/onsen",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6445"
+    ],
+    "name": "白鳥温泉下湯",
+    "officialUrl": "https://www.city.ebino.lg.jp/kanko/onsen_shukuhaku/3164.html",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "電話",
+        "value": "0984-33-3611",
+        "sourceUrl": "https://www.city.ebino.lg.jp/kanko/onsen_shukuhaku/3164.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴 7:00～20:00（貸切風呂は9:00から）",
+        "sourceUrl": "https://www.city.ebino.lg.jp/kanko/onsen_shukuhaku/3164.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第3火曜日（祝日等により変更あり）",
+        "sourceUrl": "https://www.city.ebino.lg.jp/kanko/onsen_shukuhaku/3164.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "単純温泉",
+        "sourceUrl": "https://www.city.ebino.lg.jp/kanko/onsen_shukuhaku/3164.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78560"
+    ],
+    "name": "The Wave",
+    "officialUrl": "https://thewave.matatabini.com/",
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒311-2113 茨城県鉾田市上幡木1616-13",
+        "sourceUrl": "https://thewave.matatabini.com/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "050-7118-6872",
+        "sourceUrl": "https://thewave.matatabini.com/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "1日1組限定の一棟貸し（宿泊者のみ）。サウナは水着で利用",
+        "sourceUrl": "https://thewave.matatabini.com/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-78945"
+    ],
+    "name": "クリスタルプラザ",
+    "officialUrl": "https://www.crystal-plaza.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "茨城県ひたちなか市勝田中央3-4",
+        "sourceUrl": "https://www.crystal-plaza.co.jp/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "029-275-1111",
+        "sourceUrl": "https://www.crystal-plaza.co.jp/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-1487"
+    ],
+    "name": "天然温泉 花鳥風月",
+    "officialUrl": "https://www.saiboku.co.jp/kachofugetsu/",
+    "features": [
+      "温泉付き",
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "営業時間",
+        "value": "10:00～22:00（最終受付21:00）",
+        "sourceUrl": "https://www.saiboku.co.jp/kachofugetsu/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）平日1,080円・土日祝1,280円、小人（3歳〜小学生）平日650円・土日祝750円",
+        "sourceUrl": "https://www.saiboku.co.jp/kachofugetsu/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "入れ墨・タトゥー・ボディペインティングのある方は入館不可",
+        "sourceUrl": "https://www.saiboku.co.jp/kachofugetsu/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80422"
+    ],
+    "name": "3S HOTEL ATSUGI",
+    "officialUrl": "https://www.dd-holdings.jp/brands/3S_HOTEL_ATSUGI/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "神奈川県厚木市泉町2-4",
+        "sourceUrl": "https://www.dd-holdings.jp/brands/3S_HOTEL_ATSUGI/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "046-229-5300",
+        "sourceUrl": "https://www.dd-holdings.jp/brands/3S_HOTEL_ATSUGI/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "宿泊のほか日帰りでもサウナ利用可",
+        "sourceUrl": "https://www.dd-holdings.jp/brands/3S_HOTEL_ATSUGI/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  }
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
