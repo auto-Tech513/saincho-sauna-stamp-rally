@@ -155989,6 +155989,78 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "ids": [
+      "kyoto-user-k0uymp"
+    ],
+    "name": "改進浴場",
+    "officialUrl": "https://1-world.wixsite.com/kaishinyokujo/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85",
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "京都市伏見区竹田狩賀町131番地",
+        "sourceUrl": "https://www.city.kyoto.lg.jp/tokei/page/0000290166.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "075-603-0065",
+        "sourceUrl": "https://www.city.kyoto.lg.jp/tokei/page/0000290166.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "16:00～22:00（入場21:30まで）",
+        "sourceUrl": "https://1-world.wixsite.com/kaishinyokujo/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜日",
+        "sourceUrl": "https://1-world.wixsite.com/kaishinyokujo/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "大人（高校生以上）550円・中学生400円・小学生200円・未就学児100円",
+        "sourceUrl": "https://1-world.wixsite.com/kaishinyokujo/%E5%96%B6%E6%A5%AD%E6%A1%88%E5%86%85",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-okayama-3631"
+    ],
+    "name": "湯原ふれあい交流センター 湯本温泉館",
+    "officialUrl": "https://www.city.maniwa.lg.jp/soshiki/60/2653.html",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "岡山県真庭市湯原温泉23-2",
+        "sourceUrl": "https://www.maniwa.or.jp/web/?c=spot-2&pk=3326",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "アルカリ性単純温泉",
+        "sourceUrl": "https://www.maniwa.or.jp/web/?c=spot-2&pk=3326",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:00（最終受付20:30）",
+        "sourceUrl": "https://www.city.maniwa.lg.jp/soshiki/60/2653.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
   }
 ];
 
