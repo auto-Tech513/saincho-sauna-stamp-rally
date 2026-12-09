@@ -157943,7 +157943,36 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
-  }
+  },
+  {
+    "ids": [
+      "st-akita-1299"
+    ],
+    "name": "仙北市民浴場 東風の湯",
+    "officialUrl": "https://www.heart-herb.co.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "秋田県仙北市田沢湖生保内字武蔵野111-8",
+        "sourceUrl": "https://www.heart-herb.co.jp/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0187-43-2133",
+        "sourceUrl": "https://www.heart-herb.co.jp/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業状況",
+        "value": "臨時休業中（公式サイトの告知。再開の際にお知らせするとしている）",
+        "sourceUrl": "https://www.heart-herb.co.jp/",
+        "checkedAt": "2026-12-09"
+      }
+    , {"label":"施設営業時間","value":"7:00～21:00（受付20:00まで）8月13日(お盆)・大晦日は7:00～18:00（受付17:00まで）","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-10-19"}, {"label":"休館日","value":"第２・第４水曜日","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-10-19"}, {"label":"料金","value":"大人500円、中学生300円、小学生以下（12歳以下）無料お得な入浴回数券も販売しております。","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-10-19"}]
+  },
+
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
