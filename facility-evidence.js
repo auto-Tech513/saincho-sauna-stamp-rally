@@ -3748,7 +3748,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["温泉付き", "サ飯あり"],
     facts: [
       factNov14("設備", "タワーサウナ（段差ごとに三段階の温度）、岩盤浴（翡翠房・ゲルマニウム房・岩塩房）、炭酸泉・露天風呂・シルク湯", "https://www.magonoyu.com/"),
-     {"label":"住所","value":"岐阜県関市倉知516番地 マーゴシネマ館東","sourceUrl":"https://www.magonoyu.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0575-21-4126","sourceUrl":"https://www.magonoyu.com/","checkedAt":"2026-12-06"}],
+     {"label":"住所","value":"岐阜県関市倉知516番地 マーゴシネマ館東","sourceUrl":"https://www.magonoyu.com/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0575-21-4126","sourceUrl":"https://www.magonoyu.com/","checkedAt":"2026-12-06"}, {"label":"料金","value":"大人（中学生以上）平日850円／祝土日950円","sourceUrl":"https://www.magonoyu.com/info","checkedAt":"2026-12-09"}],
   },
   {
     ids: ["manual-gifu-ogaki-yunoshiro"], name: "大垣天然温泉 湯の城", officialUrl: "https://www.p-castle.co.jp/yunoshiroogaki/",
@@ -4536,7 +4536,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     facts: [
       factNov14("設備", "サウナ付きの大浴場あり（男性用のみ）", "https://b-l.jp/"),
       factNov14("利用条件", "大浴場・サウナは男性用のみ", "https://b-l.jp/"),
-     {"label":"住所","value":"〒511-0911 三重県桑名市額田317","sourceUrl":"https://b-l.jp/","checkedAt":"2026-12-05"}],
+     {"label":"住所","value":"〒511-0911 三重県桑名市額田317","sourceUrl":"https://b-l.jp/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"入浴利用者のサウナ（男性用）17:00～20:00","sourceUrl":"https://b-l.jp/kinou","checkedAt":"2026-12-09"}, {"label":"料金","value":"入浴利用者 400円（税込）","sourceUrl":"https://b-l.jp/kinou","checkedAt":"2026-12-09"}],
   },
   {
     ids: ["manual-mie-sunpia-iga", "si-2976"], name: "ヒルホテル サンピア伊賀", officialUrl: "https://www.hh-sunpia-iga.co.jp/",
@@ -19765,7 +19765,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.shimashimahouse.com/",
       "checkedAt": "2026-11-26"
     }
-  , {"label":"住所","value":"長野県松本市波田3008","sourceUrl":"https://www.shimashimahouse.com/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"13:00 - 23:00","sourceUrl":"https://coubic.com/shimashima-sauna","checkedAt":"2026-12-06"}]
+  , {"label":"住所","value":"長野県松本市波田3008","sourceUrl":"https://www.shimashimahouse.com/","checkedAt":"2026-12-04"}, {"label":"営業時間","value":"13:00 - 23:00","sourceUrl":"https://coubic.com/shimashima-sauna","checkedAt":"2026-12-06"}, {"label":"利用条件","value":"完全貸切プライベートサウナ。日帰りでサウナのみの利用も可","sourceUrl":"https://www.shimashimahouse.com/sauna","checkedAt":"2026-12-09"}]
 },
 {
   "ids": [
@@ -157943,8 +157943,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
-  },
-
+  }
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
