@@ -46864,7 +46864,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://ojirotomarlo.com/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"兵庫県美方郡香美町小代区茅野455","sourceUrl":"https://ojirotomarlo.com/","checkedAt":"2026-12-05"}]
+  , {"label":"住所","value":"兵庫県美方郡香美町小代区茅野455","sourceUrl":"https://ojirotomarlo.com/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"築140年の蔵を改装した蔵サウナは完全貸切のプライベートサウナ","sourceUrl":"https://ojirotomarlo.com/","checkedAt":"2026-12-09"}]
 },
 {
   "ids": [
@@ -49334,7 +49334,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://sauna-mizumoto-koumuten.jp/",
       "checkedAt": "2026-11-28"
     }
-  , {"label":"住所","value":"〒910-0804 福井県福井市高木中央1丁目406","sourceUrl":"https://sauna-mizumoto-koumuten.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0120-502-711","sourceUrl":"https://sauna-mizumoto-koumuten.jp/","checkedAt":"2026-12-06"}]
+  , {"label":"住所","value":"〒910-0804 福井県福井市高木中央1丁目406","sourceUrl":"https://sauna-mizumoto-koumuten.jp/","checkedAt":"2026-12-06"}, {"label":"電話","value":"0120-502-711","sourceUrl":"https://sauna-mizumoto-koumuten.jp/","checkedAt":"2026-12-06"}, {"label":"営業時間","value":"9:00～19:00（最終受付17:00）","sourceUrl":"https://sauna-mizumoto-koumuten.jp/privatesauna/","checkedAt":"2026-12-09"}, {"label":"定休日","value":"水曜日","sourceUrl":"https://sauna-mizumoto-koumuten.jp/privatesauna/","checkedAt":"2026-12-09"}]
 },
 {
   "ids": [
@@ -51896,7 +51896,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "http://www.tyuraku.com",
       "checkedAt": "2026-11-29"
     }
-  ]
+  , {"label":"料金","value":"大人（中学生以上）平日950円／土・日・祝1,200円","sourceUrl":"https://tyuraku.com/usage-guide/","checkedAt":"2026-12-09"}]
 },
 {
   "ids": [
@@ -157943,7 +157943,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
-  }
+  },
+
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
