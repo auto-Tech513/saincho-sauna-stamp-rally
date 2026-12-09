@@ -156782,6 +156782,364 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-4390"
+    ],
+    "name": "猿投温泉 金泉の湯",
+    "officialUrl": "https://sanageonsen.p-castle.co.jp/kinsenyu",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "愛知県豊田市加納町馬道通21",
+        "sourceUrl": "https://sanageonsen.p-castle.co.jp/kinsenyu",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0565-45-5800",
+        "sourceUrl": "https://sanageonsen.p-castle.co.jp/kinsenyu",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "天然ラドン泉",
+        "sourceUrl": "https://sanageonsen.p-castle.co.jp/kinsenyu",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7445"
+    ],
+    "name": "エクシブ鳥羽",
+    "officialUrl": "https://www.rtg.jp/hotels/xiv/toba/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒517-0021 三重県鳥羽市安楽島町字ニエ212-1（本館）",
+        "sourceUrl": "https://www.rtg.jp/hotels/xiv/toba/guide/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0599-26-4411（本館）",
+        "sourceUrl": "https://www.rtg.jp/hotels/xiv/toba/guide/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "ナトリウム-炭酸水素塩・塩化物温泉（低張性アルカリ性温泉）",
+        "sourceUrl": "https://www.rtg.jp/ebook/resort_information/pageindices/index18.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "宿泊時のみ利用可（入湯税別途）",
+        "sourceUrl": "https://www.rtg.jp/ebook/resort_information/pageindices/index18.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-6562"
+    ],
+    "name": "エクシブ白浜アネックス",
+    "officialUrl": "https://www.rtg.jp/hotels/xiv/shira/facility/ax_spa/",
+    "features": [],
+    "facts": [
+      {
+        "label": "利用条件",
+        "value": "宿泊者のみ利用可（外来利用不可）",
+        "sourceUrl": "https://www.rtg.jp/hotels/xiv/shira/facility/ax_spa/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5705"
+    ],
+    "name": "エクシブ琵琶湖",
+    "officialUrl": "https://rtg.jp/hotels/xiv/biwa/guide/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒521-0004 滋賀県米原市磯1477-2",
+        "sourceUrl": "https://rtg.jp/hotels/xiv/biwa/guide/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0749-52-6111",
+        "sourceUrl": "https://rtg.jp/hotels/xiv/biwa/guide/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5985"
+    ],
+    "name": "テルサスポーツクラブ",
+    "officialUrl": "https://www.matsue-terrsa.jp/",
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒690-0003 島根県松江市朝日町478-18 松江テルサ5F",
+        "sourceUrl": "https://www.matsue-terrsa.jp/%E3%83%86%E3%83%AB%E3%82%B5%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%AF%E3%83%A9%E3%83%96/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0852-59-5770",
+        "sourceUrl": "https://www.matsue-terrsa.jp/%E3%83%86%E3%83%AB%E3%82%B5%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%AF%E3%83%A9%E3%83%96/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴使用時間 火〜土 9:30〜21:30／日・祝 10:00〜18:00",
+        "sourceUrl": "https://www.matsue-terrsa.jp/%E3%83%86%E3%83%AB%E3%82%B5%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%AF%E3%83%A9%E3%83%96/%E6%96%BD%E8%A8%AD%E6%A1%88%E5%86%85-%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "月曜・お盆・年末年始",
+        "sourceUrl": "https://www.matsue-terrsa.jp/%E3%83%86%E3%83%AB%E3%82%B5%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%AF%E3%83%A9%E3%83%96/%E3%83%88%E3%83%83%E3%83%97%E3%83%9A%E3%83%BC%E3%82%B8",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "ビジター お風呂（15歳以上）1回800円／中学生700円／4歳以上小学6年生まで500円",
+        "sourceUrl": "https://www.matsue-terrsa.jp/%E3%83%86%E3%83%AB%E3%82%B5%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%AF%E3%83%A9%E3%83%96/%E3%83%86%E3%83%AB%E3%82%B9%E3%83%9D%E6%96%99%E9%87%91%E6%A1%88%E5%86%85",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "会員のほかビジター（一般）利用可",
+        "sourceUrl": "https://www.matsue-terrsa.jp/%E3%83%86%E3%83%AB%E3%82%B5%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%AF%E3%83%A9%E3%83%96/%E3%83%86%E3%83%AB%E3%82%B9%E3%83%9D%E6%96%99%E9%87%91%E6%A1%88%E5%86%85",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-88326"
+    ],
+    "name": "LIT SHIMANAMI",
+    "officialUrl": "https://lit-shimanami.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒722-2402 広島県尾道市瀬戸田町宮原1509-9",
+        "sourceUrl": "https://lit-shimanami.com/access",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "サウナは宿泊者専用貸切枠とデイユースプラン利用者の貸切枠（いずれも事前予約制）",
+        "sourceUrl": "https://lit-shimanami.com/event/492",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-81679"
+    ],
+    "name": "TSUBAKI BASE",
+    "officialUrl": "https://www.tsubakibase.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "利用条件",
+        "value": "ゲストハウスにバレルサウナを完備し、日帰り利用も可能（運営会社KIHAL公式）",
+        "sourceUrl": "https://kihal.jp/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3550"
+    ],
+    "name": "門入カメリア温泉",
+    "officialUrl": "https://spa-kameria.com/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒769-2321 香川県さぬき市寒川町石田東甲2988-1",
+        "sourceUrl": "https://spa-kameria.com/onsen/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0879-43-2566",
+        "sourceUrl": "https://spa-kameria.com/onsen/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日10:00〜21:00、土・日・祝祭日10:00〜22:00",
+        "sourceUrl": "https://spa-kameria.com/onsen/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週木曜日",
+        "sourceUrl": "https://spa-kameria.com/onsen/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "大人680円（2026年7月3日改定後。高齢者460円、身障者・子供360円）",
+        "sourceUrl": "https://spa-kameria.com/event-news/news/bathing-fee-revision/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3618"
+    ],
+    "name": "清正乃湯",
+    "officialUrl": "http://www.kiyomasanoyu.com/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒794-0066 愛媛県今治市高橋甲1350-1",
+        "sourceUrl": "http://www.kiyomasanoyu.com/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0898-34-0034",
+        "sourceUrl": "http://www.kiyomasanoyu.com/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "本館 10:00〜23:00（22:30札止め）",
+        "sourceUrl": "http://www.kiyomasanoyu.com/facility",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "本館 大人（中学生以上）1回券800円、小人（1歳〜小学生）500円（温泉・プール共通料金）",
+        "sourceUrl": "http://www.kiyomasanoyu.com/page12",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4890"
+    ],
+    "name": "公園の湯",
+    "officialUrl": "https://www.kosodate.pref.gifu.lg.jp/?act=shop_detail&id=18182",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "岐阜県岐阜市木挽町37",
+        "sourceUrl": "https://www.kosodate.pref.gifu.lg.jp/?act=shop_detail&id=18182",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "058-264-2387",
+        "sourceUrl": "https://www.kosodate.pref.gifu.lg.jp/?act=shop_detail&id=18182",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5756"
+    ],
+    "name": "いわみ温泉 霧の湯",
+    "officialUrl": "https://www.kankou-shimane.com/destination/20495",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "電話",
+        "value": "0855-95-3505",
+        "sourceUrl": "https://www.kankou-shimane.com/destination/20495",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～21:00（最終受付20:00）",
+        "sourceUrl": "https://www.kankou-shimane.com/destination/20495",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "火曜日（火曜祝日の場合は水曜休み）、その他臨時休業あり",
+        "sourceUrl": "https://www.kankou-shimane.com/destination/20495",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "単純温泉",
+        "sourceUrl": "https://www.kankou-shimane.com/destination/20495",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-81094"
+    ],
+    "name": "ひなせ天然温泉 星乃湯（Villa Stella リゾート）",
+    "officialUrl": "https://villastella.jp/spa/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒701-3204 岡山県備前市日生町日生641-3",
+        "sourceUrl": "https://villastella.jp/spa/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "含弱放射能−カルシウム・ナトリウム塩化物冷鉱泉",
+        "sourceUrl": "https://villastella.jp/spa/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "日帰り温泉 11:00～14:00、予約制",
+        "sourceUrl": "https://villastella.jp/spa/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
   }
 ];
 
