@@ -157763,6 +157763,46 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-101536"
+    ],
+    "name": "THE TRAILERHOUSE VILLAGE 呼子 SEASIDE",
+    "officialUrl": "https://rv-camp.com/yobuko/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒847-0304 佐賀県唐津市呼子町殿ノ浦552-12",
+        "sourceUrl": "https://rv-camp.com/yobuko/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "バレルサウナはRVキャンプ宿泊の利用特典として同乗者含む全員無料、水着着用で利用",
+        "sourceUrl": "https://rv-camp.com/yobuko/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-7487"
+    ],
+    "name": "平山旅館",
+    "officialUrl": "https://iki.co.jp/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "利用条件",
+        "value": "繁忙期は日帰り入浴を断る場合あり",
+        "sourceUrl": "https://iki.co.jp/sennen-yu.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
   }
 ];
 
