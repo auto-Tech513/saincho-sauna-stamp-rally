@@ -56460,7 +56460,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://yokote.co.jp/annex",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"サウナ 12:00～22:00","sourceUrl":"https://yokote.co.jp/annex/hours","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -59023,7 +59023,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.arc-sugoisauna.jp",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"11:00～翌6:00","sourceUrl":"https://www.arc-sugoisauna.jp/","checkedAt":"2026-12-09"}, {"label":"定休日","value":"なし（臨時メンテナンス・休館の場合あり）","sourceUrl":"https://www.arc-sugoisauna.jp/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -60234,7 +60234,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://samson-hotel.jp/",
         "checkedAt": "2026-11-29"
       }
-    , {"label":"住所","value":"長崎県平戸市田平町野田免210-6","sourceUrl":"https://samson-hotel.jp/","checkedAt":"2026-12-05"}]
+    , {"label":"住所","value":"長崎県平戸市田平町野田免210-6","sourceUrl":"https://samson-hotel.jp/","checkedAt":"2026-12-05"}, {"label":"料金","value":"入浴料 大人1,000円・小学生500円・乳幼児無料","sourceUrl":"https://samson-hotel.jp/spa/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -60330,7 +60330,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.livemax-resort.com/shizuoka/atami-ocean",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"日帰り入浴 8:00～11:00（最終受付10:30）・15:00～24:00（最終受付22:00）","sourceUrl":"https://www.livemax-resort.com/shizuoka/atami-ocean/hotspring/","checkedAt":"2026-12-09"}, {"label":"料金","value":"日帰り入浴 一般（タオルなし）大人1,500円","sourceUrl":"https://www.livemax-resort.com/shizuoka/atami-ocean/hotspring/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -60794,7 +60794,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.komorebi.spa",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"9:00～25:00（最終入館24:00）","sourceUrl":"https://www.komorebi.spa/","checkedAt":"2026-12-09"}, {"label":"料金","value":"入館料 大人 月～金980円・土日祝1,180円（2026年12月20日まで。12月21日から月～金1,080円・土日祝1,280円）","sourceUrl":"https://www.komorebi.spa/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -60906,7 +60906,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://nanasegawa-garden.com",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"10:00～21:00","sourceUrl":"https://nanasegawa-garden.com/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -61278,7 +61278,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.centurion-hotel.com/ueno-sta",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"日帰り90分コース（平日限定）1,600円（税込）／日帰り60分コース（土日祝）1,600円（税込）","sourceUrl":"https://www.centurion-hotel.com/ueno-sta/spend/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -61306,7 +61306,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/nono_kumamoto/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 15:00～翌朝10:00（サウナは深夜1:00～早朝5:00は利用休止）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/nono_kumamoto/spa/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -66336,7 +66336,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "http://sakudaira.ikenotaira-resort.co.jp/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"入浴時間 6:00～24:00（最終受付23:30）","sourceUrl":"https://sakudaira.ikenotaira-resort.co.jp/spa/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -157943,8 +157943,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
-  },
-
+  }
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
