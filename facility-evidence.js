@@ -157873,6 +157873,76 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-3815"
+    ],
+    "name": "いやっし〜土佐",
+    "officialUrl": "https://www.city.tosa.lg.jp/iyasshi/facility.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業時間",
+        "value": "火～土曜日 12:30～20:30（最終入場19:45）／日曜・祝日 10:30～18:30（最終入場17:45）",
+        "sourceUrl": "https://www.city.tosa.lg.jp/iyasshi/guide.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日（祝日の場合はその翌日、祝日が連続する場合は直後の平日）、年末年始（12月30日～1月3日）",
+        "sourceUrl": "https://www.city.tosa.lg.jp/iyasshi/guide.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "プール・温浴施設・トレーニング室の個人利用料 一般500円（構成市町村）／600円（その他）、中・高校生300円／400円、小学生以下200円／300円",
+        "sourceUrl": "https://www.city.tosa.lg.jp/iyasshi/guide.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-10328"
+    ],
+    "name": "ヘルストン温泉 元気風呂",
+    "officialUrl": "https://www.city.aki.kochi.jp/kosodate/info/dtl.php?hdnKey=8315",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "営業状況",
+        "value": "現在休業中（安芸市公式ページに「元気風呂 ※現在休業中です。」と記載）",
+        "sourceUrl": "https://www.city.aki.kochi.jp/kosodate/info/dtl.php?hdnKey=8315",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "住所",
+        "value": "高知県安芸市寿町1-7 安芸市健康ふれあいセンター「元気館」南館",
+        "sourceUrl": "https://www.city.aki.kochi.jp/kosodate/info/dtl.php?hdnKey=8315",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "午後3時～午後8時",
+        "sourceUrl": "https://www.city.aki.kochi.jp/kosodate/info/dtl.php?hdnKey=8315",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日、1月1日～3日",
+        "sourceUrl": "https://www.city.aki.kochi.jp/kosodate/info/dtl.php?hdnKey=8315",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "中学生以上450円／小学生150円／小学生未満60円",
+        "sourceUrl": "https://www.city.aki.kochi.jp/kosodate/info/dtl.php?hdnKey=8315",
+        "checkedAt": "2026-12-09"
+      }
+    ]
   }
 ];
 
