@@ -156191,6 +156191,182 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-yamagata-701"
+    ],
+    "name": "高畠町太陽館",
+    "officialUrl": "https://takahata.info/taiyokan/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒999-2173 山形県東置賜郡高畠町大字山崎200-1",
+        "sourceUrl": "https://takahata.info/taiyokan/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0238-57-4177",
+        "sourceUrl": "https://takahata.info/taiyokan/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉 7:00～22:00（受付終了21:30）。冬期間は7:30～21:30（受付終了21:00）",
+        "sourceUrl": "https://takahata.info/taiyokan/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第2月曜日（祝日の場合はその翌日）",
+        "sourceUrl": "https://takahata.info/taiyokan/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "アルカリ性単純温泉",
+        "sourceUrl": "https://takahata.info/taiyokan/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業状況",
+        "value": "温泉施設改修のため、令和9年2月15日～3月14日は太陽館温泉を営業休止（公式お知らせ）。3月15日から通常営業",
+        "sourceUrl": "https://takahata.info/log/?l=422323",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-fukui-1474"
+    ],
+    "name": "越前温泉 漁火",
+    "officialUrl": "https://www.town-echizen.jp/spot/spot01Detail.php?id=335",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒916-0422 福井県丹生郡越前町厨71-335-1",
+        "sourceUrl": "https://www.town-echizen.jp/spot/spot01Detail.php?id=335",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0778-37-2360",
+        "sourceUrl": "https://www.town-echizen.jp/spot/spot01Detail.php?id=335",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00～21:00（最終受付20:20）",
+        "sourceUrl": "https://www.town-echizen.jp/spot/spot01Detail.php?id=335",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週火曜日（夏休み期間中は無休、11月～3月は第2・第4火曜日）",
+        "sourceUrl": "https://www.town-echizen.jp/spot/spot01Detail.php?id=335",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "露天風呂漁火 大人（中学生以上）520円、小学生310円、幼児（3歳以上）200円",
+        "sourceUrl": "https://www.town-echizen.jp/spot/spot01Detail.php?id=335",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "ナトリウム・塩化物泉",
+        "sourceUrl": "https://www.town-echizen.jp/spot/spot01Detail.php?id=335",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-tokushima-9871"
+    ],
+    "name": "グランドエクシブ鳴門",
+    "officialUrl": "https://www.rtg.jp/hotels/xiv/naru/facility/gxiv_esthe/",
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒771-0376 徳島県鳴門市北灘町折野字上三津167-3",
+        "sourceUrl": "https://www.rtg.jp/hotels/xiv/naru/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "088-683-8111",
+        "sourceUrl": "https://www.rtg.jp/hotels/xiv/naru/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "スパ（大浴場）はエクシブ鳴門・サンクチュアリヴィラ＆ヴィラドゥーエ・ザ・ロッジの宿泊者のみ利用可。外来はエステ利用者のみ可",
+        "sourceUrl": "https://www.rtg.jp/hotels/xiv/naru/facility/gxiv_esthe/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-kanagawa-9852"
+    ],
+    "name": "KAMAKURA HOTEL",
+    "officialUrl": "https://www.trip-kamakura.com/stay-gurume/detail.php?id=116",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "神奈川県鎌倉市御成町12-27",
+        "sourceUrl": "https://www.trip-kamakura.com/stay-gurume/detail.php?id=116",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0467-55-5380",
+        "sourceUrl": "https://kamakurahotel.jp/sauna/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "サウナは完全貸し切り制のプライベート空間（お茶をテーマにしたサウナ）",
+        "sourceUrl": "https://www.trip-kamakura.com/stay-gurume/detail.php?id=116",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-fukuoka-3681"
+    ],
+    "name": "イズバ/IZBA",
+    "officialUrl": "https://izba-land.co.jp/company-overview/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒811-3513 福岡県宗像市上八2011-4",
+        "sourceUrl": "https://izba-land.co.jp/company-overview/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0940-62-1330",
+        "sourceUrl": "https://izba-land.co.jp/company-overview/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
   }
 ];
 
