@@ -6554,6 +6554,18 @@ function getCurrentTourPlan() {
   return buildTourPlan(getWishlistFacilities(), PREFECTURES.map((pref) => pref.name));
 }
 
+function buildTourGroupRouteUrl(group) {
+  const located = group.stops
+    .map((stop) => getFacilityCoordinate(stop.facility))
+    .filter(Boolean);
+  if (located.length < 2) return "";
+  const url = new URL("https://www.google.com/maps/dir/");
+  url.searchParams.set("api", "1");
+  url.searchParams.set("destination", located[located.length - 1]);
+  if (located.length > 2) url.searchParams.set("waypoints", located.slice(0, -1).join("|"));
+  return url.href;
+}
+
 function renderTourPlan() {
   if (!el.tourPlanPanel || !el.tourPlanBody) return;
   const wishlist = getWishlistFacilities();
@@ -6567,16 +6579,19 @@ function renderTourPlan() {
     <p class="tour-plan-summary">${escapeHtml(summary)}</p>
     ${plan.groups.map((group) => `
       <div class="tour-plan-group">
-        <h4>${escapeHtml(group.prefecture)}（${group.stops.length}件）</h4>
-        ${group.stops.map((stop, index) => `
+        <h4>${escapeHtml(group.prefecture)}（${group.stops.length}件）${buildTourGroupRouteUrl(group) ? ` <a class="tour-plan-route-link" href="${escapeAttr(buildTourGroupRouteUrl(group))}" target="_blank" rel="noreferrer">この県の巡回経路を地図で開く</a>` : ""}</h4>
+        ${group.stops.map((stop, index) => {
+          const status = FACILITY_STATUS[stop.facility.status];
+          return `
           <article class="favorite-row tour-plan-row">
             <div>
-              <strong><span class="tour-plan-num">${index + 1}</span><a class="facility-title-link" href="${escapeAttr(getFacilityDetailPath(stop.facility))}">${escapeHtml(stop.facility.name)}</a></strong>
+              <strong><span class="tour-plan-num">${index + 1}</span><a class="facility-title-link" href="${escapeAttr(getFacilityDetailPath(stop.facility))}">${escapeHtml(stop.facility.name)}</a>${status ? ` <span class="status-badge">${escapeHtml(status.badge)}</span>` : ""}</strong>
               <span>${escapeHtml(getFacilityMeta(stop.facility))}${Number.isFinite(stop.legKm) ? ` ・ 前の施設から約${stop.legKm < 10 ? stop.legKm.toFixed(1) : Math.round(stop.legKm)}km` : ""}</span>
             </div>
             ${renderMapRouteLink(stop.facility, { compact: true })}
           </article>
-        `).join("")}
+        `;
+        }).join("")}
       </div>
     `).join("")}
     <p class="tour-plan-note">県の中では、座標のある施設同士が近くなる順に並べています。距離は直線距離の目安です。</p>

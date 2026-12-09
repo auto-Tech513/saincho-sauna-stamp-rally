@@ -3678,6 +3678,13 @@ body {
   vertical-align: 2px;
 }
 
+.tour-plan-route-link {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: 8px;
+}
+
 .tour-plan-note {
   color: var(--muted);
   font-size: 12px;

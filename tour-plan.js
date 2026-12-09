@@ -5,8 +5,13 @@ import { haversineDistanceKm } from "./nearby.js";
 // 座標のない施設は、その県の末尾に入力順のまま置く（距離は付けない）。
 
 function hasUsableCoords(facility) {
-  const lat = Number(facility?.lat);
-  const lng = Number(facility?.lng);
+  const rawLat = facility?.lat;
+  const rawLng = facility?.lng;
+  // null・空文字は Number() で 0 に化けるため、座標なしとして明示的に弾く
+  if (rawLat === null || rawLat === undefined || rawLat === ""
+    || rawLng === null || rawLng === undefined || rawLng === "") return false;
+  const lat = Number(rawLat);
+  const lng = Number(rawLng);
   return Number.isFinite(lat) && Number.isFinite(lng)
     && lat >= -90 && lat <= 90 && lng >= -180 && lng <= 180;
 }

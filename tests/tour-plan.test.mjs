@@ -41,6 +41,18 @@ test("座標のない施設は末尾に距離なしで付く", () => {
   assert.equal(stops[2].legKm, null);
 });
 
+test("lat/lng が null や空文字の施設は座標なしとして扱う", () => {
+  const stops = orderTourStops([
+    { id: "null-coords", name: "null-coords", prefecture: "東京都", lat: null, lng: null },
+    { id: "empty-coords", name: "empty-coords", prefecture: "東京都", lat: "", lng: "" },
+    facility("a", "東京都", TOKYO.lat, TOKYO.lng),
+    facility("b", "東京都", 35.69, 139.70),
+  ]);
+  assert.deepEqual(stops.map((s) => s.facility.id), ["a", "b", "null-coords", "empty-coords"]);
+  assert.equal(stops[2].legKm, null);
+  assert.equal(stops[3].legKm, null);
+});
+
 test("空入力と県名なしでも壊れない", () => {
   const empty = buildTourPlan([], ["東京都"]);
   assert.deepEqual(empty.groups, []);
