@@ -606,6 +606,22 @@
           </section>
 
           <section class="visit-log-summary" id="visitLogSummary" aria-label="自分用サ活ログ"></section>
+
+          <section class="favorites-panel sauna-calendar-panel" id="saunaCalendarPanel" aria-label="サ活カレンダー">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">CALENDAR</p>
+                <h3>サ活カレンダー</h3>
+              </div>
+              <div class="sauna-calendar-nav">
+                <button class="ghost-button" type="button" data-action="calendar-prev">前月</button>
+                <strong id="saunaCalendarTitle"></strong>
+                <button class="ghost-button" type="button" data-action="calendar-next">翌月</button>
+              </div>
+            </div>
+            <div id="saunaCalendarBody"></div>
+            <div id="saunaCalendarDayDetail"></div>
+          </section>
           <section class="diagnosis-panel" id="diagnosisPanel" aria-label="巡り方診断" hidden></section>
           <section class="ai-consult-panel" id="aiConsultPanel" aria-label="AIへの相談用まとめ">
             <div class="panel-head">

@@ -9,6 +9,7 @@ import { applyFacilityEvidence, getFacilityEvidence, getVerifiedFeatures, getMis
 import { phraseHtml, longestPhraseRun } from "./phrase.js";
 import { buildTourPlan } from "./tour-plan.js";
 import { goalProgress, clampGoalStamps, clampGoalPrefs } from "./my-goal.js";
+import { buildCalendarMonth, localDateKey, shiftMonth } from "./sauna-calendar.js";
 
 const STORAGE_KEY = "saincho-state-v1";
 const LEGACY_STORAGE_KEY = "yuincho-state-v1";
@@ -831,6 +832,9 @@ let onboardingIndex = 0;
 // 「都道府県制覇を開く」の達成は保存キーを持たないため、このセッション内で開いたかどうかだけを覚える
 let conquestOpenedThisSession = false;
 let tourPlanVisible = false;
+const calendarToday = new Date();
+let calendarCursor = { year: calendarToday.getFullYear(), month: calendarToday.getMonth() + 1 };
+let calendarSelectedDate = "";
 let rankingSyncTimer = 0;
 let rankingPollTimer = 0;
 let searchRenderTimer = 0;
@@ -958,6 +962,10 @@ const el = {
   leaderboardUpdatedAt: document.querySelector("#leaderboardUpdatedAt"),
   leaderboardSyncButton: document.querySelector("#leaderboardSyncButton"),
   favoritesList: document.querySelector("#favoritesList"),
+  saunaCalendarPanel: document.querySelector("#saunaCalendarPanel"),
+  saunaCalendarTitle: document.querySelector("#saunaCalendarTitle"),
+  saunaCalendarBody: document.querySelector("#saunaCalendarBody"),
+  saunaCalendarDayDetail: document.querySelector("#saunaCalendarDayDetail"),
   myGoalPanel: document.querySelector("#myGoalPanel"),
   myGoalBody: document.querySelector("#myGoalBody"),
   myGoalEdit: document.querySelector("#myGoalEdit"),
@@ -1733,6 +1741,16 @@ function bindEvents() {
     }
     if (button.dataset.action === "open-filter-wishlist") {
       openExploreWithFilter("wishlist");
+      return;
+    }
+    if (button.dataset.action === "calendar-prev" || button.dataset.action === "calendar-next") {
+      calendarCursor = shiftMonth(calendarCursor.year, calendarCursor.month, button.dataset.action === "calendar-prev" ? -1 : 1);
+      renderSaunaCalendar();
+      return;
+    }
+    if (button.dataset.action === "calendar-day") {
+      calendarSelectedDate = button.dataset.date || "";
+      renderSaunaCalendar();
       return;
     }
     if (button.dataset.action === "edit-my-goal") {
@@ -6024,6 +6042,7 @@ function renderReviewCard(facility, review) {
 
 function renderStats() {
   renderMyGoal();
+  renderSaunaCalendar();
   const visitedTotal = Object.keys(state.visited).length;
   const prefectureTotal = Object.keys(countVisitedByPrefecture()).length;
   const wishlistTotal = Object.keys(state.wishlist).length;
@@ -6580,6 +6599,65 @@ function renderMyGoal() {
       <p>${progress.achieved ? "達成しました。おつかれさまです。次の目標もどうぞ。" : `あと${progress.remaining}${unit}で達成です。`}</p>
     </div>` : "";
   el.myGoalBody.innerHTML = row("湯数", "湯", stamps) + row("県数", "県", prefs);
+}
+
+function getCalendarActivity() {
+  const activity = new Map();
+  const push = (key, item) => {
+    if (!key) return;
+    if (!activity.has(key)) activity.set(key, []);
+    activity.get(key).push(item);
+  };
+  const byId = new Map(getFacilities({ includeFitness: true }).map((facility) => [facility.id, facility]));
+  for (const [id, entry] of Object.entries(state.visited)) {
+    const facility = byId.get(id);
+    if (!facility) continue;
+    const at = typeof entry === "string" ? entry : entry?.at;
+    push(localDateKey(at || ""), { facility, kind: "stamp" });
+  }
+  for (const [id, logs] of Object.entries(state.visitLogs)) {
+    const facility = byId.get(id);
+    if (!facility) continue;
+    for (const log of logs) push(log.date, { facility, kind: "log" });
+  }
+  return activity;
+}
+
+function renderSaunaCalendar() {
+  if (!el.saunaCalendarBody) return;
+  const activity = getCalendarActivity();
+  const counts = new Map([...activity].map(([key, items]) => [key, items.length]));
+  const cal = buildCalendarMonth(calendarCursor.year, calendarCursor.month, counts);
+  if (el.saunaCalendarTitle) el.saunaCalendarTitle.textContent = `${cal.year}年${cal.month}月`;
+  const todayKey = localDateKey(new Date().toISOString());
+  el.saunaCalendarBody.innerHTML = `
+    <table class="sauna-calendar">
+      <thead><tr>${["日", "月", "火", "水", "木", "金", "土"].map((d) => `<th scope="col">${d}</th>`).join("")}</tr></thead>
+      <tbody>
+      ${cal.weeks.map((week) => `<tr>${week.map((cell) => cell ? `<td><button type="button" class="sauna-calendar-day${cell.dateKey === todayKey ? " is-today" : ""}${cell.dateKey === calendarSelectedDate ? " is-selected" : ""}" data-action="calendar-day" data-date="${cell.dateKey}" aria-label="${cell.day}日${cell.count ? `、記録${cell.count}件` : ""}"><span>${cell.day}</span>${cell.count ? `<em>${cell.count}</em>` : ""}</button></td>` : "<td></td>").join("")}</tr>`).join("")}
+      </tbody>
+    </table>`;
+  renderSaunaCalendarDayDetail(activity);
+}
+
+function renderSaunaCalendarDayDetail(activity) {
+  if (!el.saunaCalendarDayDetail) return;
+  if (!calendarSelectedDate) {
+    el.saunaCalendarDayDetail.innerHTML = "";
+    return;
+  }
+  const items = (activity || getCalendarActivity()).get(calendarSelectedDate) || [];
+  if (!items.length) {
+    el.saunaCalendarDayDetail.innerHTML = `<p class="tour-plan-note">${escapeHtml(calendarSelectedDate)} の記録はありません。</p>`;
+    return;
+  }
+  el.saunaCalendarDayDetail.innerHTML = `<h4>${escapeHtml(calendarSelectedDate)} の記録</h4>` + items.map(({ facility, kind }) => `
+    <article class="favorite-row">
+      <div>
+        <strong><a class="facility-title-link" href="${escapeAttr(getFacilityDetailPath(facility))}">${escapeHtml(facility.name)}</a></strong>
+        <span>${kind === "stamp" ? "押印" : "サ活ログ"}</span>
+      </div>
+    </article>`).join("");
 }
 
 function renderWishlistPanel() {

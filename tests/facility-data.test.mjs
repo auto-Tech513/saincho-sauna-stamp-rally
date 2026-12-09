@@ -8,6 +8,7 @@ import * as evidence from "../facility-evidence.js";
 import * as nearby from "../nearby.js";
 import * as tourPlan from "../tour-plan.js";
 import * as myGoal from "../my-goal.js";
+import * as saunaCalendar from "../sauna-calendar.js";
 import { addressIssues, auditEvidence } from "../scripts/audit-facility-evidence.mjs";
 
 const source = (await readFile(new URL("../app.js", import.meta.url), "utf8"))
@@ -16,8 +17,9 @@ const source = (await readFile(new URL("../app.js", import.meta.url), "utf8"))
   .replace(/^import[^\n]*from "\.\/phrase.js";/m, "")
   .replace(/^import[^\n]*from "\.\/tour-plan.js";/m, "")
   .replace(/^import[^\n]*from "\.\/my-goal.js";/m, "")
+  .replace(/^import[^\n]*from "\.\/sauna-calendar.js";/m, "")
   .replace(/\ninit\(\);/, "\n");
-const context = vm.createContext({ ...evidence, ...nearby, ...tourPlan, ...myGoal, URL, URLSearchParams, crypto: webcrypto, performance, console, HTMLElement: class {}, MutationObserver: class { constructor(){} observe(){} disconnect(){} },
+const context = vm.createContext({ ...evidence, ...nearby, ...tourPlan, ...myGoal, ...saunaCalendar, URL, URLSearchParams, crypto: webcrypto, performance, console, HTMLElement: class {}, MutationObserver: class { constructor(){} observe(){} disconnect(){} },
   localStorage: { getItem: () => null }, location: { hostname: "localhost", pathname: "/", protocol: "http:", port: "8788" },
   window: { matchMedia: () => ({ matches: false }) }, document: { querySelector: () => ({}), querySelectorAll: () => [] } });
 vm.runInContext(source, context);
