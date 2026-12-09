@@ -66404,7 +66404,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotespa.net/hotels/gotemba/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 15:00～翌10:00（サウナのみ深夜1:00～早朝5:00は利用休止）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/gotemba/spa/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -66562,7 +66562,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/kagoshima/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 15:00～翌10:00（サウナのみ深夜1:00～早朝5:00は利用休止）","sourceUrl":"https://dormy-hotels.com/dormyinn/hotels/kagoshima/spa/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -66750,7 +66750,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.hotel-heritage.co.jp/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"入館料 大人（中学生以上）1日券 平日1,000円／土日祝日1,100円（2026年4月20日から）","sourceUrl":"https://www.hotel-heritage.co.jp/tokinoyuspa/facilities.html","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -67199,7 +67199,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://mercure-toyamatonami-resortandspa.jp/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 5:00～10:00（最終入場9:30）／15:00～24:00（最終入場23:30）","sourceUrl":"https://mercure-toyamatonami-resortandspa.jp/spa/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -67770,7 +67770,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.superhotel.co.jp/s_hotels/osakaspa/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"料金","value":"天然温泉のみ利用の場合 大人1,620円","sourceUrl":"https://www.superhotel.co.jp/special_2/osakaspa/spa.html","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -72106,7 +72106,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://mercure-sagakaratsu-resort.jp/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 6:00～10:00（最終入場9:45）／15:00～23:00（最終入場22:45）","sourceUrl":"https://mercure-sagakaratsu-resort.jp/spa/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -74683,7 +74683,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://mercure-miyagizao-resortandspa.jp/",
         "checkedAt": "2026-11-29"
       }
-    ]
+    , {"label":"営業時間","value":"大浴場 6:00～10:00（最終入場9:30）／15:00～23:00（最終入場22:30）","sourceUrl":"https://mercure-miyagizao-resortandspa.jp/spa/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -77405,7 +77405,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://mercure-urabandai-resortandspa.jp",
         "checkedAt": "2026-11-30"
       }
-    , ]
+    ,  {"label":"営業時間","value":"日帰り温泉 15:00～19:00（最終受付18:00）","sourceUrl":"https://mercure-urabandai-resortandspa.jp/plan/higaeri_onsen/","checkedAt":"2026-12-09"}, {"label":"料金","value":"日帰り温泉 大人 平日1,500円（税込）／土日祝日2,000円（税込）","sourceUrl":"https://mercure-urabandai-resortandspa.jp/plan/higaeri_onsen/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -82913,7 +82913,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.umehibiki.jp/hotspring/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"料金","value":"日帰り温泉 入浴料1,200円","sourceUrl":"https://www.umehibiki.jp/experience/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -90547,7 +90547,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://www.accordiahotel.com/onahama/",
         "checkedAt": "2026-11-30"
       }
-    ]
+    , {"label":"営業時間","value":"日帰り温泉 12:00～22:00（最終受付21:00）","sourceUrl":"https://www.accordiahotel.com/onahama/hot-spring/","checkedAt":"2026-12-09"}, {"label":"料金","value":"入泉料金 大人1,580円・小学生850円・未就学児無料","sourceUrl":"https://www.accordiahotel.com/onahama/hot-spring/","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -157943,7 +157943,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
-  }
+  },
+
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
