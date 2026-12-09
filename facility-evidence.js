@@ -123940,7 +123940,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://quals.jp/loylysauna",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"定休日","value":"年中無休（施設点検休業日あり）","sourceUrl":"https://quals.jp/loylysauna","checkedAt":"2026-12-09"}]
   },
   {
     "ids": [
@@ -157943,8 +157943,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
-  },
-
+  }
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
