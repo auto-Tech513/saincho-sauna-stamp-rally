@@ -157140,6 +157140,360 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-9830"
+    ],
+    "name": "あいらぶゆ",
+    "officialUrl": "https://www.miz-pharmacy.co.jp/mizugaie/41.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "佐賀県佐賀市水ヶ江1丁目2-22（みずがいえ 1F）",
+        "sourceUrl": "https://www.miz-pharmacy.co.jp/mizugaie/41.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0952-20-0183",
+        "sourceUrl": "https://www.miz-pharmacy.co.jp/mizugaie/41.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "月・火・木・金 14:00～21:00（受付終了20:00）／水・土 14:00～20:30（受付終了20:00）",
+        "sourceUrl": "https://www.miz-pharmacy.co.jp/mizugaie/41.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "大人700円／小人（12歳まで）500円／シニア（65歳以上）500円",
+        "sourceUrl": "https://www.miz-pharmacy.co.jp/mizugaie/41.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "日曜日および祝祭日",
+        "sourceUrl": "https://www.miz-pharmacy.co.jp/mizugaie/41.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-65654"
+    ],
+    "name": "YUASOBI",
+    "officialUrl": "https://obama.or.jp/onsen/yuasobi",
+    "features": [
+      "水風呂あり"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒854-0514 長崎県雲仙市小浜町マリーナ20-1",
+        "sourceUrl": "https://obama.or.jp/onsen/yuasobi",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0957-76-0883",
+        "sourceUrl": "https://obama.or.jp/onsen/yuasobi",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00〜23:00（最終予約22:00）",
+        "sourceUrl": "https://obama.or.jp/onsen/yuasobi",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "全6室の貸切温泉で、全室に温泉の蒸気サウナと水風呂を完備",
+        "sourceUrl": "https://www.unzen.org/spot/yuasobi",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-4133"
+    ],
+    "name": "さいと温泉",
+    "officialUrl": "http://www.kk-plum.co.jp/saito/index.html",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "宮崎県西都市大字調殿1355番地1",
+        "sourceUrl": "http://www.kk-plum.co.jp/saito/access",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0983-43-1000",
+        "sourceUrl": "https://saito-yurunavi.jp/play/saitoonsen/index.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～22:00",
+        "sourceUrl": "https://saito-yurunavi.jp/play/saitoonsen/index.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "ナトリウム-炭酸水素塩泉",
+        "sourceUrl": "https://saito-yurunavi.jp/play/saitoonsen/index.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-80241"
+    ],
+    "name": "Cafe&Bar Sazanami",
+    "officialUrl": "https://yaeyama.or.jp/cafebar-%E3%81%95%E3%81%96%E3%81%AA%E3%81%BF/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒907-0024 沖縄県石垣市新川1145-83",
+        "sourceUrl": "https://yaeyama.or.jp/cafebar-%E3%81%95%E3%81%96%E3%81%AA%E3%81%BF/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0980-87-9120",
+        "sourceUrl": "https://yaeyama.or.jp/cafebar-%E3%81%95%E3%81%96%E3%81%AA%E3%81%BF/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "12:00～22:00",
+        "sourceUrl": "https://yaeyama.or.jp/cafebar-%E3%81%95%E3%81%96%E3%81%AA%E3%81%BF/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "水曜日",
+        "sourceUrl": "https://yaeyama.or.jp/cafebar-%E3%81%95%E3%81%96%E3%81%AA%E3%81%BF/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-331"
+    ],
+    "name": "桑畑温泉 湯ん湯ん♪",
+    "officialUrl": "https://www.kazamaura.jp/villager/facilities/yunyun",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "青森県下北郡風間浦村大字易国間字湯ノ上1番地1",
+        "sourceUrl": "https://www.kazamaura.jp/villager/facilities/yunyun",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0175-32-6045",
+        "sourceUrl": "https://www.kazamaura.jp/villager/facilities/yunyun",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "11:00～20:00（最終受付19:30）",
+        "sourceUrl": "https://www.kazamaura.jp/villager/facilities/yunyun",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水・金曜日（祝日の場合は翌営業日）",
+        "sourceUrl": "https://www.kazamaura.jp/villager/facilities/yunyun",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "村内大人200円・村外大人450円・中学生150円・小学生100円・6歳以下無料",
+        "sourceUrl": "https://www.kazamaura.jp/villager/facilities/yunyun",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "ナトリウム・カルシウム塩化物泉",
+        "sourceUrl": "https://aomori-tourism.com/spot/detail_179.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-384"
+    ],
+    "name": "太郎温泉旅館",
+    "officialUrl": "https://kite-misawa.com/misawa/taro-onsen",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒033-0152 青森県三沢市深谷2-49-2",
+        "sourceUrl": "https://kite-misawa.com/misawa/taro-onsen",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0176-53-4649",
+        "sourceUrl": "https://kite-misawa.com/misawa/taro-onsen",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "6:00～23:00",
+        "sourceUrl": "https://kite-misawa.com/misawa/taro-onsen",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "なし",
+        "sourceUrl": "https://kite-misawa.com/misawa/taro-onsen",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "入場料 大人370円／小学生190円／幼児120円",
+        "sourceUrl": "https://kite-misawa.com/misawa/taro-onsen",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "ナトリウム塩化泉",
+        "sourceUrl": "https://kite-misawa.com/misawa/taro-onsen",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-501"
+    ],
+    "name": "ユフォーレ",
+    "officialUrl": "https://www.yufore.jp/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "秋田県秋田市河辺三内字丸舞1-1",
+        "sourceUrl": "https://www.yufore.jp/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "018-884-2111",
+        "sourceUrl": "https://www.yufore.jp/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴 10:00～21:00（最終受付20:30）",
+        "sourceUrl": "https://www.yufore.jp/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料 中学生以上 650円（10時から営業終了まで）／400円（17時から21時）",
+        "sourceUrl": "https://www.yufore.jp/%E6%B8%A9%E6%B3%89%E3%80%81%E5%B2%A9%E7%9B%A4%E6%B5%B4%E3%80%81%E3%83%90%E3%83%BC%E3%83%87%E3%82%BE%E3%83%BC%E3%83%B3",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "カルシウム・ナトリウム-硫酸塩泉",
+        "sourceUrl": "https://www.yufore.jp/%E6%B8%A9%E6%B3%89%E3%80%81%E5%B2%A9%E7%9B%A4%E6%B5%B4%E3%80%81%E3%83%90%E3%83%BC%E3%83%87%E3%82%BE%E3%83%BC%E3%83%B3",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-10142"
+    ],
+    "name": "メディカルフィットネス+スパ ラ・ヴィータ",
+    "officialUrl": "https://www.mf-lavita.jp/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒990-0834 山形県山形市清住町2-3-51",
+        "sourceUrl": "https://www.mf-lavita.jp/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "023-647-3401",
+        "sourceUrl": "https://www.mf-lavita.jp/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "9:00〜23:00（月〜金）／9:00〜21:00（土）／9:00〜19:00（日・祝）",
+        "sourceUrl": "https://www.mf-lavita.jp/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週水曜日・年末年始",
+        "sourceUrl": "https://www.mf-lavita.jp/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "温泉利用 ビジター650円（税込）",
+        "sourceUrl": "https://www.mf-lavita.jp/join",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "利用は中学生以上（中学生は保護者同伴）",
+        "sourceUrl": "https://www.mf-lavita.jp/join",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-614"
+    ],
+    "name": "あつみ温泉 たちばなや",
+    "officialUrl": "https://www.tachibanaya.jp/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒999-7204 山形県鶴岡市湯温海丁3",
+        "sourceUrl": "https://www.tachibanaya.jp/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0235-43-2211",
+        "sourceUrl": "https://www.tachibanaya.jp/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
   }
 ];
 
