@@ -156061,6 +156061,136 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
+  },
+  {
+    "ids": [
+      "si-yamanashi-1963"
+    ],
+    "name": "桜湯",
+    "officialUrl": "https://www.yamanashi-kankou.jp/kankou/stay/sakurayu.html",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒409-3866 山梨県中巨摩郡昭和町西条251",
+        "sourceUrl": "https://www.yamanashi-kankou.jp/kankou/stay/sakurayu.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "055-268-3088",
+        "sourceUrl": "https://www.yamanashi-kankou.jp/kankou/stay/sakurayu.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "10:00～23:30（最終受付23:00）",
+        "sourceUrl": "https://www.yamanashi-kankou.jp/kankou/stay/sakurayu.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "年中無休",
+        "sourceUrl": "https://www.yamanashi-kankou.jp/kankou/stay/sakurayu.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "大人600円（中学生以上）、小人400円（4歳から小学生まで）",
+        "sourceUrl": "https://www.yamanashi-kankou.jp/kankou/stay/sakurayu.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "単純温泉",
+        "sourceUrl": "https://www.yamanashi-kankou.jp/kankou/stay/sakurayu.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "生理中の方、泥酔されている方、入れ墨・タトゥーのある方、介護用パンツご使用の方は入浴不可",
+        "sourceUrl": "http://sakurayu.parallel.jp/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-yamaguchi-5765"
+    ],
+    "name": "東大寺別院阿弥陀寺 石風呂",
+    "officialUrl": "https://yamaguchi-tourism.jp/spot/detail_14779.html",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒747-0004 山口県防府市大字牟礼上坂本1869",
+        "sourceUrl": "https://yamaguchi-tourism.jp/spot/detail_14779.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0835-38-0839",
+        "sourceUrl": "https://yamaguchi-tourism.jp/spot/detail_14779.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "石風呂体験 毎月第1日曜 11:00～18:00",
+        "sourceUrl": "https://yamaguchi-tourism.jp/spot/detail_14779.html",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "石風呂体験 500円（薪代）",
+        "sourceUrl": "https://yamaguchi-tourism.jp/spot/detail_14779.html",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-miyazaki-4145"
+    ],
+    "name": "白鳥温泉上湯",
+    "officialUrl": "http://shiratori-onsen.com/wp/up/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒889-4302 宮崎県えびの市末永1470",
+        "sourceUrl": "http://shiratori-onsen.com/wp/up/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0984-33-1104",
+        "sourceUrl": "http://shiratori-onsen.com/wp/up/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "入浴 7:00～20:00",
+        "sourceUrl": "http://shiratori-onsen.com/wp/up/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "入浴料 大人（中学生以上）市内在住者310円・市外在住者500円／小学生 市内在住者220円・市外在住者250円",
+        "sourceUrl": "http://shiratori-onsen.com/wp/up/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "単純酸性泉",
+        "sourceUrl": "http://shiratori-onsen.com/wp/up/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
   }
 ];
 
