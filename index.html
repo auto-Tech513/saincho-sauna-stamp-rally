@@ -553,6 +553,26 @@
           <p class="stats-list-note">「行きたい」はこれから行きたい施設の控え、「お気に入り」は気に入った施設につける印です。どちらも施設のカードや詳細から付け外しできます。</p>
           <div class="stats-grid" id="statsGrid"></div>
 
+          <section class="favorites-panel my-goal-panel" id="myGoalPanel" aria-label="マイ目標">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">MY GOAL</p>
+                <h3>マイ目標</h3>
+              </div>
+              <button class="ghost-button" type="button" data-action="edit-my-goal">目標を設定・変更</button>
+            </div>
+            <div id="myGoalBody"></div>
+            <div class="my-goal-edit" id="myGoalEdit" hidden>
+              <label><span>目標の湯数</span><input type="number" id="myGoalStampsInput" inputmode="numeric" min="0" max="9999" step="1" /></label>
+              <label><span>目標の県数</span><input type="number" id="myGoalPrefsInput" inputmode="numeric" min="0" max="47" step="1" /></label>
+              <div class="my-goal-edit-actions">
+                <button class="primary-button" type="button" data-action="save-my-goal">保存</button>
+                <button class="ghost-button" type="button" data-action="clear-my-goal">目標を消す</button>
+              </div>
+              <p class="tour-plan-note">0にすると、その目標は表示されません。目標はこの端末にだけ保存されます。</p>
+            </div>
+          </section>
+
           <section class="favorites-panel wishlist-panel" id="wishlistPanel" aria-label="行きたい施設">
             <div class="panel-head">
               <div>

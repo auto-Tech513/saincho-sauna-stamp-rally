@@ -3678,6 +3678,81 @@ body {
   vertical-align: 2px;
 }
 
+.my-goal-row {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.my-goal-row:last-child {
+  border-bottom: none;
+}
+
+.my-goal-row-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.my-goal-row-head span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.my-goal-row p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.my-goal-progress {
+  height: 8px;
+  margin-top: 8px;
+  background: var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.my-goal-progress span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  border-radius: inherit;
+}
+
+.my-goal-edit {
+  margin-top: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.my-goal-edit[hidden] {
+  display: none;
+}
+
+.my-goal-edit label {
+  display: grid;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.my-goal-edit input {
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 16px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.my-goal-edit-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
 .tour-plan-route-link {
   color: var(--accent);
   font-size: 12px;

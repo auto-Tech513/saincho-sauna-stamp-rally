@@ -5,6 +5,7 @@ import vm from "node:vm";
 import {webcrypto} from "node:crypto";
 import * as nearby from "../nearby.js";
 import * as tourPlan from "../tour-plan.js";
+import * as myGoal from "../my-goal.js";
 import * as evidence from "../facility-evidence.js";
 
 const source=(await readFile(new URL("../app.js",import.meta.url),"utf8"))
@@ -12,6 +13,7 @@ const source=(await readFile(new URL("../app.js",import.meta.url),"utf8"))
   .replace(/^import[^\n]*from "\.\/facility-evidence.js";/m, "")
   .replace(/^import[^\n]*from "\.\/phrase.js";/m, "")
   .replace(/^import[^\n]*from "\.\/tour-plan.js";/m, "")
+  .replace(/^import[^\n]*from "\.\/my-goal.js";/m, "")
   .replace(/\ninit\(\);/,"\n");
 const context=vm.createContext({...nearby,...evidence,URL,URLSearchParams,crypto:webcrypto,performance,console,setTimeout,clearTimeout,HTMLElement:class {},MutationObserver:class { constructor(){} observe(){} disconnect(){} },localStorage:{getItem:()=>null},location:{hostname:"localhost",pathname:"/",protocol:"http:",port:"4173"},window:{matchMedia:()=>({matches:false})},document:{querySelector:()=>({}),querySelectorAll:()=>[]}});
 vm.runInContext(source,context);

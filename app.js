@@ -8,6 +8,7 @@ import {
 import { applyFacilityEvidence, getFacilityEvidence, getVerifiedFeatures, getMissingEvidenceFields, isFitnessFacility, splitPostalCodeFromAddress } from "./facility-evidence.js";
 import { phraseHtml, longestPhraseRun } from "./phrase.js";
 import { buildTourPlan } from "./tour-plan.js";
+import { goalProgress, clampGoalStamps, clampGoalPrefs } from "./my-goal.js";
 
 const STORAGE_KEY = "saincho-state-v1";
 const LEGACY_STORAGE_KEY = "yuincho-state-v1";
@@ -957,6 +958,11 @@ const el = {
   leaderboardUpdatedAt: document.querySelector("#leaderboardUpdatedAt"),
   leaderboardSyncButton: document.querySelector("#leaderboardSyncButton"),
   favoritesList: document.querySelector("#favoritesList"),
+  myGoalPanel: document.querySelector("#myGoalPanel"),
+  myGoalBody: document.querySelector("#myGoalBody"),
+  myGoalEdit: document.querySelector("#myGoalEdit"),
+  myGoalStampsInput: document.querySelector("#myGoalStampsInput"),
+  myGoalPrefsInput: document.querySelector("#myGoalPrefsInput"),
   wishlistList: document.querySelector("#wishlistList"),
   tourPlanPanel: document.querySelector("#tourPlanPanel"),
   tourPlanBody: document.querySelector("#tourPlanBody"),
@@ -1727,6 +1733,38 @@ function bindEvents() {
     }
     if (button.dataset.action === "open-filter-wishlist") {
       openExploreWithFilter("wishlist");
+      return;
+    }
+    if (button.dataset.action === "edit-my-goal") {
+      if (el.myGoalEdit) {
+        const opening = el.myGoalEdit.hidden;
+        el.myGoalEdit.hidden = !opening;
+        if (opening) {
+          if (el.myGoalStampsInput) el.myGoalStampsInput.value = settings.myGoalStamps ? String(settings.myGoalStamps) : "";
+          if (el.myGoalPrefsInput) el.myGoalPrefsInput.value = settings.myGoalPrefs ? String(settings.myGoalPrefs) : "";
+        }
+      }
+      return;
+    }
+    if (button.dataset.action === "save-my-goal") {
+      settings.myGoalStamps = clampGoalStamps(el.myGoalStampsInput?.value);
+      settings.myGoalPrefs = clampGoalPrefs(el.myGoalPrefsInput?.value);
+      saveSettings();
+      if (el.myGoalEdit) el.myGoalEdit.hidden = true;
+      renderMyGoal();
+      showToast("マイ目標を保存しました");
+      track("my_goal_save");
+      return;
+    }
+    if (button.dataset.action === "clear-my-goal") {
+      settings.myGoalStamps = 0;
+      settings.myGoalPrefs = 0;
+      saveSettings();
+      if (el.myGoalStampsInput) el.myGoalStampsInput.value = "";
+      if (el.myGoalPrefsInput) el.myGoalPrefsInput.value = "";
+      if (el.myGoalEdit) el.myGoalEdit.hidden = true;
+      renderMyGoal();
+      showToast("マイ目標を消しました");
       return;
     }
     if (button.dataset.action === "build-tour-plan") {
@@ -5985,6 +6023,7 @@ function renderReviewCard(facility, review) {
 }
 
 function renderStats() {
+  renderMyGoal();
   const visitedTotal = Object.keys(state.visited).length;
   const prefectureTotal = Object.keys(countVisitedByPrefecture()).length;
   const wishlistTotal = Object.keys(state.wishlist).length;
@@ -6522,6 +6561,25 @@ function renderFavoritesPanel() {
       <button class="favorite-button is-active" type="button" data-action="favorite" data-id="${escapeAttr(facility.id)}" aria-label="お気に入りから外す" aria-pressed="true"><span aria-hidden="true">★</span></button>
     </article>
   `).join("");
+}
+
+function renderMyGoal() {
+  if (!el.myGoalBody) return;
+  const visitedTotal = Object.keys(state.visited).length;
+  const prefectureTotal = Object.keys(countVisitedByPrefecture()).length;
+  const stamps = goalProgress(visitedTotal, settings.myGoalStamps);
+  const prefs = goalProgress(prefectureTotal, settings.myGoalPrefs);
+  if (!stamps.set && !prefs.set) {
+    el.myGoalBody.innerHTML = `<p class="wishlist-empty">自分の目標を決めると、ここに進み具合が出ます。たとえば「今年中に30湯」「まず10県」など、好きな数字でどうぞ。</p>`;
+    return;
+  }
+  const row = (label, unit, progress) => progress.set ? `
+    <div class="my-goal-row">
+      <div class="my-goal-row-head"><strong>${label}</strong><span>${progress.current} / ${progress.target}${unit}（${progress.percent}%）</span></div>
+      <div class="my-goal-progress" role="img" aria-label="${label}の進捗 ${progress.percent}%"><span style="width:${progress.percent}%"></span></div>
+      <p>${progress.achieved ? "達成しました。おつかれさまです。次の目標もどうぞ。" : `あと${progress.remaining}${unit}で達成です。`}</p>
+    </div>` : "";
+  el.myGoalBody.innerHTML = row("湯数", "湯", stamps) + row("県数", "県", prefs);
 }
 
 function renderWishlistPanel() {
@@ -9421,9 +9479,9 @@ function loadSettings() {
   try {
     const stored = localStorage.getItem(SETTINGS_KEY) || localStorage.getItem(LEGACY_SETTINGS_KEY);
     const value = JSON.parse(stored);
-    return { vibration: value?.vibration !== false, hideVisitLogCosts: value?.hideVisitLogCosts === true, onboardingSeen: value?.onboardingSeen === true };
+    return { vibration: value?.vibration !== false, hideVisitLogCosts: value?.hideVisitLogCosts === true, onboardingSeen: value?.onboardingSeen === true, myGoalStamps: clampGoalStamps(value?.myGoalStamps), myGoalPrefs: clampGoalPrefs(value?.myGoalPrefs) };
   } catch {
-    return { vibration: true, hideVisitLogCosts: false, onboardingSeen: false };
+    return { vibration: true, hideVisitLogCosts: false, onboardingSeen: false, myGoalStamps: 0, myGoalPrefs: 0 };
   }
 }
 
