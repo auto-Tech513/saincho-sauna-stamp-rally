@@ -3940,7 +3940,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       factNov14("営業時間", "5:00～9:00（1階のみ）／10:00～24:00。カフェ 11:00～LO21:00", "https://ofurocafe-bijinyu.com/"),
       factNov14("定休日", "第3火曜日", "https://ofurocafe-bijinyu.com/"),
       factNov14("設備", "2種類の源泉（硫黄泉のカブラヲ温泉と、pH9.9のアルカリ性単純温泉・籠上温泉）、蒸し風呂、女性限定泥パックあり。コミック・書籍約1万冊のライブラリ併設", "https://ofurocafe-bijinyu.com/hotsprings"),
-    ],
+     {"label":"住所","value":"静岡市葵区籠上15-15","sourceUrl":"https://ofurocafe-bijinyu.com/information","checkedAt":"2026-12-09"}, {"label":"電話","value":"054-252-1126","sourceUrl":"https://ofurocafe-bijinyu.com/information","checkedAt":"2026-12-09"}, {"label":"利用条件","value":"刺青・タトゥーのある方は入館不可","sourceUrl":"https://ofurocafe-bijinyu.com/faq","checkedAt":"2026-12-09"}],
   },
   {
     ids: ["manual-shizuoka-fukisarashi-yu"], name: "ふきさらし湯", officialUrl: "https://www.fukisarashi-yu.jp/",
@@ -156367,7 +156367,198 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     ]
-  }
+  },
+  {
+    "ids": [
+      "si-2847"
+    ],
+    "name": "天然湧湯 吟湯 湯治聚落",
+    "officialUrl": "https://tojishuraku.com/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "兵庫県神戸市北区上津台5丁目5-1",
+        "sourceUrl": "https://tojishuraku.com/%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%83%bb%e6%96%99%e9%87%91/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "078-986-5000",
+        "sourceUrl": "https://tojishuraku.com/%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%83%bb%e6%96%99%e9%87%91/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "温泉 10:00〜22:00（最終受付21:30）",
+        "sourceUrl": "https://tojishuraku.com/%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%83%bb%e6%96%99%e9%87%91/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "定休日",
+        "value": "毎月第3木曜日",
+        "sourceUrl": "https://tojishuraku.com/%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%83%bb%e6%96%99%e9%87%91/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）平日950円／休日・繁忙期1000円",
+        "sourceUrl": "https://tojishuraku.com/%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%83%bb%e6%96%99%e9%87%91/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "入れ墨・タトゥー（シール・ペイント等を含む）のある方は入館不可",
+        "sourceUrl": "https://tojishuraku.com/%e5%88%a9%e7%94%a8%e6%a1%88%e5%86%85/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-3109"
+    ],
+    "name": "鳴尾浜温泉 熊野の郷",
+    "officialUrl": "https://www.kumano-no-sato.com/naruohama/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒663-8142 兵庫県西宮市鳴尾浜1丁目1番3",
+        "sourceUrl": "https://www.kumano-no-sato.com/naruohama/fees_business_hours/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0798-44-4126",
+        "sourceUrl": "https://www.kumano-no-sato.com/naruohama/fees_business_hours/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "平日・土曜 10:00～24:00（最終受付23:00）、日曜・祝日 7:30～24:00（最終受付23:00）",
+        "sourceUrl": "https://www.kumano-no-sato.com/naruohama/fees_business_hours/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "入館料 一般 平日990円／土日祝1,200円、小人（3歳以上中学生未満）平日400円／土日祝450円（消費税・入湯税込）",
+        "sourceUrl": "https://www.kumano-no-sato.com/naruohama/fees_business_hours/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "単純温泉（低張性・弱アルカリ性・高温泉）",
+        "sourceUrl": "https://www.kumano-no-sato.com/naruohama/guidance/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-5641"
+    ],
+    "name": "いにしえの宿 佳雲",
+    "officialUrl": "https://dormy-hotels.com/resort/hotels/keiun/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒699-0721 島根県出雲市大社町修理免字本郷1443-1",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/keiun/hotspring/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0853-53-8888（代表、24時間）",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/keiun/hotspring/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "営業時間",
+        "value": "大浴場 15:00～翌10:00（深夜2:00～4:00は清掃）",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/keiun/faq/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "アルカリ単純温泉（自家源泉「大社の湯」）",
+        "sourceUrl": "https://dormy-hotels.com/resort/hotels/keiun/hotspring/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-596"
+    ],
+    "name": "長沼温泉 ぽっぽの湯",
+    "officialUrl": "https://popponoyu.com/",
+    "features": [
+      "温泉付き"
+    ],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒999-7621 山形県鶴岡市長沼宮前266-1",
+        "sourceUrl": "https://popponoyu.com/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "電話",
+        "value": "0235-64-4126",
+        "sourceUrl": "https://popponoyu.com/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "料金",
+        "value": "入浴券1回 大人500円・小人220円",
+        "sourceUrl": "https://popponoyu.com/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "泉質",
+        "value": "ナトリウム塩化物強塩温泉（食塩泉）（高張性弱アルカリ温泉）（単純温泉と併合）",
+        "sourceUrl": "https://popponoyu.com/spa/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "si-miyazaki-19388"
+    ],
+    "name": "MISATO DE SAUNA joki",
+    "officialUrl": "https://www.visit-misato.jp/sauna-top/",
+    "features": [],
+    "facts": [
+      {
+        "label": "電話",
+        "value": "0982-68-2522（運営・美郷町観光協会の問合せ先）",
+        "sourceUrl": "https://www.visit-misato.jp/%e3%80%8cmisato-de-sauna-jarvi%ef%bc%88%e3%83%a4%e3%83%ab%e3%83%93%e3%83%bc%ef%bc%89%e3%80%8d%e3%81%ae%e9%81%8b%e7%94%a8%e9%96%8b%e5%a7%8b%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "貸切での利用",
+        "sourceUrl": "https://www.visit-misato.jp/%e3%80%8cmisato-de-sauna-jarvi%ef%bc%88%e3%83%a4%e3%83%ab%e3%83%93%e3%83%bc%ef%bc%89%e3%80%8d%e3%81%ae%e9%81%8b%e7%94%a8%e9%96%8b%e5%a7%8b%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "利用条件",
+        "value": "アルコールを摂取してのサウナ利用不可",
+        "sourceUrl": "https://www.visit-misato.jp/sauna-top/misato%e3%82%b5%e3%82%a6%e3%83%8a%e5%88%a9%e7%94%a8%e8%a6%8f%e7%b4%84/",
+        "checkedAt": "2026-12-09"
+      }
+    ]
+  },
+
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
