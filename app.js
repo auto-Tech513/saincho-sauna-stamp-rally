@@ -4186,6 +4186,7 @@ function renderFacilityDetail() {
         <button class="secondary-button" type="button" data-action="open-activity" data-id="${id}">サ活ノートから投稿</button>
         <div class="review-list" id="reviewList-${id}">${renderReviewList(facility)}</div>
       </section>
+      <div class="lodging-search-card"><strong>周辺の宿</strong><div>${renderLodgingLinks(facility)}</div></div>
       <details class="facility-disclosure facility-more"><summary>保存・共有・周辺情報</summary>
         <div class="facility-secondary-actions">
           <button type="button" data-action="share-facility-native" data-id="${id}">共有する</button>
@@ -4194,7 +4195,6 @@ function renderFacilityDetail() {
           <button type="button" data-open-view="Gear">持ち物・Gear</button>
         </div>
         <p class="facility-provenance">周辺サ飯は${address ? "掲載住所" : "施設名・エリア（住所未確認）"}を基準にGoogle Mapsで飲食店を検索します。距離・営業時間は検索先で確認してください。</p>
-        <div class="lodging-search-card"><strong>周辺の宿</strong><div>${renderLodgingLinks(facility)}</div></div>
         ${!visited ? renderCheckinPanel(facility) : `<button class="tiny-undo-button" type="button" data-action="unstamp" data-id="${id}">押印を取り消す</button>`}
       </details>
       ${facility.prefecture ? `<button class="facility-back-pref" type="button" data-action="crumb-prefecture" data-prefecture="${escapeAttr(facility.prefecture)}">← ${escapeHtml(facility.prefecture)}のサウナ一覧へ</button>` : ""}
