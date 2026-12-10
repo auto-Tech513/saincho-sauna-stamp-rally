@@ -730,5 +730,23 @@
     "og": "/assets/news/spa-laqua-wonjungyo-christmas-2026-og.png",
     "thumb": "/assets/news/spa-laqua-wonjungyo-christmas-2026-thumb.webp",
     "generatedAt": "2026-12-09"
+  },
+  "buko-onsen-wine-toji-week-2026": {
+    "hero": "/assets/news/buko-onsen-wine-toji-week-2026-hero.webp",
+    "og": "/assets/news/buko-onsen-wine-toji-week-2026-og.png",
+    "thumb": "/assets/news/buko-onsen-wine-toji-week-2026-thumb.webp",
+    "generatedAt": "2026-12-10"
+  },
+  "gokurakuyu-yuzu-toji-2026": {
+    "hero": "/assets/news/gokurakuyu-yuzu-toji-2026-hero.webp",
+    "og": "/assets/news/gokurakuyu-yuzu-toji-2026-og.png",
+    "thumb": "/assets/news/gokurakuyu-yuzu-toji-2026-thumb.webp",
+    "generatedAt": "2026-12-10"
+  },
+  "suisyun-higashikori-renewal-2026": {
+    "hero": "/assets/news/suisyun-higashikori-renewal-2026-hero.webp",
+    "og": "/assets/news/suisyun-higashikori-renewal-2026-og.png",
+    "thumb": "/assets/news/suisyun-higashikori-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-10"
   }
 }
