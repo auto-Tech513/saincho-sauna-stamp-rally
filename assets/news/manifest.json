@@ -748,5 +748,23 @@
     "og": "/assets/news/suisyun-higashikori-renewal-2026-og.png",
     "thumb": "/assets/news/suisyun-higashikori-renewal-2026-thumb.webp",
     "generatedAt": "2026-12-10"
+  },
+  "yunessun-shishi-yuzu-toji-2026": {
+    "hero": "/assets/news/yunessun-shishi-yuzu-toji-2026-hero.webp",
+    "og": "/assets/news/yunessun-shishi-yuzu-toji-2026-og.png",
+    "thumb": "/assets/news/yunessun-shishi-yuzu-toji-2026-thumb.webp",
+    "generatedAt": "2026-12-11"
+  },
+  "mizuhanoyu-tenkawa-renewal-2026": {
+    "hero": "/assets/news/mizuhanoyu-tenkawa-renewal-2026-hero.webp",
+    "og": "/assets/news/mizuhanoyu-tenkawa-renewal-2026-og.png",
+    "thumb": "/assets/news/mizuhanoyu-tenkawa-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-11"
+  },
+  "spametsa-otaka-renewal-price-2026": {
+    "hero": "/assets/news/spametsa-otaka-renewal-price-2026-hero.webp",
+    "og": "/assets/news/spametsa-otaka-renewal-price-2026-og.png",
+    "thumb": "/assets/news/spametsa-otaka-renewal-price-2026-thumb.webp",
+    "generatedAt": "2026-12-11"
   }
 }
