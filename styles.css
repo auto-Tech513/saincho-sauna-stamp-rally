@@ -2639,6 +2639,40 @@ body.view-facility .summary-band {
   border-radius: 8px;
 }
 
+.review-stamp-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.review-stamp-row small {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.sorena-stamp-button {
+  min-height: 44px;
+  padding: 0 14px;
+  color: #a03428;
+  background: #fff7f0;
+  border: 2px solid #d88a76;
+  border-radius: 999px;
+  font-size: var(--text-sm);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.sorena-stamp-button.is-stamped {
+  color: #fff;
+  background: #b3392b;
+  border-color: #b3392b;
+}
+
+.sorena-stamp-button.stamp-press-anim {
+  animation: stamp-press 260ms ease-out both;
+}
+
 .review-card div {
   display: flex;
   justify-content: space-between;

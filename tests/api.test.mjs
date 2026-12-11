@@ -74,3 +74,23 @@ test("reviews preserve ownership, hide client identifiers, and deduplicate retry
   const empty=await (await reviews.onRequestGet(context(kv,"GET","reviews?facilityId=facility-1"))).json();
   assert.deepEqual(empty.reviews,[]);
 });
+test("review stamps toggle per owner and never leak stamp hashes", async () => {
+  const kv = storage();
+  const review = { facilityId: "facility-2", clientId: "client-9", nickname: "共感", text: "水風呂が冷たくて最高だった", rating: 5 };
+  const saved = await (await reviews.onRequestPost(context(kv, "POST", "reviews", review))).json();
+  const reviewId = saved.reviews[0].id;
+  assert.equal(saved.reviews[0].stamps, 0);
+  assert.equal(saved.reviews[0].stamped, false);
+  const stampBody = { action: "stamp", facilityId: "facility-2", reviewId };
+  const stamped = await (await reviews.onRequestPost(context(kv, "POST", "reviews", stampBody, "b".repeat(64)))).json();
+  assert.equal(stamped.reviews[0].stamps, 1);
+  assert.equal(stamped.reviews[0].stamped, true);
+  assert.ok(!JSON.stringify(stamped).includes("stampHashes"));
+  const other = await (await reviews.onRequestGet(context(kv, "GET", "reviews?facilityId=facility-2", null, "c".repeat(64)))).json();
+  assert.equal(other.reviews[0].stamps, 1);
+  assert.equal(other.reviews[0].stamped, false);
+  const unstamped = await (await reviews.onRequestPost(context(kv, "POST", "reviews", stampBody, "b".repeat(64)))).json();
+  assert.equal(unstamped.reviews[0].stamps, 0);
+  assert.equal(unstamped.reviews[0].stamped, false);
+  assert.equal((await reviews.onRequestPost(context(kv, "POST", "reviews", { action: "stamp", facilityId: "facility-2", reviewId: "missing" }, "b".repeat(64)))).status, 404);
+});

@@ -16,8 +16,6 @@ export async function onRequestPost(context) {
   if (!storage) return json({ error: "reviews-storage-not-configured" }, 503);
   const ownerHash = await ownershipHash(context.request);
   if (!ownerHash) return json({ error: "review-token-required" }, 401);
-  const rateLimit = await checkRateLimit(storage, context.request, "reviews-post", { limit: 12, windowSeconds: 600 });
-  if (!rateLimit.ok) return json({ error: "rate-limited" }, 429, rateLimitHeaders(rateLimit));
 
   let body;
   try {
@@ -25,6 +23,24 @@ export async function onRequestPost(context) {
   } catch {
     return json({ error: "invalid-json" }, 400);
   }
+
+  if (body?.action === "stamp") {
+    const stampLimit = await checkRateLimit(storage, context.request, "reviews-stamp", { limit: 60, windowSeconds: 600 });
+    if (!stampLimit.ok) return json({ error: "rate-limited" }, 429, rateLimitHeaders(stampLimit));
+    const facilityId = cleanId(body.facilityId);
+    const reviewId = cleanId(body.reviewId);
+    if (!facilityId || !reviewId) return json({ error: "stamp-params-required" }, 400);
+    const current = await readReviews(storage, facilityId);
+    const target = current.find((review) => review.id === reviewId);
+    if (!target) return json({ error: "review-not-found" }, 404);
+    const has = target.stampHashes.includes(ownerHash);
+    target.stampHashes = has ? target.stampHashes.filter((hash) => hash !== ownerHash) : [...target.stampHashes, ownerHash].slice(-1000);
+    await storage.put(storageKey(facilityId), JSON.stringify(current));
+    return json({ reviews: publicReviews(current, ownerHash), configured: true }, 200);
+  }
+
+  const rateLimit = await checkRateLimit(storage, context.request, "reviews-post", { limit: 12, windowSeconds: 600 });
+  if (!rateLimit.ok) return json({ error: "rate-limited" }, 429, rateLimitHeaders(rateLimit));
 
   const review = normalizeIncomingReview(body);
   if (!review) return json({ error: "invalid-review" }, 400);
@@ -95,13 +111,16 @@ function normalizeStoredReview(value) {
     id,
     ownerHash: typeof value.ownerHash === "string" ? value.ownerHash : "",
     createdAt: typeof value.createdAt === "string" ? value.createdAt : "",
+    stampHashes: Array.isArray(value.stampHashes) ? value.stampHashes.filter((hash) => typeof hash === "string").slice(-1000) : [],
   };
 }
 
 function publicReviews(reviews, ownerHash) {
-  return reviews.map(({clientId, ownerHash: storedHash, ...review}) => ({
+  return reviews.map(({ clientId, ownerHash: storedHash, stampHashes, ...review }) => ({
     ...review,
     owned: Boolean(ownerHash && storedHash && ownerHash === storedHash),
+    stamps: Array.isArray(stampHashes) ? stampHashes.length : 0,
+    stamped: Boolean(ownerHash && Array.isArray(stampHashes) && stampHashes.includes(ownerHash)),
   }));
 }
 

@@ -1893,6 +1893,7 @@ function bindEvents() {
     if (button.dataset.action === "report-facility") requestFacilityCorrection(facility);
     if (button.dataset.action === "retry-reviews") loadFacilityReviews(facility.id, { force: true });
     if (button.dataset.action === "delete-review") deleteFacilityReview(facility, button.dataset.reviewId);
+    if (button.dataset.action === "stamp-review") stampFacilityReview(facility, button.dataset.reviewId, button);
     if (button.dataset.action === "delete-visit-log") deleteVisitLog(facility, button.dataset.logId);
     if (button.dataset.action === "share-visit-log") openVisitLogShare(facility, button.dataset.logId);
   });
@@ -6038,7 +6039,7 @@ function renderReviewCard(facility, review) {
         <span>${escapeHtml(review.nickname || "匿名サウナー")} / ${escapeHtml(formatDate(review.createdAt) || "投稿日不明")}</span>
       </div>
       <p>${escapeHtml(review.text)}</p>
-      ${String(review.id).startsWith("local-") ? `<small>この端末のみの記録・未公開</small>` : ""}
+      ${String(review.id).startsWith("local-") ? `<small>この端末のみの記録・未公開</small>` : `<div class="review-stamp-row"><button class="sorena-stamp-button${review.stamped ? " is-stamped" : ""}" type="button" data-action="stamp-review" data-id="${escapeAttr(facility.id)}" data-review-id="${escapeAttr(review.id)}" aria-pressed="${review.stamped ? "true" : "false"}">それな${review.stamps ? ` <span>${review.stamps}</span>` : ""}</button><small>共感したら「それな」のハンコを押せます</small></div>`}
       ${owned ? `<button class="tiny-undo-button" type="button" data-action="delete-review" data-id="${escapeAttr(facility.id)}" data-review-id="${escapeAttr(review.id)}">削除</button>` : ""}
     </article>
   `;
@@ -7982,6 +7983,32 @@ async function deleteFacilityReview(facility, reviewId) {
   showToast("口コミを削除しました");
 }
 
+async function stampFacilityReview(facility, reviewId, button) {
+  if (!reviewId || IS_STATIC_LOCAL_PREVIEW) { if (IS_STATIC_LOCAL_PREVIEW) showToast("プレビューでは「それな」を押せません"); return; }
+  const ids = getReviewFacilityIds(facility.id);
+  const storedId = ids.find(id => (facilityReviews[id] || []).some(review => review.id === reviewId));
+  if (!storedId) { showToast("口コミを確認できません。再取得してください"); return; }
+  if (button) { button.classList.remove("stamp-press-anim"); void button.offsetWidth; button.classList.add("stamp-press-anim"); }
+  try {
+    const response = await fetch(REVIEWS_ENDPOINT, {
+      method: "POST",
+      headers: { "content-type": "application/json", accept: "application/json", authorization: `Bearer ${profile.authToken}` },
+      body: JSON.stringify({ action: "stamp", facilityId: storedId, reviewId, clientId: profile.id || "" }),
+      signal: AbortSignal.timeout(12000),
+    });
+    if (!response.ok) throw new Error("stamp-failed");
+    const payload = await response.json();
+    if (!Array.isArray(payload.reviews)) throw new Error("stamp-failed");
+    facilityReviews[storedId] = normalizeReviews(payload.reviews);
+    const updated = (facilityReviews[storedId] || []).find((review) => review.id === reviewId);
+    const list = document.getElementById(`reviewList-${facility.id}`);
+    if (list) list.innerHTML = renderReviewList(facility);
+    showToast(updated?.stamped ? "「それな」を押しました" : "「それな」を取り消しました");
+  } catch {
+    showToast("「それな」を押せませんでした。通信を確認して再試行してください");
+  }
+}
+
 function getFacilityReviews(facilityId) {
   return normalizeReviews(getReviewFacilityIds(facilityId).flatMap(id => [...(facilityReviews[id] || []), ...(state.facilityReviews[id] || [])]));
 }
@@ -9536,6 +9563,8 @@ function normalizeReviews(values) {
       facilityId: typeof review.facilityId === "string" ? review.facilityId.slice(0, 120) : "",
       clientId: typeof review.clientId === "string" ? review.clientId.slice(0, 80) : "",
       owned: review.owned === true,
+      stamps: Math.max(0, Math.floor(Number(review.stamps) || 0)),
+      stamped: review.stamped === true,
       nickname: typeof review.nickname === "string" && review.nickname.trim() ? review.nickname.trim().slice(0, 16) : "匿名サウナー",
       rating: Math.max(1, Math.min(5, Math.floor(Number(review.rating) || 5))),
       text,
