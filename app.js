@@ -9892,7 +9892,7 @@ function updateDocumentMetaForView(view, facility = null) {
     }
   }
   const pref = view === "Explore" && /^\/pref\//.test(location.pathname) ? PREFECTURES.find(item => item.name === selectedPrefecture) : null;
-  const meta = facility ? getFacilityMetaTags(facility) : pref ? {title:`${pref.name}のサウナ検索・サ活記録 | サ印帳`, description:`${pref.name}のサウナ候補を検索。住所・参照情報を確認して、訪問した施設をサ印として記録できます。`} : baseMeta;
+  const meta = facility ? getFacilityMetaTags(facility) : pref ? {title:`${pref.name}のサウナ一覧 | サ印帳`, description:`${pref.name}のサウナを市区町村別に一覧で紹介。住所・料金・営業時間を公式情報で確認できた施設は個別ページで詳しく見られます。訪問した施設はサ印として記録できます。`} : baseMeta;
   const url = facility ? getFacilityDetailUrl(facility) : pref ? new URL(`/pref/${pref.slug}/`, APP_URL).href : new URL(baseMeta.path, APP_URL).href;
   document.title = meta.title;
   updateMeta("name", "description", meta.description);
@@ -9912,7 +9912,9 @@ function getFacilityMetaTags(facility) {
   const area = getFacilityAreaLabel(facility);
   const address = getFacilityAddress(facility);
   const features = getDisplayTags(facility).slice(0, 3).join("、");
-  const title = `${facility.name} | サ印帳 施設詳細`;
+  const areaSuffix = area ? `（${area.replace(" / ", "・")}）` : "";
+  const fullFacilityTitle = `${facility.name}${areaSuffix} | サ印帳 施設詳細`;
+  const title = fullFacilityTitle.length > 60 ? `${facility.name}${areaSuffix} | サ印帳` : fullFacilityTitle;
   const description = [
     `${facility.name}のサ印帳施設詳細。`,
     area ? `${area}。` : "",

@@ -440,7 +440,7 @@ await emitStaticRoute("/sauna-goshuin/", "サウナ御朱印のように訪問�
 await emitStaticRoute("/gear/", "Gear | サ印帳", "サウナハット、サウナマット、水分補給、サウナバッグなど、サウナ前後に役立つ30カテゴリのGearをAmazon・楽天のレビュー検索導線で比較できます。", renderGearSsr(), LASTMOD.content);
 await emitStaticRoute("/guide/", `サウナ入門ガイド一覧（全${SAUNA_ARTICLES.length}記事） | サ印帳`, `初めてのサウナでも迷いにくい入り方、安全、マナー、水分補給、持ち物、メモの残し方を${SAUNA_ARTICLES.length}記事で確認できます。`, renderGuideSsr(SAUNA_ARTICLES), LASTMOD.content);
 await emitStaticRoute("/pref/", "都道府県からサウナを探す | サ印帳", "全国47都道府県のサウナ候補を都道府県ごとに整理した一覧ページ。各県のページで、その県のサウナ候補を確認できます。", renderPrefIndexSsr(), LASTMOD.content);
-await emitStaticRoute("/news/", "サウニュ〜（サウナニュース） | サ印帳", "サウナの新店、リニューアル、イベント、受賞、閉店のニュースを、施設や主催者の公式発表にもとづいて伝えるサ印帳のニュースページです。", renderNewsIndexSsr(), LASTMOD.news);
+await emitStaticRoute("/news/", "サウナニュース【サウニュ〜】新店・リニューアル・イベント情報 | サ印帳", "サウナの新店、リニューアル、イベント、受賞、閉店のニュースを、施設や主催者の公式発表にもとづいて毎日伝えるサ印帳のニュースページです。", renderNewsIndexSsr(), LASTMOD.news);
 for (const article of PUBLISHED_NEWS) {
   const heroUrl = `${APP_URL}/assets/news/${article.slug}-hero.webp`;
   await emitPage(`/news/${article.slug}/`, {
@@ -466,7 +466,7 @@ await emitStaticRoute("/about/", "運営・データ方針 | サ印帳", "サ印
 for (const pref of PREFECTURES) {
   const facilities = CANONICAL_FACILITIES.filter((facility) => facility.prefecture === pref.name && !isFitnessFacility(facility));
   const verifiedFacilities = facilities.filter(isIndexableFacility).length;
-  await emitStaticRoute(`/pref/${pref.slug}/`, `${pref.name}のサウナ検索 | サ印帳`, `${pref.name}のサウナ候補${facilities.length}件をアプリ内で検索。番地住所・公式URL・固有の宿情報を確認できた${verifiedFacilities}件は検索エンジン向け一覧から個別ページへ移動できます。`, renderPrefSsr(pref, facilities), LASTMOD.data);
+  await emitStaticRoute(`/pref/${pref.slug}/`, `${pref.name}のサウナ一覧【全${facilities.length}件】| サ印帳`, `${pref.name}のサウナ${facilities.length}件を市区町村別に一覧で紹介。うち${verifiedFacilities}件は住所・料金・営業時間を公式情報で確認済みで、個別ページで詳しく見られます。行った施設はサ印で記録できる無料のスタンプラリー対応です。`, renderPrefSsr(pref, facilities), LASTMOD.data);
 }
 
 for (const { article, route } of ARTICLE_ROUTES) {
