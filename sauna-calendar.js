@@ -36,6 +36,10 @@ export function summarizeMonth(activity, year, month) {
   const prefectures = new Set();
   for (const [key, items] of activity || []) {
     if (!String(key).startsWith(prefix) || !Array.isArray(items)) continue;
+    // 存在しない日付（2027-02-29 等）は数えない
+    const [ky, km, kd] = String(key).split("-").map(Number);
+    const probe = new Date(ky, km - 1, kd);
+    if (probe.getFullYear() !== ky || probe.getMonth() !== km - 1 || probe.getDate() !== kd) continue;
     total += items.length;
     for (const item of items) {
       const facility = item?.facility;

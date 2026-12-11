@@ -25,7 +25,10 @@ test("不正な入力は無視する", () => {
   assert.deepEqual(parseRecentViews("not json"), []);
   assert.deepEqual(parseRecentViews(null), []);
   assert.deepEqual(parseRecentViews([{ id: "a", at: "bad" }, null]), []);
-  assert.deepEqual(parseRecentViews([{ id: 5, at: T(1) }]), [{ id: "5", at: T(1) }]);
+  assert.deepEqual(parseRecentViews([{ id: 5, at: T(1) }]), []);
+  assert.deepEqual(pushRecentView([], 123, T(1)), []);
+  assert.deepEqual(pushRecentView([], "a", T(1), 0), []);
+  assert.deepEqual(pushRecentView([], "a", T(1), -3), []);
 });
 
 test("parseRecentViews は重複を先勝ちで除き順序を保つ", () => {

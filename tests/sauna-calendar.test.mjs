@@ -39,6 +39,9 @@ test("summarizeMonth は当月だけを合算し施設・県を重複なく数�
     ["2027-12-01", [f("d", "三重県")]],
   ]);
   assert.deepEqual(summarizeMonth(activity, 2026, 12), { total: 3, facilityCount: 2, prefectureCount: 2 });
+  const invalid = new Map([["2027-02-29", [f("x", "愛知県")]], ["2028-02-29", [f("y", "愛知県")]]]);
+  assert.deepEqual(summarizeMonth(invalid, 2027, 2), { total: 0, facilityCount: 0, prefectureCount: 0 });
+  assert.deepEqual(summarizeMonth(invalid, 2028, 2), { total: 1, facilityCount: 1, prefectureCount: 1 });
   assert.deepEqual(summarizeMonth(new Map(), 2026, 12), { total: 0, facilityCount: 0, prefectureCount: 0 });
   assert.deepEqual(summarizeMonth(null, 2026, 12), { total: 0, facilityCount: 0, prefectureCount: 0 });
 });

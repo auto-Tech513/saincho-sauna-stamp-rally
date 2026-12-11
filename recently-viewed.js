@@ -3,7 +3,8 @@ export const RECENT_VIEWS_LIMIT = 20;
 
 function cleanEntry(entry) {
   if (!entry || typeof entry !== "object") return null;
-  const id = String(entry.id || "").trim();
+  if (typeof entry.id !== "string") return null;
+  const id = entry.id.trim();
   const at = String(entry.at || "");
   if (!id || Number.isNaN(new Date(at).getTime())) return null;
   return { id, at };
@@ -28,10 +29,12 @@ export function parseRecentViews(raw) {
 }
 
 export function pushRecentView(list, id, atIso, limit = RECENT_VIEWS_LIMIT) {
-  const cleanId = String(id || "").trim();
+  if (typeof id !== "string") return parseRecentViews(list);
+  const cleanId = id.trim();
   const at = String(atIso || "");
   if (!cleanId || Number.isNaN(new Date(at).getTime())) return parseRecentViews(list);
-  const cap = Math.max(1, Math.floor(Number(limit) || RECENT_VIEWS_LIMIT));
+  const cap = Number.isNaN(Math.floor(Number(limit))) ? RECENT_VIEWS_LIMIT : Math.floor(Number(limit));
+  if (cap <= 0) return [];
   const rest = parseRecentViews(list).filter((entry) => entry.id !== cleanId);
   return [{ id: cleanId, at }, ...rest].slice(0, cap);
 }
