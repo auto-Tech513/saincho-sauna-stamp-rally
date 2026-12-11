@@ -9,7 +9,8 @@ import { applyFacilityEvidence, getFacilityEvidence, getVerifiedFeatures, getMis
 import { phraseHtml, longestPhraseRun } from "./phrase.js";
 import { buildTourPlan } from "./tour-plan.js";
 import { goalProgress, clampGoalStamps, clampGoalPrefs } from "./my-goal.js";
-import { buildCalendarMonth, localDateKey, shiftMonth } from "./sauna-calendar.js";
+import { buildCalendarMonth, localDateKey, shiftMonth, summarizeMonth } from "./sauna-calendar.js";
+import { parseRecentViews, pushRecentView } from "./recently-viewed.js";
 
 const STORAGE_KEY = "saincho-state-v1";
 const LEGACY_STORAGE_KEY = "yuincho-state-v1";
@@ -971,6 +972,8 @@ const el = {
   myGoalEdit: document.querySelector("#myGoalEdit"),
   myGoalStampsInput: document.querySelector("#myGoalStampsInput"),
   myGoalPrefsInput: document.querySelector("#myGoalPrefsInput"),
+  recentViewsPanel: document.querySelector("#recentViewsPanel"),
+  recentViewsList: document.querySelector("#recentViewsList"),
   wishlistList: document.querySelector("#wishlistList"),
   tourPlanPanel: document.querySelector("#tourPlanPanel"),
   tourPlanBody: document.querySelector("#tourPlanBody"),
@@ -4122,6 +4125,7 @@ function renderFacilityDetail() {
     facilityViewTrackedKeys.add(facility.id);
     track("facility_view", { facility_id: facility.id, prefecture: facility.prefecture || "" });
   }
+  recordRecentView(facility.id);
   const id = escapeAttr(facility.id);
   const visited = Boolean(state.visited[facility.id]);
   const status = getFacilityStatus(facility);
@@ -6040,8 +6044,37 @@ function renderReviewCard(facility, review) {
   `;
 }
 
+const RECENT_VIEWS_KEY = "saincho-recent-views-v1";
+
+function loadRecentViews() {
+  try { return parseRecentViews(localStorage.getItem(RECENT_VIEWS_KEY)); } catch { return []; }
+}
+
+function recordRecentView(facilityId) {
+  try {
+    const next = pushRecentView(loadRecentViews(), facilityId, new Date().toISOString());
+    localStorage.setItem(RECENT_VIEWS_KEY, JSON.stringify(next));
+  } catch { /* 保存できない環境では履歴なしで続行 */ }
+}
+
+function renderRecentViews() {
+  if (!el.recentViewsPanel || !el.recentViewsList) return;
+  const byId = new Map(getFacilities({ includeFitness: true }).map((facility) => [facility.id, facility]));
+  const entries = loadRecentViews().map((entry) => ({ entry, facility: byId.get(entry.id) })).filter(({ facility }) => facility).slice(0, 10);
+  el.recentViewsPanel.hidden = !entries.length;
+  if (!entries.length) return;
+  el.recentViewsList.innerHTML = entries.map(({ entry, facility }) => `
+    <article class="favorite-row">
+      <div>
+        <strong><a class="facility-title-link" href="${escapeAttr(getFacilityDetailPath(facility))}">${escapeHtml(facility.name)}</a></strong>
+        <span>${escapeHtml(getFacilityAreaLabel(facility))} ・ ${escapeHtml(formatMonthDay(entry.at.slice(0, 10)))}</span>
+      </div>
+    </article>`).join("");
+}
+
 function renderStats() {
   renderMyGoal();
+  renderRecentViews();
   renderSaunaCalendar();
   const visitedTotal = Object.keys(state.visited).length;
   const prefectureTotal = Object.keys(countVisitedByPrefecture()).length;
@@ -6629,6 +6662,7 @@ function renderSaunaCalendar() {
   const counts = new Map([...activity].map(([key, items]) => [key, items.length]));
   const cal = buildCalendarMonth(calendarCursor.year, calendarCursor.month, counts);
   if (el.saunaCalendarTitle) el.saunaCalendarTitle.textContent = `${cal.year}年${cal.month}月`;
+  const monthSummary = summarizeMonth(activity, cal.year, cal.month);
   const todayKey = localDateKey(new Date().toISOString());
   el.saunaCalendarBody.innerHTML = `
     <table class="sauna-calendar">
@@ -6636,7 +6670,8 @@ function renderSaunaCalendar() {
       <tbody>
       ${cal.weeks.map((week) => `<tr>${week.map((cell) => cell ? `<td><button type="button" class="sauna-calendar-day${cell.dateKey === todayKey ? " is-today" : ""}${cell.dateKey === calendarSelectedDate ? " is-selected" : ""}" data-action="calendar-day" data-date="${cell.dateKey}" aria-label="${cell.day}日${cell.count ? `、記録${cell.count}件` : ""}"><span>${cell.day}</span>${cell.count ? `<em>${cell.count}</em>` : ""}</button></td>` : "<td></td>").join("")}</tr>`).join("")}
       </tbody>
-    </table>`;
+    </table>
+    <p class="tour-plan-note">${cal.month}月の記録は${monthSummary.total}件 ・ ${monthSummary.facilityCount}施設 ・ ${monthSummary.prefectureCount}県です。</p>`;
   renderSaunaCalendarDayDetail(activity);
 }
 

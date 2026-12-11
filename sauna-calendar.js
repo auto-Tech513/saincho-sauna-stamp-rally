@@ -28,6 +28,25 @@ export function buildCalendarMonth(year, month, counts) {
   return { year, month, weeks };
 }
 
+// activity: Map<dateKey, Array<{ facility }>>。対象月の合計・施設数・県数を返す。
+export function summarizeMonth(activity, year, month) {
+  const prefix = `${year}-${String(month).padStart(2, "0")}-`;
+  let total = 0;
+  const facilities = new Set();
+  const prefectures = new Set();
+  for (const [key, items] of activity || []) {
+    if (!String(key).startsWith(prefix) || !Array.isArray(items)) continue;
+    total += items.length;
+    for (const item of items) {
+      const facility = item?.facility;
+      if (!facility?.id) continue;
+      facilities.add(facility.id);
+      if (facility.prefecture) prefectures.add(facility.prefecture);
+    }
+  }
+  return { total, facilityCount: facilities.size, prefectureCount: prefectures.size };
+}
+
 export function shiftMonth(year, month, delta) {
   const d = new Date(year, month - 1 + delta, 1);
   return { year: d.getFullYear(), month: d.getMonth() + 1 };

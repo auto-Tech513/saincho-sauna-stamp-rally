@@ -542,6 +542,7 @@
           </div>
 
           <nav class="stats-chip-nav" aria-label="記録の項目">
+            <button type="button" data-action="scroll-panel" data-target="recentViewsPanel">最近見た</button>
             <button type="button" data-action="scroll-panel" data-target="wishlistPanel">行きたい</button>
             <button type="button" data-action="scroll-panel" data-target="favoritesPanel">お気に入り</button>
             <button type="button" data-action="scroll-panel" data-target="visitLogSummary">サ活ログ</button>
@@ -571,6 +572,16 @@
               </div>
               <p class="tour-plan-note">0にすると、その目標は表示されません。目標はこの端末にだけ保存されます。</p>
             </div>
+          </section>
+
+          <section class="favorites-panel" id="recentViewsPanel" aria-label="最近見た施設" hidden>
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">RECENT</p>
+                <h3>最近見た施設</h3>
+              </div>
+            </div>
+            <div class="favorites-list" id="recentViewsList"></div>
           </section>
 
           <section class="favorites-panel wishlist-panel" id="wishlistPanel" aria-label="行きたい施設">

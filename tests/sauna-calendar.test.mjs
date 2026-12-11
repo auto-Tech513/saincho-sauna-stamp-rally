@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { buildCalendarMonth, dateKeyOf, localDateKey, shiftMonth } from "../sauna-calendar.js";
+import { buildCalendarMonth, dateKeyOf, localDateKey, shiftMonth, summarizeMonth } from "../sauna-calendar.js";
 
 test("2026年2月（1日が日曜）は先行空白なしで始まる", () => {
   const cal = buildCalendarMonth(2026, 2, new Map());
@@ -28,6 +28,19 @@ test("localDateKey は ISO 文字列をローカル日付へ変換する", () =>
   assert.match(key, /^2026-12-0[89]$/); // タイムゾーンで前後どちらか
   assert.equal(localDateKey("not-a-date"), "");
   assert.equal(dateKeyOf(2026, 1, 5), "2026-01-05");
+});
+
+test("summarizeMonth は当月だけを合算し施設・県を重複なく数える", () => {
+  const f = (id, prefecture) => ({ facility: { id, prefecture } });
+  const activity = new Map([
+    ["2026-12-05", [f("a", "愛知県"), f("a", "愛知県")]],
+    ["2026-12-07", [f("b", "岐阜県")]],
+    ["2026-11-30", [f("c", "愛知県")]],
+    ["2027-12-01", [f("d", "三重県")]],
+  ]);
+  assert.deepEqual(summarizeMonth(activity, 2026, 12), { total: 3, facilityCount: 2, prefectureCount: 2 });
+  assert.deepEqual(summarizeMonth(new Map(), 2026, 12), { total: 0, facilityCount: 0, prefectureCount: 0 });
+  assert.deepEqual(summarizeMonth(null, 2026, 12), { total: 0, facilityCount: 0, prefectureCount: 0 });
 });
 
 test("shiftMonth は年をまたぐ", () => {
