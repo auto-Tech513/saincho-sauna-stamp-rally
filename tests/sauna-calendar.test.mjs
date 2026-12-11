@@ -27,6 +27,9 @@ test("localDateKey は ISO 文字列をローカル日付へ変換する", () =>
   const key = localDateKey("2026-12-09T01:23:45.000Z");
   assert.match(key, /^2026-12-0[89]$/); // タイムゾーンで前後どちらか
   assert.equal(localDateKey("not-a-date"), "");
+  assert.equal(localDateKey(null), "");
+  assert.equal(localDateKey(0), "");
+  assert.equal(localDateKey(""), "");
   assert.equal(dateKeyOf(2026, 1, 5), "2026-01-05");
 });
 
@@ -42,6 +45,8 @@ test("summarizeMonth は当月だけを合算し施設・県を重複なく数�
   const invalid = new Map([["2027-02-29", [f("x", "愛知県")]], ["2028-02-29", [f("y", "愛知県")]]]);
   assert.deepEqual(summarizeMonth(invalid, 2027, 2), { total: 0, facilityCount: 0, prefectureCount: 0 });
   assert.deepEqual(summarizeMonth(invalid, 2028, 2), { total: 1, facilityCount: 1, prefectureCount: 1 });
+  const plain = { "2026-12-05": [f("a", "愛知県")], "2026-12-1": [f("b", "岐阜県")], "2026-12-05-zz": [f("c", "岐阜県")] };
+  assert.deepEqual(summarizeMonth(plain, 2026, 12), { total: 1, facilityCount: 1, prefectureCount: 1 });
   assert.deepEqual(summarizeMonth(new Map(), 2026, 12), { total: 0, facilityCount: 0, prefectureCount: 0 });
   assert.deepEqual(summarizeMonth(null, 2026, 12), { total: 0, facilityCount: 0, prefectureCount: 0 });
 });

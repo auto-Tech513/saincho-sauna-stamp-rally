@@ -6067,7 +6067,7 @@ function renderRecentViews() {
     <article class="favorite-row">
       <div>
         <strong><a class="facility-title-link" href="${escapeAttr(getFacilityDetailPath(facility))}">${escapeHtml(facility.name)}</a></strong>
-        <span>${escapeHtml(getFacilityAreaLabel(facility))} ・ ${escapeHtml(formatMonthDay(entry.at.slice(0, 10)))}</span>
+        <span>${escapeHtml(getFacilityAreaLabel(facility))} ・ ${escapeHtml(formatMonthDay(localDateKey(entry.at)))}</span>
       </div>
     </article>`).join("");
 }

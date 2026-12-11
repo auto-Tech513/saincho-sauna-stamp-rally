@@ -5,9 +5,10 @@ function cleanEntry(entry) {
   if (!entry || typeof entry !== "object") return null;
   if (typeof entry.id !== "string") return null;
   const id = entry.id.trim();
-  const at = String(entry.at || "");
-  if (!id || Number.isNaN(new Date(at).getTime())) return null;
-  return { id, at };
+  if (!id || typeof entry.at !== "string") return null;
+  const parsed = new Date(entry.at);
+  if (Number.isNaN(parsed.getTime())) return null;
+  return { id, at: parsed.toISOString() };
 }
 
 export function parseRecentViews(raw) {
@@ -31,9 +32,13 @@ export function parseRecentViews(raw) {
 export function pushRecentView(list, id, atIso, limit = RECENT_VIEWS_LIMIT) {
   if (typeof id !== "string") return parseRecentViews(list);
   const cleanId = id.trim();
-  const at = String(atIso || "");
-  if (!cleanId || Number.isNaN(new Date(at).getTime())) return parseRecentViews(list);
-  const cap = Number.isNaN(Math.floor(Number(limit))) ? RECENT_VIEWS_LIMIT : Math.floor(Number(limit));
+  if (!cleanId || typeof atIso !== "string") return parseRecentViews(list);
+  const parsedAt = new Date(atIso);
+  if (Number.isNaN(parsedAt.getTime())) return parseRecentViews(list);
+  const at = parsedAt.toISOString();
+  const cap = (limit === null || limit === "" || Number.isNaN(Number(limit)))
+    ? RECENT_VIEWS_LIMIT
+    : Math.min(RECENT_VIEWS_LIMIT, Math.floor(Number(limit)));
   if (cap <= 0) return [];
   const rest = parseRecentViews(list).filter((entry) => entry.id !== cleanId);
   return [{ id: cleanId, at }, ...rest].slice(0, cap);

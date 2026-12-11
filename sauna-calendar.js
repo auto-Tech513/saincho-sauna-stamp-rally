@@ -6,6 +6,7 @@ export function dateKeyOf(year, month, day) {
 }
 
 export function localDateKey(isoString) {
+  if (typeof isoString !== "string" || !isoString) return "";
   const d = new Date(isoString);
   if (Number.isNaN(d.getTime())) return "";
   return dateKeyOf(d.getFullYear(), d.getMonth() + 1, d.getDate());
@@ -34,8 +35,11 @@ export function summarizeMonth(activity, year, month) {
   let total = 0;
   const facilities = new Set();
   const prefectures = new Set();
-  for (const [key, items] of activity || []) {
-    if (!String(key).startsWith(prefix) || !Array.isArray(items)) continue;
+  const entries = activity instanceof Map
+    ? activity
+    : (activity && typeof activity === "object" ? Object.entries(activity) : []);
+  for (const [key, items] of entries) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(key)) || !String(key).startsWith(prefix) || !Array.isArray(items)) continue;
     // 存在しない日付（2027-02-29 等）は数えない
     const [ky, km, kd] = String(key).split("-").map(Number);
     const probe = new Date(ky, km - 1, kd);
