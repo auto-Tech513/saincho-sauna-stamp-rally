@@ -1222,6 +1222,8 @@ function renderLlmsTxt(template) {
     .replaceAll("__GUIDE_COUNT__", String(SAUNA_ARTICLES.length))
     .replaceAll("__NEWS_COUNT__", String(PUBLISHED_NEWS.length))
     .replaceAll("__NEWS_LATEST__", PUBLISHED_NEWS.slice(0, 5).map((article) => `- ${article.publishedAt} ${article.title}（${APP_URL}/news/${article.slug}/）`).join("\n"))
+    .replaceAll("__GUIDE_LIST__", ARTICLE_ROUTES.map(({ article, route }) => `- ${article.title}（${APP_URL}${route}）`).join("\n"))
+    .replaceAll("__PREF_LIST__", PREFECTURES.map((pref) => `- ${pref.name}のサウナ一覧（${APP_URL}/pref/${pref.slug}/）`).join("\n"))
     .replaceAll("__AS_OF__", `${year}年${month}月${day}日`);
 }
 
