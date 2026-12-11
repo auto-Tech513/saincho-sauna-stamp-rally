@@ -438,8 +438,8 @@ await emitPage("/", { ...pageMeta("サ印帳 | 全国サウナスタンプラリ
 await emitStaticRoute("/sauna-stamp-rally/", "サウナスタンプラリーをスマホで楽しむ | サ印帳", "サウナスタンプラリーの始め方、紙との違い、押印・行きたい・県別マスター・サ活ログの使い分けを、無料Webアプリのサ印帳で具体的に確認できます。", renderSearchIntentSsr("stamp-rally"), LASTMOD.content);
 await emitStaticRoute("/sauna-goshuin/", "サウナ御朱印のように訪問記録を集める | サ印帳", "サウナ御朱印のように訪問の証をスマホへ残す方法を解説。施設公式の御朱印や物理スタンプとの違い、サ印・メモ・サ活ログの使い方を確認できます。", renderSearchIntentSsr("goshuin"), LASTMOD.content);
 await emitStaticRoute("/gear/", "Gear | サ印帳", "サウナハット、サウナマット、水分補給、サウナバッグなど、サウナ前後に役立つ30カテゴリのGearをAmazon・楽天のレビュー検索導線で比較できます。", renderGearSsr(), LASTMOD.content);
-await emitStaticRoute("/guide/", `サウナ入門ガイド一覧（全${SAUNA_ARTICLES.length}記事） | サ印帳`, `初めてのサウナでも迷いにくい入り方、安全、マナー、水分補給、持ち物、メモの残し方を${SAUNA_ARTICLES.length}記事で確認できます。`, renderGuideSsr(SAUNA_ARTICLES), LASTMOD.content);
-await emitStaticRoute("/pref/", "都道府県からサウナを探す | サ印帳", "全国47都道府県のサウナ候補を都道府県ごとに整理した一覧ページ。各県のページで、その県のサウナ候補を確認できます。", renderPrefIndexSsr(), LASTMOD.content);
+await emitStaticRoute("/guide/", `サウナ入門ガイド一覧（全${SAUNA_ARTICLES.length}記事） | サ印帳`, `初めてのサウナでも迷いにくい入り方、安全な入浴の目安、マナー、水分補給、持ち物、サ活メモの残し方まで、${SAUNA_ARTICLES.length}記事の入門ガイドで順番に確認できます。`, renderGuideSsr(SAUNA_ARTICLES), LASTMOD.content);
+await emitStaticRoute("/pref/", "都道府県からサウナを探す | サ印帳", "全国47都道府県のサウナを県ごとに整理した一覧ページです。各県のページでは市区町村別の施設一覧、公式情報で確認できた施設の個別ページ、県内のスタンプラリー企画を確認できます。", renderPrefIndexSsr(), LASTMOD.content);
 await emitStaticRoute("/news/", "サウナニュース【サウニュ〜】新店・リニューアル・イベント情報 | サ印帳", "サウナの新店、リニューアル、イベント、受賞、閉店のニュースを、施設や主催者の公式発表にもとづいて毎日伝えるサ印帳のニュースページです。", renderNewsIndexSsr(), LASTMOD.news);
 for (const article of PUBLISHED_NEWS) {
   const heroUrl = `${APP_URL}/assets/news/${article.slug}-hero.webp`;
@@ -453,15 +453,15 @@ for (const article of PUBLISHED_NEWS) {
   }, renderNewsArticleSsr(article, heroUrl));
 }
 await emitStaticRoute("/ranking/", "サウナの訪問数ランキングと称号 | サ印帳", "行ったサウナの数（サ印数）で称号が上がる、サ印帳の参加型ランキング。1湯「はじめの一湯」から2000湯「神人サウナー」までの称号一覧と参加方法を掲載。公開されるのはニックネーム・サ印数・称号のみです。", renderRankingSsr());
-await emitStaticRoute("/passport/", "サ印 | サ印帳", "全国と都道府県別のサ印収集状況を確認。県マスター、称号、押印済み施設を一目で振り返れます。", renderGenericSsr("サ印", "全国・県別のサ印進捗と称号を確認できます。"));
-await emitStaticRoute("/conquest/", "都道府県制覇 | サ印帳", "行ったサウナの都道府県をタイルマップで塗りつぶし、塗った都道府県数と県ごとの訪問数を確認できます。", renderGenericSsr("都道府県制覇", "訪問した都道府県の塗りつぶしと、県ごとの訪問済み施設数を確認できます。"));
+await emitStaticRoute("/passport/", "サ印 | サ印帳", "全国と都道府県別のサ印の収集状況を確認できるサ印帳の記録ページです。県マスターまでの進み具合、獲得した称号、押印済みの施設の一覧を一目で振り返れます。", renderGenericSsr("サ印", "全国・県別のサ印進捗と称号を確認できます。"));
+await emitStaticRoute("/conquest/", "都道府県制覇 | サ印帳", "行ったサウナの都道府県をタイルマップで塗りつぶして記録するサ印帳のページです。塗った都道府県の数と、県ごとの訪問施設数を地図と数字の両方で確認できます。", renderGenericSsr("都道府県制覇", "訪問した都道府県の塗りつぶしと、県ごとの訪問済み施設数を確認できます。"));
 await emitStaticRoute("/map/", "ピン地図 | サ印帳", "座標を確認できた全国のサウナ施設を地図のピンで表示。訪問済み・行きたい施設を色分けし、ピンから施設ページへ移動できます。", renderGenericSsr("ピン地図", "座標を確認できた施設を地図にピン表示します。座標は『位置参照情報』（国土交通省、令和7年版）を編集・加工して利用しています。大字・町丁目レベルの代表点は「おおよその位置」として区別して表示します。"));
-await emitStaticRoute("/add/", "サウナを追加 | サ印帳", "候補にないサウナを都道府県、住所、特徴付きで登録できます。KV接続時は他ユーザーにも公開候補として表示されます。", renderGenericSsr("候補にないサウナを追加", "施設名、都道府県、住所、特徴を追加して、自分と他のユーザーのサウナ探索を育てられます。"));
-await emitStaticRoute("/sameshi/", "サ飯 | サ印帳", "サウナーに人気のサ飯候補を県別に確認。施設周辺の飲食店検索にもつながるサ活後の導線です。", renderGenericSsr("サ飯", "都道府県別のサ飯候補と、施設周辺の飲食店検索でサウナ後の一食を探せます。"), LASTMOD.content);
-await emitStaticRoute("/community/", "サ活コミュニティ | サ印帳", "都道府県別のサ活募集を作成・確認できるサウナー向けコミュニティ。連絡先を公開せず、参加予定を共有できます。", renderGenericSsr("サ活コミュニティ", "都道府県、日時、集合場所を指定してサ活仲間を募集できます。連絡先や位置情報は公開しません。"));
-await emitStaticRoute("/stay/", "サウナ合宿先 | サ印帳", "サウナ付き宿や遠征先を探す専用ページ。施設詳細とは分けて、宿泊先選びの比較導線をまとめています。", renderGenericSsr("サウナ合宿先", "Airbnbなどのサウナ付き宿を、施設詳細とは別ページで比較できます。"));
-await emitStaticRoute("/contact/", "掲載・お問い合わせ | サ印帳", "サウナ施設、旅館、民泊、飲食店向けに広告バナー、プレミアム個別ページ、サ飯送客、サウナ合宿先掲載の相談を受け付けます。", renderGenericSsr("掲載・お問い合わせ", "広告掲載、プレミアム個別ページ、内容修正、権利連絡、サ飯掲載の相談窓口です。"));
-await emitStaticRoute("/about/", "運営・データ方針 | サ印帳", "サ印帳の施設データ確認基準、更新方法、広告・アフィリエイト方針、プライバシー、内容修正窓口を公開しています。", renderAboutSsr(), LASTMOD.site);
+await emitStaticRoute("/add/", "サウナを追加 | サ印帳", "サ印帳の候補にないサウナを、都道府県、住所、特徴つきで自分用に登録できるページです。登録した施設にもサ印を押して記録でき、みんなの候補として共有する設定も選べます。", renderGenericSsr("候補にないサウナを追加", "施設名、都道府県、住所、特徴を追加して、自分と他のユーザーのサウナ探索を育てられます。"));
+await emitStaticRoute("/sameshi/", "サ飯 | サ印帳", "サウナーに人気のサ飯候補を都道府県別に確認できるサ印帳のページです。施設の個別ページからは周辺の飲食店検索にもつながり、サウナ後の一食まで含めてサ活を計画できます。", renderGenericSsr("サ飯", "都道府県別のサ飯候補と、施設周辺の飲食店検索でサウナ後の一食を探せます。"), LASTMOD.content);
+await emitStaticRoute("/community/", "サ活コミュニティ | サ印帳", "都道府県別のサ活募集を作成・確認できるサ印帳のコミュニティページです。日時と集合場所を指定して仲間を募る形で、連絡先や位置情報を公開せずに参加予定だけを共有できます。", renderGenericSsr("サ活コミュニティ", "都道府県、日時、集合場所を指定してサ活仲間を募集できます。連絡先や位置情報は公開しません。"));
+await emitStaticRoute("/stay/", "サウナ合宿先 | サ印帳", "サウナ付きの宿や遠征先を探すためのサ印帳の専用ページです。日帰り施設の詳細とは分けて、泊まりでサウナを楽しむ宿泊先選びの比較導線をまとめています。", renderGenericSsr("サウナ合宿先", "Airbnbなどのサウナ付き宿を、施設詳細とは別ページで比較できます。"));
+await emitStaticRoute("/contact/", "掲載・お問い合わせ | サ印帳", "サウナ施設、旅館、民泊、飲食店の事業者向けに、広告バナー、プレミアム個別ページ、サ飯送客、サウナ合宿先掲載の相談を受け付けるサ印帳のお問い合わせページです。掲載内容の修正や権利に関する連絡もこちらからどうぞ。", renderGenericSsr("掲載・お問い合わせ", "広告掲載、プレミアム個別ページ、内容修正、権利連絡、サ飯掲載の相談窓口です。"));
+await emitStaticRoute("/about/", "運営・データ方針 | サ印帳", "サ印帳の施設データの確認基準と出典の扱い、更新方法、広告・アフィリエイトの方針、プライバシー、内容修正の窓口を公開しているページです。掲載施設の住所掲載率など、データの内訳も数字で示しています。", renderAboutSsr(), LASTMOD.site);
 
 for (const pref of PREFECTURES) {
   const facilities = CANONICAL_FACILITIES.filter((facility) => facility.prefecture === pref.name && !isFitnessFacility(facility));
@@ -1461,6 +1461,11 @@ function getFacilityDescription(facility) {
     const shortened = { ...facts[0], value: String(facts[0].value).split("。")[0] };
     text = head + noteFor([shortened]);
     if (text.length > BUDGET) text = head;
+  }
+  // 短すぎる説明文（見出し部のみに落ちた場合）は、予算内で補足を足して最低限の情報量を確保する
+  if (text.length < 60) {
+    const extra = "押印、行きたい、メモ、経路、周辺の宿情報を確認できます。";
+    if ((text + extra).length <= BUDGET) text += extra;
   }
   return cleanMeta(text);
 }
