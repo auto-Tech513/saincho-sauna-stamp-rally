@@ -8615,18 +8615,31 @@ function renderFacilityPhotoLink(facility) {
 }
 
 function renderLodgingLinks(facility) {
-  return getLodgingLinks(facility).map((item) => `
-    <a href="${escapeAttr(item.url)}" target="_blank" rel="noreferrer">${escapeHtml(item.label)}</a>
-  `).join("");
+  const links = getLodgingLinks(facility).map((item) => item.affiliate
+    ? `<a href="${escapeAttr(item.url)}" target="_blank" rel="nofollow sponsored noreferrer" data-affiliate-vendor="rakuten-travel" data-affiliate-item="${escapeAttr(item.label)}" data-affiliate-surface="facility-lodging">${escapeHtml(item.label)}</a>`
+    : `<a href="${escapeAttr(item.url)}" target="_blank" rel="noreferrer">${escapeHtml(item.label)}</a>`).join("");
+  return `${links}<p class="affiliate-disclosure">楽天トラベルはPR・広告リンク。予約により運営に報酬が入る場合があります。</p>`;
 }
 
 function getLodgingLinks(facility) {
   const query = getLodgingSearchQuery(facility);
   return [
-    ["楽天トラベル", buildSearchUrl(`site:travel.rakuten.co.jp ${query} 楽天トラベル`)],
-    ["一休", `https://www.ikyu.com/search?kwd=${encodeURIComponent(query)}`],
-    ["Agoda", buildSearchUrl(`site:agoda.com ${query} Agoda`)],
-  ].map(([label, url]) => ({ label, url }));
+    { label: "楽天トラベル", url: buildRakutenTravelAffiliateUrl(query), affiliate: true },
+    { label: "一休", url: `https://www.ikyu.com/search?kwd=${encodeURIComponent(query)}` },
+    { label: "Agoda", url: buildSearchUrl(`site:agoda.com ${query} Agoda`) },
+  ];
+}
+
+function buildRakutenTravelAffiliateUrl(query) {
+  const target = new URL("https://kw.travel.rakuten.co.jp/keyword/Search.do");
+  target.searchParams.set("charset", "utf-8");
+  target.searchParams.set("f_max", "30");
+  target.searchParams.set("f_query", query);
+  const url = new URL(RAKUTEN_AFFILIATE_URL);
+  url.searchParams.set("pc", target.href);
+  url.searchParams.set("link_type", "text");
+  url.searchParams.set("ut", RAKUTEN_AFFILIATE_UT);
+  return url.href;
 }
 
 function getLodgingSearchQuery(facility) {
