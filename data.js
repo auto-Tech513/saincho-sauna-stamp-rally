@@ -105709,5 +105709,25 @@ export const SEED_FACILITIES = [
     "lng": 136.998363,
     "geoLevel": "gaiku",
     "geoSource": "位置参照情報（国土交通省）"
+  },
+  {
+    "id": "manual-tokyo-sugoi-magma-yoyogi",
+    "name": "スゴイマグマサウナ 代々木駅前店",
+    "prefecture": "東京都",
+    "address": "〒151-0051 東京都渋谷区千駄ヶ谷5-18-1 サンブライト代々木駅前ビル4階",
+    "addressSource": "公式プレスリリース",
+    "addressCheckedAt": "2026-12-12",
+    "city": "渋谷区",
+    "trait": "urban",
+    "tags": [
+      "開業予定",
+      "男性専用"
+    ],
+    "features": [
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://sugoi-magmasauna.com/",
+    "officialUrl": "https://sugoi-magmasauna.com/"
   }
 ];

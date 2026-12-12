@@ -766,5 +766,23 @@
     "og": "/assets/news/spametsa-otaka-renewal-price-2026-og.png",
     "thumb": "/assets/news/spametsa-otaka-renewal-price-2026-thumb.webp",
     "generatedAt": "2026-12-11"
+  },
+  "fit-easy-ichigaya-opening-2027": {
+    "hero": "/assets/news/fit-easy-ichigaya-opening-2027-hero.webp",
+    "og": "/assets/news/fit-easy-ichigaya-opening-2027-og.png",
+    "thumb": "/assets/news/fit-easy-ichigaya-opening-2027-thumb.webp",
+    "generatedAt": "2026-12-12"
+  },
+  "oiden-toyota-18th-anniversary-2026": {
+    "hero": "/assets/news/oiden-toyota-18th-anniversary-2026-hero.webp",
+    "og": "/assets/news/oiden-toyota-18th-anniversary-2026-og.png",
+    "thumb": "/assets/news/oiden-toyota-18th-anniversary-2026-thumb.webp",
+    "generatedAt": "2026-12-12"
+  },
+  "sugoi-magma-sauna-yoyogi-opening-2027": {
+    "hero": "/assets/news/sugoi-magma-sauna-yoyogi-opening-2027-hero.webp",
+    "og": "/assets/news/sugoi-magma-sauna-yoyogi-opening-2027-og.png",
+    "thumb": "/assets/news/sugoi-magma-sauna-yoyogi-opening-2027-thumb.webp",
+    "generatedAt": "2026-12-12"
   }
 }
