@@ -52648,7 +52648,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://the-hive.jp",
       "checkedAt": "2026-11-29"
     }
-  , {"label":"営業時間","value":"チェックイン15時〜21時／チェックアウト10時まで","sourceUrl":"https://the-hive.jp/","checkedAt":"2026-12-05"}]
+  , {"label":"営業時間","value":"チェックイン15時〜21時／チェックアウト10時まで","sourceUrl":"https://the-hive.jp/","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"デイユースは時間枠制・各回1組限定の予約制（通常は12:00-14:30。宿泊予約がない日は7:00-9:30／12:00-14:30／16:00-18:30／19:30-22:00の4枠）","sourceUrl":"https://the-hive.jp/","checkedAt":"2026-12-12"}]
 },
 {
   "ids": [
@@ -119441,7 +119441,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "sourceUrl": "https://keirin.by-onko-chishin.com/",
         "checkedAt": "2026-12-02"
       }
-    ]
+    , {"label":"利用条件","value":"競輪レース開催時とその前後の日程は、大浴場・サウナを利用できない（通常は競輪選手が使用し、レース期間外に宿泊・日帰りの客へ開放）","sourceUrl":"https://keirin.by-onko-chishin.com/facility/","checkedAt":"2026-12-12"}]
   },
   {
     "ids": [
@@ -157971,7 +157971,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-09"
       }
     , {"label":"施設営業時間","value":"7:00～21:00（受付20:00まで）8月13日(お盆)・大晦日は7:00～18:00（受付17:00まで）","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-10-19"}, {"label":"休館日","value":"第２・第４水曜日","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-10-19"}, {"label":"料金","value":"大人500円、中学生300円、小学生以下（12歳以下）無料お得な入浴回数券も販売しております。","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-10-19"}]
-  }
+  },
+
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
