@@ -127281,34 +127281,40 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "features": [],
     "facts": [
       {
+        "label": "営業状況",
+        "value": "2026年12月14日にリニューアルオープン（公式サイトで同日の案内「12月14日より会員募集開始」を確認し、延期・変更の告知はなかった）",
+        "sourceUrl": "https://www.carappo-official.com/",
+        "checkedAt": "2026-12-14"
+      },
+      {
         "label": "設備",
         "value": "SAUNA&SPAに3つのサウナがあり、水風呂・高濃度炭酸風呂も備える",
         "sourceUrl": "https://carappo-official.com/",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-14"
       },
       {
         "label": "営業時間",
         "value": "月～金 7:00～23:00、土日祝 9:00～21:00",
         "sourceUrl": "https://carappo-official.com/",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-14"
       },
       {
         "label": "休館日",
         "value": "第2・第4日曜日、年末年始、施設メンテナンス休館",
         "sourceUrl": "https://carappo-official.com/",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-14"
       },
       {
         "label": "住所",
         "value": "東京都港区虎ノ門2-6-3 虎ノ門ヒルズステーションタワー5F",
         "sourceUrl": "https://carappo-official.com/",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-14"
       },
       {
         "label": "電話",
         "value": "03-6811-3217",
         "sourceUrl": "https://carappo-official.com/",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-14"
       }
     ]
   },
