@@ -784,5 +784,23 @@
     "og": "/assets/news/sugoi-magma-sauna-yoyogi-opening-2027-og.png",
     "thumb": "/assets/news/sugoi-magma-sauna-yoyogi-opening-2027-thumb.webp",
     "generatedAt": "2026-12-12"
+  },
+  "okazaki-rakunoyu-yuzu-recruit-2026": {
+    "hero": "/assets/news/okazaki-rakunoyu-yuzu-recruit-2026-hero.webp",
+    "og": "/assets/news/okazaki-rakunoyu-yuzu-recruit-2026-og.png",
+    "thumb": "/assets/news/okazaki-rakunoyu-yuzu-recruit-2026-thumb.webp",
+    "generatedAt": "2026-12-13"
+  },
+  "kamakura-hotel-tea-sauna-winter-2027": {
+    "hero": "/assets/news/kamakura-hotel-tea-sauna-winter-2027-hero.webp",
+    "og": "/assets/news/kamakura-hotel-tea-sauna-winter-2027-og.png",
+    "thumb": "/assets/news/kamakura-hotel-tea-sauna-winter-2027-thumb.webp",
+    "generatedAt": "2026-12-13"
+  },
+  "sengenyu-ekoda-renewal-open-2026": {
+    "hero": "/assets/news/sengenyu-ekoda-renewal-open-2026-hero.webp",
+    "og": "/assets/news/sengenyu-ekoda-renewal-open-2026-og.png",
+    "thumb": "/assets/news/sengenyu-ekoda-renewal-open-2026-thumb.webp",
+    "generatedAt": "2026-12-13"
   }
 }
