@@ -4150,6 +4150,7 @@ function renderFacilityDetail() {
         <p class="facility-dh-eyebrow">SAUNA DETAIL</p>
         <h2${nameRunStyle(facility.name)}>${escapeHtml(facility.name)}</h2>
         <p class="facility-dh-loc">${escapeHtml(getFacilityAreaLabel(facility))}</p>
+        ${evidence && facts.length && /^\d{4}-\d{2}-\d{2}/.test(getEvidenceDate(evidence)) ? `<p class="facility-checked-seal">最終確認 ${escapeHtml(getEvidenceDate(evidence))}</p>` : ""}
         <div class="facility-dh-seal">${visited ? renderStamp(facility, true) : `<div class="facility-dh-seal-empty"><span>まだ押していない</span></div>`}</div>
       </header>
       <div class="facility-primary-actions facility-acts" ${facilityDetailTab !== "info" ? "hidden" : ""}>

@@ -1092,6 +1092,7 @@ function renderFacilitySsr(facility) {
   const note = displayNote(facility);
   const quality = getFacilityQuality(facility);
   const factCount = (evidence?.facts || []).length;
+  const latestChecked = [...new Set((evidence?.facts || []).map(row => row.checkedAt).filter(Boolean))].sort().at(-1) || "";
   const missingFields = evidence ? getMissingEvidenceFields(facility) : [];
   const mapQuery = [facility.name, address || facility.city, facility.prefecture].filter(Boolean).join(" ");
   const mapUrl = (address || facility.city) ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}` : "";
@@ -1120,6 +1121,7 @@ function renderFacilitySsr(facility) {
     <p class="eyebrow">SAUNA DETAIL</p>
     <h1>${escapeHtml(facility.name)}</h1>
     <p>${escapeHtml(area)}</p>
+    ${latestChecked ? `<p class="facility-checked-seal">最終確認 ${latestChecked}</p>` : ""}
     <dl>
       <div><dt>住所</dt><dd>${escapeHtml(address || "住所確認中")}</dd></div>
       ${tags.length ? `<div><dt>確認済み設備</dt><dd>${escapeHtml(tags.join(" / "))}</dd></div>` : ""}
@@ -1138,6 +1140,7 @@ function renderFacilitySsr(facility) {
       ${missingFields.length ? `<div><dt>公式照合で未確認の項目</dt><dd><span class="fact-badge is-unverified">未確認</span> ${escapeHtml(missingFields.join("・"))}（未確認は「設備なし」を意味しません）</dd></div>` : ""}
       ${renderProvenanceRows(facility, evidence)}
     </dl>
+    ${latestChecked ? `<p class="facility-checked-note">掲載項目の最終確認日は ${latestChecked} です。各項目の確認日は、それぞれの項目に表示しています。</p>` : ""}
     ${mapUrl ? `<div class="se-route"><a class="r1" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(mapQuery)}" rel="noreferrer"><span class="ic" aria-hidden="true">経</span><span><b>経路</b><small>地図アプリで開く</small></span><span class="go" aria-hidden="true">›</span></a>${facility.officialUrl ? `<a class="wide" href="${escapeAttr(facility.officialUrl)}" rel="noreferrer"><span class="ic" aria-hidden="true">公</span><span><b>公式サイト</b><small>営業時間を確認</small></span><span class="go" aria-hidden="true">›</span></a>` : ""}</div>
     <section class="facility-map" aria-label="地図">
       <h2 class="facility-h3">地図<span class="facility-h3-label" aria-hidden="true">MAP</span><a class="facility-h3-more" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(mapQuery)}" rel="noreferrer">経路 ›</a></h2>

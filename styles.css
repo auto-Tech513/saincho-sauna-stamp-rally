@@ -10920,6 +10920,8 @@ body {
 /* 第2段階(b)：照合札と注意書き（2026-11-16） */
 .facility-facts > div > dd { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
 .fact-badge { flex: none; font-family: var(--num-font); font-size: 11px; font-weight: 600; letter-spacing: .06em; line-height: 1.5; color: var(--primary); border: 1px solid var(--primary); border-radius: 999px; padding: 0 7px; white-space: nowrap; }
+.facility-checked-seal { display: inline-block; margin: 6px 0 2px; padding: 2px 9px; border: 1.5px solid var(--accent); border-radius: 4px; color: var(--accent); background: var(--card, #fff); font-size: 12px; font-weight: 700; letter-spacing: .08em; line-height: 1.6; white-space: nowrap; }
+.facility-checked-note { font-size: 12px; color: var(--muted, #5c665f); margin: 8px 0; }
 .fact-badge.is-unverified { color: var(--accent); border-color: var(--accent); }
 .fact-missing-note { color: var(--ink-soft); }
 .facility-warn { background: var(--paper2); border-radius: 12px; padding: 12px 14px; font-size: 13px; line-height: 1.8; margin: 16px 0; }
