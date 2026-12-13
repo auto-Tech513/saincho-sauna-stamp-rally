@@ -13,7 +13,7 @@ const results = [];
 const blockedHosts = new Set();
 let cursor = 0;
 
-await Promise.all(Array.from({length: 4}, async () => {
+await Promise.all(Array.from({length: 2}, async () => {
   while (cursor < targets.length) {
     const facility = targets[cursor++];
     const result = await inspect(facility);
@@ -73,7 +73,7 @@ async function inspect(facility) {
   const host = new URL(facility.sourceUrl).host;
   if (blockedHosts.has(host)) return {...base,error:"host-blocked"};
   try {
-    const response = await fetch(facility.sourceUrl,{headers:{"user-agent":"SainchoCatalogAudit/2.0 (+https://saincho-sauna-stamp-rally.pages.dev/about/)"},signal:AbortSignal.timeout(12000)});
+    const response = await fetch(facility.sourceUrl,{headers:{"user-agent":"SainchoCatalogAudit/2.0 (+https://saincho-sauna-stamp-rally.pages.dev/about/)"},signal:AbortSignal.timeout(30000)});
     if ([403,429].includes(response.status)) { blockedHosts.add(host); return {...base,error:`HTTP ${response.status}`}; }
     if (!response.ok) return {...base,error:`HTTP ${response.status}`};
     const html = await response.text();
