@@ -105729,5 +105729,23 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://sugoi-magmasauna.com/",
     "officialUrl": "https://sugoi-magmasauna.com/"
-  }
+  },
+{
+  "id": "manual-hokkaido-rakuten-stay-villa-furano",
+  "name": "Rakuten STAY VILLA 富良野",
+  "prefecture": "北海道",
+  "city": "富良野市",
+  "trait": "hotel",
+  "tags": [
+    "宿泊施設"
+  ],
+  "features": [
+    "宿泊可",
+    "サウナあり（一部客室）",
+    "水風呂あり（一部客室）"
+  ],
+  "source": "公式",
+  "sourceUrl": "https://corp.rakuten.co.jp/news/press/2026/1210_01.html",
+  "officialUrl": "https://stay.rakuten.co.jp/villa/furano/"
+}
 ];
