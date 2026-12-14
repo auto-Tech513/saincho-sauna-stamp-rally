@@ -1351,9 +1351,9 @@ export const CURATED_FACILITY_EVIDENCE = [
     facts: [{ label: "営業状況", value: "閉店（2025年8月31日をもって閉店。1997年開業、28年間の営業。閉店の理由は設備の老朽化と公式が案内）", sourceUrl: "https://yunoizumi.com/atsugi/blog_atsugi/3303/", checkedAt: "2026-11-12" }],
   },
   {
-    ids: ["manual-gunma-cocofuro-misato"], name: "COCOFURO plus みさと温泉", status: "planned",
+    ids: ["manual-gunma-cocofuro-misato"], name: "COCOFURO plus みさと温泉",
     features: [],
-    facts: [{ label: "営業状況", value: "開業予定（2026年12月グランドオープン予定。正式な開業日は未発表のため、開業までは押印対象外）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-13" }, { label: "営業時間", value: "8:00〜24:00（最終入場23:30）、定休日は不定休（開業後の案内として公式サイトに掲載）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }, { label: "料金", value: "大人（中学生以上）平日880円／土日祝980円、小人（中学生未満）平日350円／土日祝450円、3歳未満は無料。カード式10回回数券8,000円（公式サイトに掲載の開業後の料金）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }, { label: "設備", value: "溶岩サウナ（蒸禅）と、音楽と連動して毎時10分・30分・50分にロウリュを行うミュージックロウリュサウナ（レンガ製サウナストーンSAUNA BRICKを採用予定）。源泉は箕郷元湯（ナトリウム-塩化物・炭酸水素塩温泉、源泉温度47.4℃）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }],
+    facts: [{ label: "営業状況", value: "2026年12月15日にグランドオープン（2026年12月15日に公式サイトで当日の案内を確認し、延期・変更の告知はなかった）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-12-15" }, { label: "営業時間", value: "8:00〜24:00（最終入場23:30）、定休日は不定休（開業後の案内として公式サイトに掲載）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }, { label: "料金", value: "大人（中学生以上）平日880円／土日祝980円、小人（中学生未満）平日350円／土日祝450円、3歳未満は無料。カード式10回回数券8,000円（公式サイトに掲載の開業後の料金）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }, { label: "設備", value: "溶岩サウナ（蒸禅）と、音楽と連動して毎時10分・30分・50分にロウリュを行うミュージックロウリュサウナ（レンガ製サウナストーンSAUNA BRICKを採用予定）。源泉は箕郷元湯（ナトリウム-塩化物・炭酸水素塩温泉、源泉温度47.4℃）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }],
   },
   {
     ids: ["manual-shimane-mimata-ururu"], name: "美又温泉うるる", status: "planned",
