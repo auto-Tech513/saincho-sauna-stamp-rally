@@ -414,6 +414,9 @@ await copyAssetFiles(ASSET_FILES);
 for (const name of await fs.readdir(path.join(ROOT, "assets", "news")).catch(() => [])) {
   if (name !== "manifest.json") await copyFile(`assets/news/${name}`);
 }
+for (const name of await fs.readdir(path.join(ROOT, "assets", "og", "facility")).catch(() => [])) {
+  if (name !== "manifest.json") await copyFile(`assets/og/facility/${name}`);
+}
 await copyAssetFiles(ICON_FILES);
 await copyFile("_headers");
 await write("_redirects", [
@@ -472,13 +475,25 @@ for (const { article, route } of ARTICLE_ROUTES) {
   await emitStaticRoute(route, `${article.title} | サウナ入門 | サ印帳`, `${article.title}。${article.lead} サ印帳のサウナ入門記事として、初心者が安全に楽しむための要点をまとめています。`, renderArticleSsr(article, route), article.updated || LASTMOD.content);
 }
 
+const FACILITY_OG_FILES = new Set(await fs.readdir(path.join(ROOT, "assets", "og", "facility")).catch(() => []));
+const OG_ALIAS_BY_CANONICAL = new Map();
+for (const [aliasId, canonical] of FACILITY_ALIASES.entries()) {
+  if (!OG_ALIAS_BY_CANONICAL.has(canonical.id)) OG_ALIAS_BY_CANONICAL.set(canonical.id, []);
+  OG_ALIAS_BY_CANONICAL.get(canonical.id).push(aliasId);
+}
+const facilityOgId = (facility) =>
+  [facility.id, ...(OG_ALIAS_BY_CANONICAL.get(facility.id) || [])].find((id) => FACILITY_OG_FILES.has(`${id}.jpg`));
 for (const facility of CANONICAL_FACILITIES) {
   const titleArea = [facility.prefecture, facility.city].filter(Boolean).join("・");
   const fullTitle = `${facility.name}${titleArea ? `（${titleArea}）` : ""} | サ印帳 施設詳細`;
   // 施設名自体が長い場合だけ「 施設詳細」を落として60字に収める（該当は現行1〜2件）。
   const title = fullTitle.length > 60 ? `${facility.name}${titleArea ? `（${titleArea}）` : ""} | サ印帳` : fullTitle;
+  const ogId = facilityOgId(facility);
   const meta = {
     ...pageMeta(title, getFacilityDescription(facility)),
+    ...(ogId
+      ? { image: `${APP_URL}/assets/og/facility/${ogId}.jpg`, imageAlt: `${facility.name}${titleArea ? `（${titleArea}）` : ""}の施設ページ | サ印帳` }
+      : {}),
     lastmod: getFacilityLastmod(facility),
     noindex: !isIndexableFacility(facility),
   };
@@ -526,7 +541,7 @@ function renderHtml(route, meta, ssrHtml) {
     `    <meta property="og:url" content="${escapeAttr(canonicalUrl)}" />`,
     `    <meta property="og:image" content="${escapeAttr(meta.image || OG_IMAGE)}" />`,
     `    <meta property="og:image:secure_url" content="${escapeAttr(meta.image || OG_IMAGE)}" />`,
-    `    <meta property="og:image:type" content="image/png" />`,
+    `    <meta property="og:image:type" content="${(meta.image || OG_IMAGE).endsWith(".jpg") ? "image/jpeg" : "image/png"}" />`,
     `    <meta property="og:image:width" content="1200" />`,
     `    <meta property="og:image:height" content="630" />`,
     `    <meta property="og:image:alt" content="${escapeAttr(meta.imageAlt || "サ印帳の共有カード。全国のサウナを押印して集める。")}" />`,

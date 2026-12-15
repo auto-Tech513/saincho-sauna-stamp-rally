@@ -9944,6 +9944,14 @@ function updateDocumentMetaForView(view, facility = null) {
   updateMeta("property", "og:url", url);
   updateMeta("name", "twitter:title", meta.title.replace(" | サ印帳", ""));
   updateMeta("name", "twitter:description", meta.description);
+  if (facility) {
+    const evidence = getFacilityEvidence(facility);
+    if (evidence?.facts?.length && evidence.ids?.[0]) {
+      const ogUrl = new URL(`/assets/og/facility/${evidence.ids[0]}.jpg`, APP_URL).href;
+      updateMeta("property", "og:image", ogUrl);
+      updateMeta("name", "twitter:image", ogUrl);
+    }
+  }
   const canonical = document.querySelector('link[rel="canonical"]');
   if (canonical) canonical.href = url;
   const indexable = !facility || (!isFitnessFacility(facility) && Boolean(getFacilityAddress(facility) || facility.officialUrl || (facility.source === "Airbnb" && facility.city && facility.note)));

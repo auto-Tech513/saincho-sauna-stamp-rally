@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- 生成はローカルフォントで決定論レンダリングする（Webフォント取得は行わない）。 -->
+    <title>サ印帳 施設OGP</title>
+    <style>
+      :root {
+        --paper: #fffaf2;
+        --ink: #111817;
+        --line: rgba(255, 250, 242, 0.2);
+        --primary: #007a70;
+        --accent: #c93a2b;
+        --gold: #f1c64b;
+        --night: #0b1514;
+      }
+
+      * {
+        box-sizing: border-box;
+        letter-spacing: 0;
+      }
+
+      body {
+        display: grid;
+        place-items: center;
+        width: 1200px;
+        height: 630px;
+        margin: 0;
+        color: var(--paper);
+        background: var(--night);
+        font-family: "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+      }
+
+      .card {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr 330px;
+        gap: 44px;
+        width: 1120px;
+        height: 550px;
+        padding: 58px 62px;
+        overflow: hidden;
+        background:
+          radial-gradient(ellipse 70% 90% at 85% 10%, rgba(0, 122, 112, 0.35), rgba(0, 122, 112, 0) 60%),
+          radial-gradient(ellipse 60% 80% at 8% 95%, rgba(201, 58, 43, 0.16), rgba(201, 58, 43, 0) 55%),
+          linear-gradient(120deg, #0d1a17 0%, #0b1514 52%, #101f1b 100%);
+        border: 3px solid var(--line);
+        border-radius: 30px;
+        box-shadow: 0 32px 84px rgba(0, 0, 0, 0.34);
+      }
+
+      .card::before {
+        position: absolute;
+        inset: 34px;
+        pointer-events: none;
+        border: 2px solid rgba(255, 250, 242, 0.18);
+        border-radius: 20px;
+        content: "";
+      }
+
+      .copy {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .eyebrow {
+        margin: 0 0 14px;
+        color: var(--gold);
+        font-family: "Inter", "Noto Sans", sans-serif;
+        font-size: 28px;
+        font-weight: 900;
+      }
+
+      h1 {
+        margin: 0;
+        color: var(--paper);
+        font-weight: 900;
+        line-height: 1.12;
+        text-shadow: 0 16px 38px rgba(0, 0, 0, 0.5);
+      }
+
+      h1.size-l { font-size: 88px; }
+      h1.size-m { font-size: 68px; }
+      h1.size-s { font-size: 54px; }
+      h1.size-xs { font-size: 44px; }
+
+      .lead {
+        max-width: 650px;
+        margin: 24px 0 0;
+        color: rgba(255, 250, 242, 0.9);
+        font-size: 29px;
+        font-weight: 900;
+        line-height: 1.55;
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 34px;
+      }
+
+      .chips span {
+        padding: 10px 18px;
+        color: var(--paper);
+        background: rgba(255, 250, 242, 0.12);
+        border: 2px solid rgba(255, 250, 242, 0.2);
+        border-radius: 999px;
+        font-size: 21px;
+        font-weight: 900;
+      }
+
+      .visual {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        place-items: center;
+      }
+
+      .stamp {
+        position: relative;
+        display: grid;
+        place-items: center;
+        width: 304px;
+        height: 304px;
+        color: var(--accent);
+        background: rgba(255, 250, 242, 0.95);
+        border: 16px solid currentColor;
+        border-radius: 50%;
+        transform: rotate(-8deg);
+        box-shadow: 0 22px 56px rgba(0, 0, 0, 0.32);
+      }
+
+      .stamp::before {
+        position: absolute;
+        inset: 27px;
+        border: 5px dashed var(--accent);
+        border-radius: 50%;
+        content: "";
+        opacity: 0.62;
+      }
+
+      .stamp::after {
+        position: absolute;
+        bottom: 58px;
+        left: 55px;
+        width: 170px;
+        height: 42px;
+        border-bottom: 18px solid var(--accent);
+        border-radius: 0 0 999px 999px;
+        content: "";
+      }
+
+      .stamp strong {
+        font-size: 126px;
+        font-weight: 900;
+      }
+
+      .note {
+        margin-top: 36px;
+        color: var(--gold);
+        font-size: 25px;
+        font-weight: 900;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <section class="copy">
+        <p class="eyebrow">__AREA__</p>
+        <h1 class="__SIZE_CLASS__">__NAME__</h1>
+        <p class="lead">__LEAD__</p>
+        <div class="chips">__CHIPS__</div>
+      </section>
+      <section class="visual" aria-hidden="true">
+        <div class="stamp"><strong>サ</strong></div>
+        <div class="note">サ印帳 施設ページ</div>
+      </section>
+    </main>
+  </body>
+</html>
