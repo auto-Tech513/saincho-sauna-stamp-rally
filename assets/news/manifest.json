@@ -820,5 +820,23 @@
     "og": "/assets/news/rakuten-stay-villa-furano-opening-2026-og.png",
     "thumb": "/assets/news/rakuten-stay-villa-furano-opening-2026-thumb.webp",
     "generatedAt": "2026-12-14"
+  },
+  "kawayu-senninburo-winter-2026": {
+    "hero": "/assets/news/kawayu-senninburo-winter-2026-hero.webp",
+    "og": "/assets/news/kawayu-senninburo-winter-2026-og.png",
+    "thumb": "/assets/news/kawayu-senninburo-winter-2026-thumb.webp",
+    "generatedAt": "2026-12-15"
+  },
+  "livemax-echigoyuzawa-renewal-2026": {
+    "hero": "/assets/news/livemax-echigoyuzawa-renewal-2026-hero.webp",
+    "og": "/assets/news/livemax-echigoyuzawa-renewal-2026-og.png",
+    "thumb": "/assets/news/livemax-echigoyuzawa-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-15"
+  },
+  "mimata-onsen-ururu-opening-2026": {
+    "hero": "/assets/news/mimata-onsen-ururu-opening-2026-hero.webp",
+    "og": "/assets/news/mimata-onsen-ururu-opening-2026-og.png",
+    "thumb": "/assets/news/mimata-onsen-ururu-opening-2026-thumb.webp",
+    "generatedAt": "2026-12-15"
   }
 }

@@ -105747,5 +105747,25 @@ export const SEED_FACILITIES = [
   "source": "公式",
   "sourceUrl": "https://corp.rakuten.co.jp/news/press/2026/1210_01.html",
   "officialUrl": "https://stay.rakuten.co.jp/villa/furano/"
+},
+{
+  "id": "manual-wakayama-kawayu-midoriya",
+  "name": "山水館 川湯みどりや",
+  "prefecture": "和歌山県",
+  "city": "田辺市",
+  "address": "和歌山県田辺市本宮町川湯13",
+  "addressSource": "施設公式サイト",
+  "addressCheckedAt": "2026-12-15",
+  "trait": "hotel",
+  "tags": [
+    "宿泊施設"
+  ],
+  "features": [
+    "宿泊可",
+    "温泉付き"
+  ],
+  "source": "公式",
+  "sourceUrl": "https://urashimaresortsandspa.jp/wakayama-kawayumidoriya/",
+  "officialUrl": "https://urashimaresortsandspa.jp/wakayama-kawayumidoriya/"
 }
 ];
