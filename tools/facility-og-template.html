@@ -3,9 +3,18 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- 生成はローカルフォントで決定論レンダリングする（Webフォント取得は行わない）。 -->
+    <!-- 生成はローカルフォントで決定論レンダリングする（Webフォント取得は行わない）。
+         書体はサイト本体の見出し書体 Zen Kaku Gothic New (Black/900、SIL OFL) を
+         tools/fonts/ の同梱ファイルから読み込む。出典: google/fonts リポジトリ。
+         サブセット版 (ZenKakuGothicNew-Black-sub.ttf) は pyftsubset で
+         日本語グリフ範囲へ絞った控えで、描画はフル版を使う。 -->
     <title>サ印帳 施設OGP</title>
     <style>
+      @font-face {
+        font-family: "Zen Kaku Gothic New";
+        src: url("fonts/ZenKakuGothicNew-Black.ttf") format("truetype");
+        font-weight: 900;
+      }
       :root {
         --paper: #fffaf2;
         --ink: #111817;
@@ -29,7 +38,7 @@
         margin: 0;
         color: var(--paper);
         background: var(--night);
-        font-family: "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+        font-family: "Zen Kaku Gothic New", "Noto Sans CJK JP", sans-serif;
       }
 
       .card {
