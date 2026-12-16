@@ -838,5 +838,23 @@
     "og": "/assets/news/mimata-onsen-ururu-opening-2026-og.png",
     "thumb": "/assets/news/mimata-onsen-ururu-opening-2026-thumb.webp",
     "generatedAt": "2026-12-15"
+  },
+  "buko-onsen-omotenashi-week-2026": {
+    "hero": "/assets/news/buko-onsen-omotenashi-week-2026-hero.webp",
+    "og": "/assets/news/buko-onsen-omotenashi-week-2026-og.png",
+    "thumb": "/assets/news/buko-onsen-omotenashi-week-2026-thumb.webp",
+    "generatedAt": "2026-12-16"
+  },
+  "fuji-yurari-yuzu-toji-2026": {
+    "hero": "/assets/news/fuji-yurari-yuzu-toji-2026-hero.webp",
+    "og": "/assets/news/fuji-yurari-yuzu-toji-2026-og.png",
+    "thumb": "/assets/news/fuji-yurari-yuzu-toji-2026-thumb.webp",
+    "generatedAt": "2026-12-16"
+  },
+  "yamakou-reborn-2026-sauna-2027": {
+    "hero": "/assets/news/yamakou-reborn-2026-sauna-2027-hero.webp",
+    "og": "/assets/news/yamakou-reborn-2026-sauna-2027-og.png",
+    "thumb": "/assets/news/yamakou-reborn-2026-sauna-2027-thumb.webp",
+    "generatedAt": "2026-12-16"
   }
 }
