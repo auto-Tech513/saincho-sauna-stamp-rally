@@ -1353,7 +1353,7 @@ export const CURATED_FACILITY_EVIDENCE = [
   {
     ids: ["manual-gunma-cocofuro-misato"], name: "COCOFURO plus みさと温泉",
     features: [],
-    facts: [{ label: "営業状況", value: "2026年12月15日にグランドオープン（2026年12月15日に公式サイトで当日の案内を確認し、延期・変更の告知はなかった）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-12-15" }, { label: "営業時間", value: "8:00〜24:00（最終入場23:30）、定休日は不定休（開業後の案内として公式サイトに掲載）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }, { label: "料金", value: "大人（中学生以上）平日880円／土日祝980円、小人（中学生未満）平日350円／土日祝450円、3歳未満は無料。カード式10回回数券8,000円（公式サイトに掲載の開業後の料金）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }, { label: "設備", value: "溶岩サウナ（蒸禅）と、音楽と連動して毎時10分・30分・50分にロウリュを行うミュージックロウリュサウナ（レンガ製サウナストーンSAUNA BRICKを採用予定）。源泉は箕郷元湯（ナトリウム-塩化物・炭酸水素塩温泉、源泉温度47.4℃）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }],
+    facts: [{ label: "営業状況", value: "2026年12月15日にグランドオープン（2026年12月15日に公式サイトで当日の案内を確認し、延期・変更の告知はなかった）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-12-15" }, { label: "営業時間", value: "8:00〜24:00（最終入場23:30）、定休日は不定休（開業後の案内として公式サイトに掲載）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }, { label: "料金", value: "大人（中学生以上）平日880円／土日祝980円、小人（中学生未満）平日350円／土日祝450円、3歳未満は無料。カード式10回回数券8,000円（公式サイトに掲載の開業後の料金）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }, { label: "設備", value: "溶岩サウナ（蒸禅。ミストロウリュは毎時00・15・30・45分）と、音楽と連動してロウリュを行うミュージックロウリュサウナ（ミュージックロウリュは毎時00・30分、サイレントロウリュは毎時15・45分。レンガ製サウナストーンSAUNA BRICKを採用）。源泉は箕郷元湯（ナトリウム-塩化物・炭酸水素塩温泉、源泉温度47.4℃）", sourceUrl: "https://misato.cocofuro.com/ofuro/", checkedAt: "2026-12-17" }],
   },
   {
     ids: ["manual-shimane-mimata-ururu"], name: "美又温泉うるる", status: "planned",
@@ -8190,7 +8190,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ids: ["manual-shizuoka-fuua"], name: "オーシャンスパ Fuua", officialUrl: "https://www.atamibayresort.com/fuua/",
     features: ["温泉付き", "ロウリュあり", "熱波師あり", "外気あり", "タオルレンタルあり", "サ飯あり"],
     facts: [
-      factNov14("料金", "基本料金 平日：大人3,080円・小人2,310円／土日祝日・特定日：大人3,410円・小人2,530円。アフター5（17時〜）平日大人2,310円、アフター8（20時〜）平日大人1,110円。別途入湯税150円", "https://www.atamibayresort.com/fuua/info/"),
+      { label: "料金", value: "基本料金 平日：大人3,080円・小人2,310円／土日祝日・特定日：大人3,410円・小人2,530円。アフター5（17時〜）平日大人2,310円、アフター8（20時〜）平日大人1,110円。別途入湯税150円。2026年12月20日から、土日祝日・特定日の基本料金は大人3,630円・小人2,750円に改定される（公式発表）", sourceUrl: "https://www.atamibayresort.com/fuua/info/", checkedAt: "2026-12-17" },
       factNov14("営業時間", "10:00〜22:00（最終入館21:00）", "https://www.atamibayresort.com/fuua/info/"),
       factNov14("定休日", "休館日：2026年6月29日・30日、9月28日・29日、2027年1月5日・6日（ほかメンテナンス休館あり）", "https://www.atamibayresort.com/fuua/info/"),
       factNov14("設備", "展望サウナ、ロウリュ、岩盤浴、露天立ち湯、かけ流し露天湯など。入館料に館内着・タオルレンタル料を含む", "https://www.atamibayresort.com/fuua/info/"),
