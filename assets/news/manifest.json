@@ -856,5 +856,23 @@
     "og": "/assets/news/yamakou-reborn-2026-sauna-2027-og.png",
     "thumb": "/assets/news/yamakou-reborn-2026-sauna-2027-thumb.webp",
     "generatedAt": "2026-12-16"
+  },
+  "choyo-yuzu-toji-2026": {
+    "hero": "/assets/news/choyo-yuzu-toji-2026-hero.webp",
+    "og": "/assets/news/choyo-yuzu-toji-2026-og.png",
+    "thumb": "/assets/news/choyo-yuzu-toji-2026-thumb.webp",
+    "generatedAt": "2026-12-17"
+  },
+  "mizunuma-village-thanks-festival-2027": {
+    "hero": "/assets/news/mizunuma-village-thanks-festival-2027-hero.webp",
+    "og": "/assets/news/mizunuma-village-thanks-festival-2027-og.png",
+    "thumb": "/assets/news/mizunuma-village-thanks-festival-2027-thumb.webp",
+    "generatedAt": "2026-12-17"
+  },
+  "yue-hatsuyumoude-2027": {
+    "hero": "/assets/news/yue-hatsuyumoude-2027-hero.webp",
+    "og": "/assets/news/yue-hatsuyumoude-2027-og.png",
+    "thumb": "/assets/news/yue-hatsuyumoude-2027-thumb.webp",
+    "generatedAt": "2026-12-17"
   }
 }
