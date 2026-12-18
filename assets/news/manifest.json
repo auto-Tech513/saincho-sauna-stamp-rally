@@ -874,5 +874,23 @@
     "og": "/assets/news/yue-hatsuyumoude-2027-og.png",
     "thumb": "/assets/news/yue-hatsuyumoude-2027-thumb.webp",
     "generatedAt": "2026-12-17"
+  },
+  "naspa-new-year-hatsuyu-2027": {
+    "hero": "/assets/news/naspa-new-year-hatsuyu-2027-hero.webp",
+    "og": "/assets/news/naspa-new-year-hatsuyu-2027-og.png",
+    "thumb": "/assets/news/naspa-new-year-hatsuyu-2027-thumb.webp",
+    "generatedAt": "2026-12-18"
+  },
+  "rilakkuma-ofurocafe-collab-2027": {
+    "hero": "/assets/news/rilakkuma-ofurocafe-collab-2027-hero.webp",
+    "og": "/assets/news/rilakkuma-ofurocafe-collab-2027-og.png",
+    "thumb": "/assets/news/rilakkuma-ofurocafe-collab-2027-thumb.webp",
+    "generatedAt": "2026-12-18"
+  },
+  "nifty-onsen-annual-ranking-2026-result": {
+    "hero": "/assets/news/nifty-onsen-annual-ranking-2026-result-hero.webp",
+    "og": "/assets/news/nifty-onsen-annual-ranking-2026-result-og.png",
+    "thumb": "/assets/news/nifty-onsen-annual-ranking-2026-result-thumb.webp",
+    "generatedAt": "2026-12-18"
   }
 }
