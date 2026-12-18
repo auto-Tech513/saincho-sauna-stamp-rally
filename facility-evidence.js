@@ -4401,7 +4401,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     features: ["熱波師あり", "温泉付き", "サ飯あり"],
     facts: [
       factNov14("設備", "アウフグースイベントを実施。サウナ飯の提供あり（内容は季節・店舗により異なる）", "https://www.korona.co.jp/onsen/detail/2"),
-      factNov14("営業状況", "公式のお知らせにより、リニューアル工事に伴い2026年10月26日から12月17日まで休業中（12月18日にリニューアルオープン予定）", "https://www.korona.co.jp/onsen/anj/"),
      {"label":"住所","value":"愛知県安城市浜富町6-8","sourceUrl":"https://www.korona.co.jp/onsen/anj/","checkedAt":"2026-12-05"}, {"label":"電話","value":"0566-74-8611","sourceUrl":"https://www.korona.co.jp/onsen/anj/","checkedAt":"2026-12-05"}, {"label":"営業時間","value":"コロナの湯 日曜～木曜 7:00～深夜0:00（最終受付23:30）／金・土・祝前日 7:00～深夜1:00（最終受付 深夜0:30）。定休日は4ヶ月に一度メンテナンス休館日あり（年3回不定休）","sourceUrl":"https://www.korona.co.jp/onsen/basic/anj/29","checkedAt":"2026-12-05"}, {"label":"料金","value":"コロナの湯入泉料 大人（中学生以上）平日1,000円／土・日・祝1,200円、カード会員 平日950円／土・日・祝1,150円、小人（3歳～小学生）全日450円、2歳以下無料","sourceUrl":"https://www.korona.co.jp/onsen/basic/anj/29","checkedAt":"2026-12-05"}, {"label":"利用条件","value":"刺青、タトゥー、タトゥーシールのある方は利用不可。小学生以下のお子様のみでの利用は不可","sourceUrl":"https://www.korona.co.jp/onsen/basic/anj/29","checkedAt":"2026-12-05"}],
   },
   {
@@ -126016,12 +126015,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話番号",
         "value": "027-380-4000",
         "sourceUrl": "https://usui-pass.com/",
-        "checkedAt": "2026-12-02"
-      },
-      {
-        "label": "営業状況",
-        "value": "2026年12月7日〜12月17日は大浴場内の空調設備交換工事のため臨時休館し、12月18日より営業を再開する（公式お知らせ、2026年9月16日付）",
-        "sourceUrl": "https://usui-pass.com/news/20260916/",
         "checkedAt": "2026-12-02"
       }
     ]
