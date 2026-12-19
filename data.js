@@ -5675,7 +5675,7 @@ export const SEED_FACILITIES = [
     "city": "和光市",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "https://www.ousama2603.com/shop/wako/",
+    "officialUrl": "https://www.ousama2603.com/wako/",
     "officialUrlSource": "https://saunatime.jp/saunas/4691/"
   },
   {
@@ -5970,8 +5970,7 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/1727/",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrlSource": "https://saunatime.jp/saunas/1727/",
-    "officialUrl": "https://musashino-kaikan.com/"
+    "officialUrlSource": "https://saunatime.jp/saunas/1727/"
   },
   {
     "id": "st-saitama-1711",
@@ -6162,8 +6161,7 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/4709/",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrlSource": "https://saunatime.jp/saunas/4709/",
-    "officialUrl": "http://spa-solani.com/store/80/"
+    "officialUrlSource": "https://saunatime.jp/saunas/4709/"
   },
   {
     "id": "st-chiba-4807",
@@ -6288,7 +6286,7 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/367/",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "http://rainbow-motoyawata.wix.com/rainbow",
+    "officialUrl": "https://hpdsp.jp/rainbow-motoyawata",
     "officialUrlSource": "https://saunatime.jp/saunas/367/"
   },
   {
@@ -6462,7 +6460,7 @@ export const SEED_FACILITIES = [
     "city": "君津市",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "https://www.kimitsu-yu.com/index.html",
+    "officialUrl": "https://www.kimitsu-yu.com/",
     "officialUrlSource": "https://saunatime.jp/saunas/1780/"
   },
   {
@@ -7808,7 +7806,7 @@ export const SEED_FACILITIES = [
     "city": "長岡市",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "http://www.hotel-sunrolla.jp/echigokawaguchionsen/#onsen",
+    "officialUrl": "https://hotel-sunrolla.jp/kawaguchi-onsen/",
     "officialUrlSource": "https://saunatime.jp/saunas/2126/"
   },
   {
@@ -7831,7 +7829,7 @@ export const SEED_FACILITIES = [
     "city": "新潟市",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "http://www.docci.com/movement/dayspa/",
+    "officialUrl": "https://www.docci.com/vinespa/",
     "officialUrlSource": "https://saunatime.jp/saunas/2097/"
   },
   {
@@ -8209,7 +8207,7 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/2143/",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "https://kurumijoetu.jimdofree.com/",
+    "officialUrl": "https://kurumienjoetu.jimdofree.com/",
     "officialUrlSource": "https://saunatime.jp/saunas/2143/"
   },
   {
@@ -8274,7 +8272,7 @@ export const SEED_FACILITIES = [
     "city": "新発田市",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "http://www.shiroyama-onsen.com/index.html",
+    "officialUrl": "https://www.shiroyama-onsen.com/",
     "officialUrlSource": "https://saunatime.jp/saunas/2093/"
   },
   {
@@ -8374,7 +8372,7 @@ export const SEED_FACILITIES = [
     "city": "砺波市",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "http://www.kamishita.sakura.ne.jp/omakionsen/",
+    "officialUrl": "https://ja-jp.facebook.com/omakinonzen.waen/",
     "officialUrlSource": "https://saunatime.jp/saunas/125/"
   },
   {
@@ -8423,7 +8421,7 @@ export const SEED_FACILITIES = [
     "city": "富山市",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "http://www.sauna-alps.com/index.html",
+    "officialUrl": "http://www.sauna-alps.com/",
     "officialUrlSource": "https://saunatime.jp/saunas/287/"
   },
   {
@@ -8482,7 +8480,7 @@ export const SEED_FACILITIES = [
     "city": "南砺市",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "http://tonamigreen.co.jp/hanatsubaki/index.htm",
+    "officialUrl": "https://yu-yuuland.com/",
     "officialUrlSource": "https://saunatime.jp/saunas/329/"
   },
   {
@@ -8661,7 +8659,7 @@ export const SEED_FACILITIES = [
     "city": "富山市",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "http://takaharakousen.com/index.html",
+    "officialUrl": "http://takaharakousen.com/",
     "officialUrlSource": "https://saunatime.jp/saunas/288/"
   },
   {
@@ -8717,7 +8715,7 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/37/",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "http://www.kawaidaonsen.com/",
+    "officialUrl": "https://kawaidaonsen.jp/",
     "officialUrlSource": "https://saunatime.jp/saunas/37/"
   },
   {
@@ -8949,7 +8947,7 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/2184/",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "https://www.apahotel.com/page.jsp?id=1431&spa_id=11&hotel_id=63",
+    "officialUrl": "https://www.apahotel.com/spa/kanazawa-ekimae/",
     "officialUrlSource": "https://saunatime.jp/saunas/2184/"
   },
   {
@@ -9522,8 +9520,7 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/126/",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrlSource": "https://saunatime.jp/saunas/126/",
-    "officialUrl": "http://only-you.sakura.ne.jp/wp/"
+    "officialUrlSource": "https://saunatime.jp/saunas/126/"
   },
   {
     "id": "st-fukui-490",
@@ -9996,7 +9993,7 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/2432/",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "http://www.s-seiun.co.jp/shisetsu/daibosatsu/onsen.html",
+    "officialUrl": "https://daibosatsunoyu.com/",
     "officialUrlSource": "https://saunatime.jp/saunas/2432/"
   },
   {
@@ -10611,7 +10608,7 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://saunatime.jp/saunas/446/",
     "sourceCheckedAt": "2026-12-20",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "https://kajikanoyu.com/kajikanoyu.html",
+    "officialUrl": "https://kajikanoyu.com/kajikanoyu/",
     "officialUrlSource": "https://saunatime.jp/saunas/446/"
   },
   {
@@ -11004,7 +11001,7 @@ export const SEED_FACILITIES = [
     "address": "〒390-0841 長野県松本市渚1丁目7 渚1-7-1 なぎさライフサイト内",
     "addressSource": "SaunaTime参照ページ",
     "addressCheckedAt": "2026-12-20",
-    "officialUrl": "http://zui.sakura.ne.jp/index.php",
+    "officialUrl": "https://zuisho-matsumoto.com/",
     "officialUrlSource": "https://saunatime.jp/saunas/2296/",
     "lat": 36.232926,
     "lng": 137.955024
