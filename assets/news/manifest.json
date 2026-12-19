@@ -892,5 +892,23 @@
     "og": "/assets/news/nifty-onsen-annual-ranking-2026-result-og.png",
     "thumb": "/assets/news/nifty-onsen-annual-ranking-2026-result-thumb.webp",
     "generatedAt": "2026-12-18"
+  },
+  "carappo-gym-bath-house-renewal-2026": {
+    "hero": "/assets/news/carappo-gym-bath-house-renewal-2026-hero.webp",
+    "og": "/assets/news/carappo-gym-bath-house-renewal-2026-og.png",
+    "thumb": "/assets/news/carappo-gym-bath-house-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-19"
+  },
+  "goodsauna-sapporo-yuzu-campaign-2026": {
+    "hero": "/assets/news/goodsauna-sapporo-yuzu-campaign-2026-hero.webp",
+    "og": "/assets/news/goodsauna-sapporo-yuzu-campaign-2026-og.png",
+    "thumb": "/assets/news/goodsauna-sapporo-yuzu-campaign-2026-thumb.webp",
+    "generatedAt": "2026-12-19"
+  },
+  "ofuro-no-osama-machida-renewal-2026": {
+    "hero": "/assets/news/ofuro-no-osama-machida-renewal-2026-hero.webp",
+    "og": "/assets/news/ofuro-no-osama-machida-renewal-2026-og.png",
+    "thumb": "/assets/news/ofuro-no-osama-machida-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-19"
   }
 }
