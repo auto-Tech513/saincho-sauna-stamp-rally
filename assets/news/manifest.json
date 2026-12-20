@@ -910,5 +910,23 @@
     "og": "/assets/news/ofuro-no-osama-machida-renewal-2026-og.png",
     "thumb": "/assets/news/ofuro-no-osama-machida-renewal-2026-thumb.webp",
     "generatedAt": "2026-12-19"
+  },
+  "ofurocafe-bijinyu-renewal-2026": {
+    "hero": "/assets/news/ofurocafe-bijinyu-renewal-2026-hero.webp",
+    "og": "/assets/news/ofurocafe-bijinyu-renewal-2026-og.png",
+    "thumb": "/assets/news/ofurocafe-bijinyu-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-20"
+  },
+  "yunohana-island-renewal-2026": {
+    "hero": "/assets/news/yunohana-island-renewal-2026-hero.webp",
+    "og": "/assets/news/yunohana-island-renewal-2026-og.png",
+    "thumb": "/assets/news/yunohana-island-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-20"
+  },
+  "hotel-ichinose-sauna-renewal-2026": {
+    "hero": "/assets/news/hotel-ichinose-sauna-renewal-2026-hero.webp",
+    "og": "/assets/news/hotel-ichinose-sauna-renewal-2026-og.png",
+    "thumb": "/assets/news/hotel-ichinose-sauna-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-20"
   }
 }

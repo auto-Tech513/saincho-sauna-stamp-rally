@@ -11875,6 +11875,21 @@ export const SEED_FACILITIES = [
     "officialUrl": "https://www.spa-yunohana.com/"
   },
   {
+    "id": "manual-nagano-hotel-ichinose",
+    "name": "ホテル一乃瀬",
+    "prefecture": "長野県",
+    "city": "山ノ内町",
+    "trait": "onsen",
+    "tags": [
+      "志賀高原",
+      "ホテル",
+      "ロウリュサウナ"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.shigakogen.jp/ichinose",
+    "officialUrl": "https://www.shigakogen.jp/ichinose"
+  },
+  {
     "id": "manual-gifu-minori-seki",
     "name": "美濃里",
     "prefecture": "岐阜県",
