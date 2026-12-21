@@ -928,5 +928,23 @@
     "og": "/assets/news/hotel-ichinose-sauna-renewal-2026-og.png",
     "thumb": "/assets/news/hotel-ichinose-sauna-renewal-2026-thumb.webp",
     "generatedAt": "2026-12-20"
+  },
+  "karinnoyu-shinshun-garapon-2027": {
+    "hero": "/assets/news/karinnoyu-shinshun-garapon-2027-hero.webp",
+    "og": "/assets/news/karinnoyu-shinshun-garapon-2027-og.png",
+    "thumb": "/assets/news/karinnoyu-shinshun-garapon-2027-thumb.webp",
+    "generatedAt": "2026-12-21"
+  },
+  "kinnokame-santa-festival-2026": {
+    "hero": "/assets/news/kinnokame-santa-festival-2026-hero.webp",
+    "og": "/assets/news/kinnokame-santa-festival-2026-og.png",
+    "thumb": "/assets/news/kinnokame-santa-festival-2026-thumb.webp",
+    "generatedAt": "2026-12-21"
+  },
+  "spa-eas-daiku-aufguss-2026": {
+    "hero": "/assets/news/spa-eas-daiku-aufguss-2026-hero.webp",
+    "og": "/assets/news/spa-eas-daiku-aufguss-2026-og.png",
+    "thumb": "/assets/news/spa-eas-daiku-aufguss-2026-thumb.webp",
+    "generatedAt": "2026-12-21"
   }
 }
