@@ -10787,7 +10787,7 @@ function renderPrefBand() {
 function updateTocCurrent() {
   const items = document.querySelectorAll(".rail-toc-item");
   if (!items.length) return;
-  const indexByView = { Explore: 0, Passport: 1, Stats: 2, News: 4, NewsArticle: 4, Sameshi: 5, Gear: 5, Stay: 5, Guide: 6, Community: 7 };
+  const indexByView = { Explore: 0, Passport: 1, Stats: 2, News: 5, NewsArticle: 5, Sameshi: 6, Gear: 6, Stay: 6, Guide: 7, Community: 8 };
   const target = indexByView[activeView] ?? -1;
   items.forEach((item, index) => item.classList.toggle("is-current", index === target));
 }
@@ -11047,6 +11047,10 @@ function bindRenewalEvents() {
         if (target === "plan") {
           const extras = document.querySelector("#exploreExtras");
           if (extras) { extras.setAttribute("open", ""); extras.scrollIntoView({ block: "start", behavior: "smooth" }); }
+        }
+        if (target === "leaderboardPanel") {
+          const panel = document.querySelector("#leaderboardPanel");
+          if (panel) { panel.closest("details")?.setAttribute("open", ""); panel.scrollIntoView({ block: "start", behavior: "smooth" }); }
         }
       });
     }
