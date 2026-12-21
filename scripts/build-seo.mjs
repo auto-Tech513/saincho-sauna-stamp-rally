@@ -13,7 +13,7 @@ import { haversineDistanceKm } from "../nearby.js";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const execFileAsync = promisify(execFile);
 const OUT = path.join(ROOT, "public");
-const APP_URL = "https://saincho-sauna-stamp-rally.pages.dev";
+const APP_URL = "https://saincho.jp";
 const OG_IMAGE = `${APP_URL}/assets/saincho-og-v2.png`;
 const OFFICIAL_BLOG_URL = "https://saincho-official.hatenablog.com/";
 const INDEXNOW_KEY = createHash("sha256").update(APP_URL).digest("hex").slice(0, 32);
@@ -424,6 +424,7 @@ await write("_redirects", [
     `/facility/${encodeURIComponent(aliasId)}/ /facility/${encodeURIComponent(canonical.id)}/ 301`
   ),
   "/api/* /api/:splat 200",
+  "https://saincho-sauna-stamp-rally.pages.dev/* https://saincho.jp/:splat 301",
   "",
 ].join("\n"));
 

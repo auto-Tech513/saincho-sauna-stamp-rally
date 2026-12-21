@@ -104,7 +104,7 @@ async function fetchAddress(facility) {
       const response = await fetch(facility.sourceUrl, {
         headers: {
           accept: "text/html,application/xhtml+xml",
-          "user-agent": "SainchoDataAudit/1.0 (+https://saincho-sauna-stamp-rally.pages.dev/)",
+          "user-agent": "SainchoDataAudit/1.0 (+https://saincho.jp/)",
         },
         signal: AbortSignal.timeout(20000),
       });

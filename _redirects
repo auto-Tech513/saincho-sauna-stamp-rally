@@ -1,1 +1,2 @@
 /api/* /api/:splat 200
+https://saincho-sauna-stamp-rally.pages.dev/* https://saincho.jp/:splat 301

@@ -28,7 +28,7 @@ async function checkUrl(url) {
       method: "GET",
       redirect: "follow",
       signal: controller.signal,
-      headers: { "user-agent": "SainchoCatalogAudit/1.0 (+https://saincho-sauna-stamp-rally.pages.dev/about/)" },
+      headers: { "user-agent": "SainchoCatalogAudit/1.0 (+https://saincho.jp/about/)" },
     });
     const html = (response.headers.get("content-type") || "").includes("text/html") ? await response.text() : "";
     const challenge = /Human Verification|captcha-container|aws-waf-token|cf-chl-widget/i.test(html);

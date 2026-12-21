@@ -6,7 +6,7 @@ import { SEED_FACILITIES } from "../data.js";
 import { applyFacilityEvidence } from "../facility-evidence.js";
 
 const userAgent = "SainchoOfficialAudit/1.0";
-const headers = { "user-agent": `${userAgent} (+https://saincho-sauna-stamp-rally.pages.dev/about/)`, accept: "text/html,application/json,text/plain" };
+const headers = { "user-agent": `${userAgent} (+https://saincho.jp/about/)`, accept: "text/html,application/json,text/plain" };
 const directory = new URL("../output/official-audit/", import.meta.url);
 const limit = Number(process.argv.find(arg => arg.startsWith("--limit="))?.split("=")[1]) || Infinity;
 const checkedAt = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo" }).format(new Date());

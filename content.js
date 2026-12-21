@@ -5796,7 +5796,7 @@ export const SAUNA_ARTICLES = [
     "sources": [
       {
         "label": "サ印帳『運営・データ方針』（件数の定義と内訳）",
-        "url": "https://saincho-sauna-stamp-rally.pages.dev/about/"
+        "url": "https://saincho.jp/about/"
       }
     ]
   },

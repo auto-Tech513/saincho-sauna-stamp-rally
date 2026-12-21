@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 
-const appUrl = "https://saincho-sauna-stamp-rally.pages.dev";
+const appUrl = "https://saincho.jp";
 const key = createHash("sha256").update(appUrl).digest("hex").slice(0, 32);
 const prefectureSlugs = [
   "hokkaido", "aomori", "iwate", "miyagi", "akita", "yamagata", "fukushima", "ibaraki", "tochigi", "gunma",

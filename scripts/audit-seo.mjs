@@ -128,22 +128,22 @@ for (const url of facilityUrls) {
 const facilityUrlSet = new Set(facilityUrls);
 for (const facility of SEED_FACILITIES.filter(isFitnessFacility)) {
   const route = `/facility/${encodeURIComponent(facility.id)}/`;
-  assert(!facilityUrlSet.has(`https://saincho-sauna-stamp-rally.pages.dev${route}`), `ジム併設施設がサイトマップに残っています: ${facility.name}`);
+  assert(!facilityUrlSet.has(`https://saincho.jp${route}`), `ジム併設施設がサイトマップに残っています: ${facility.name}`);
   if (!redirects.includes(`${route} /facility/`)) {
-    const html = await readUrl(`https://saincho-sauna-stamp-rally.pages.dev${route}`);
+    const html = await readUrl(`https://saincho.jp${route}`);
     assert(html.includes('content="noindex, follow"'), `記録用ジムページがnoindexではありません: ${facility.name}`);
   }
 }
 assert(redirects.includes("/facility/si-60076/ /facility/manual-aichi-kiwami-honten/ 301"), "KIWAMI本店の別名301がありません");
 for (const id of ["manual-aichi-kiwami-honten", "sc2025-kiwami-osu"]) {
-  assert(facilityUrlSet.has(`https://saincho-sauna-stamp-rally.pages.dev/facility/${id}/`), `KIWAMIの店舗がサイトマップにありません: ${id}`);
+  assert(facilityUrlSet.has(`https://saincho.jp/facility/${id}/`), `KIWAMIの店舗がサイトマップにありません: ${id}`);
 }
 const prefDirectory = path.join(out, "pref");
 for (const entry of await fs.readdir(prefDirectory, { withFileTypes: true })) {
   if (!entry.isDirectory()) continue;
   const html = await fs.readFile(path.join(prefDirectory, entry.name, "index.html"), "utf8");
   for (const href of [...html.matchAll(/href="(\/facility\/[^"]+\/)"/g)].map((match) => match[1])) {
-    assert(facilityUrlSet.has(`https://saincho-sauna-stamp-rally.pages.dev${href}`), `県ページがnoindex施設へリンクしています: ${href}`);
+    assert(facilityUrlSet.has(`https://saincho.jp${href}`), `県ページがnoindex施設へリンクしています: ${href}`);
   }
 }
 
@@ -153,8 +153,8 @@ const apiRuleIndex = redirects.split("\n").findIndex((line) => line === "/api/* 
 assert(apiRuleIndex > redirects.split("\n").findLastIndex((line) => line.endsWith(" 301")), "APIのsplatルールが施設別名301より前にあります");
 for (const line of aliasRedirects) {
   const [from, to] = line.split(" ");
-  await fs.access(urlToOutputPath(`https://saincho-sauna-stamp-rally.pages.dev${to}`));
-  await assert.rejects(fs.access(urlToOutputPath(`https://saincho-sauna-stamp-rally.pages.dev${from}`)), undefined, `別名HTMLが残っています: ${from}`);
+  await fs.access(urlToOutputPath(`https://saincho.jp${to}`));
+  await assert.rejects(fs.access(urlToOutputPath(`https://saincho.jp${from}`)), undefined, `別名HTMLが残っています: ${from}`);
 }
 
 // ===== サウニュ〜（サウナニュース）の監査 =====
@@ -202,7 +202,7 @@ for (const article of newsPublished) {
   assert(node.datePublished === article.publishedAt, `NewsArticleのdatePublishedが記事データと一致しません: ${article.slug}`);
   assert(node.dateModified === article.updatedAt, `NewsArticleのdateModifiedが記事データと一致しません: ${article.slug}`);
   assert(html.includes(`<time datetime="${article.updatedAt}">`), `ニュース記事の<time>とdateModifiedが一致しません: ${article.slug}`);
-  assert(html.includes(`property="og:image" content="https://saincho-sauna-stamp-rally.pages.dev/assets/news/${article.slug}-og.png"`), `ニュース記事のog:imageが専用画像ではありません: ${article.slug}`);
+  assert(html.includes(`property="og:image" content="https://saincho.jp/assets/news/${article.slug}-og.png"`), `ニュース記事のog:imageが専用画像ではありません: ${article.slug}`);
   const entry = newsManifest[article.slug];
   assert(entry, `ニュース画像のmanifestに記事がありません: ${article.slug}`);
   const heroPath = path.join(root, entry.hero.replace(/^\//, ""));
@@ -220,7 +220,7 @@ for (const article of newsPublished) {
   await fs.access(path.join(root, entry.thumb.replace(/^\//, "")));
   assert(html.includes("news-share"), `ニュース記事にシェアボタンがありません: ${article.slug}`);
   assert(html.includes("news-nav-card"), `ニュース記事に前後・関連カードがありません: ${article.slug}`);
-  assert(pageSitemap.includes(`https://saincho-sauna-stamp-rally.pages.dev/news/${article.slug}/`), `ニュース記事がsitemap-pagesにありません: ${article.slug}`);
+  assert(pageSitemap.includes(`https://saincho.jp/news/${article.slug}/`), `ニュース記事がsitemap-pagesにありません: ${article.slug}`);
 }
 const newsFeedItems = [...newsFeed.matchAll(/<item>/g)].length;
 assert(newsFeedItems === Math.min(20, newsPublished.length), `feed-news.xmlのitem数が一致しません: ${newsFeedItems}`);

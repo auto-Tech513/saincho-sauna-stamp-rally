@@ -46,7 +46,7 @@ const MENU_EDGE_WIDTH = 46;
 const MENU_SWIPE_DISTANCE = 72;
 const MENU_SWIPE_MAX_VERTICAL = 64;
 const SEARCH_RENDER_DELAY_MS = 80;
-const APP_URL = "https://saincho-sauna-stamp-rally.pages.dev/";
+const APP_URL = "https://saincho.jp/";
 const JAPAN_MAP_URL = "./assets/japan-map-mobile.svg";
 const CHECKIN_REQUIRED_MS = 60 * 60 * 1000;
 const CHECKIN_RADIUS_METERS = 300;
@@ -2652,7 +2652,7 @@ async function renderNewsList() {
 }
 
 function newsShareHtml(article) {
-  const url = `https://saincho-sauna-stamp-rally.pages.dev/news/${article.slug}/`;
+  const url = `https://saincho.jp/news/${article.slug}/`;
   const encUrl = encodeURIComponent(url);
   const encTitle = encodeURIComponent(article.title);
   return `
@@ -5415,7 +5415,7 @@ function drawSummaryCardFooter(context) {
   context.fillText("自分に合う入り方を、次の一湯へ。", 92, 1292);
   context.fillStyle = "#007F77";
   context.font = '800 22px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
-  context.fillText("saincho-sauna-stamp-rally.pages.dev", 92, 1324);
+  context.fillText("saincho.jp", 92, 1324);
 }
 
 function canvasToPngBlob(canvas) {
@@ -5940,7 +5940,7 @@ async function createVisitLogShareImage(facility, log) {
   context.fillText("自分に合う入り方を、次の一湯へ。", 92, 1220);
   context.fillStyle = "#007F77";
   context.font = '800 22px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
-  context.fillText("saincho-sauna-stamp-rally.pages.dev", 92, 1252);
+  context.fillText("saincho.jp", 92, 1252);
 
   return new Promise((resolve, reject) => canvas.toBlob((blob) => blob ? resolve(blob) : reject(new Error("canvas-encode-failed")), "image/png", 0.92));
 }
@@ -6780,7 +6780,7 @@ function buildTourPlanText() {
       lines.push(`${index + 1}. ${stop.facility.name}`);
     });
   }
-  lines.push("https://saincho-sauna-stamp-rally.pages.dev");
+  lines.push("https://saincho.jp");
   return lines.join("\n");
 }
 
