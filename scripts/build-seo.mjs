@@ -862,6 +862,10 @@ function renderArticleSsr(article, route) {
       .map((entry) => `<li><a href="${escapeAttr(entry.route)}">${escapeHtml(entry.article.title)}</a> <span>関連記事</span></li>`),
     ...(article.relatedPages || []).map(([url, label]) => `<li><a href="${escapeAttr(url)}">${escapeHtml(label)}</a></li>`),
   ];
+  const guideFacilities = (article.facilityIds || []).map(newsFacilityById).filter(Boolean);
+  const guideFacilityList = guideFacilities.length ? `
+    <h2>この記事に関連する施設</h2>
+    <ul class="ssr-list">${guideFacilities.map((facility) => `<li><a href="/facility/${encodeURIComponent(facility.id)}/">${escapeHtml(facility.name)}</a> <span>${escapeHtml(facility.prefecture || "")}</span></li>`).join("")}</ul>` : "";
   const relatedItems = [
     ...explicitRelated,
     ...siblings.map((entry) => `<li><a href="${escapeAttr(entry.route)}">${escapeHtml(entry.article.title)}</a> <span>同じ「${escapeHtml(article.category)}」の記事</span></li>`),
@@ -880,6 +884,7 @@ function renderArticleSsr(article, route) {
     <p><strong>実践:</strong> ${escapeHtml(article.action)}</p>
     <p><strong>注意:</strong> ${escapeHtml(article.caution)}</p>
     ${sourcesHtml}
+    ${guideFacilityList}
     ${relatedItems ? `<h2>関連する記事・ページ</h2><ul class="ssr-list">${relatedItems}</ul>` : ""}
     <p><a href="/guide/">サウナ入門の記事一覧へ戻る</a></p>
   `, { jsonLd });
