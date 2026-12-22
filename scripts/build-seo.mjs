@@ -16,6 +16,7 @@ const OUT = path.join(ROOT, "public");
 const APP_URL = "https://saincho.jp";
 const OG_IMAGE = `${APP_URL}/assets/saincho-og-v2.png`;
 const OFFICIAL_BLOG_URL = "https://saincho-official.hatenablog.com/";
+const OFFICIAL_X_URL = "https://x.com/saincho_jp";
 const INDEXNOW_KEY = createHash("sha256").update(APP_URL).digest("hex").slice(0, 32);
 const CHUNK_SIZE = 2500;
 const ASSET_FILES = [
@@ -326,7 +327,7 @@ const SUBPAGE_SITE_LD = {
       url: `${APP_URL}/`,
       logo: `${APP_URL}/icons/icon-512.png`,
       publishingPrinciples: `${APP_URL}/about/`,
-      sameAs: [OFFICIAL_BLOG_URL],
+      sameAs: [OFFICIAL_BLOG_URL, OFFICIAL_X_URL],
     },
   ],
 };
@@ -408,6 +409,7 @@ await write(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
 
 await copyFile("manifest.webmanifest");
 await write("llms.txt", renderLlmsTxt(await read("llms.txt")));
+await write("llms-full.txt", renderLlmsFullTxt());
 await copyFile("google4f1c271dfaceddbb.html");
 await copyFile("ads.txt");
 await copyAssetFiles(ASSET_FILES);
@@ -508,7 +510,7 @@ await emit404();
 await emitFeed();
 await emitNewsFeed();
 await emitSitemaps(urls);
-await write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${APP_URL}/sitemap.xml\n`);
+await write("robots.txt", `${["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "CCBot", "Meta-ExternalAgent", "YouBot", "cohere-ai"].map((agent) => `User-agent: ${agent}\nAllow: /`).join("\n\n")}\n\nUser-agent: *\nAllow: /\nSitemap: ${APP_URL}/sitemap.xml\n`);
 await pruneDuplicateOutputFiles();
 
 console.log(`Built ${generatedPages} pages (${urls.length} indexable) into ${path.relative(ROOT, OUT)}/`);
@@ -1107,6 +1109,30 @@ function formatMonthDaySsr(dateText) {
   return match ? `${Number(match[2])}/${Number(match[3])}` : "";
 }
 
+// 施設FAQは公式照合済みfactの範囲だけで組み立てる（憶測の質問・回答は作らない）。
+// カテゴリごとに最初に一致したfactを1件だけ採用し、2件以上そろった場合のみ出す。
+const FACILITY_FAQ_CATEGORIES = [
+  ["営業時間", ["営業時間", "施設営業時間", "開館時間"]],
+  ["料金", ["料金", "入浴料金", "入浴料", "入館料", "利用料金", "サウナ料金", "料金（入泉料）", "利用料"]],
+  ["定休日", ["定休日", "休館日", "休業日", "休日"]],
+  ["泉質", ["泉質"]],
+  ["利用条件", ["利用条件"]],
+  ["営業状況", null], // ラベルが「営業状況」で始まるもの
+];
+function facilityFaqItems(facility, evidence, address) {
+  const name = String(facility.name || "").trim();
+  const facts = evidence?.facts || [];
+  const items = [];
+  if (address) items.push({ q: `${name}の住所は？`, a: address });
+  for (const [category, labels] of FACILITY_FAQ_CATEGORIES) {
+    const fact = labels
+      ? facts.find((row) => labels.includes(row.label))
+      : facts.find((row) => row.label.startsWith(category));
+    if (fact?.value) items.push({ q: `${name}の${fact.label}は？`, a: fact.value });
+  }
+  return items.length >= 2 ? items.slice(0, 6) : [];
+}
+
 function renderFacilitySsr(facility) {
   const evidence = getFacilityEvidence(facility);
   const tags = displayTags(facility);
@@ -1138,7 +1164,19 @@ function renderFacilitySsr(facility) {
           [facility.name, facilityUrl],
         ]),
   ];
+  const faqItems = isIndexableFacility(facility) ? facilityFaqItems(facility, evidence, address) : [];
   if (isIndexableFacility(facility)) graph.push(localBusinessJsonLd(facility));
+  if (faqItems.length) {
+    graph.push({
+      "@type": "FAQPage",
+      "@id": `${facilityUrl}#faq`,
+      mainEntity: faqItems.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a },
+      })),
+    });
+  }
   const jsonLd = JSON.stringify({
     "@context": "https://schema.org",
     "@graph": graph,
@@ -1174,6 +1212,10 @@ function renderFacilitySsr(facility) {
       <div class="facility-map-box"><iframe title="${escapeAttr(facility.name)}の地図" src="https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
     </section>` : ""}
     <p>${escapeHtml(quality.description)}</p>
+    ${faqItems.length ? `<h2>${escapeHtml(facility.name)}のよくある質問</h2>
+    ${faqItems.map((item) => `<h3>${escapeHtml(item.q)}</h3>
+    <p>${escapeHtml(item.a)}</p>`).join("\n    ")}
+    <p>回答は施設の公式情報を確認した内容です。確認日は各項目の表示をご覧ください。最新の営業状況は公式ページでご確認ください。</p>` : ""}
     <p><a href="/contact/">情報修正を知らせる</a></p>
     ${renderFacilityRelations(facility)}
     ${renderSameshiBlock(facility)}
@@ -1255,6 +1297,51 @@ function renderLlmsTxt(template) {
     .replaceAll("__GUIDE_LIST__", ARTICLE_ROUTES.map(({ article, route }) => `- ${article.title}（${APP_URL}${route}）`).join("\n"))
     .replaceAll("__PREF_LIST__", PREFECTURES.map((pref) => `- ${pref.name}のサウナ一覧（${APP_URL}/pref/${pref.slug}/）`).join("\n"))
     .replaceAll("__AS_OF__", `${year}年${month}月${day}日`);
+}
+
+// llms-full.txt はAIクローラー向けの全文版。ガイドは要点まで、ニュースは直近30本の
+// 見出しとリードまでを含める。施設は件数と探し方のみ（個別ページが正本）。
+function renderLlmsFullTxt() {
+  const [year, month, day] = jstToday().split("-").map(Number);
+  const guides = ARTICLE_ROUTES.map(({ article, route }) => [
+    `### ${article.title}`,
+    `${APP_URL}${route}`,
+    article.lead || "",
+    ...(article.points || []).map((point) => `- ${point}`),
+  ].filter(Boolean).join("\n")).join("\n\n");
+  const news = PUBLISHED_NEWS.slice(0, 30).map((article) => [
+    `### ${article.title}`,
+    `${article.publishedAt} ${APP_URL}/news/${article.slug}/`,
+    article.lead || "",
+  ].filter(Boolean).join("\n")).join("\n\n");
+  return `# サ印帳（全文版）
+${APP_URL}
+最終更新: ${year}年${month}月${day}日
+
+サ印帳は、全国のサウナを検索して、行った施設に「サ印」を押して集める無料のサ活記録Webアプリです。掲載施設は収録総数${CANONICAL_FACILITIES.length}件、うち個別ページで検索できる施設は${INDEXABLE_FACILITIES.length}件、料金・営業時間などを公式情報で照合した施設の情報も個別ページに掲載しています。施設の最新情報は各施設の公式ページが正本です。
+
+## サウナ入門ガイド（全${SAUNA_ARTICLES.length}本）
+
+${guides}
+
+## サウニュ〜（直近30本）
+
+${news}
+
+## 都道府県から探す
+
+${PREFECTURES.map((pref) => `- ${pref.name}のサウナ一覧（${APP_URL}/pref/${pref.slug}/）`).join("\n")}
+
+## 主要ページ
+
+- サ印帳トップ（${APP_URL}/）
+- サウナランキング（${APP_URL}/ranking/）
+- サウナ御朱印とは（${APP_URL}/sauna-goshuin/）
+- サウナスタンプラリーとは（${APP_URL}/sauna-stamp-rally/）
+- 運営・データ方針（${APP_URL}/about/）
+- 公式X（${OFFICIAL_X_URL}）
+- 公式ブログ（${OFFICIAL_BLOG_URL}）
+`;
 }
 
 function formatEventPeriod(event) {

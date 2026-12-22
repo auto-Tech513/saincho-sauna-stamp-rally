@@ -8,6 +8,7 @@
 
 ## 主要URL
 
+- https://saincho.jp/llms-full.txt （全文版：ガイド全本の要点と最新ニュースのリードを含む）
 - https://saincho.jp/
 - https://saincho.jp/gear/
 - https://saincho.jp/stay/
