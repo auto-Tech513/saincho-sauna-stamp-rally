@@ -8024,7 +8024,7 @@ export const SAUNA_NEWS = [
     "updatedAt": "2026-11-22",
     "prefecture": "千葉県",
     "facilityIds": [
-      "si-chiba-1571"
+      "st-chiba-1781"
     ],
     "eventEndDate": "2026-11-26",
     "points": [
@@ -10661,7 +10661,7 @@ export const SAUNA_NEWS = [
     "category": "event",
     "caution": "イベント内容・開催時間は変更となる場合があります（プレスリリース）。体調に合わせて無理のない範囲で利用し、サウナ・入浴前後には十分な水分補給をしてください（プレスリリース）。",
     "facilityIds": [
-      "si-chiba-1571"
+      "st-chiba-1781"
     ],
     "heroAlt": "12月1日・10日に開催されるおふろcafé かりんの湯「Mellow Sauna Day」のタイトルカード",
     "lead": "千葉県香取市の「おふろcafé かりんの湯」で、農園のハーブとサウナを楽しむ「Mellow Sauna Day」が2026年12月1日（火）と10日（木）に開催されます。昼は男女共用サウナを約70℃に抑えてハーバルアウフグースを13時と16時に実施。夕方以降は通常の約85℃に戻し、20時には通常のアウフグースも行います。参加費は無料で、別途入館料が必要です。運営会社の発表をもとに整理しました。",
@@ -12788,7 +12788,7 @@ export const SAUNA_NEWS = [
   "facilityIds": [
     "manual-aichi-wellbe-imaike",
     "st-chiba-1764",
-    "si-iwate-505"
+    "st-iwate-1350"
   ],
   "eventEndDate": "2026-12-31",
   "points": [
@@ -13317,7 +13317,7 @@ export const SAUNA_NEWS = [
   "updatedAt": "2026-12-05",
   "prefecture": "千葉県",
   "facilityIds": [
-    "si-chiba-1571"
+    "st-chiba-1781"
   ],
   "eventEndDate": "2026-12-15",
   "points": [
@@ -13420,7 +13420,7 @@ export const SAUNA_NEWS = [
   "updatedAt": "2026-12-05",
   "prefecture": "千葉県",
   "facilityIds": [
-    "si-chiba-1571"
+    "st-chiba-1781"
   ],
   "eventEndDate": "2026-12-25",
   "points": [
@@ -13949,7 +13949,7 @@ export const SAUNA_NEWS = [
   "updatedAt": "2026-12-07",
   "prefecture": "千葉県",
   "facilityIds": [
-    "si-chiba-1571"
+    "st-chiba-1781"
   ],
   "eventEndDate": "2026-12-13",
   "points": [
@@ -14273,7 +14273,7 @@ export const SAUNA_NEWS = [
   "updatedAt": "2026-12-08",
   "prefecture": "全国",
   "facilityIds": [
-    "si-4547",
+    "st-kanagawa-424",
     "si-kanagawa-2187",
     "si-1973",
     "si-saitama-1545",
@@ -16847,7 +16847,7 @@ export const SAUNA_NEWS = [
   "updatedAt": "2026-12-14",
   "prefecture": "千葉県",
   "facilityIds": [
-    "si-chiba-1571"
+    "st-chiba-1781"
   ],
   "statusNote": "出典は施設公式お知らせの単独出典です。",
   "points": [
@@ -18346,7 +18346,7 @@ export const SAUNA_NEWS = [
     "si-hokkaido-85",
     "si-saitama-1470",
     "si-saitama-1346",
-    "si-2728",
+    "manual-shizuoka-bijinyu",
     "shiga-user-4llpcp",
     "si-2734"
   ],
@@ -18392,7 +18392,7 @@ export const SAUNA_NEWS = [
     "si-saitama-4583",
     "hyogo-user-ttbeet",
     "si-saitama-1469",
-    "si-117476"
+    "st-saitama-1686"
   ],
   "points": [
     "全国総合1位は竜泉寺の湯 草加谷塚店、2位は横濱スパヒルズ 竜泉寺の湯、3位は熊谷天然温泉 花湯スパリゾート。5位にも湘南RESORT SPA 竜泉寺の湯が入り、運営のオークランド観光開発は「TOP5に3施設」と発表した",
