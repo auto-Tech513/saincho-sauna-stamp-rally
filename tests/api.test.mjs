@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import * as ranking from "../functions/api/ranking.js";
+import * as backup from "../functions/api/backup.js";
 import * as reviews from "../functions/api/reviews.js";
 
 function storage() {
@@ -93,4 +94,42 @@ test("review stamps toggle per owner and never leak stamp hashes", async () => {
   assert.equal(unstamped.reviews[0].stamps, 0);
   assert.equal(unstamped.reviews[0].stamped, false);
   assert.equal((await reviews.onRequestPost(context(kv, "POST", "reviews", { action: "stamp", facilityId: "facility-2", reviewId: "missing" }, "b".repeat(64)))).status, 404);
+});
+
+test("ranking sync never shrinks stamps or the shared facility list", async () => {
+  const kv=storage();
+  const profile={participantId:"participant-shrink",nickname:"縮小防止",email:"shrink@example.test",stamps:34,shareStamps:true,facilityIds:["fac-a","fac-b"]};
+  assert.equal((await ranking.onRequestPost(context(kv,"POST","ranking",profile))).status,200);
+  // 移行直後の空の端末からの同期で 0 件にならない
+  assert.equal((await ranking.onRequestPost(context(kv,"POST","ranking",{...profile,stamps:0,facilityIds:[]}))).status,200);
+  let payload=await (await ranking.onRequestGet(context(kv,"GET","ranking"))).json();
+  assert.equal(payload.entries[0].stamps,34);
+  let detail=await (await ranking.onRequestGet(context(kv,"GET","ranking?participant=participant-shrink"))).json();
+  assert.deepEqual(detail.participant.facilityIds,["fac-a","fac-b"]);
+  // 一部だけの端末からの同期でも登録済みの一覧は縮まない（合算される）
+  assert.equal((await ranking.onRequestPost(context(kv,"POST","ranking",{...profile,stamps:1,facilityIds:["fac-c"]}))).status,200);
+  detail=await (await ranking.onRequestGet(context(kv,"GET","ranking?participant=participant-shrink"))).json();
+  assert.deepEqual(detail.participant.facilityIds,["fac-a","fac-b","fac-c"]);
+});
+test("backup save never shrinks, even when the incoming set is larger but different", async () => {
+  const kv=storage();
+  const prof={email:"backup@example.test",nickname:"mu"};
+  const visited=ids=>Object.fromEntries(ids.map(id=>[id,{at:"2026-12-22"}]));
+  const save=state=>backup.onRequestPost(context(kv,"POST","backup",{...prof,state}));
+  const restore=async()=>(await (await backup.onRequestPost(context(kv,"POST","backup",{...prof,action:"restore"}))).json());
+  assert.equal((await save({visited:visited(Array.from({length:34},(_,i)=>"a"+i)),facilityMemos:{a1:{text:"memo"}}})).status,200);
+  // 件数は多いが中身が別の集合（別端末・新ドメイン側の記録）でも既存分は消えない
+  assert.equal((await save({visited:visited(Array.from({length:35},(_,i)=>"b"+i))})).status,200);
+  let restored=await restore();
+  assert.equal(restored.found,true);
+  assert.equal(Object.keys(restored.state.visited).length,69);
+  assert.ok(restored.state.visited.a0);
+  assert.equal(restored.state.facilityMemos.a1.text,"memo");
+  // 空の保存でも縮まない
+  assert.equal((await save({visited:{}})).status,200);
+  restored=await restore();
+  assert.equal(Object.keys(restored.state.visited).length,69);
+  // ニックネーム不一致では復元できない
+  const wrong=await (await backup.onRequestPost(context(kv,"POST","backup",{email:prof.email,nickname:"別人",action:"restore"}))).json();
+  assert.equal(wrong.found,false);
 });

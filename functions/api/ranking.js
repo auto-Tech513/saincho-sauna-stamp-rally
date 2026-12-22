@@ -105,10 +105,10 @@ export async function onRequestPost(context) {
       updatedAt: new Date().toISOString(),
       // 押印施設の開示は本人の明示的なオプトインがある場合だけ。
       // オフにした場合は一覧を保持しない（以前の一覧もここで消える）。
-      // 端末側の一覧が空の場合は、登録済みの一覧を引き継ぐ（一時的に空の
-      // 端末からの同期で公開一覧が消えるのを防ぐ）。
+      // 公開一覧も登録済みと合算する（空・一部だけの端末からの同期で
+      // 登録済みの一覧が消える・縮むのを防ぐ。サ印数の下限保持と同方針）。
       shareStamps: candidate.shareStamps,
-      ...(candidate.shareStamps ? { facilityIds: candidate.facilityIds.length ? candidate.facilityIds : (current?.facilityIds?.length ? current.facilityIds : candidate.facilityIds) } : {}),
+      ...(candidate.shareStamps ? { facilityIds: cleanFacilityIds([...(current?.facilityIds || []), ...candidate.facilityIds]) } : {}),
     },
   ].sort(sortEntries).slice(0, MAX_RANKING_ENTRIES);
 

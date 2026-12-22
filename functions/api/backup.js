@@ -44,9 +44,10 @@ async function handleSave(context, storage, body) {
   if (existing && existing.ownerHash && existing.ownerHash !== ownerHash) {
     return json({ error: "backup-ownership-required" }, 403);
   }
-  // バックアップは縮小させない。既存のバックアップよりサ印が少ない保存が来たら
-  // （移行直後など端末側の記録が一時的に空のケース）、合算してから保存する
-  // （2026-12-22、空のバックアップで復元を案内してしまった事故への対策）。
+  // バックアップは縮小させない。保存のたびに既存と合算してから保存する
+  // （2026-12-22、空のバックアップで復元を案内してしまった事故への対策。
+  // 件数が既存以上でも中身が別の集合なら、丸ごと置き換えると既存分が消えるため、
+  // 件数によらず常に合算する）。
   const mergedState = existing?.state ? mergeStates(existing.state, state) : state;
   const record = { ownerHash, nickname, state: mergedState, updatedAt: new Date().toISOString() };
   await storage.put(key, JSON.stringify(record));
@@ -91,12 +92,9 @@ async function transferRankingOwnership(storage, emailHash, ownerHash) {
   if (changed) await storage.put("ranking:v1", JSON.stringify(next));
 }
 
-const MERGE_MAP_FIELDS = ["visited", "wishlist", "favorites", "facilityMemos", "facilityReviews", "visitLogs", "nearbyNotificationLog"];
+const MERGE_MAP_FIELDS = ["visited", "wishlist", "favorites", "facilityMemos", "facilityReviews", "visitLogs", "nearbyNotificationLog", "joinedCommunityEvents"];
 
 function mergeStates(baseState, incomingState) {
-  const baseVisited = baseState?.visited && typeof baseState.visited === "object" ? Object.keys(baseState.visited).length : 0;
-  const incomingVisited = incomingState?.visited && typeof incomingState.visited === "object" ? Object.keys(incomingState.visited).length : 0;
-  if (incomingVisited >= baseVisited) return incomingState;
   const merged = { ...baseState };
   for (const [key, value] of Object.entries(incomingState || {})) {
     if (value !== undefined && value !== "" && value !== null) merged[key] = value;
