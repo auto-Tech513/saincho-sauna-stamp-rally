@@ -26,6 +26,7 @@ const VISIT_LOG_TIME_SLOT_LABELS = { morning: "朝", daytime: "昼", night: "夜
 const VISIT_LOG_COST_KEYS = ["admission", "food", "other"];
 const VISIT_LOG_COST_LABELS = { admission: "入館料", food: "飲食", other: "その他" };
 const RANKING_ENDPOINT = "./api/ranking";
+const BACKUP_ENDPOINT = "./api/backup";
 const COMMUNITY_ENDPOINT = "./api/community";
 const PUSH_ENDPOINT = "./api/push";
 const VAPID_PUBLIC_KEY = "BDrZSIx8EnTWyOrHtUZqj5Gp90y_fk_cn0mgSD8oQWm_dsNmxfmAjOiyIwl5kSvdLvyELSoogO64SIMQlrJ8naM";
@@ -1124,6 +1125,10 @@ async function init() {
     loadRanking();
     loadCommunityEvents();
     startRankingPolling();
+    // 登録済みなのに記録が空の端末（データ消失・移行直後など）は、起動時に復元を試す。
+    if (isProfileComplete() && !Object.keys(state.visited || {}).length) {
+      tryRestoreBackup();
+    }
   }
   resumeActiveCheckin();
   checkNearbyOnLaunch();
@@ -1955,7 +1960,7 @@ function bindEvents() {
     renderAll();
   });
 
-  el.profileForm.addEventListener("submit", (event) => {
+  el.profileForm.addEventListener("submit", async (event) => {
     event.preventDefault();
     const nickname = el.profileNickname.value.trim();
     const email = el.profileEmail.value.trim();
@@ -1972,7 +1977,11 @@ function bindEvents() {
       shareStamps: el.profileShareStamps ? el.profileShareStamps.checked === true : profile.shareStamps === true,
     };
     saveProfile();
+    // 同じアドレス・ニックネームのバックアップがあれば、先に合算で復元してから
+    // ランキングへ送る（端末変更・ドメイン変更で登録し直したときの復活経路）。
+    await tryRestoreBackup();
     syncRanking({ announce: true });
+    queueBackup();
   });
 
   // 開示トグルは単独でも即時反映する（オフにしたときにサーバー上の一覧を残さないため）。
@@ -8984,6 +8993,97 @@ function queueRankingSync() {
   if (!isProfileComplete()) return;
   clearTimeout(rankingSyncTimer);
   rankingSyncTimer = window.setTimeout(() => syncRanking({ announce: false }), 700);
+  queueBackup();
+}
+
+// 記録の自動バックアップ（ランキング登録のメールアドレスに紐づけ）。
+// 登録済みの端末では、記録が変わるたびにサーバーへ保存する。別の端末や
+// 新しいドメインで同じアドレス・ニックネームで登録し直すと、登録時に
+// バックアップが合算で復元される（端末側の記録が消える事故への備え）。
+let backupTimer = 0;
+let backupSaving = false;
+
+function queueBackup() {
+  if (!isProfileComplete()) return;
+  clearTimeout(backupTimer);
+  backupTimer = window.setTimeout(() => { saveBackup(); }, 4000);
+}
+
+async function saveBackup() {
+  if (backupSaving || !isProfileComplete()) return;
+  backupSaving = true;
+  try {
+    await fetch(BACKUP_ENDPOINT, {
+      method: "POST",
+      headers: { "content-type": "application/json", accept: "application/json", authorization: `Bearer ${profile.authToken}` },
+      body: JSON.stringify({ email: profile.email, nickname: profile.nickname, state }),
+      signal: AbortSignal.timeout(12000),
+    });
+  } catch {
+    // バックアップの失敗は利用を止めない。次の変更時に再試行される。
+  } finally {
+    backupSaving = false;
+  }
+}
+
+const RESTORE_MAP_FIELDS = ["visited", "wishlist", "favorites", "facilityMemos", "facilityReviews", "visitLogs", "nearbyNotificationLog"];
+
+function mergeStateForRestore(serverState, localState) {
+  const merged = { ...serverState };
+  for (const [key, value] of Object.entries(localState || {})) {
+    if (merged[key] === undefined || merged[key] === "" || merged[key] === null) merged[key] = value;
+  }
+  for (const field of RESTORE_MAP_FIELDS) {
+    const serverMap = serverState?.[field];
+    const localMap = localState?.[field];
+    if (serverMap && typeof serverMap === "object" || localMap && typeof localMap === "object") {
+      merged[field] = { ...(serverMap || {}), ...(localMap || {}) };
+    }
+  }
+  const serverCustom = Array.isArray(serverState?.customFacilities) ? serverState.customFacilities : [];
+  const localCustom = Array.isArray(localState?.customFacilities) ? localState.customFacilities : [];
+  if (serverCustom.length || localCustom.length) {
+    const seen = new Set();
+    merged.customFacilities = [...serverCustom, ...localCustom].filter((item) => {
+      const id = item && item.id;
+      if (!id) return true;
+      if (seen.has(id)) return false;
+      seen.add(id);
+      return true;
+    });
+  }
+  return merged;
+}
+
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden && isProfileComplete()) {
+    clearTimeout(backupTimer);
+    saveBackup();
+  }
+});
+
+async function tryRestoreBackup({ announce = true } = {}) {
+  if (!isProfileComplete()) return false;
+  try {
+    const response = await fetch(BACKUP_ENDPOINT, {
+      method: "POST",
+      headers: { "content-type": "application/json", accept: "application/json", authorization: `Bearer ${profile.authToken}` },
+      body: JSON.stringify({ action: "restore", email: profile.email, nickname: profile.nickname }),
+      signal: AbortSignal.timeout(12000),
+    });
+    if (!response.ok) return false;
+    const payload = await response.json();
+    if (!payload.found || !payload.state || typeof payload.state !== "object") return false;
+    state = normalizeState(mergeStateForRestore(payload.state, state));
+    saveState();
+    renderAll();
+    const stamps = Object.keys(state.visited || {}).length;
+    if (announce) showToast(`バックアップから記録を復元しました（サ印${stamps}件）`);
+    queueBackup();
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 async function syncRanking({ announce } = { announce: false }) {
