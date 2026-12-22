@@ -9055,12 +9055,14 @@ function mergeStateForRestore(serverState, localState) {
   return merged;
 }
 
-document.addEventListener("visibilitychange", () => {
-  if (document.hidden && isProfileComplete()) {
-    clearTimeout(backupTimer);
-    saveBackup();
-  }
-});
+if (typeof document !== "undefined" && typeof document.addEventListener === "function") {
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden && isProfileComplete()) {
+      clearTimeout(backupTimer);
+      saveBackup();
+    }
+  });
+}
 
 async function tryRestoreBackup({ announce = true } = {}) {
   if (!isProfileComplete()) return false;
