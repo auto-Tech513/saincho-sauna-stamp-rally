@@ -129,7 +129,10 @@ test("backup save never shrinks, even when the incoming set is larger but differ
   assert.equal((await save({visited:{}})).status,200);
   restored=await restore();
   assert.equal(Object.keys(restored.state.visited).length,69);
-  // ニックネーム不一致では復元できない
-  const wrong=await (await backup.onRequestPost(context(kv,"POST","backup",{email:prof.email,nickname:"別人",action:"restore"}))).json();
-  assert.equal(wrong.found,false);
+  // 照合はメールアドレスのみ（ニックネームは端末ごとに表記が揺れるため使わない。
+  // 2026-12-22 オーナー指示「登録時のアドレスを再度入れるとデータが復活」に基づく）
+  const wrongNickname=await (await backup.onRequestPost(context(kv,"POST","backup",{email:prof.email,nickname:"別人",action:"restore"}))).json();
+  assert.equal(wrongNickname.found,true);
+  const wrongEmail=await (await backup.onRequestPost(context(kv,"POST","backup",{email:"nobody@example.test",nickname:prof.nickname,action:"restore"}))).json();
+  assert.equal(wrongEmail.found,false);
 });

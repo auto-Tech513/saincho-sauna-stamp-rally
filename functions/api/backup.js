@@ -1,12 +1,14 @@
 // 記録の自動バックアップ。ランキング登録のメールアドレス（ハッシュ化して照合）に
-// 紐づけて、端末内の記録（サ印など）を KV へ保存する。
-// - 保存（POST /api/backup）：登録トークン（Bearer）の所有者のみ。トークンの
-//   ハッシュが一致しない既存バックアップは上書きできない。
-// - 復元（POST /api/backup/restore）：メールアドレスとニックネームが登録と
-//   一致した場合に記録を返し、所有権を呼び出し側の新しいトークンへ移す
-//   （端末変更・ドメイン変更でトークンを失っても、同じアドレスで再登録すれば
-//   記録とランキングの管理権限が戻る）。ニックネームはランキングで公開される
-//   情報であり、秘密情報としては扱わない。試行はレート制限で抑える。
+// 紐づけて、端末内の記録（サ印など）を KV へ保存する。本人確認の鍵は登録時の
+// メールアドレス（オーナー指示 2026-12-22「登録時のアドレスにデータを紐付け、
+// 再度入れるとデータが復活」）。ニックネームは端末ごとに表記が揺れ得るため
+// 照合には使わない（ランキングで公開される情報でもある）。
+// - 保存（POST /api/backup）：登録トークン（Bearer）の所有者が保存する。
+//   トークンが変わった端末からは、recover 指定がある場合に限り所有権を移して
+//   保存を受け付ける（保存内容は常時合算され、既存分が消えることはない）。
+// - 復元（action:"restore"）：メールアドレスが一致すれば記録を返し、所有権を
+//   呼び出し側の新しいトークンへ移す（バックアップ本体とランキング登録の両方）。
+//   試行はレート制限で抑える。
 const MAX_STATE_BYTES = 400000;
 const MAX_STAMPS = 5000;
 import { checkRateLimit, rateLimitHeaders, ownershipHash } from "./_shared.js";
@@ -42,7 +44,13 @@ async function handleSave(context, storage, body) {
   const key = `backup:v1:${emailHash}`;
   const existing = await storage.get(key, "json").catch(() => null);
   if (existing && existing.ownerHash && existing.ownerHash !== ownerHash) {
-    return json({ error: "backup-ownership-required" }, 403);
+    // 別の端末・ドメインで作られたバックアップへの保存は、登録時のメール
+    // アドレスによる復活指定がある場合だけ所有権を移して受け付ける。
+    if (body?.recover !== true) {
+      return json({ error: "backup-ownership-required" }, 403);
+    }
+    const recoverLimit = await checkRateLimit(storage, context.request, "backup-recover", { limit: 10, windowSeconds: 600 });
+    if (!recoverLimit.ok) return json({ error: "rate-limited" }, 429, rateLimitHeaders(recoverLimit));
   }
   // バックアップは縮小させない。保存のたびに既存と合算してから保存する
   // （2026-12-22、空のバックアップで復元を案内してしまった事故への対策。
@@ -61,14 +69,14 @@ async function handleRestore(context, storage, body) {
   if (!rateLimit.ok) return json({ error: "rate-limited" }, 429, rateLimitHeaders(rateLimit));
 
   const email = cleanEmail(body?.email);
-  const nickname = cleanText(body?.nickname, 16);
-  if (!email || !nickname) return json({ found: false }, 200);
+  if (!email) return json({ found: false }, 200);
 
   const emailHash = await sha256(email);
   const key = `backup:v1:${emailHash}`;
   const record = await storage.get(key, "json").catch(() => null);
-  // アドレスとニックネームのどちらが違うかは返さない（登録の有無を判別させない）。
-  if (!record || record.nickname !== nickname || !record.state) return json({ found: false }, 200);
+  // 照合はメールアドレスのみ（ニックネームは端末ごとに表記が揺れるため使わない）。
+  // 登録の有無を判別させないよう、不一致の理由は返さない。
+  if (!record || !record.state) return json({ found: false }, 200);
 
   // 所有権を新しいトークンへ移す（バックアップ本体とランキング登録の両方）。
   record.ownerHash = ownerHash;

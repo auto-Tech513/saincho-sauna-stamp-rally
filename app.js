@@ -1129,6 +1129,12 @@ async function init() {
     if (isProfileComplete() && !Object.keys(state.visited || {}).length) {
       tryRestoreBackup();
     }
+    // 登録済みで記録がある端末は、起動のたびに自動バックアップを送る。
+    // 旧ドメインのアプリを開くだけで記録がサーバーへ移り、新しいドメインで
+    // 復元できる（手作業の引き継ぎをしなくても移行が進むようにする）。
+    if (isProfileComplete() && hasAnyRecords(state)) {
+      queueBackup();
+    }
   }
   resumeActiveCheckin();
   checkNearbyOnLaunch();
@@ -9018,19 +9024,26 @@ function hasAnyRecords(value) {
   return Array.isArray(value.customFacilities) && value.customFacilities.length > 0;
 }
 
-async function saveBackup() {
+async function saveBackup(recover = false) {
   if (backupSaving || !isProfileComplete()) return;
   // 記録が完全に空の端末からはバックアップを作らない（移行直後の空の状態で
   // 「復元しました（0件）」と案内してしまう事故の防止）。
   if (!hasAnyRecords(state)) return;
   backupSaving = true;
   try {
-    await fetch(BACKUP_ENDPOINT, {
+    const response = await fetch(BACKUP_ENDPOINT, {
       method: "POST",
       headers: { "content-type": "application/json", accept: "application/json", authorization: `Bearer ${profile.authToken}` },
-      body: JSON.stringify({ email: profile.email, nickname: profile.nickname, state }),
+      body: JSON.stringify({ email: profile.email, nickname: profile.nickname, state, ...(recover ? { recover: true } : {}) }),
       signal: AbortSignal.timeout(12000),
     });
+    if (response.status === 403 && !recover) {
+      // 別の端末・ドメインで作られたバックアップがある場合は、登録時の
+      // メールアドレスを本人確認として所有権を移してから保存し直す。
+      backupSaving = false;
+      await saveBackup(true);
+      return;
+    }
   } catch {
     // バックアップの失敗は利用を止めない。次の変更時に再試行される。
   } finally {
