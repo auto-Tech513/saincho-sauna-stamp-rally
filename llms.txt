@@ -8,21 +8,21 @@
 
 ## 主要URL
 
-- https://saincho-sauna-stamp-rally.pages.dev/
-- https://saincho-sauna-stamp-rally.pages.dev/gear/
-- https://saincho-sauna-stamp-rally.pages.dev/stay/
-- https://saincho-sauna-stamp-rally.pages.dev/contact/
-- https://saincho-sauna-stamp-rally.pages.dev/about/
-- https://saincho-sauna-stamp-rally.pages.dev/sameshi/
-- https://saincho-sauna-stamp-rally.pages.dev/community/
-- https://saincho-sauna-stamp-rally.pages.dev/guide/
-- https://saincho-sauna-stamp-rally.pages.dev/news/ （サウニュ〜：サウナの新店・イベント・受賞・閉店などのニュース。各記事のURLは /news/{英字スラッグ}/ で、施設・主催者の公式発表のみを根拠に出典と確認日を表示）
-- https://saincho-sauna-stamp-rally.pages.dev/ranking/
-- https://saincho-sauna-stamp-rally.pages.dev/sauna-stamp-rally/ （常設のサウナスタンプラリーの始め方。期間限定イベントではなく、全国の施設を対象にいつでも押印できる）
-- https://saincho-sauna-stamp-rally.pages.dev/sauna-goshuin/ （サウナ御朱印とサ印帳のサ印の違い。サ印は施設発行の御朱印ではなく個人の訪問記録）
-- https://saincho-sauna-stamp-rally.pages.dev/pref/aichi/ の形式で、47都道府県別のサウナ一覧があります（例は愛知県。都道府県ごとに /pref/{都道府県の英語表記}/）
-- https://saincho-sauna-stamp-rally.pages.dev/facility/st-hokkaido-15/ の形式で、各施設の個別ページがあります（例は北海道の施設。番地住所・施設公式URL・固有説明を確認できた候補のみ公開）
-- https://saincho-sauna-stamp-rally.pages.dev/guide/ の形式で、サウナ入門記事の個別ページがあります（各記事のURLは /guide/{記事番号}-{タイトル}/）
+- https://saincho.jp/
+- https://saincho.jp/gear/
+- https://saincho.jp/stay/
+- https://saincho.jp/contact/
+- https://saincho.jp/about/
+- https://saincho.jp/sameshi/
+- https://saincho.jp/community/
+- https://saincho.jp/guide/
+- https://saincho.jp/news/ （サウニュ〜：サウナの新店・イベント・受賞・閉店などのニュース。各記事のURLは /news/{英字スラッグ}/ で、施設・主催者の公式発表のみを根拠に出典と確認日を表示）
+- https://saincho.jp/ranking/
+- https://saincho.jp/sauna-stamp-rally/ （常設のサウナスタンプラリーの始め方。期間限定イベントではなく、全国の施設を対象にいつでも押印できる）
+- https://saincho.jp/sauna-goshuin/ （サウナ御朱印とサ印帳のサ印の違い。サ印は施設発行の御朱印ではなく個人の訪問記録）
+- https://saincho.jp/pref/aichi/ の形式で、47都道府県別のサウナ一覧があります（例は愛知県。都道府県ごとに /pref/{都道府県の英語表記}/）
+- https://saincho.jp/facility/st-hokkaido-15/ の形式で、各施設の個別ページがあります（例は北海道の施設。番地住所・施設公式URL・固有説明を確認できた候補のみ公開）
+- https://saincho.jp/guide/ の形式で、サウナ入門記事の個別ページがあります（各記事のURLは /guide/{記事番号}-{タイトル}/）
 
 ## 数字で見るサ印帳（__AS_OF__時点）
 
@@ -32,7 +32,7 @@
 - サウナ入門ガイド: __GUIDE_COUNT__本
 - サウナニュース（サウニュ〜）: __NEWS_COUNT__本
 - 利用料金: 無料（ブラウザで利用、ランキング参加のみニックネームとメールアドレスの登録が必要）
-- 最新の数字と確認基準: https://saincho-sauna-stamp-rally.pages.dev/about/
+- 最新の数字と確認基準: https://saincho.jp/about/
 
 ## サウナニュース（サウニュ〜）
 
@@ -42,7 +42,7 @@ __NEWS_LATEST__
 
 ## 主な内容
 
-- 全国47都道府県のサウナ候補検索（候補の総数と内訳は https://saincho-sauna-stamp-rally.pages.dev/about/ に最新の数字を掲載。個別ページは確認できた候補のみ）
+- 全国47都道府県のサウナ候補検索（候補の総数と内訳は https://saincho.jp/about/ に最新の数字を掲載。個別ページは確認できた候補のみ）
 - 各施設の個別ページ、住所または公開エリア、Google Maps経路、周辺サ飯検索、近隣宿検索、施設の外観・内装の写真を見るためのGoogleマップへのリンク（サ印帳内に施設の写真は掲載していません）
 - サ印の押印、取り消し、行きたい、お気に入り、施設メモ、口コミ、端末の共有メニュー、X共有
 - 座標確認済み施設で、明示的に開始する60分滞在チェックインと自動押印
@@ -93,5 +93,5 @@ __PREF_LIST__
 
 ## 事業者の方へ
 
-- サウナ施設、サウナ付き宿、サ飯店舗向けの広告掲載、プレミアム個別ページ、掲載問い合わせページ（https://saincho-sauna-stamp-rally.pages.dev/contact/）
+- サウナ施設、サウナ付き宿、サ飯店舗向けの広告掲載、プレミアム個別ページ、掲載問い合わせページ（https://saincho.jp/contact/）
 - スポンサー次の一湯、サ飯セット送客、サ印特典、月次ミニレポートなどの事業者向け掲載メニュー

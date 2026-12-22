@@ -27,6 +27,8 @@ assert(rootHtml.includes(`href="./${version.styles}"`), "更新メタデータ�
 assert(!rootHtml.includes('name="keywords"'), "廃止済みのmeta keywordsが残っています");
 assert(!rootHtml.includes('"@type": "SearchAction"'), "廃止済みのサイト内検索表示を意図したSearchActionが残っています");
 assert(!rootHtml.includes("/llms.txt"), "Googleが使用しないllms.txtをSEO発見リンクとして宣言しています");
+const llmsTxt = await read("llms.txt");
+assert(!llmsTxt.includes("pages.dev"), "llms.txtに旧ドメイン（pages.dev）のリンクが残っています");
 assert(rootHtml.includes('type="application/rss+xml"'), "RSSフィードの発見リンクがありません");
 assert(headers.includes("Permissions-Policy: geolocation=(self)"), "位置情報がPermissions-Policyで許可されていません");
 assert(headers.includes("/version.json\n  Cache-Control: no-store, max-age=0"), "更新確認メタデータのキャッシュが禁止されていません");
