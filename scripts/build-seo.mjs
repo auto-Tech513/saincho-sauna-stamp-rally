@@ -418,6 +418,8 @@ await write(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
 await copyFile("manifest.webmanifest");
 await write("llms.txt", renderLlmsTxt(await read("llms.txt")));
 await write("llms-full.txt", renderLlmsFullTxt());
+await write("migrate-export/index.html", migrateExportHtml());
+await write("migrate-import/index.html", migrateImportHtml());
 await copyFile("google4f1c271dfaceddbb.html");
 await copyFile("ads.txt");
 await copyAssetFiles(ASSET_FILES);
@@ -1343,6 +1345,122 @@ ${PREFECTURES.map((pref) => `- ${pref.name}のサウナ一覧（${APP_URL}/pref/
 - 公式X（${OFFICIAL_X_URL}）
 - 公式ブログ（${OFFICIAL_BLOG_URL}）
 `;
+}
+
+// ドメイン移行の引き継ぎページ2枚。アプリ本体（app.js・SW）の影響を受けないよう、
+// 自己完結の最小HTMLで出す。旧ドメイン側の localStorage は新ドメインから読めないため、
+// 旧ドメインで開く migrate-export が読み取って URL フラグメント（サーバーへ送られない）
+// で migrate-import へ渡し、新ドメイン側の localStorage へ書き戻す。
+function migratePageShell(title, heading, lead) {
+  return "<!doctype html>\n<html lang=\"ja\">\n<head>\n<meta charset=\"utf-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n<meta name=\"robots\" content=\"noindex, nofollow\" />\n<title>" + title + " | サ印帳</title>\n<style>\nbody{font-family:sans-serif;margin:0;background:#f7f4ec;color:#22301f;}\nmain{max-width:560px;margin:0 auto;padding:32px 20px 48px;}\nh1{font-size:22px;margin:0 0 12px;}\np{line-height:1.8;font-size:15px;}\n.btn{display:block;width:100%;box-sizing:border-box;margin:12px 0;padding:15px;border:0;border-radius:10px;background:#1d4d33;color:#fff;font-size:16px;font-weight:700;text-align:center;text-decoration:none;cursor:pointer;}\n.btn.sub{background:#8a8f88;}\n.note{font-size:13px;color:#5c665a;}\n</style>\n</head>\n<body>\n<main>\n<h1>" + heading + "</h1>\n<p>" + lead + "</p>\n<p id=\"status\">記録を確認しています…</p>\n<div id=\"action\"></div>\n<p class=\"note\">引き継ぎデータは、この端末のブラウザの中だけで受け渡しされます（サーバーへは送信されません）。</p>\n</main>\n";
+}
+
+function migrateExportHtml() {
+  const script = [
+    "(function () {",
+    "  var status = document.getElementById('status');",
+    "  var action = document.getElementById('action');",
+    "  function countStamps(raw) { try { var s = JSON.parse(raw || '{}'); return Object.keys(s.visited || {}).length; } catch (e) { return 0; } }",
+    "  if (location.hostname === 'saincho.jp') {",
+    "    status.textContent = 'このページは旧ドメインで開く必要があります。下のボタンから旧ドメインの引き継ぎページを開いてください。';",
+    "    action.innerHTML = '<a class=\"btn\" href=\"https://saincho-sauna-stamp-rally.pages.dev/migrate-export/\">旧ドメインの引き継ぎページへ</a>';",
+    "    return;",
+    "  }",
+    "  var data = {};",
+    "  var found = 0;",
+    "  for (var i = 0; i < localStorage.length; i++) {",
+    "    var key = localStorage.key(i);",
+    "    if (key && (key.indexOf('saincho-') === 0 || key.indexOf('yuincho-') === 0)) { data[key] = localStorage.getItem(key); found++; }",
+    "  }",
+    "  var stamps = countStamps(data['saincho-state-v1']);",
+    "  var hasProfile = !!data['saincho-profile-v1'];",
+    "  if (!found || (!stamps && !hasProfile)) {",
+    "    status.textContent = 'このブラウザ・アプリの中に、旧ドメインの記録は見つかりませんでした。サ印帳を旧ドメインで使っていた端末・ブラウザ・アプリで、このページを開いてください。';",
+    "    action.innerHTML = '<a class=\"btn sub\" href=\"https://saincho.jp/\">サ印帳トップへ</a>';",
+    "    return;",
+    "  }",
+    "  var payload = JSON.stringify({ v: 1, data: data });",
+    "  var bytes = new TextEncoder().encode(payload);",
+    "  var bin = '';",
+    "  bytes.forEach(function (b) { bin += String.fromCharCode(b); });",
+    "  var encoded = btoa(bin).replace(/\\+/g, '-').replace(/\\//g, '_').replace(/=+$/, '');",
+    "  status.textContent = '旧ドメインの記録が見つかりました（サ印 ' + stamps + '件' + (hasProfile ? '・ランキング登録あり' : '') + '）。下のボタンで、新しいドメイン（saincho.jp）へ引き継げます。';",
+    "  if (encoded.length > 60000) {",
+    "    action.innerHTML = '<p>記録の量が多いため、この方法では引き継げません。お問い合わせページからご連絡ください。</p><a class=\"btn sub\" href=\"https://saincho.jp/contact/\">お問い合わせへ</a>';",
+    "    return;",
+    "  }",
+    "  action.innerHTML = '<a class=\"btn\" href=\"https://saincho.jp/migrate-import/#d=' + encoded + '\">saincho.jp へ記録を引き継ぐ</a>';",
+    "})();",
+  ].join("\n");
+  return migratePageShell("記録の引き継ぎ（旧ドメイン）", "サ印帳の記録の引き継ぎ", "2026年12月22日に、サ印帳のドメインが saincho.jp へ変わりました。記録（サ印・ランキング登録）はブラウザの中にドメインごとに保存されるため、旧ドメインの記録はそのままでは新しいドメインに表示されません。このページで引き継ぎができます。")
+    + "<script>\n" + script + "\n</script>\n</body>\n</html>\n";
+}
+
+function migrateImportHtml() {
+  const script = [
+    "(function () {",
+    "  var status = document.getElementById('status');",
+    "  var action = document.getElementById('action');",
+    "  var EXPORT_URL = 'https://saincho-sauna-stamp-rally.pages.dev/migrate-export/';",
+    "  function countStamps(raw) { try { var s = JSON.parse(raw || '{}'); return Object.keys(s.visited || {}).length; } catch (e) { return 0; } }",
+    "  function homeLink(label) { return '<a class=\"btn\" href=\"https://saincho.jp/\">' + label + '</a>'; }",
+    "  function retry() { status.textContent = '引き継ぎデータを読み取れませんでした。旧ドメインの引き継ぎページから、もう一度進んでください。'; action.innerHTML = '<a class=\"btn\" href=\"' + EXPORT_URL + '\">旧ドメインの引き継ぎページへ</a>'; }",
+    "  var match = /#d=([A-Za-z0-9\\-_]+)/.exec(location.hash || '');",
+    "  if (!match) {",
+    "    status.textContent = '引き継ぎデータが指定されていません。まず旧ドメインの引き継ぎページを開いてください（旧ドメインで使っていた端末・ブラウザ・アプリで開く必要があります）。';",
+    "    action.innerHTML = '<a class=\"btn\" href=\"' + EXPORT_URL + '\">旧ドメインの引き継ぎページへ</a>';",
+    "    return;",
+    "  }",
+    "  var incoming = null;",
+    "  try {",
+    "    var b64 = match[1].replace(/-/g, '+').replace(/_/g, '/');",
+    "    while (b64.length % 4) b64 += '=';",
+    "    var bin = atob(b64);",
+    "    var bytes = new Uint8Array(bin.length);",
+    "    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);",
+    "    incoming = JSON.parse(new TextDecoder().decode(bytes));",
+    "  } catch (e) { incoming = null; }",
+    "  if (!incoming || incoming.v !== 1 || !incoming.data || typeof incoming.data !== 'object') { retry(); return; }",
+    "  var keys = Object.keys(incoming.data).filter(function (k) { return k.indexOf('saincho-') === 0 || k.indexOf('yuincho-') === 0; });",
+    "  if (!keys.length) { retry(); return; }",
+    "  function parseObj(raw) { try { var o = JSON.parse(raw || '{}'); return o && typeof o === 'object' && !Array.isArray(o) ? o : {}; } catch (e) { return {}; } }",
+    "  function isObj(x) { return x && typeof x === 'object' && !Array.isArray(x); }",
+    "  var MAP_FIELDS = ['visited', 'wishlist', 'favorites', 'facilityMemos', 'facilityReviews', 'visitLogs', 'nearbyNotificationLog'];",
+    "  function mergeState(inRaw, curRaw) {",
+    "    var inc = parseObj(inRaw); var cur = parseObj(curRaw); var out = {};",
+    "    Object.keys(inc).forEach(function (k) { out[k] = inc[k]; });",
+    "    Object.keys(cur).forEach(function (k) { if (out[k] === undefined || out[k] === '' || out[k] === null) out[k] = cur[k]; });",
+    "    MAP_FIELDS.forEach(function (f) {",
+    "      if (isObj(inc[f]) || isObj(cur[f])) { var m = {}; if (isObj(inc[f])) Object.keys(inc[f]).forEach(function (k) { m[k] = inc[f][k]; }); if (isObj(cur[f])) Object.keys(cur[f]).forEach(function (k) { m[k] = cur[f][k]; }); out[f] = m; }",
+    "    });",
+    "    if (Array.isArray(inc.customFacilities) || Array.isArray(cur.customFacilities)) {",
+    "      var seen = {}; var arr = [];",
+    "      (inc.customFacilities || []).concat(cur.customFacilities || []).forEach(function (x) { var id = x && x.id; if (id) { if (!seen[id]) { seen[id] = 1; arr.push(x); } } else { arr.push(x); } });",
+    "      out.customFacilities = arr;",
+    "    }",
+    "    return out;",
+    "  }",
+    "  var inStamps = countStamps(incoming.data['saincho-state-v1']);",
+    "  function applyData() {",
+    "    var mergedStamps = inStamps;",
+    "    keys.forEach(function (k) {",
+    "      if (k === 'saincho-state-v1') {",
+    "        var merged = mergeState(incoming.data[k], localStorage.getItem(k));",
+    "        mergedStamps = Object.keys(merged.visited || {}).length;",
+    "        localStorage.setItem(k, JSON.stringify(merged));",
+    "      } else if (localStorage.getItem(k) === null) {",
+    "        localStorage.setItem(k, incoming.data[k]);",
+    "      }",
+    "    });",
+    "    history.replaceState(null, '', location.pathname);",
+    "    status.textContent = '引き継ぎが完了しました（サ印 ' + mergedStamps + '件）。新しいドメインで既に押していた分も、合わせて残っています。トップを開くと、集めたサ印とランキング登録が戻っています。';",
+    "    action.innerHTML = homeLink('サ印帳トップを開く');",
+    "  }",
+    "  applyData();",
+    "})();",
+  ].join("\n");
+  return migratePageShell("記録の引き継ぎ", "サ印帳の記録の引き継ぎ", "旧ドメインから受け取った記録を、このドメイン（saincho.jp）に書き戻します。")
+    + "<script>\n" + script + "\n</script>\n</body>\n</html>\n";
 }
 
 function formatEventPeriod(event) {
