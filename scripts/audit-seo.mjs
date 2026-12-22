@@ -61,6 +61,7 @@ for (const required of ["WebSite", "Organization", "WebApplication", "ItemList"]
 }
 const organization = findNode(rootLd, "Organization");
 assert(organization?.sameAs?.includes("https://saincho-official.hatenablog.com/"), "公式ブログがOrganization.sameAsにありません");
+assert(organization?.sameAs?.includes("https://x.com/saincho_jp"), "公式XがトップのOrganization.sameAsにありません");
 assert((await read("about/index.html")).includes("https://saincho-official.hatenablog.com/"), "運営ページに公式ブログの可視リンクがありません");
 
 for (const [label, html] of [["検索意図ページ", stampHtml], ["入門記事", guideHtml]]) {
