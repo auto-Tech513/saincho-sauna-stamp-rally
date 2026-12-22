@@ -1139,6 +1139,7 @@ async function init() {
   resumeActiveCheckin();
   checkNearbyOnLaunch();
   maybeShowOnboarding();
+  window.setTimeout(maybeShowHandoverNotice, 600);
   window.addEventListener("popstate", (event) => {
     if ((/^\/guide\/[^/]+\/$/.test(location.pathname) || /^\/news\/[^/]+\/$/.test(location.pathname)) && !document.getElementById("ssrContent")) {
       location.reload();
@@ -4687,6 +4688,63 @@ function openOnboarding() {
     if (!el.onboardingDialog.open) el.onboardingDialog.showModal();
   } else {
     el.onboardingDialog.setAttribute("open", "");
+  }
+}
+
+function markHandoverNoticeSeen() {
+  if (settings.handoverNoticeSeen) return;
+  settings.handoverNoticeSeen = true;
+  saveSettings();
+}
+
+// 記録の引き継ぎ（自動バックアップと復元）を知らせるポップアップ。ドメイン・
+// 端末が変わっても記録がそのまま引き継げることを、利用者が迷わないうちに
+// 一度だけはっきり伝える（2026-12-22 オーナー指示）。旧ドメインでは移転の
+// 案内として、新ドメインでは引き継ぎの仕組みの説明として文面を変える。
+function maybeShowHandoverNotice() {
+  if (settings.handoverNoticeSeen) return;
+  if (IS_STATIC_LOCAL_PREVIEW) return;
+  if (isArticleRoute()) return;
+  const dialog = document.querySelector("#handoverDialog");
+  if (!dialog) return;
+  // 初回案内や更新ダイアログと重なる回は見たことにせず、次回起動に回す。
+  if (el.onboardingDialog?.open || document.querySelector("#appUpdateDialog")?.open) return;
+  const title = dialog.querySelector("#handoverTitle");
+  const body = dialog.querySelector("#handoverBody");
+  const primary = dialog.querySelector("[data-handover-primary]");
+  const closeButton = dialog.querySelector("[data-handover-close]");
+  if (!title || !body || !primary || !closeButton) return;
+  if (location.hostname.endsWith(".pages.dev")) {
+    title.textContent = "サ印帳は移転しました。記録は引き継げます";
+    body.innerHTML = `<p>サ印帳は新しいドメイン（saincho.jp）へ移転しました。記録は消えていません。</p><p>ランキング登録済みの方は、このアプリを開いた時点で、記録が自動でサーバーへ移っています。新しいドメインで同じメールアドレスで登録すると、そのまま復元されます。</p><p>未登録の方は、このまま「サ印」画面の案内から引き継いでください。</p>`;
+    primary.textContent = "saincho.jp を開く";
+    primary.dataset.handoverAction = "open-new-domain";
+    closeButton.textContent = "このアプリで続ける";
+  } else if (isProfileComplete()) {
+    body.innerHTML = `<p>あなたの記録（サ印・お気に入り・メモ）は、登録メールアドレスに紐づけて自動でバックアップされています。</p><p>スマホを変えたときも、ドメインが変わったときも、同じメールアドレスで登録すれば、記録はそのまま復元されます。</p>`;
+    primary.textContent = "分かった";
+    primary.dataset.handoverAction = "close";
+    closeButton.hidden = true;
+  } else {
+    primary.dataset.handoverAction = "open-register";
+    primary.setAttribute("data-open-view", "Stats");
+  }
+  dialog.addEventListener("close", markHandoverNoticeSeen);
+  primary.addEventListener("click", () => {
+    markHandoverNoticeSeen();
+    if (primary.dataset.handoverAction === "open-new-domain") {
+      location.href = "https://saincho.jp/";
+    }
+    if (dialog.open) dialog.close();
+  });
+  closeButton.addEventListener("click", () => {
+    markHandoverNoticeSeen();
+    if (dialog.open) dialog.close();
+  });
+  if (typeof dialog.showModal === "function") {
+    if (!dialog.open) dialog.showModal();
+  } else {
+    dialog.setAttribute("open", "");
   }
 }
 
@@ -9776,9 +9834,9 @@ function loadSettings() {
   try {
     const stored = localStorage.getItem(SETTINGS_KEY) || localStorage.getItem(LEGACY_SETTINGS_KEY);
     const value = JSON.parse(stored);
-    return { vibration: value?.vibration !== false, hideVisitLogCosts: value?.hideVisitLogCosts === true, onboardingSeen: value?.onboardingSeen === true, myGoalStamps: clampGoalStamps(value?.myGoalStamps), myGoalPrefs: clampGoalPrefs(value?.myGoalPrefs) };
+    return { vibration: value?.vibration !== false, hideVisitLogCosts: value?.hideVisitLogCosts === true, onboardingSeen: value?.onboardingSeen === true, handoverNoticeSeen: value?.handoverNoticeSeen === true, myGoalStamps: clampGoalStamps(value?.myGoalStamps), myGoalPrefs: clampGoalPrefs(value?.myGoalPrefs) };
   } catch {
-    return { vibration: true, hideVisitLogCosts: false, onboardingSeen: false, myGoalStamps: 0, myGoalPrefs: 0 };
+    return { vibration: true, hideVisitLogCosts: false, onboardingSeen: false, handoverNoticeSeen: false, myGoalStamps: 0, myGoalPrefs: 0 };
   }
 }
 
