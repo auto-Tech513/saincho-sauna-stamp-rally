@@ -17,6 +17,14 @@ const APP_URL = "https://saincho.jp";
 const OG_IMAGE = `${APP_URL}/assets/saincho-og-v2.png`;
 const OFFICIAL_BLOG_URL = "https://saincho-official.hatenablog.com/";
 const OFFICIAL_X_URL = "https://x.com/saincho_jp";
+const FACILITY_FAQ_CATEGORIES = [
+  ["営業時間", ["営業時間", "施設営業時間", "開館時間"]],
+  ["料金", ["料金", "入浴料金", "入浴料", "入館料", "利用料金", "サウナ料金", "料金（入泉料）", "利用料"]],
+  ["定休日", ["定休日", "休館日", "休業日", "休日"]],
+  ["泉質", ["泉質"]],
+  ["利用条件", ["利用条件"]],
+  ["営業状況", null], // ラベルが「営業状況」で始まるもの
+];
 const INDEXNOW_KEY = createHash("sha256").update(APP_URL).digest("hex").slice(0, 32);
 const CHUNK_SIZE = 2500;
 const ASSET_FILES = [
@@ -1111,14 +1119,7 @@ function formatMonthDaySsr(dateText) {
 
 // 施設FAQは公式照合済みfactの範囲だけで組み立てる（憶測の質問・回答は作らない）。
 // カテゴリごとに最初に一致したfactを1件だけ採用し、2件以上そろった場合のみ出す。
-const FACILITY_FAQ_CATEGORIES = [
-  ["営業時間", ["営業時間", "施設営業時間", "開館時間"]],
-  ["料金", ["料金", "入浴料金", "入浴料", "入館料", "利用料金", "サウナ料金", "料金（入泉料）", "利用料"]],
-  ["定休日", ["定休日", "休館日", "休業日", "休日"]],
-  ["泉質", ["泉質"]],
-  ["利用条件", ["利用条件"]],
-  ["営業状況", null], // ラベルが「営業状況」で始まるもの
-];
+// FACILITY_FAQ_CATEGORIES はページ生成より前に初期化が要るため、ファイル冒頭側で宣言する。
 function facilityFaqItems(facility, evidence, address) {
   const name = String(facility.name || "").trim();
   const facts = evidence?.facts || [];
