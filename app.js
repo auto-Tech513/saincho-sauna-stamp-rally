@@ -9009,8 +9009,20 @@ function queueBackup() {
   backupTimer = window.setTimeout(() => { saveBackup(); }, 4000);
 }
 
+function hasAnyRecords(value) {
+  if (!value || typeof value !== "object") return false;
+  for (const field of RESTORE_MAP_FIELDS) {
+    const map = value[field];
+    if (map && typeof map === "object" && Object.keys(map).length) return true;
+  }
+  return Array.isArray(value.customFacilities) && value.customFacilities.length > 0;
+}
+
 async function saveBackup() {
   if (backupSaving || !isProfileComplete()) return;
+  // 記録が完全に空の端末からはバックアップを作らない（移行直後の空の状態で
+  // 「復元しました（0件）」と案内してしまう事故の防止）。
+  if (!hasAnyRecords(state)) return;
   backupSaving = true;
   try {
     await fetch(BACKUP_ENDPOINT, {
@@ -9076,7 +9088,12 @@ async function tryRestoreBackup({ announce = true } = {}) {
     if (!response.ok) return false;
     const payload = await response.json();
     if (!payload.found || !payload.state || typeof payload.state !== "object") return false;
-    state = normalizeState(mergeStateForRestore(payload.state, state));
+    const merged = mergeStateForRestore(payload.state, state);
+    // バックアップが実際に記録を増やさない場合は、復元として扱わない
+    // （空のバックアップで「復元しました（0件）」と案内しないため）。
+    const countRecords = (value) => RESTORE_MAP_FIELDS.reduce((sum, field) => sum + (value?.[field] && typeof value[field] === "object" ? Object.keys(value[field]).length : 0), 0) + (Array.isArray(value?.customFacilities) ? value.customFacilities.length : 0);
+    if (countRecords(merged) <= countRecords(state)) return false;
+    state = normalizeState(merged);
     saveState();
     renderAll();
     const stamps = Object.keys(state.visited || {}).length;

@@ -85,9 +85,11 @@ export async function onRequestPost(context) {
   if (current && !recovered && candidate.stamps - current.stamps > MAX_SINGLE_UPDATE_GAIN) {
     return json({ error: "stamp-growth-too-large", maxGain: MAX_SINGLE_UPDATE_GAIN }, 400);
   }
-  // 復活時はサーバー側のサ印数を下限として保持する（新しい端末の記録が空でも
-  // 登録済みの数が消えない）。増加分は通常の上限で頭打ちにする。
-  const effectiveStamps = recovered && current
+  // サ印数はサーバー側の登録値を下限として保持する（通常同期・復活の共通）。
+  // 端末側の記録が一時的に空の状態で同期しても、登録済みの数が減ることはない
+  // （2026-12-22、移行直後の空の端末からの同期で登録が0件になった事故への対策）。
+  // 増加分は通常の上限で頭打ちにする。
+  const effectiveStamps = current
     ? Math.min(Math.max(candidate.stamps, current.stamps), current.stamps + MAX_SINGLE_UPDATE_GAIN)
     : candidate.stamps;
   const withoutCurrent = entries.filter((entry) => entry.id !== candidate.id && entry.emailHash !== candidate.emailHash);
@@ -103,9 +105,10 @@ export async function onRequestPost(context) {
       updatedAt: new Date().toISOString(),
       // 押印施設の開示は本人の明示的なオプトインがある場合だけ。
       // オフにした場合は一覧を保持しない（以前の一覧もここで消える）。
-      // 復活時に新しい端末の施設一覧が空の場合は、登録済みの一覧を引き継ぐ。
+      // 端末側の一覧が空の場合は、登録済みの一覧を引き継ぐ（一時的に空の
+      // 端末からの同期で公開一覧が消えるのを防ぐ）。
       shareStamps: candidate.shareStamps,
-      ...(candidate.shareStamps ? { facilityIds: candidate.facilityIds.length ? candidate.facilityIds : (recovered && Array.isArray(current?.facilityIds) ? current.facilityIds : candidate.facilityIds) } : {}),
+      ...(candidate.shareStamps ? { facilityIds: candidate.facilityIds.length ? candidate.facilityIds : (current?.facilityIds?.length ? current.facilityIds : candidate.facilityIds) } : {}),
     },
   ].sort(sortEntries).slice(0, MAX_RANKING_ENTRIES);
 

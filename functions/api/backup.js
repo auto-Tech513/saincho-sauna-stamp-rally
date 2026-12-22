@@ -44,7 +44,11 @@ async function handleSave(context, storage, body) {
   if (existing && existing.ownerHash && existing.ownerHash !== ownerHash) {
     return json({ error: "backup-ownership-required" }, 403);
   }
-  const record = { ownerHash, nickname, state, updatedAt: new Date().toISOString() };
+  // バックアップは縮小させない。既存のバックアップよりサ印が少ない保存が来たら
+  // （移行直後など端末側の記録が一時的に空のケース）、合算してから保存する
+  // （2026-12-22、空のバックアップで復元を案内してしまった事故への対策）。
+  const mergedState = existing?.state ? mergeStates(existing.state, state) : state;
+  const record = { ownerHash, nickname, state: mergedState, updatedAt: new Date().toISOString() };
   await storage.put(key, JSON.stringify(record));
   return json({ saved: true, updatedAt: record.updatedAt }, 200);
 }
@@ -85,6 +89,38 @@ async function transferRankingOwnership(storage, emailHash, ownerHash) {
     return entry;
   });
   if (changed) await storage.put("ranking:v1", JSON.stringify(next));
+}
+
+const MERGE_MAP_FIELDS = ["visited", "wishlist", "favorites", "facilityMemos", "facilityReviews", "visitLogs", "nearbyNotificationLog"];
+
+function mergeStates(baseState, incomingState) {
+  const baseVisited = baseState?.visited && typeof baseState.visited === "object" ? Object.keys(baseState.visited).length : 0;
+  const incomingVisited = incomingState?.visited && typeof incomingState.visited === "object" ? Object.keys(incomingState.visited).length : 0;
+  if (incomingVisited >= baseVisited) return incomingState;
+  const merged = { ...baseState };
+  for (const [key, value] of Object.entries(incomingState || {})) {
+    if (value !== undefined && value !== "" && value !== null) merged[key] = value;
+  }
+  for (const field of MERGE_MAP_FIELDS) {
+    const baseMap = baseState?.[field];
+    const incomingMap = incomingState?.[field];
+    if ((baseMap && typeof baseMap === "object") || (incomingMap && typeof incomingMap === "object")) {
+      merged[field] = { ...(baseMap || {}), ...(incomingMap || {}) };
+    }
+  }
+  const baseCustom = Array.isArray(baseState?.customFacilities) ? baseState.customFacilities : [];
+  const incomingCustom = Array.isArray(incomingState?.customFacilities) ? incomingState.customFacilities : [];
+  if (baseCustom.length || incomingCustom.length) {
+    const seen = new Set();
+    merged.customFacilities = [...baseCustom, ...incomingCustom].filter((item) => {
+      const id = item && item.id;
+      if (!id) return true;
+      if (seen.has(id)) return false;
+      seen.add(id);
+      return true;
+    });
+  }
+  return merged;
 }
 
 function sanitizeState(value) {
