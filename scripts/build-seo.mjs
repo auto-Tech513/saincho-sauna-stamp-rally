@@ -71,6 +71,10 @@ const HIDDEN_TAGS = new Set([
 const PREF_SLUG = new Map(PREFECTURES.map((pref) => [pref.name, pref.slug]));
 const { facilities: CANONICAL_FACILITIES, aliases: FACILITY_ALIASES } = dedupeFacilitiesForSeo(SEED_FACILITIES.map(applyFacilityEvidence));
 const SEARCHABLE_FACILITIES = CANONICAL_FACILITIES.filter((facility) => !isFitnessFacility(facility));
+const PREF_FACILITY_COUNTS = new Map();
+for (const facility of SEARCHABLE_FACILITIES) {
+  PREF_FACILITY_COUNTS.set(facility.prefecture, (PREF_FACILITY_COUNTS.get(facility.prefecture) || 0) + 1);
+}
 // トップの数字の帯の定義（2026-11-26 オーナー指示で実データに統一。運営・データ方針ページにも同じ定義を掲載）:
 // 掲載施設 = 台帳のシード総数（SEED_FACILITIES.length。重複統合前）
 // 公式照合済み = 公式照合プロファイルの総数（FACILITY_EVIDENCE.length。監査 audit-data の
@@ -1770,6 +1774,21 @@ function getFacilityDescription(facility) {
   if (text.length < 60) {
     const extra = "押印、行きたい、メモ、経路、周辺の宿情報を確認できます。";
     if ((text + extra).length <= BUDGET) text += extra;
+  }
+  // 100字未満の説明文は、確認済みの事実だけで組み立てた補足文を予算内で足して底上げする（第4段, 2026-12-23）
+  if (text.length < 100) {
+    const extras = [];
+    if (facts.length > 2) extras.push(`施設情報は${facts[2].label}: ${facts[2].value}。`);
+    const quality = getFacilityQuality(facility).description;
+    if (quality && !text.includes(quality)) extras.push(quality);
+    const prefCount = PREF_FACILITY_COUNTS.get(facility.prefecture);
+    if (prefCount) extras.push(`${facility.prefecture}のサウナ候補は全${prefCount}件を掲載しています。`);
+    const moreTags = displayTags(facility).slice(4).join("、");
+    if (moreTags) extras.push(`ほかに${moreTags}の設備・特徴があります。`);
+    for (const extra of extras) {
+      if (text.length >= 100) break;
+      if ((text + extra).length <= BUDGET) text += extra;
+    }
   }
   return cleanMeta(text);
 }
