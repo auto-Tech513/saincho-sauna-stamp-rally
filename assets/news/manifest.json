@@ -946,5 +946,23 @@
     "og": "/assets/news/spa-eas-daiku-aufguss-2026-og.png",
     "thumb": "/assets/news/spa-eas-daiku-aufguss-2026-thumb.webp",
     "generatedAt": "2026-12-21"
+  },
+  "kobe-sauna-yuzuyu-2026": {
+    "hero": "/assets/news/kobe-sauna-yuzuyu-2026-hero.webp",
+    "og": "/assets/news/kobe-sauna-yuzuyu-2026-og.png",
+    "thumb": "/assets/news/kobe-sauna-yuzuyu-2026-thumb.webp",
+    "generatedAt": "2026-12-22"
+  },
+  "machida-okurayu-yuzuyu-2026": {
+    "hero": "/assets/news/machida-okurayu-yuzuyu-2026-hero.webp",
+    "og": "/assets/news/machida-okurayu-yuzuyu-2026-og.png",
+    "thumb": "/assets/news/machida-okurayu-yuzuyu-2026-thumb.webp",
+    "generatedAt": "2026-12-22"
+  },
+  "narakenkoland-naraneppa-december-2026": {
+    "hero": "/assets/news/narakenkoland-naraneppa-december-2026-hero.webp",
+    "og": "/assets/news/narakenkoland-naraneppa-december-2026-og.png",
+    "thumb": "/assets/news/narakenkoland-naraneppa-december-2026-thumb.webp",
+    "generatedAt": "2026-12-22"
   }
 }
