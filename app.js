@@ -9088,7 +9088,7 @@ async function tryRestoreBackup({ announce = true } = {}) {
   }
 }
 
-async function syncRanking({ announce } = { announce: false }) {
+async function syncRanking({ announce, recover } = { announce: false, recover: false }) {
   if (rankingSaving) return;
   if (!isProfileComplete()) {
     if (announce) showToast("ランキング参加登録をしてください");
@@ -9114,10 +9114,19 @@ async function syncRanking({ announce } = { announce: false }) {
         // サーバー側でも保持しない。
         shareStamps: profile.shareStamps === true,
         facilityIds: profile.shareStamps === true ? Object.keys(state.visited) : [],
+        // 登録し直しのときだけ、登録時のメールアドレスによる所有権の復活を依頼する。
+        recover: recover === true,
       }),
       signal: AbortSignal.timeout(12000),
     });
-    if (!response.ok) throw new Error(response.status === 429 ? "送信が多いため少し時間を置いて再試行してください。" : response.status === 403 ? "参加情報を照合できませんでした。登録時のメールアドレスと元の端末を確認してください。" : "ランキングへ送信できませんでした。入力は保存されています。再度「ランキングに参加」を押してください。");
+    if (!response.ok && response.status === 403 && announce && !recover) {
+      // ドメイン変更・端末変更で登録トークンが変わっている場合は、登録時の
+      // メールアドレスを再入力した本人として復活を1回だけ試す。
+      rankingSaving = false;
+      await syncRanking({ announce: true, recover: true });
+      return;
+    }
+    if (!response.ok) throw new Error(response.status === 429 ? "送信が多いため少し時間を置いて再試行してください。" : response.status === 403 ? "参加情報を照合できませんでした。登録時のメールアドレスを確認してください。" : "ランキングへ送信できませんでした。入力は保存されています。再度「ランキングに参加」を押してください。");
     const payload = await response.json();
     rankingConfigured = true;
     leaderboardEntries = normalizeRankingEntries(payload.entries || []);

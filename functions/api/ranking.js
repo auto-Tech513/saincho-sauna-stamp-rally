@@ -67,12 +67,29 @@ export async function onRequestPost(context) {
 
   const entries = await readEntries(storage);
   const current = entries.find((entry) => entry.id === candidate.id || entry.emailHash === candidate.emailHash);
-  if (current && (current.emailHash !== candidate.emailHash || current.id !== candidate.id || (current.ownerHash && current.ownerHash !== ownerHash))) {
-    return json({ error: "profile-ownership-required" }, 403);
+  const ownershipMismatch = current && (current.emailHash !== candidate.emailHash || current.id !== candidate.id || (current.ownerHash && current.ownerHash !== ownerHash));
+  let recovered = false;
+  if (ownershipMismatch) {
+    // 登録時のメールアドレスを再入力した本人向けの復活経路（2026-12-22 オーナー指示
+    // 「ランキング登録のアドレスにデータを紐付け」「再度入れるとデータが復活」）。
+    // アドレスのハッシュが一致する場合だけ、所有権を新しい登録情報へ移す。
+    // ドメイン変更・端末変更で登録トークンと参加IDが変わっても、同じアドレスで
+    // 登録し直せばランキング登録がそのまま引き継がれる。
+    if (body?.recover !== true || current.emailHash !== candidate.emailHash) {
+      return json({ error: "profile-ownership-required" }, 403);
+    }
+    const recoverLimit = await checkRateLimit(storage, context.request, "ranking-recover", { limit: 10, windowSeconds: 600 });
+    if (!recoverLimit.ok) return json({ error: "rate-limited" }, 429, rateLimitHeaders(recoverLimit));
+    recovered = true;
   }
-  if (current && candidate.stamps - current.stamps > MAX_SINGLE_UPDATE_GAIN) {
+  if (current && !recovered && candidate.stamps - current.stamps > MAX_SINGLE_UPDATE_GAIN) {
     return json({ error: "stamp-growth-too-large", maxGain: MAX_SINGLE_UPDATE_GAIN }, 400);
   }
+  // 復活時はサーバー側のサ印数を下限として保持する（新しい端末の記録が空でも
+  // 登録済みの数が消えない）。増加分は通常の上限で頭打ちにする。
+  const effectiveStamps = recovered && current
+    ? Math.min(Math.max(candidate.stamps, current.stamps), current.stamps + MAX_SINGLE_UPDATE_GAIN)
+    : candidate.stamps;
   const withoutCurrent = entries.filter((entry) => entry.id !== candidate.id && entry.emailHash !== candidate.emailHash);
   const next = [
     ...withoutCurrent,
@@ -81,13 +98,14 @@ export async function onRequestPost(context) {
       nickname: candidate.nickname,
       emailHash: candidate.emailHash,
       ownerHash,
-      stamps: candidate.stamps,
-      title: getTitle(candidate.stamps),
+      stamps: effectiveStamps,
+      title: getTitle(effectiveStamps),
       updatedAt: new Date().toISOString(),
       // 押印施設の開示は本人の明示的なオプトインがある場合だけ。
       // オフにした場合は一覧を保持しない（以前の一覧もここで消える）。
+      // 復活時に新しい端末の施設一覧が空の場合は、登録済みの一覧を引き継ぐ。
       shareStamps: candidate.shareStamps,
-      ...(candidate.shareStamps ? { facilityIds: candidate.facilityIds } : {}),
+      ...(candidate.shareStamps ? { facilityIds: candidate.facilityIds.length ? candidate.facilityIds : (recovered && Array.isArray(current?.facilityIds) ? current.facilityIds : candidate.facilityIds) } : {}),
     },
   ].sort(sortEntries).slice(0, MAX_RANKING_ENTRIES);
 
