@@ -884,6 +884,23 @@ export const SEED_FACILITIES = [
     "officialUrlSource": "https://saunatime.jp/saunas/1151/"
   },
   {
+    "id": "manual-hokkaido-makkari-onsen",
+    "name": "まっかり温泉",
+    "prefecture": "北海道",
+    "address": "北海道虻田郡真狩村字緑岡174-3",
+    "addressSource": "公式/参照ページ",
+    "city": "虻田郡真狩村",
+    "trait": "onsen",
+    "tags": [
+      "温泉",
+      "羊蹄山",
+      "源泉かけ流し"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.vill.makkari.lg.jp/kanko/tomaru_onsen/makkari_onsen/",
+    "officialUrl": "https://www.vill.makkari.lg.jp/kanko/tomaru_onsen/makkari_onsen/"
+  },
+  {
     "id": "st-aomori-180",
     "name": "あおもり健康ランド",
     "prefecture": "青森県",

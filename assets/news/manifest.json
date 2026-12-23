@@ -964,5 +964,23 @@
     "og": "/assets/news/narakenkoland-naraneppa-december-2026-og.png",
     "thumb": "/assets/news/narakenkoland-naraneppa-december-2026-thumb.webp",
     "generatedAt": "2026-12-22"
+  },
+  "fuua-panoramic-sauna-renewal-2026": {
+    "hero": "/assets/news/fuua-panoramic-sauna-renewal-2026-hero.webp",
+    "og": "/assets/news/fuua-panoramic-sauna-renewal-2026-og.png",
+    "thumb": "/assets/news/fuua-panoramic-sauna-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-23"
+  },
+  "yunowa-ishinomaki-opening-2026": {
+    "hero": "/assets/news/yunowa-ishinomaki-opening-2026-hero.webp",
+    "og": "/assets/news/yunowa-ishinomaki-opening-2026-og.png",
+    "thumb": "/assets/news/yunowa-ishinomaki-opening-2026-thumb.webp",
+    "generatedAt": "2026-12-23"
+  },
+  "makkari-onsen-renewal-2026": {
+    "hero": "/assets/news/makkari-onsen-renewal-2026-hero.webp",
+    "og": "/assets/news/makkari-onsen-renewal-2026-og.png",
+    "thumb": "/assets/news/makkari-onsen-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-23"
   }
 }
