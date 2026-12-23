@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { execFile } from "node:child_process";
-import { promises as fs } from "node:fs";
+import { promises as fs, readFileSync } from "node:fs";
 import path from "node:path";
 import { promisify } from "node:util";
 import { fileURLToPath } from "node:url";
@@ -324,6 +324,39 @@ const ARTICLE_ROUTES = SAUNA_ARTICLES.map((article, index) => ({
   route: `/guide/${encodeURIComponent(`${index + 1}-${slugify(article.title)}`)}/`,
 }));
 const PUBLISHED_NEWS = getPublishedNews(SAUNA_NEWS, jstToday());
+
+// 施設ページから関連記事への逆リンク用インデックス（2026-12-23 第7段）。
+// ニュース側は facilityIds（全件解決済み）を反転し、ガイド側は本文の実名言及を
+// 全文照合で検証した割り当て（scripts/guide-facility-links.json）だけを使う。
+const NEWS_BY_FACILITY = new Map();
+for (const article of PUBLISHED_NEWS) {
+  for (const facilityId of article.facilityIds || []) {
+    if (!NEWS_BY_FACILITY.has(facilityId)) NEWS_BY_FACILITY.set(facilityId, []);
+    NEWS_BY_FACILITY.get(facilityId).push(article);
+  }
+}
+for (const list of NEWS_BY_FACILITY.values()) {
+  list.sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")));
+}
+const GUIDE_FACILITY_LINKS = JSON.parse(readFileSync(new URL("./guide-facility-links.json", import.meta.url), "utf8"));
+const GUIDES_BY_FACILITY = new Map();
+for (const link of GUIDE_FACILITY_LINKS.links || []) {
+  if (!GUIDES_BY_FACILITY.has(link.facilityId)) GUIDES_BY_FACILITY.set(link.facilityId, []);
+  GUIDES_BY_FACILITY.get(link.facilityId).push(link);
+}
+
+function renderFacilityRelatedArticles(facility) {
+  const news = (NEWS_BY_FACILITY.get(facility.id) || []).slice(0, 5);
+  const guides = (GUIDES_BY_FACILITY.get(facility.id) || []).slice(0, 5);
+  if (!news.length && !guides.length) return "";
+  const items = [
+    ...news.map((article) => `<li><a href="/news/${encodeURIComponent(article.slug)}/">${escapeHtml(article.title)}</a>${article.publishedAt ? ` <span>${escapeHtml(article.publishedAt)}</span>` : ""}</li>`),
+    ...guides.map((link) => `<li><a href="${escapeAttr(link.url)}">${escapeHtml(link.title)}</a> <span>ガイド</span></li>`),
+  ];
+  return `
+    <h2>${escapeHtml(facility.name)}の関連ニュース・ガイド</h2>
+    <ul class="ssr-list">${items.join("")}</ul>`;
+}
 // サイト全体のFAQ/Dataset/OfferCatalog構造化データはトップのみに置き、
 // 下層ページでは WebSite / Organization の最小グラフに差し替える。
 const SUBPAGE_SITE_LD = {
@@ -1259,6 +1292,7 @@ function renderFacilitySsr(facility) {
     <p>${escapeHtml(item.a)}</p>`).join("\n    ")}
     <p>回答は施設の公式情報を確認した内容です。確認日は各項目の表示をご覧ください。最新の営業状況は公式ページでご確認ください。</p>` : ""}
     <p><a href="/contact/">情報修正を知らせる</a></p>
+    ${renderFacilityRelatedArticles(facility)}
     ${renderFacilityRelations(facility)}
     ${renderSameshiBlock(facility)}
     ${prefSlug ? `<p><a href="/pref/${prefSlug}/">${escapeHtml(facility.prefecture)}のサウナ一覧へ戻る</a></p>` : ""}
