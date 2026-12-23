@@ -20229,7 +20229,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.matsuyahonkan.com/suizen/",
       "checkedAt": "2026-11-26"
     }
-  ]
+  , {"label":"営業時間","value":"大湯 6:00～11:00／12:00～24:00（日帰り入浴の最終受付21:30。11:00～12:00は清掃点検のため利用不可）","sourceUrl":"https://www.matsuyahonkan.com/suizen/","checkedAt":"2026-12-24"}, {"label":"料金","value":"大湯（一般の方）平日150分 3,000円～／土日祝120分 3,000円～","sourceUrl":"https://www.matsuyahonkan.com/suizen/","checkedAt":"2026-12-24"}, {"label":"定休日","value":"不定休（清掃・設備メンテナンスのため予告なく休業する場合がある）","sourceUrl":"https://www.matsuyahonkan.com/suizen/","checkedAt":"2026-12-24"}, {"label":"利用条件","value":"中学生以上の方のみ利用可。大湯は刺青・タトゥー（シールを含む）のある方は利用不可","sourceUrl":"https://www.matsuyahonkan.com/suizen/","checkedAt":"2026-12-24"}]
 },
 {
   "ids": [
@@ -158617,6 +158617,56 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "label": "電話",
         "value": "0136-45-2717",
         "sourceUrl": "https://www.vill.makkari.lg.jp/kanko/tomaru_onsen/makkari_onsen/",
+        "checkedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-yamagata-gachisauna"
+    ],
+    "name": "本気サウナ",
+    "officialUrl": "https://gachisauna.netlify.app/",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業時間",
+        "value": "平日 13:00～25:00（翌1:00）／土日・祝日 10:00～25:00（翌1:00）※2026年12月25日～31日は毎日10:00～25:00",
+        "sourceUrl": "https://gachisauna.netlify.app/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "料金",
+        "value": "60分900円／90分1,200円／120分1,500円／フリー（時間無制限）2,000円（グランドオープン価格・税込・フリードリンク付き）。小学生～中学生は半額",
+        "sourceUrl": "https://gachisauna.netlify.app/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "定休日",
+        "value": "1月1日（元日）のみ休業。それ以外は年中無休",
+        "sourceUrl": "https://gachisauna.netlify.app/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "利用条件",
+        "value": "通常営業は男性専用（貸し切りは女性・男女混合も利用可）。未就学児は利用不可。小学生は保護者の同伴が必要",
+        "sourceUrl": "https://gachisauna.netlify.app/",
+        "checkedAt": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "st-yamanashi-4828"
+    ],
+    "name": "COCO VILLA 八ヶ岳",
+    "officialUrl": "https://coco-villa.jp/villa/yatsugatake/",
+    "features": [],
+    "facts": [
+      {
+        "label": "利用条件",
+        "value": "ペット同伴での宿泊は不可。紙タバコ・電子タバコを含む全面禁煙",
+        "sourceUrl": "https://coco-villa.jp/villa/yatsugatake/",
         "checkedAt": "2026-12-24"
       }
     ]
