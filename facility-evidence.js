@@ -158581,7 +158581,46 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       }
     , {"label":"施設営業時間","value":"7:00～21:00（受付20:00まで）8月13日(お盆)・大晦日は7:00～18:00（受付17:00まで）","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-10-19"}, {"label":"休館日","value":"第２・第４水曜日","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-10-19"}, {"label":"料金","value":"大人500円、中学生300円、小学生以下（12歳以下）無料お得な入浴回数券も販売しております。","sourceUrl":"https://www.heart-herb.co.jp/","checkedAt":"2026-10-19"}]
   },
-
+  {
+    "ids": [
+      "manual-hokkaido-makkari-onsen"
+    ],
+    "name": "まっかり温泉",
+    "officialUrl": "https://www.vill.makkari.lg.jp/kanko/tomaru_onsen/makkari_onsen/",
+    "features": [],
+    "facts": [
+      {
+        "label": "営業時間",
+        "value": "4月～9月 10:00～21:00（最終受付20:30）／10月～3月 11:00～21:00（最終受付20:30）※12月31日・1月1日は11:00～17:30",
+        "sourceUrl": "https://www.vill.makkari.lg.jp/kanko/tomaru_onsen/makkari_onsen/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "料金",
+        "value": "大人（中学生以上）600円／小人（小学生）250円／未就学児無料",
+        "sourceUrl": "https://www.vill.makkari.lg.jp/kanko/tomaru_onsen/makkari_onsen/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "定休日",
+        "value": "毎週月曜日（月曜が祝日の場合はその翌日）",
+        "sourceUrl": "https://www.vill.makkari.lg.jp/kanko/tomaru_onsen/makkari_onsen/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "泉質",
+        "value": "ナトリウム−塩化物・硫酸塩・炭酸水素塩泉",
+        "sourceUrl": "https://www.vill.makkari.lg.jp/kanko/tomaru_onsen/makkari_onsen/",
+        "checkedAt": "2026-12-24"
+      },
+      {
+        "label": "電話",
+        "value": "0136-45-2717",
+        "sourceUrl": "https://www.vill.makkari.lg.jp/kanko/tomaru_onsen/makkari_onsen/",
+        "checkedAt": "2026-12-24"
+      }
+    ]
+  }
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
