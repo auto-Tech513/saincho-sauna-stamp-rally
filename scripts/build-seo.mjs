@@ -24,6 +24,11 @@ const FACILITY_FAQ_CATEGORIES = [
   ["泉質", ["泉質"]],
   ["利用条件", ["利用条件"]],
   ["営業状況", null], // ラベルが「営業状況」で始まるもの
+  // 設備・電話は公式照合済みfactとして本文表示済みだがFAQ対象外だったため、
+  // FAQが2件に届かない施設ページ（2026-12-23実測409件中282件）が残っていた。
+  // 末尾に置くことで、既に6件そろっているページのFAQ構成は変わらない。
+  ["設備", ["設備"]],
+  ["電話", ["電話", "電話番号"]],
 ];
 const INDEXNOW_KEY = createHash("sha256").update(APP_URL).digest("hex").slice(0, 32);
 const CHUNK_SIZE = 2500;
@@ -1688,6 +1693,12 @@ function localBusinessJsonLd(facility) {
   const hasCoordinates = address && latitude >= 20 && latitude <= 46 && longitude >= 122 && longitude <= 154;
   const mapQuery = [facility.name, address || facility.city, facility.prefecture].filter(Boolean).join(" ");
   const { streetAddress, postalCode } = splitPostalCodeFromAddress(address);
+  // 電話は公式照合済みfact（本文表示済み）を構造化データにも載せる。
+  // 値の先頭が電話番号の形のものだけを採用し、注記（代表・受付時間等）は落とす。
+  // 先頭が番号でない値（男女別・部門別の併記等）は曖昧なため載せない。
+  const phoneFact = (getFacilityEvidence(facility)?.facts || []).find((row) => row.label === "電話" || row.label === "電話番号");
+  const phoneMatch = /^0\d{1,4}-\d{1,4}-\d{3,4}/.exec(String(phoneFact?.value || "").trim());
+  const telephone = phoneMatch && phoneMatch[0].replace(/\D/g, "").length >= 10 ? phoneMatch[0] : "";
   return {
     "@type": facility.source === "Airbnb" ? "LodgingBusiness" : "LocalBusiness",
     "@id": `${APP_URL}/facility/${encodeURIComponent(facility.id)}/#place`,
@@ -1697,6 +1708,7 @@ function localBusinessJsonLd(facility) {
     description: getFacilityDescription(facility),
     address: address ? { "@type": "PostalAddress", streetAddress: streetAddress || undefined, postalCode, addressLocality: facility.city || undefined, addressRegion: facility.prefecture, addressCountry: "JP" } : undefined,
     geo: hasCoordinates ? { "@type": "GeoCoordinates", latitude, longitude } : undefined,
+    telephone: telephone || undefined,
     hasMap: mapQuery ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}` : undefined,
     sameAs: [facility.officialUrl].filter(Boolean),
     subjectOf: facility.sourceUrl ? { "@type": "WebPage", url: facility.sourceUrl } : undefined,
