@@ -901,6 +901,21 @@ export const SEED_FACILITIES = [
     "officialUrl": "https://www.vill.makkari.lg.jp/kanko/tomaru_onsen/makkari_onsen/"
   },
   {
+  "id": "manual-fukushima-akebono-no-sauna",
+  "name": "akebono no shop and sauna",
+  "prefecture": "福島県",
+  "city": "河沼郡会津坂下町",
+  "trait": "sauna",
+  "tags": [
+    "酒蔵",
+    "薪サウナ",
+    "貸切"
+  ],
+  "source": "公式",
+  "sourceUrl": "https://akebono-syuzou.com/archives/2145",
+  "officialUrl": "https://akebononoshopsauna.stores.jp/"
+},
+  {
     "id": "st-aomori-180",
     "name": "あおもり健康ランド",
     "prefecture": "青森県",
