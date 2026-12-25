@@ -158670,6 +158670,56 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-24"
       }
     ]
+  },
+  {
+    "ids": [
+      "manual-nagano-hotel-ichinose"
+    ],
+    "name": "ホテル一乃瀬",
+    "officialUrl": "https://shigakogen.jp/ichinose/",
+    "features": [],
+    "facts": [
+      {
+        "label": "住所",
+        "value": "〒381-0401 長野県下高井郡山ノ内町大字平穏7149（志賀高原一の瀬）",
+        "sourceUrl": "https://www.shigakogen.jp/ichinose/common/img/dayplan/groupplan2022-ura.pdf",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "電話",
+        "value": "0269-34-2802",
+        "sourceUrl": "https://www.shigakogen.jp/ichinose/common/img/dayplan/groupplan2022-ura.pdf",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "泉質",
+        "value": "準天然 光明石温泉",
+        "sourceUrl": "https://www.shigakogen.jp/ichinose/facilities/",
+        "checkedAt": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "manual-mie-magotaro-auto-camp"
+    ],
+    "name": "孫太郎オートキャンプ",
+    "officialUrl": "https://magotarou.com/",
+    "features": [],
+    "facts": [
+      {
+        "label": "電話",
+        "value": "0597-47-5371（受付時間 9:00～18:00）",
+        "sourceUrl": "https://magotarou.com/",
+        "checkedAt": "2026-12-25"
+      },
+      {
+        "label": "利用条件",
+        "value": "ご予約はインターネットのみ※電話受付はしていません",
+        "sourceUrl": "https://magotarou.com/",
+        "checkedAt": "2026-12-25"
+      }
+    ]
   }
 ];
 
