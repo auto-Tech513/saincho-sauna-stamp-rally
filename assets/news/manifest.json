@@ -1000,5 +1000,23 @@
     "og": "/assets/news/urban-qua-overnight-newyear-2026-og.png",
     "thumb": "/assets/news/urban-qua-overnight-newyear-2026-thumb.webp",
     "generatedAt": "2026-12-24"
+  },
+  "kanai-okinawa-grand-open-2027": {
+    "hero": "/assets/news/kanai-okinawa-grand-open-2027-hero.webp",
+    "og": "/assets/news/kanai-okinawa-grand-open-2027-og.png",
+    "thumb": "/assets/news/kanai-okinawa-grand-open-2027-thumb.webp",
+    "generatedAt": "2026-12-25"
+  },
+  "seagaia-shingetsu-renewal-2027": {
+    "hero": "/assets/news/seagaia-shingetsu-renewal-2027-hero.webp",
+    "og": "/assets/news/seagaia-shingetsu-renewal-2027-og.png",
+    "thumb": "/assets/news/seagaia-shingetsu-renewal-2027-thumb.webp",
+    "generatedAt": "2026-12-25"
+  },
+  "utatane-newyear-events-2026": {
+    "hero": "/assets/news/utatane-newyear-events-2026-hero.webp",
+    "og": "/assets/news/utatane-newyear-events-2026-og.png",
+    "thumb": "/assets/news/utatane-newyear-events-2026-thumb.webp",
+    "generatedAt": "2026-12-25"
   }
 }
