@@ -162,7 +162,9 @@ for (const line of aliasRedirects) {
 
 // ===== サウニュ〜（サウナニュース）の監査 =====
 const { SAUNA_NEWS, NEWS_CATEGORIES, getPublishedNews, newsBodyTextLength, countNewsH2, hasNewsFigureBlock } = await import("../news.js");
-const newsPublished = getPublishedNews(SAUNA_NEWS);
+// 公開判定の日付基準はビルド側（build-seo.mjs の jstToday）と揃える。UTC 基準だと JST 0〜9時台に当日付記事の有無で件数がずれる（2026-12-27 実測）。
+const jstToday = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tokyo" }).format(new Date());
+const newsPublished = getPublishedNews(SAUNA_NEWS, jstToday());
 const newsIndexHtml = await read("news/index.html");
 const newsFeed = await read("feed-news.xml");
 const newsManifest = JSON.parse(await fs.readFile(path.join(root, "assets", "news", "manifest.json"), "utf8"));

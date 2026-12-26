@@ -492,16 +492,16 @@ const template = sourceIndex
 const urls = [];
 let generatedPages = 0;
 await emitPage("/", { ...pageMeta("サ印帳 | 全国サウナスタンプラリー・サ活記録アプリ", `全国${SEARCHABLE_FACILITIES.length}件のサウナ候補（重複統合後・通常検索の対象）から行った施設を押印。サウナ検索、サウナ御朱印、サ活記録、県別マスター、ランキング、サ飯、Gearをスマホで使える無料PWAです。件数の内訳は運営・データ方針ページに掲載。`), lastmod: LASTMOD.site, breadcrumb: [["サ印帳", APP_URL]] }, renderHomeSsr());
-await emitStaticRoute("/sauna-stamp-rally/", "サウナスタンプラリーをスマホで楽しむ | サ印帳", "サウナスタンプラリーの始め方、紙との違い、押印・行きたい・県別マスター・サ活ログの使い分けを、無料Webアプリのサ印帳で具体的に確認できます。", renderSearchIntentSsr("stamp-rally"), LASTMOD.content);
-await emitStaticRoute("/sauna-goshuin/", "サウナ御朱印のように訪問記録を集める | サ印帳", "サウナ御朱印のように訪問の証をスマホへ残す方法を解説。施設公式の御朱印や物理スタンプとの違い、サ印・メモ・サ活ログの使い方を確認できます。", renderSearchIntentSsr("goshuin"), LASTMOD.content);
-await emitStaticRoute("/gear/", "Gear | サ印帳", "サウナハット、サウナマット、水分補給、サウナバッグなど、サウナ前後に役立つ30カテゴリのGearをAmazon・楽天のレビュー検索導線で比較できます。", renderGearSsr(), LASTMOD.content, { breadcrumb: [["サ印帳", APP_URL], ["Gear", `${APP_URL}/gear/`]] });
-await emitStaticRoute("/guide/", `サウナ入門ガイド一覧（全${SAUNA_ARTICLES.length}記事） | サ印帳`, `初めてのサウナでも迷いにくい入り方、安全な入浴の目安、マナー、水分補給、持ち物、サ活メモの残し方まで、${SAUNA_ARTICLES.length}記事の入門ガイドで順番に確認できます。`, renderGuideSsr(SAUNA_ARTICLES), LASTMOD.content, { breadcrumb: [["サ印帳", APP_URL], ["サウナ入門", `${APP_URL}/guide/`]] });
-await emitStaticRoute("/pref/", "都道府県からサウナを探す | サ印帳", "全国47都道府県のサウナを県ごとに整理した一覧ページです。各県のページでは市区町村別の施設一覧、公式情報で確認できた施設の個別ページ、県内のスタンプラリー企画を確認できます。", renderPrefIndexSsr(), LASTMOD.content, { breadcrumb: [["サ印帳", APP_URL], ["都道府県からサウナを探す", `${APP_URL}/pref/`]] });
-await emitStaticRoute("/news/", "サウナニュース【サウニュ〜】新店・リニューアル・イベント情報 | サ印帳", "サウナの新店、リニューアル、イベント、受賞、閉店のニュースを、施設や主催者の公式発表にもとづいて毎日伝えるサ印帳のニュースページです。", renderNewsIndexSsr(), LASTMOD.news);
+await emitStaticRoute("/sauna-stamp-rally/", "サウナスタンプラリーをスマホで楽しむ | サ印帳", "サウナスタンプラリーの始め方、紙との違い、押印・行きたい・県別マスター・サ活ログの使い分けを、無料Webアプリのサ印帳で具体的に確認できます。紙の台帳を持ち歩かなくても、行った施設の記録がそのまま県別の収集状況やランキングに反映される仕組みも分かります。", renderSearchIntentSsr("stamp-rally"), LASTMOD.content);
+await emitStaticRoute("/sauna-goshuin/", "サウナ御朱印帳のように訪問記録を集める | サ印帳", "サウナ御朱印のように訪問の証をスマホへ残す方法を解説。施設公式の御朱印や物理スタンプとの違い、サ印・メモ・サ活ログの使い方を確認できます。集めたサ印は県別マスターや称号にもつながり、御朱印帳を眺め返すようにコレクションを振り返れます。", renderSearchIntentSsr("goshuin"), LASTMOD.content);
+await emitStaticRoute("/gear/", "Gear | サ印帳", "サウナハット、サウナマット、水分補給、サウナバッグなど、サウナ前後に役立つ30カテゴリのGearをAmazon・楽天のレビュー検索導線で比較できます。気になるカテゴリから各モールへ移動して、レビューや価格を見比べられます。", renderGearSsr(), LASTMOD.content, { breadcrumb: [["サ印帳", APP_URL], ["Gear", `${APP_URL}/gear/`]] });
+await emitStaticRoute("/guide/", `サウナ入門ガイド一覧（全${SAUNA_ARTICLES.length}記事） | サ印帳`, `初めてのサウナでも迷いにくい入り方、安全な入浴の目安、マナー、水分補給、持ち物、サ活メモの残し方まで、${SAUNA_ARTICLES.length}記事の入門ガイドで順番に確認できます。記事は1本ごとにテーマが完結しているので、知りたいところから読み始められます。`, renderGuideSsr(SAUNA_ARTICLES), LASTMOD.content, { breadcrumb: [["サ印帳", APP_URL], ["サウナ入門", `${APP_URL}/guide/`]] });
+await emitStaticRoute("/pref/", "都道府県からサウナを探す | サ印帳", "全国47都道府県のサウナを県ごとに整理した一覧ページです。各県のページでは市区町村別の施設一覧、公式情報で確認できた施設の個別ページ、県内のスタンプラリー企画を確認できます。県別の収集状況はサ印ページで確認でき、県マスターを目指す記録づくりにも使えます。", renderPrefIndexSsr(), LASTMOD.content, { breadcrumb: [["サ印帳", APP_URL], ["都道府県からサウナを探す", `${APP_URL}/pref/`]] });
+await emitStaticRoute("/news/", "サウナニュース【サウニュ〜】新店・リニューアル・イベント情報 | サ印帳", "サウナの新店、リニューアル、イベント、受賞、閉店のニュースを、施設や主催者の公式発表にもとづいて毎日伝えるサ印帳のニュースページです。各記事には対象施設の個別ページへのリンクがあり、施設の詳細確認にも使えます。", renderNewsIndexSsr(), LASTMOD.news);
 for (const article of PUBLISHED_NEWS) {
   const heroUrl = `${APP_URL}/assets/news/${article.slug}-hero.webp`;
   await emitPage(`/news/${article.slug}/`, {
-    ...pageMeta(newsPageTitle(article.title), shortenDescription(article.lead)),
+    ...pageMeta(newsPageTitle(article.title), newsDescription(article)),
     lastmod: article.updatedAt,
     type: "article",
     image: `${APP_URL}/assets/news/${article.slug}-og.png`,
@@ -510,21 +510,21 @@ for (const article of PUBLISHED_NEWS) {
   }, renderNewsArticleSsr(article, heroUrl));
 }
 await emitStaticRoute("/ranking/", "サウナの訪問数ランキングと称号 | サ印帳", "行ったサウナの数（サ印数）で称号が上がる、サ印帳の参加型ランキング。1湯「はじめの一湯」から2000湯「神人サウナー」までの称号一覧と参加方法を掲載。公開されるのはニックネーム・サ印数・称号のみです。", renderRankingSsr());
-await emitStaticRoute("/passport/", "サ印 | サ印帳", "全国と都道府県別のサ印の収集状況を確認できるサ印帳の記録ページです。県マスターまでの進み具合、獲得した称号、押印済みの施設の一覧を一目で振り返れます。", renderGenericSsr("サ印", "全国・県別のサ印進捗と称号を確認できます。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["サ印", `${APP_URL}/passport/`]] });
-await emitStaticRoute("/conquest/", "都道府県制覇 | サ印帳", "行ったサウナの都道府県をタイルマップで塗りつぶして記録するサ印帳のページです。塗った都道府県の数と、県ごとの訪問施設数を地図と数字の両方で確認できます。", renderGenericSsr("都道府県制覇", "訪問した都道府県の塗りつぶしと、県ごとの訪問済み施設数を確認できます。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["都道府県制覇", `${APP_URL}/conquest/`]] });
-await emitStaticRoute("/map/", "ピン地図 | サ印帳", "座標を確認できた全国のサウナ施設を地図のピンで表示。訪問済み・行きたい施設を色分けし、ピンから施設ページへ移動できます。", renderGenericSsr("ピン地図", "座標を確認できた施設を地図にピン表示します。座標は『位置参照情報』（国土交通省、令和7年版）を編集・加工して利用しています。大字・町丁目レベルの代表点は「おおよその位置」として区別して表示します。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["ピン地図", `${APP_URL}/map/`]] });
-await emitStaticRoute("/add/", "サウナを追加 | サ印帳", "サ印帳の候補にないサウナを、都道府県、住所、特徴つきで自分用に登録できるページです。登録した施設にもサ印を押して記録でき、みんなの候補として共有する設定も選べます。", renderGenericSsr("候補にないサウナを追加", "施設名、都道府県、住所、特徴を追加して、自分と他のユーザーのサウナ探索を育てられます。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["サウナを追加", `${APP_URL}/add/`]] });
-await emitStaticRoute("/sameshi/", "サ飯 | サ印帳", "サウナーに人気のサ飯候補を都道府県別に確認できるサ印帳のページです。施設の個別ページからは周辺の飲食店検索にもつながり、サウナ後の一食まで含めてサ活を計画できます。", renderGenericSsr("サ飯", "都道府県別のサ飯候補と、施設周辺の飲食店検索でサウナ後の一食を探せます。"), LASTMOD.content, { breadcrumb: [["サ印帳", APP_URL], ["サ飯", `${APP_URL}/sameshi/`]] });
-await emitStaticRoute("/community/", "サ活コミュニティ | サ印帳", "都道府県別のサ活募集を作成・確認できるサ印帳のコミュニティページです。日時と集合場所を指定して仲間を募る形で、連絡先や位置情報を公開せずに参加予定だけを共有できます。", renderGenericSsr("サ活コミュニティ", "都道府県、日時、集合場所を指定してサ活仲間を募集できます。連絡先や位置情報は公開しません。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["サ活コミュニティ", `${APP_URL}/community/`]] });
-await emitStaticRoute("/stay/", "サウナ合宿先 | サ印帳", "サウナ付きの宿や遠征先を探すためのサ印帳の専用ページです。日帰り施設の詳細とは分けて、泊まりでサウナを楽しむ宿泊先選びの比較導線をまとめています。", renderGenericSsr("サウナ合宿先", "Airbnbなどのサウナ付き宿を、施設詳細とは別ページで比較できます。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["サウナ合宿先", `${APP_URL}/stay/`]] });
+await emitStaticRoute("/passport/", "サ印 | サ印帳", "全国と都道府県別のサ印の収集状況を確認できるサ印帳の記録ページです。県マスターまでの進み具合、獲得した称号、押印済みの施設の一覧を一目で振り返れます。称号は1湯から2000湯まで段階があり、集めたサ印の数が次の称号までの目安になります。", renderGenericSsr("サ印", "全国・県別のサ印進捗と称号を確認できます。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["サ印", `${APP_URL}/passport/`]] });
+await emitStaticRoute("/conquest/", "都道府県制覇 | サ印帳", "行ったサウナの都道府県をタイルマップで塗りつぶして記録するサ印帳のページです。塗った都道府県の数と、県ごとの訪問施設数を地図と数字の両方で確認できます。まだ行っていない都道府県も一目で分かり、次のサ活の行き先選びに役立ちます。", renderGenericSsr("都道府県制覇", "訪問した都道府県の塗りつぶしと、県ごとの訪問済み施設数を確認できます。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["都道府県制覇", `${APP_URL}/conquest/`]] });
+await emitStaticRoute("/map/", "ピン地図 | サ印帳", "座標を確認できた全国のサウナ施設を地図のピンで表示。訪問済み・行きたい施設を色分けし、ピンから施設ページへ移動できます。座標は国土交通省の位置参照情報をもとに付けており、大字・町丁目レベルの代表点は「おおよその位置」として区別して表示します。", renderGenericSsr("ピン地図", "座標を確認できた施設を地図にピン表示します。座標は『位置参照情報』（国土交通省、令和7年版）を編集・加工して利用しています。大字・町丁目レベルの代表点は「おおよその位置」として区別して表示します。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["ピン地図", `${APP_URL}/map/`]] });
+await emitStaticRoute("/add/", "サウナを追加 | サ印帳", "サ印帳の候補にないサウナを、都道府県、住所、特徴つきで自分用に登録できるページです。登録した施設にもサ印を押して記録でき、みんなの候補として共有する設定も選べます。登録は無料で、追加した施設は自分のサ印帳にそのまま加わります。", renderGenericSsr("候補にないサウナを追加", "施設名、都道府県、住所、特徴を追加して、自分と他のユーザーのサウナ探索を育てられます。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["サウナを追加", `${APP_URL}/add/`]] });
+await emitStaticRoute("/sameshi/", "サ飯 | サ印帳", "サウナーに人気のサ飯候補を都道府県別に確認できるサ印帳のページです。施設の個別ページからは周辺の飲食店検索にもつながり、サウナ後の一食まで含めてサ活を計画できます。施設を探す流れの中で、そのまま食事の候補まで決められます。", renderGenericSsr("サ飯", "都道府県別のサ飯候補と、施設周辺の飲食店検索でサウナ後の一食を探せます。"), LASTMOD.content, { breadcrumb: [["サ印帳", APP_URL], ["サ飯", `${APP_URL}/sameshi/`]] });
+await emitStaticRoute("/community/", "サ活コミュニティ | サ印帳", "都道府県別のサ活募集を作成・確認できるサ印帳のコミュニティページです。日時と集合場所を指定して仲間を募る形で、連絡先や位置情報を公開せずに参加予定だけを共有できます。都道府県ごとに募集を探せるので、近くのサ活仲間を見つけやすくなっています。", renderGenericSsr("サ活コミュニティ", "都道府県、日時、集合場所を指定してサ活仲間を募集できます。連絡先や位置情報は公開しません。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["サ活コミュニティ", `${APP_URL}/community/`]] });
+await emitStaticRoute("/stay/", "サウナ合宿先 | サ印帳", "サウナ付きの宿や遠征先を探すためのサ印帳の専用ページです。日帰り施設の詳細とは分けて、泊まりでサウナを楽しむ宿泊先選びの比較導線をまとめています。サウナ付きの宿は施設一覧とは別枠で整理しているので、遠征の計画を立てやすくなっています。", renderGenericSsr("サウナ合宿先", "Airbnbなどのサウナ付き宿を、施設詳細とは別ページで比較できます。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["サウナ合宿先", `${APP_URL}/stay/`]] });
 await emitStaticRoute("/contact/", "掲載・お問い合わせ | サ印帳", "サウナ施設、旅館、民泊、飲食店の事業者向けに、広告バナー、プレミアム個別ページ、サ飯送客、サウナ合宿先掲載の相談を受け付けるサ印帳のお問い合わせページです。掲載内容の修正や権利に関する連絡もこちらからどうぞ。", renderGenericSsr("掲載・お問い合わせ", "広告掲載、プレミアム個別ページ、内容修正、権利連絡、サ飯掲載の相談窓口です。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["掲載・お問い合わせ", `${APP_URL}/contact/`]] });
-await emitStaticRoute("/about/", "運営・データ方針 | サ印帳", "サ印帳の施設データの確認基準と出典の扱い、更新方法、広告・アフィリエイトの方針、プライバシー、内容修正の窓口を公開しているページです。掲載施設の住所掲載率など、データの内訳も数字で示しています。", renderAboutSsr(), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["運営・データ方針", `${APP_URL}/about/`]] });
+await emitStaticRoute("/about/", "運営・データ方針 | サ印帳", "サ印帳の施設データの確認基準と出典の扱い、更新方法、広告・アフィリエイトの方針、プライバシー、内容修正の窓口を公開しているページです。掲載施設の住所掲載率など、データの内訳も数字で示しています。施設情報は公式ページでの確認を基本とし、確認できない項目はその旨が分かる形で掲載しています。", renderAboutSsr(), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["運営・データ方針", `${APP_URL}/about/`]] });
 await emitStaticRoute("/privacy/", "プライバシーポリシー | サ印帳", "サ印帳のプライバシーポリシー。記録は端末内保存が基本であること、ランキング登録時の自動バックアップの仕組み、広告 Cookie と Google Analytics の利用、バックアップ削除と問い合わせの窓口を説明します。", renderPrivacySsr(), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["プライバシーポリシー", `${APP_URL}/privacy/`]] });
 
 for (const pref of PREFECTURES) {
   const facilities = CANONICAL_FACILITIES.filter((facility) => facility.prefecture === pref.name && !isFitnessFacility(facility));
   const verifiedFacilities = facilities.filter(isIndexableFacility).length;
-  await emitStaticRoute(`/pref/${pref.slug}/`, `${pref.name}のサウナ一覧【全${facilities.length}件】| サ印帳`, `${pref.name}のサウナ${facilities.length}件を市区町村別に一覧で紹介。うち${verifiedFacilities}件は住所・料金・営業時間を公式情報で確認済みで、個別ページで詳しく見られます。行った施設はサ印で記録できる無料のスタンプラリー対応です。`, renderPrefSsr(pref, facilities), LASTMOD.data);
+  await emitStaticRoute(`/pref/${pref.slug}/`, `${pref.name}のサウナ一覧【全${facilities.length}件】| サ印帳`, `${pref.name}のサウナ${facilities.length}件を市区町村別に一覧で紹介。うち${verifiedFacilities}件は住所・料金・営業時間を公式情報で確認済みで、個別ページで詳しく見られます。行った施設はサ印で記録できる無料のスタンプラリー対応です。押印した施設はサ印として記録され、県別の収集状況はサ印ページで確認できます。`, renderPrefSsr(pref, facilities), LASTMOD.data);
 }
 
 for (const { article, route } of ARTICLE_ROUTES) {
@@ -1785,11 +1785,29 @@ function shortenDescription(text, limit = 160) {
 }
 
 // ガイドの description は、定型の末尾文を落としてから本文の区切りで160字以内に収める。
+// 100字未満の場合は、ガイド全記事の事実（記事数とテーマ別構成）の範囲で補足文を足して底上げする（指示259 P3, 2026-12-27）。
 function guideDescription(article) {
   const base = `${article.title}。${article.lead}`;
   const full = `${base} サ印帳のサウナ入門記事として、初心者が安全に楽しむための要点をまとめています。`;
+  if (full.length < 100) {
+    const extra = `入門ガイドは全${SAUNA_ARTICLES.length}記事あり、テーマごとに1記事ずつ読めます。`;
+    if (full.length + extra.length <= 160) return full + extra;
+  }
   if (full.length <= 160) return full;
-  return shortenDescription(base);
+  const shortened = shortenDescription(base);
+  if (shortened.length < 100) {
+    const extra = `入門ガイドは全${SAUNA_ARTICLES.length}記事あり、テーマごとに1記事ずつ読めます。`;
+    if (shortened.length + extra.length <= 160) return shortened + extra;
+  }
+  return shortened;
+}
+
+// ニュースの description は lead を160字以内に収め、100字未満の場合はニュース運用の事実の範囲で補足文を足す（指示259 P3, 2026-12-27）。
+function newsDescription(article) {
+  const base = shortenDescription(article.lead);
+  if (base.length >= 100) return base;
+  const extra = "サ印帳のニュースは、施設や主催者の公式発表にもとづいて毎日更新しています。";
+  return base.length + extra.length <= 160 ? base + extra : base;
 }
 
 function pageMeta(title, description) {

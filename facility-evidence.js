@@ -11114,10 +11114,10 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
  ],
   },
   {
-    ids: ["st-kagawa-3725"], name: "オーキドホテル", officialUrl: "http://www.ohkido.com/", status: "closed",
+    ids: ["st-kagawa-3725"], name: "オーキドホテル", officialUrl: "https://www.ohkido.com/", status: "closed",
     features: [],
     facts: [
-      { label: "営業状況", value: "2025年6月をもって閉館した", sourceUrl: "http://www.ohkido.com/", checkedAt: "2026-11-26" },
+      { label: "営業状況", value: "1982年の開業以来営業してきたが、2025年6月をもって閉館した（公式サイトの閉館告知による）", sourceUrl: "https://www.ohkido.com/", checkedAt: "2026-12-27" },
     ],
   },
 {
@@ -46192,6 +46192,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-84083"
     ],
+    "address": "栃木県那須郡那須町大字豊原乙1-1855",
     "name": "COCO VILLA 那須白河温泉",
     "officialUrl": "https://coco-villa.jp/villa/nasushirakawa/",
     "features": [],
@@ -46441,6 +46442,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-95882"
     ],
+    "address": "山梨県南都留郡山中湖村平野1248-104",
     "name": "COCO VILLA 山中湖",
     "officialUrl": "https://coco-villa.jp/",
     "features": [],
@@ -47103,6 +47105,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   "ids": [
     "si-78564"
   ],
+  "address": "〒889-2162 宮崎県宮崎市青島2丁目241-1（地番）",
   "name": "NOT A HOTEL AOSHIMA",
   "officialUrl": "https://notahotel.com/shop/aoshima",
   "features": [],
@@ -49392,6 +49395,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   "ids": [
     "si-88787"
   ],
+  "address": "〒930-0097 富山県富山市芝園町1-6-12",
   "name": "OLL GUESTHOUSE and SAUNA",
   "officialUrl": "https://olltoyama.com/",
   "features": [],
@@ -49834,6 +49838,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   "ids": [
     "si-82078"
   ],
+  "address": "〒963-1411 福島県郡山市湖南町舟津小磯4814",
   "name": "Lakehide Konan",
   "officialUrl": "https://lakehide-konan.com/",
   "features": [],
@@ -51140,6 +51145,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
   "ids": [
     "si-79840"
   ],
+  "address": "〒325-0001 栃木県那須郡那須町高久甲565-25",
   "name": "Kito NASU",
   "officialUrl": "https://kito-nasu.jp",
   "features": [],
@@ -56640,6 +56646,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-80219"
     ],
+    "address": "岡山県真庭市樫西3033",
     "name": "わんだぶる",
     "officialUrl": "https://wandaburu.com",
     "features": [],
@@ -59114,6 +59121,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-11975"
     ],
+    "address": "佐賀県武雄市山内町大字宮野1864番地",
     "name": "乳待坊公園いこいの広場キャンプ場",
     "officialUrl": "https://www.city.takeo.lg.jp/camp/index.html",
     "features": [],
@@ -76002,6 +76010,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-11071"
     ],
+    "address": "福井県福井市下馬2-222",
     "name": "ルネッス福井南店",
     "officialUrl": "http://www.sports-renaiss.jp/club-info/fukuiminami",
     "features": [],
@@ -77070,6 +77079,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-78518"
     ],
+    "address": "島根県出雲市大社町日御碕1141-3",
     "name": "出雲グランピング レウナ",
     "officialUrl": "https://www.shimane-glamping.com",
     "features": [],
@@ -83737,6 +83747,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-114274"
     ],
+    "address": "新潟県新発田市月岡温泉402-77",
     "name": "月岡邸",
     "officialUrl": "https://tsukiokatei.com",
     "features": [],
@@ -99025,6 +99036,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-nagasaki-12181"
     ],
+    "address": "長崎県佐世保市万津町7-13 山本ビル",
     "name": "西果てサウナ (RE SORT)",
     "officialUrl": "https://resortsasebo.com/",
     "features": [],
@@ -110293,6 +110305,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-1352"
     ],
+    "address": "〒366-0811 埼玉県深谷市人見薬師堂888",
     "name": "深谷花園温泉 花湯の森",
     "officialUrl": "https://hanayunomori.jp/",
     "features": [],
@@ -114144,6 +114157,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-37471"
     ],
+    "address": "〒791-0321 愛媛県東温市河之内3434-1",
     "name": "瀧乃元 近藤家",
     "officialUrl": "https://kondoke.yours-llc.net/",
     "features": [],
@@ -114430,6 +114444,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-6599"
     ],
+    "address": "沖縄県国頭郡恩納村字前兼久1203",
     "name": "ザ・ムーンビーチミュージアムリゾート",
     "officialUrl": "https://www.moonbeach.co.jp/",
     "features": [],
@@ -114458,6 +114473,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-5374"
     ],
+    "address": "沖縄県国頭郡恩納村字谷茶1496",
     "name": "沖縄マリオット・リザン・リゾート＆スパ",
     "officialUrl": "https://www.rizzan.co.jp/",
     "features": [],
@@ -120020,6 +120036,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-79150"
     ],
+    "address": "〒401-0332 山梨県南都留郡富士河口湖町西湖字根場2797",
     "name": "dots by Dot Glamping Suite 001",
     "officialUrl": "https://dots.dot-glamping.com/place/001/",
     "features": [],
@@ -120821,6 +120838,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "st-fukui-2270"
     ],
+    "address": "福井県福井市天菅生町3字10番地",
     "name": "すかっとランド九頭竜",
     "officialUrl": "https://www.city.fukui.lg.jp/fukusi/kfukusi/ikigai/p015196.html",
     "status": "closed",
@@ -126777,6 +126795,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-83839"
     ],
+    "address": "千葉県木更津市江川1347",
     "name": "オールドルーキーサウナホテル木更津金田",
     "officialUrl": "https://saunahotel-kk.oldrookiesauna.com/",
     "features": [],
@@ -157310,6 +157329,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-78945"
     ],
+    "address": "茨城県ひたちなか市勝田中央3-4",
     "name": "クリスタルプラザ",
     "officialUrl": "https://www.crystal-plaza.co.jp/",
     "features": [],
@@ -157475,6 +157495,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-5705"
     ],
+    "address": "〒521-0004 滋賀県米原市磯1477-2",
     "name": "エクシブ琵琶湖",
     "officialUrl": "https://rtg.jp/hotels/xiv/biwa/guide/",
     "features": [],
@@ -157662,6 +157683,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-4890"
     ],
+    "address": "岐阜県岐阜市木挽町37",
     "name": "公園の湯",
     "officialUrl": "https://www.kosodate.pref.gifu.lg.jp/?act=shop_detail&id=18182",
     "features": [
@@ -158082,6 +158104,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-614"
     ],
+    "address": "〒999-7204 山形県鶴岡市湯温海丁3",
     "name": "あつみ温泉 たちばなや",
     "officialUrl": "https://www.tachibanaya.jp/",
     "features": [
@@ -158399,6 +158422,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "si-7487"
     ],
+    "address": "〒811-5556 長崎県壱岐市勝本町立石西触77番地",
     "name": "平山旅館",
     "officialUrl": "https://iki.co.jp/",
     "features": [
