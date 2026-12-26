@@ -1036,5 +1036,23 @@
     "og": "/assets/news/safi-spa-maiko-newyear-events-2026-og.png",
     "thumb": "/assets/news/safi-spa-maiko-newyear-events-2026-thumb.webp",
     "generatedAt": "2026-12-26"
+  },
+  "kyoryu-oyado-renewal-2026": {
+    "hero": "/assets/news/kyoryu-oyado-renewal-2026-hero.webp",
+    "og": "/assets/news/kyoryu-oyado-renewal-2026-og.png",
+    "thumb": "/assets/news/kyoryu-oyado-renewal-2026-thumb.webp",
+    "generatedAt": "2026-12-27"
+  },
+  "spa-eas-sauna-stretch-2026": {
+    "hero": "/assets/news/spa-eas-sauna-stretch-2026-hero.webp",
+    "og": "/assets/news/spa-eas-sauna-stretch-2026-og.png",
+    "thumb": "/assets/news/spa-eas-sauna-stretch-2026-thumb.webp",
+    "generatedAt": "2026-12-27"
+  },
+  "tokyo-sento-newyear-hours-2027": {
+    "hero": "/assets/news/tokyo-sento-newyear-hours-2027-hero.webp",
+    "og": "/assets/news/tokyo-sento-newyear-hours-2027-og.png",
+    "thumb": "/assets/news/tokyo-sento-newyear-hours-2027-thumb.webp",
+    "generatedAt": "2026-12-27"
   }
 }
