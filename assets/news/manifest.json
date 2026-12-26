@@ -1018,5 +1018,23 @@
     "og": "/assets/news/utatane-newyear-events-2026-og.png",
     "thumb": "/assets/news/utatane-newyear-events-2026-thumb.webp",
     "generatedAt": "2026-12-25"
+  },
+  "nengajo-buro-2027": {
+    "hero": "/assets/news/nengajo-buro-2027-hero.webp",
+    "og": "/assets/news/nengajo-buro-2027-og.png",
+    "thumb": "/assets/news/nengajo-buro-2027-thumb.webp",
+    "generatedAt": "2026-12-26"
+  },
+  "ogaki-yunoshiro-newyear-2027": {
+    "hero": "/assets/news/ogaki-yunoshiro-newyear-2027-hero.webp",
+    "og": "/assets/news/ogaki-yunoshiro-newyear-2027-og.png",
+    "thumb": "/assets/news/ogaki-yunoshiro-newyear-2027-thumb.webp",
+    "generatedAt": "2026-12-26"
+  },
+  "safi-spa-maiko-newyear-events-2026": {
+    "hero": "/assets/news/safi-spa-maiko-newyear-events-2026-hero.webp",
+    "og": "/assets/news/safi-spa-maiko-newyear-events-2026-og.png",
+    "thumb": "/assets/news/safi-spa-maiko-newyear-events-2026-thumb.webp",
+    "generatedAt": "2026-12-26"
   }
 }
