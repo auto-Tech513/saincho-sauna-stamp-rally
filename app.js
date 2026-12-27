@@ -1138,6 +1138,7 @@ async function init() {
   }
   resumeActiveCheckin();
   checkNearbyOnLaunch();
+  initAds();
   maybeShowOnboarding();
   window.setTimeout(maybeShowHandoverNotice, 600);
   window.addEventListener("popstate", (event) => {
@@ -4673,6 +4674,8 @@ function markOnboardingSeen() {
 function maybeShowOnboarding() {
   if (settings.onboardingSeen) return;
   if (isArticleRoute()) return;
+  // 検索から施設・都道府県ページへ直接来た人の本文を隠さない（初回案内はトップページだけで出す。2026-12-28）
+  if (location.pathname !== "/") return;
   if (hasUserRecords()) {
     markOnboardingSeen();
     return;
@@ -11324,4 +11327,87 @@ if (typeof MutationObserver === "function" && typeof HTMLElement === "function" 
       mutation.addedNodes.forEach(applyPhraseBreaks);
     }
   }).observe(document.body, { childList: true, subtree: true });
+}
+
+/* ---------------------------------------------------------------
+   広告（AdSense）2026-12-28
+   - 画面下に固定される自動広告が出たら、その高さだけ下部ナビ・「トップへ」・トースト・本文の下余白を上へ逃がす。
+     広告の要素には触らない（隠す・動かす・閉じることはしない）。
+   - 本文の区切り（読み終わりの切れ目）にだけ手動枠を置く。ボタンやリンクの隣には置かず、必ず「広告」と表示する。
+   - 自動操作のブラウザでは広告枠を作らない（無効なトラフィックの防止）。
+   --------------------------------------------------------------- */
+const AD_CLIENT = "ca-pub-4108900975353940";
+const AD_SLOT_INLINE = "1438236565";
+
+function measureAnchorAds() {
+  let bottom = 0;
+  let top = 0;
+  document.querySelectorAll("ins.adsbygoogle:not(.ad-inline-slot)").forEach((ad) => {
+    const style = getComputedStyle(ad);
+    if (style.position !== "fixed" || style.display === "none" || style.visibility === "hidden") return;
+    const rect = ad.getBoundingClientRect();
+    if (rect.height < 1 || rect.width < 1 || rect.height >= window.innerHeight * 0.9) return;
+    if (window.innerHeight - rect.bottom <= 2) bottom = Math.max(bottom, Math.ceil(rect.height));
+    else if (rect.top <= 2) top = Math.max(top, Math.ceil(rect.bottom));
+  });
+  document.documentElement.style.setProperty("--ad-anchor-bottom", `${bottom}px`);
+  document.documentElement.style.setProperty("--ad-anchor-top", `${top}px`);
+}
+
+function createInlineAd(placement) {
+  const box = document.createElement("aside");
+  box.className = "ad-inline";
+  box.dataset.adPlacement = placement;
+  box.setAttribute("aria-label", "広告");
+  box.innerHTML = `<span class="ad-inline-label">広告</span><ins class="adsbygoogle ad-inline-slot" style="display:block" data-ad-client="${AD_CLIENT}" data-ad-slot="${AD_SLOT_INLINE}" data-ad-format="auto" data-full-width-responsive="true"></ins>`;
+  const slot = box.querySelector("ins");
+  const load = () => {
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch { box.remove(); }
+  };
+  new MutationObserver(() => {
+    if (slot.getAttribute("data-ad-status") === "unfilled") box.classList.add("is-empty");
+  }).observe(slot, { attributes: true, attributeFilter: ["data-ad-status"] });
+  if (typeof IntersectionObserver === "undefined") window.setTimeout(load, 0);
+  else {
+    const near = new IntersectionObserver((entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      near.disconnect();
+      load();
+    }, { root: el.main || null, rootMargin: "240px 0px" });
+    near.observe(box);
+  }
+  return box;
+}
+
+function placeInlineAds() {
+  const article = document.getElementById("ssrContent");
+  if (isArticleRoute() && article) {
+    if (article.querySelector(".ad-inline")) return;
+    const heads = [...article.querySelectorAll(":scope > h2")];
+    const endAt = heads.find((h) => /^(この記事に関連する施設|出典・参考資料|関連する記事)/.test(h.textContent.trim()));
+    const body = heads.filter((h) => h.id && h.id.startsWith("news-h2-"));
+    if (body.length >= 3) body[1].before(createInlineAd("article-mid"));
+    if (endAt) endAt.before(createInlineAd("article-end"));
+    return;
+  }
+  if (activeView === "Facility") {
+    const pane = document.getElementById("facility-pane-info");
+    const actions = pane?.querySelector(".facility-inline-actions");
+    if (!actions || pane.querySelector(".ad-inline")) return;
+    actions.after(createInlineAd("facility-info"));
+  }
+}
+
+function initAds() {
+  if (navigator.webdriver === true || !document.querySelector('script[src*="pagead2.googlesyndication.com"]')) return;
+  let frame = 0;
+  const schedule = () => {
+    if (frame) return;
+    frame = window.requestAnimationFrame(() => { frame = 0; measureAnchorAds(); placeInlineAds(); });
+  };
+  new MutationObserver(schedule).observe(document.body, { childList: true, attributes: true, attributeFilter: ["style", "class"] });
+  if (el.facilityDetail) new MutationObserver(schedule).observe(el.facilityDetail, { childList: true });
+  window.addEventListener("resize", schedule);
+  window.setInterval(measureAnchorAds, 2000);
+  schedule();
 }

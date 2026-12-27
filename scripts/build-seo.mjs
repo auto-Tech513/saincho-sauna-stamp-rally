@@ -724,7 +724,7 @@ function renderHtml(route, meta, ssrHtml) {
   if (route === "/404.html") {
     // 404（エラーページ）には広告を載せない（AdSense ポリシー）。テンプレート共通の
     // AdSense ベーススクリプトだけをこのページから取り除く。
-    html = html.replace(/<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-[0-9]+" crossorigin="anonymous"><\/script>/, "");
+    html = html.replace(/<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-[0-9]+" (?:data-overlays="bottom" )?crossorigin="anonymous"><\/script>/, "");
   }
   return html.replace("<!-- SSR:SLOT -->", ssrHtml);
 }

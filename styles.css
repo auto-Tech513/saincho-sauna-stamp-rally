@@ -12860,3 +12860,23 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
     display: none !important;
   }
 }
+
+/* ---------------------------------------------------------------
+   広告（AdSense）2026-12-28：固定広告と下部ナビの重なり防止・本文の区切りの広告枠
+   --------------------------------------------------------------- */
+.app-shell { padding-bottom: var(--ad-anchor-bottom, 0px); padding-top: var(--ad-anchor-top, 0px); box-sizing: border-box; }
+.app-shell .bottom-nav { bottom: var(--ad-anchor-bottom, 0px); }
+.toast, .back-to-top { margin-bottom: var(--ad-anchor-bottom, 0px); }
+.ad-inline {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 36px 0;
+  padding: 10px 0 14px;
+  border-block: 1px solid rgb(16 20 23 / 0.14);
+  overflow: hidden;
+  clear: both;
+}
+.ad-inline-label { display: block; margin: 0 0 8px; color: var(--ink-soft); font-size: 12px; line-height: 1.4; letter-spacing: 0.08em; }
+.ad-inline-slot { width: 100%; min-height: 250px; }
+.ad-inline.is-empty { display: none; }
+@media print { .ad-inline { display: none; } }
