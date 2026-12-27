@@ -644,6 +644,11 @@ function renderHtml(route, meta, ssrHtml) {
       (matched) => `${matched}\n    <script type="application/ld+json">${escapeScript(JSON.stringify(breadcrumbLd))}</script>`
     );
   }
+  if (route === "/404.html") {
+    // 404（エラーページ）には広告を載せない（AdSense ポリシー）。テンプレート共通の
+    // AdSense ベーススクリプトだけをこのページから取り除く。
+    html = html.replace(/<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-[0-9]+" crossorigin="anonymous"><\/script>/, "");
+  }
   return html.replace("<!-- SSR:SLOT -->", ssrHtml);
 }
 
