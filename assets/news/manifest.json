@@ -1054,5 +1054,23 @@
     "og": "/assets/news/tokyo-sento-newyear-hours-2027-og.png",
     "thumb": "/assets/news/tokyo-sento-newyear-hours-2027-thumb.webp",
     "generatedAt": "2026-12-27"
+  },
+  "osaka-spa-newyear-hours-2027": {
+    "hero": "/assets/news/osaka-spa-newyear-hours-2027-hero.webp",
+    "og": "/assets/news/osaka-spa-newyear-hours-2027-og.png",
+    "thumb": "/assets/news/osaka-spa-newyear-hours-2027-thumb.webp",
+    "generatedAt": "2026-12-28"
+  },
+  "sento-price-2027-kyoto-niigata-gunma": {
+    "hero": "/assets/news/sento-price-2027-kyoto-niigata-gunma-hero.webp",
+    "og": "/assets/news/sento-price-2027-kyoto-niigata-gunma-og.png",
+    "thumb": "/assets/news/sento-price-2027-kyoto-niigata-gunma-thumb.webp",
+    "generatedAt": "2026-12-28"
+  },
+  "yokohama-spa-newyear-hours-2027": {
+    "hero": "/assets/news/yokohama-spa-newyear-hours-2027-hero.webp",
+    "og": "/assets/news/yokohama-spa-newyear-hours-2027-og.png",
+    "thumb": "/assets/news/yokohama-spa-newyear-hours-2027-thumb.webp",
+    "generatedAt": "2026-12-28"
   }
 }
