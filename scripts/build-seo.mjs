@@ -178,10 +178,27 @@ function cityKeyOf(facility) {
   const city = head.match(/^(.+?(?:市|町|村))/);
   return city ? city[1] : head;
 }
+// city 欄が空の施設は、同市ピアの対象から漏れて被リンクが都道府県ページの
+// 1件だけになっていた（2026-12-27 実測で fac0 の大半がこの型）。住所欄には
+// 市区町村が明記されているため、ピアのグループ化キーに限り住所から補う。
+// 表示用の cityKeyOf 自体は変えない（サ飯マッチング等の既存挙動を維持）。
+function cityKeyFromAddress(facility) {
+  const raw = String(facility.address || "").replace(/^〒\s*\d{3}[-−‐－ー]?\d{4}\s*/, "").replace(/\s+/g, "");
+  const rest = raw.startsWith(facility.prefecture || "") ? raw.slice((facility.prefecture || "").length) : raw;
+  const ward = rest.match(/^(.+?市.+?区)/);
+  if (ward) return ward[1];
+  const city = rest.match(/^(.+?(?:市|町|村))/);
+  if (city) return city[1];
+  const wardOnly = rest.match(/^(.+?区)/);
+  return wardOnly ? wardOnly[1] : "";
+}
+function cityKeyForPeers(facility) {
+  return cityKeyOf(facility) || cityKeyFromAddress(facility);
+}
 const CITY_PEERS = new Map();
 for (const peer of INDEXABLE_FACILITIES) {
-  if (peer.status || !peer.city) continue;
-  const cityKey = cityKeyOf(peer);
+  if (peer.status) continue;
+  const cityKey = cityKeyForPeers(peer);
   if (!cityKey) continue;
   const key = `${peer.prefecture}|${cityKey}`;
   if (!CITY_PEERS.has(key)) CITY_PEERS.set(key, []);
@@ -195,6 +212,59 @@ for (const peer of INDEXABLE_FACILITIES) {
   if (!(lat >= 20 && lat <= 46 && lng >= 122 && lng <= 154)) continue;
   if (!COORD_FACILITIES_BY_PREF.has(peer.prefecture)) COORD_FACILITIES_BY_PREF.set(peer.prefecture, []);
   COORD_FACILITIES_BY_PREF.get(peer.prefecture).push({ facility: peer, lat, lng });
+}
+// 被リンク保証（2026-12-27）：関係リンク（同市ピア＋近隣5件）から1件も
+// リンクされない indexable 施設が実測で415件あったため、座標のある施設に
+// ついては最寄り施設の「近くのサウナ」リストへ追加して保証する。見出し・
+// 書式は従来どおりで、追加は1施設あたり最大5件（距離順）まで。
+const NEARBY_EXTRA = new Map();
+{
+  const relationsInbound = new Map();
+  const bump = (id) => relationsInbound.set(id, (relationsInbound.get(id) || 0) + 1);
+  for (const source of CANONICAL_FACILITIES) {
+    const key = cityKeyForPeers(source);
+    const cityList = key ? (CITY_PEERS.get(`${source.prefecture}|${key}`) || []) : [];
+    const selfIndex = cityList.findIndex((peer) => peer.id === source.id);
+    const others = cityList.filter((peer) => peer.id !== source.id);
+    if (others.length) {
+      Array.from({ length: Math.min(5, others.length) }, (_, offset) => others[((selfIndex < 0 ? 0 : selfIndex) + offset) % others.length])
+        .forEach((peer) => bump(peer.id));
+    }
+    const lat = Number(source.lat);
+    const lng = Number(source.lng);
+    if (lat >= 20 && lat <= 46 && lng >= 122 && lng <= 154) {
+      (COORD_FACILITIES_BY_PREF.get(source.prefecture) || [])
+        .filter((entry) => entry.facility.id !== source.id)
+        .map((entry) => ({ facility: entry.facility, km: haversineDistanceKm(lat, lng, entry.lat, entry.lng) }))
+        .sort((a, b) => a.km - b.km)
+        .slice(0, 5)
+        .forEach((entry) => bump(entry.facility.id));
+    }
+  }
+  const extraCandidates = [];
+  for (const facility of INDEXABLE_FACILITIES) {
+    if (facility.status) continue;
+    if ((relationsInbound.get(facility.id) || 0) > 0) continue;
+    const lat = Number(facility.lat);
+    const lng = Number(facility.lng);
+    if (!(lat >= 20 && lat <= 46 && lng >= 122 && lng <= 154)) continue;
+    const sources = (COORD_FACILITIES_BY_PREF.get(facility.prefecture) || [])
+      .filter((entry) => entry.facility.id !== facility.id)
+      .map((entry) => ({ facility: entry.facility, km: haversineDistanceKm(lat, lng, entry.lat, entry.lng) }))
+      .sort((a, b) => a.km - b.km)
+      .slice(0, 3);
+    if (sources.length) extraCandidates.push({ targetId: facility.id, sources, km: sources[0].km });
+  }
+  extraCandidates.sort((a, b) => a.km - b.km);
+  const extraCountBySource = new Map();
+  for (const candidate of extraCandidates) {
+    // 最寄り施設の追加枠（5件）が埋まっている場合は、次に近い施設へ回す。
+    const source = candidate.sources.find((entry) => (extraCountBySource.get(entry.facility.id) || 0) < 5);
+    if (!source) continue;
+    extraCountBySource.set(source.facility.id, (extraCountBySource.get(source.facility.id) || 0) + 1);
+    if (!NEARBY_EXTRA.has(source.facility.id)) NEARBY_EXTRA.set(source.facility.id, new Set());
+    NEARBY_EXTRA.get(source.facility.id).add(candidate.targetId);
+  }
 }
 // 実在するサウナスタンプラリー・御朱印企画の掲載データ（意図ページと県ページの単一データ源）。
 // 掲載条件: 主催者公式で期間と内容を確認できた主要企画のみ。endDate が公開情報で
@@ -288,7 +358,7 @@ function renderSameshiBlock(facility) {
 }
 function renderFacilityRelations(facility) {
   const sections = [];
-  const cityKey = cityKeyOf(facility);
+  const cityKey = cityKeyForPeers(facility);
   // 同市ピアは「自施設の次から5件」を循環で取る。自施設が先頭固定の窓から漏れて
   // 被リンク0になる施設（実測155件）をなくすため。本数・書式は従来どおり最大5件。
   const cityList = CITY_PEERS.get(`${facility.prefecture}|${cityKey}`) || [];
@@ -305,11 +375,18 @@ function renderFacilityRelations(facility) {
   const lat = Number(facility.lat);
   const lng = Number(facility.lng);
   if (lat >= 20 && lat <= 46 && lng >= 122 && lng <= 154) {
-    const nearby = (COORD_FACILITIES_BY_PREF.get(facility.prefecture) || [])
+    const sortedNearby = (COORD_FACILITIES_BY_PREF.get(facility.prefecture) || [])
       .filter((entry) => entry.facility.id !== facility.id)
       .map((entry) => ({ facility: entry.facility, km: haversineDistanceKm(lat, lng, entry.lat, entry.lng) }))
-      .sort((a, b) => a.km - b.km)
-      .slice(0, 5);
+      .sort((a, b) => a.km - b.km);
+    const nearby = sortedNearby.slice(0, 5);
+    const extraIds = NEARBY_EXTRA.get(facility.id);
+    if (extraIds) {
+      for (const entry of sortedNearby) {
+        if (extraIds.has(entry.facility.id) && !nearby.some((item) => item.facility.id === entry.facility.id)) nearby.push(entry);
+      }
+      nearby.sort((a, b) => a.km - b.km);
+    }
     if (nearby.length) {
       sections.push(`
     <h2>近くのサウナ（直線距離）</h2>
@@ -1637,12 +1714,14 @@ function renderSearchIntentSsr(kind) {
         ["サ印帳のスタンプラリーに期間や参加費はありますか？", "期間の制限はなく、参加費も無料です。いつでも始めて、自分のペースで押印できます。景品や抽選はありません。達成の目安は、押印数で上がる称号（12段階）と県別マスターです。"],
         ["イベントのサウナスタンプラリーと何が違いますか？", "イベント型は主催者が期間と対象施設を決めて実施するもので、景品がある場合もあります。サ印帳は常設型で、全国の候補施設を対象に、期間を問わず自分の訪問記録として集める形です。イベントの参加方法は各主催者の案内を確認してください。"],
         ["押印はどうやって記録しますか？", "押印は、行った施設を自分で記録する自己申告が基本です。座標が確認できた施設では、60分の滞在チェックインによる自動押印も選べます。誤って押した場合は取り消しできます。"],
+        ["サウナのスタンプはどうやって集めるのですか？", "サ印帳では、行った施設をアプリ内で選んで自分で押印して集めます。施設や企画が発行する物理的なスタンプがある場合は、各施設・主催者の案内で確認してください。"],
       ]
     : [
         ["サウナ御朱印とは何ですか？", "温浴施設や地域の企画で、訪問の証として施設側が発行する印の総称として使われています。名古屋の「湯朱印めぐり」や熊本の「御サ印帳」のように、自治体・観光団体・施設の企画として実施される例があります。実施の有無や入手方法は各企画の公式情報を確認してください。"],
         ["サ印帳のサ印と、施設の御朱印は同じものですか？", "同じものではありません。サ印はサ印帳の中で自分で押すデジタルな訪問記録で、施設が発行するものではありません。施設独自の御朱印や記念印があるかどうかは、施設ごとの公式情報で確認してください。"],
         ["サウナ御朱印はどこでもらえますか？", "施設が発行する御朱印・湯朱印は、実施している企画や施設でのみ受け取れます。常時もらえるものではないため、訪問前に企画・施設の公式情報を確認してください。サ印帳のサ印は、アプリ内で施設を選んで自分で押印する仕組みです。"],
         ["サウナの御朱印帳とは何ですか？", "施設や地域の企画で、訪問の印を集めるために配られる帳面です。SAUNiiiKと愛媛サウナ協議会の「愛媛サウナ巡礼 御朱印帳プロジェクト」のような企画があり、名古屋の「湯朱印めぐり」や熊本の「御サ印帳」のように印を集める企画も行われています。実施状況や入手方法は各企画の公式情報を確認してください。"],
+        ["サウナの訪問記録はどうやってつけますか？", "行った施設をアプリ内で選んでサ印を押し、訪問日やメモ、セット数・サウナ・水風呂・休憩時間などをサ活ログとして残せます。記録は原則としてお使いの端末内に保存され、書き出して保管することもできます。"],
       ];
   const route = isStampRally ? "sauna-stamp-rally" : "sauna-goshuin";
   const otherRoute = isStampRally ? "/sauna-goshuin/" : "/sauna-stamp-rally/";
