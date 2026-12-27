@@ -2816,6 +2816,7 @@ function renderAll() {
   document.body.classList.toggle("is-article", isArticleRoute());
   if (isArticleRoute()) return;
   removeSsrContent();
+  syncMainHeading();
   renderSummary();
   if (activeView === "Explore") {
     renderQuestPanel();
@@ -2882,6 +2883,29 @@ function renderAll() {
     return;
   }
   if (activeView === "StampRally" || activeView === "Goshuin") return;
+}
+
+// 開いている画面の大見出しだけを h1 にする。静的HTMLの h1（#ssrContent）は起動時に
+// 消えるため、何もしないと描画後のページに h1 が残らない（検索エンジンと読み上げ用。
+// 見た目は h1 / h2 で同じ）。施設・都道府県・記事は、それぞれの描画側が h1 を持つ。
+function syncMainHeading() {
+  const swap = (node, tag) => {
+    const next = document.createElement(tag);
+    [...node.attributes].forEach((attribute) => next.setAttribute(attribute.name, attribute.value));
+    next.append(...node.childNodes);
+    node.replaceWith(next);
+    return next;
+  };
+  const own = activeView === "Facility" || activeView === "NewsArticle"
+    || (activeView === "Explore" && selectedPrefecture !== "全国");
+  const target = own ? null : document.querySelector(`#view${activeView}`)
+    ?.querySelector(".section-title h1, .section-title h2, .intent-page > h1, .intent-page > h2, .book-cover-title");
+  document.querySelectorAll("h1[data-main-heading]").forEach((node) => {
+    if (node === target) return;
+    node.removeAttribute("data-main-heading");
+    swap(node, "h2");
+  });
+  if (target && target.tagName === "H2") swap(target, "h1").setAttribute("data-main-heading", "");
 }
 
 function removeSsrContent() {
@@ -4165,7 +4189,7 @@ function renderFacilityDetail() {
       </nav>
       <header class="facility-dh">
         <p class="facility-dh-eyebrow">SAUNA DETAIL</p>
-        <h2${nameRunStyle(facility.name)}>${escapeHtml(facility.name)}</h2>
+        <h1${nameRunStyle(facility.name)}>${escapeHtml(facility.name)}</h1>
         <p class="facility-dh-loc">${escapeHtml(getFacilityAreaLabel(facility))}</p>
         ${evidence && facts.length && /^\d{4}-\d{2}-\d{2}/.test(getEvidenceDate(evidence)) ? `<p class="facility-checked-seal">最終確認 ${escapeHtml(getEvidenceDate(evidence))}</p>` : ""}
         <div class="facility-dh-seal">${visited ? renderStamp(facility, true) : `<div class="facility-dh-seal-empty"><span>まだ押していない</span></div>`}</div>
@@ -4708,6 +4732,10 @@ function maybeShowHandoverNotice() {
   if (settings.handoverNoticeSeen) return;
   if (IS_STATIC_LOCAL_PREVIEW) return;
   if (isArticleRoute()) return;
+  // 引き継ぐ記録がない初めての人が、検索から施設やニュースを開いた回は、読みたい内容を
+  // 隠さない。見たことにはせず、トップを開いた回か、記録ができた後の起動で知らせる。
+  const deepLanding = activeView !== "Explore" || selectedPrefecture !== "全国";
+  if (deepLanding && !location.hostname.endsWith(".pages.dev") && !isProfileComplete() && !hasAnyRecords(state)) return;
   const dialog = document.querySelector("#handoverDialog");
   if (!dialog) return;
   // 初回案内や更新ダイアログと重なる回は見たことにせず、次回起動に回す。
@@ -10976,7 +11004,7 @@ function renderPrefBand() {
     </nav>
     <div class="pref-dh">
       <p class="facility-dh-eyebrow">PREFECTURE${slug ? ` · ${escapeHtml(slug)}` : ""}</p>
-      <h2>${escapeHtml(pref)}のサウナ</h2>
+      <h1>${escapeHtml(pref)}のサウナ</h1>
       <p class="facility-dh-loc">掲載 ${catalog.length.toLocaleString("ja-JP")} 施設 ・ 公式照合済み ${verified.toLocaleString("ja-JP")} 施設</p>
     </div>
     <div class="pref-prog">

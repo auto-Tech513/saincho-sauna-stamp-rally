@@ -61,7 +61,7 @@
   display: none;
 }
 
-.intent-page > h2 {
+.intent-page > :is(h1, h2) {
   max-width: 18ch;
   margin: 0;
   font-size: clamp(2rem, 4vw, 3.5rem);
@@ -276,7 +276,7 @@
     padding: 22px 18px;
   }
 
-  .intent-page > h2 {
+  .intent-page > :is(h1, h2) {
     font-size: 1.8rem;
   }
 
@@ -664,7 +664,7 @@ a {
 }
 
 .topbar .brand-name,
-.section-title h2,
+.section-title :is(h1, h2),
 .dialog-head h2 {
   margin: 0;
   font-size: 24px;
@@ -3146,7 +3146,7 @@ body {
   background: #e6ece7;
 }
 
-.section-title h2,
+.section-title :is(h1, h2),
 .panel-head h3,
 .community-hero h3,
 .commerce-hero h3,
@@ -6210,7 +6210,7 @@ body {
 h1,
 h2,
 h3,
-.section-title h2,
+.section-title :is(h1, h2),
 .dialog-head h2,
 .panel-head h3,
 .facility-name,
@@ -10894,7 +10894,7 @@ body {
 .facility-crumbs button { background: none; border: 0; padding: 8px 2px; font: inherit; color: var(--primary); cursor: pointer; }
 .facility-dh { position: relative; padding: 6px 120px 18px 0; min-height: 104px; margin: 0 0 14px; border-bottom: 1.5px solid var(--ink); }
 .facility-dh-eyebrow { font-family: var(--num-font); font-size: 11px; font-weight: 600; letter-spacing: .3em; color: var(--primary); margin: 0 0 6px; }
-.facility-dh h2 { font-family: "Shippori Mincho B1", serif; font-weight: 800; font-size: 34px; line-height: 1.35; margin: 0 0 6px; }
+.facility-dh :is(h1, h2) { font-family: "Shippori Mincho B1", serif; font-weight: 800; font-size: 34px; line-height: 1.35; margin: 0 0 6px; }
 .facility-dh-loc { font-size: 13.5px; color: var(--ink-soft); margin: 0; }
 .facility-dh-seal { position: absolute; right: 0; top: 0; width: 104px; height: 104px; }
 .facility-dh-seal .stamp-art { width: 104px; height: 104px; }
@@ -10909,7 +10909,7 @@ body {
 .facility-acts-route { grid-column: 1 / -1; text-align: right; }
 @media (max-width: 640px) {
   .facility-dh { padding-right: 96px; min-height: 84px; }
-  .facility-dh h2 { font-size: 26px; }
+  .facility-dh :is(h1, h2) { font-size: 26px; }
   .facility-dh-seal, .facility-dh-seal-empty { width: 84px; height: 84px; }
   .facility-dh-seal .stamp-art { width: 84px; height: 84px; }
   .facility-dh-seal .stamp-kanji { font-size: 30px; }
@@ -10956,13 +10956,13 @@ body {
 #viewExplore.is-pref-mode .guide-entry,
 #viewExplore.is-pref-mode .first-steps-card,
 #viewExplore.is-pref-mode .book-map-sp { display: none; }
-.pref-dh h2 { font-family: "Shippori Mincho B1", serif; font-weight: 800; font-size: 34px; line-height: 1.35; margin: 0 0 6px; }
+.pref-dh :is(h1, h2) { font-family: "Shippori Mincho B1", serif; font-weight: 800; font-size: 34px; line-height: 1.35; margin: 0 0 6px; }
 .pref-prog { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 16px; background: var(--night); border-radius: 14px; padding: 16px; margin: 14px 0; }
 .pref-prog-ring { width: 86px; height: 86px; border-radius: 50%; background: conic-gradient(var(--accent) calc(var(--pct) * 1%), rgb(255 250 242 / 0.14) 0); display: grid; place-items: center; }
 .pref-prog-ring span { width: 68px; height: 68px; border-radius: 50%; background: var(--night); display: grid; place-items: center; font-family: var(--num-font); font-size: 22px; font-weight: 600; color: var(--cream); }
 .pref-prog-text strong { display: block; font-family: "Shippori Mincho B1", serif; font-weight: 800; font-size: 17px; color: var(--cream); margin-bottom: 4px; }
 .pref-prog-text p { margin: 0; font-size: 0.85rem; line-height: 1.6; color: rgb(255 250 242 / 0.75); }
-@media (max-width: 640px) { .pref-dh h2 { font-size: 26px; } }
+@media (max-width: 640px) { .pref-dh :is(h1, h2) { font-size: 26px; } }
 
 /* 第2段階(e)：絞り込みタブ（tabs3）とピル列の統合（2026-11-16） */
 #viewExplore .segment { display: flex; gap: 6px; background: none; border: 0; padding: 0; }
@@ -11576,9 +11576,9 @@ figcaption { text-wrap: balance; }
 /* 「サウナスタンプラリーの始め方」「サウナ御朱印とサ印の違い」：PC の帳面（560px）で見出しの最小幅に
    グリッドが引っ張られ、見出しと3列の手順が帳面の右へはみ出して切れていた → 列を帳面の幅に収め、手順は縦に並べる */
 .intent-page { grid-template-columns: minmax(0, 1fr); }
-.intent-page > h2 { font-family: "Shippori Mincho B1", serif; font-weight: 800; letter-spacing: 0.04em; }
+.intent-page > :is(h1, h2) { font-family: "Shippori Mincho B1", serif; font-weight: 800; letter-spacing: 0.04em; }
 @media (min-width: 701px) {
-  .intent-page > h2 { font-size: 34px; line-height: 1.35; max-width: none; }
+  .intent-page > :is(h1, h2) { font-size: 34px; line-height: 1.35; max-width: none; }
   .intent-grid { grid-template-columns: minmax(0, 1fr); }
 }
 /* 運営・データ方針：PC の帳面（560px）で4列にしていたため「4,954」が枠からはみ出し、注記が隣の枠に重なっていた → 2列に */
@@ -11662,9 +11662,9 @@ html { line-break: strict; }
 .facility-shelf-item,
 .facility-card .card-head .facility-name,
 .sameshi-card .card-head .facility-name { container-type: inline-size; }
-.facility-dh h2 { font-size: clamp(18px, max(calc(100cqi / (var(--name-len, var(--name-run, 1)) * 1.06)), min(18px, calc(100cqi / (var(--name-run, 1) * 1.06)))), 34px); text-wrap: balance; overflow-wrap: anywhere; }
+.facility-dh :is(h1, h2) { font-size: clamp(18px, max(calc(100cqi / (var(--name-len, var(--name-run, 1)) * 1.06)), min(18px, calc(100cqi / (var(--name-run, 1) * 1.06)))), 34px); text-wrap: balance; overflow-wrap: anywhere; }
 @media (max-width: 640px) {
-  .facility-dh h2 { font-size: clamp(18px, max(calc(100cqi / (var(--name-len, var(--name-run, 1)) * 1.06)), min(18px, calc(100cqi / (var(--name-run, 1) * 1.06)))), 26px); }
+  .facility-dh :is(h1, h2) { font-size: clamp(18px, max(calc(100cqi / (var(--name-len, var(--name-run, 1)) * 1.06)), min(18px, calc(100cqi / (var(--name-run, 1) * 1.06)))), 26px); }
 }
 .facility-near-main strong[style],
 .facility-shelf-item strong[style] { font-size: clamp(12px, max(calc(100cqi / (var(--name-len, var(--name-run, 1)) * 1.06)), min(12px, calc(100cqi / (var(--name-run, 1) * 1.06)))), 16px); }
