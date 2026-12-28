@@ -1928,7 +1928,7 @@ function fitFactValue(value, max) {
   const text = String(value || "").normalize("NFKC").replace(/\s+/g, " ").trim()
     .replace(/~/g, "〜").replace(/(\d:\d{2})\s*[−–-]\s*(?=\d)/g, "$1〜")
     .replace(/^(?:営業時間|利用時間|料金|定休日|休館日)は/, "")
-    .replace(/。$/, "").replace(/があり$/, "がある");
+    .replace(/[。\s]+$/, "").replace(/があり$/, "がある");
   if (text.length <= max) return text;
   const parts = [];
   for (const part of text.split(/(?<=[。/、])/)) {
@@ -1937,7 +1937,7 @@ function fitFactValue(value, max) {
   }
   // 「〜は、」「〜が、」のように続きを待つ形で終わる断片は落とす
   while (parts.length && /(?:は|が|の|を|に|で|と|や|も|から|より|※[^。]*)[。/、]?$/.test(parts.at(-1))) parts.pop();
-  const result = parts.join("").replace(/[。/、]$/, "");
+  const result = parts.join("").replace(/[。/、\s]+$/, "");
   // 括弧が閉じていない切れ方は採らない
   const open = (result.match(/[(（「]/g) || []).length;
   const close = (result.match(/[)）」]/g) || []).length;
