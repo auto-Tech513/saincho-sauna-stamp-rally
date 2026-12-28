@@ -10281,6 +10281,9 @@ body {
 #viewExplore .search-results-status { order: 15; }
 #viewExplore .facility-list { order: 16; }
 #viewExplore .book-map-sp { order: 17; }
+#viewExplore .pref-city-index { order: 16; flex: 1 1 100%; min-width: 0; margin-top: 24px; }
+.pref-city-list { list-style: none; margin: 0 0 12px; padding: 0; }
+.pref-city-list a { display: flex; align-items: center; min-height: 44px; color: var(--primary); font-size: 15px; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; }
 .book-map-sp { display: none; }
 
 #viewExplore .explore-title {
@@ -10891,7 +10894,7 @@ body {
 
 /* 第2段階(a)：施設詳細ヘッダーと操作ブロック（2026-11-16） */
 .facility-crumbs { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 6px; font-size: 12px; color: var(--ink-soft); margin: 0 0 14px; }
-.facility-crumbs button { background: none; border: 0; padding: 8px 2px; font: inherit; color: var(--primary); cursor: pointer; }
+.facility-crumbs :is(button, a) { background: none; text-decoration: none; border: 0; padding: 8px 2px; font: inherit; color: var(--primary); cursor: pointer; }
 .facility-dh { position: relative; padding: 6px 120px 18px 0; min-height: 104px; margin: 0 0 14px; border-bottom: 1.5px solid var(--ink); }
 .facility-dh-eyebrow { font-family: var(--num-font); font-size: 11px; font-weight: 600; letter-spacing: .3em; color: var(--primary); margin: 0 0 6px; }
 .facility-dh :is(h1, h2) { font-family: "Shippori Mincho B1", serif; font-weight: 800; font-size: 34px; line-height: 1.35; margin: 0 0 6px; }
@@ -10932,7 +10935,7 @@ body {
 .facility-h3-label { font-family: var(--num-font); font-size: 11px; font-weight: 600; letter-spacing: .24em; color: var(--primary); white-space: nowrap; }
 .facility-h3-link { margin-left: auto; font-family: "Zen Kaku Gothic New", sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 0; color: var(--primary); background: none; border: 0; padding: 4px 2px; cursor: pointer; white-space: nowrap; }
 .facility-near-list { display: grid; gap: 8px; }
-.facility-near-row { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; gap: 12px; width: 100%; text-align: left; background: #fff; border: 1px solid #DCCFB6; border-radius: 12px; padding: 10px 12px; cursor: pointer; }
+.facility-near-row { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; gap: 12px; width: 100%; text-align: left; background: #fff; border: 1px solid #DCCFB6; border-radius: 12px; padding: 10px 12px; cursor: pointer; color: #000; font-weight: 700; text-decoration: none; }
 .facility-near-mark { width: 48px; height: 48px; border-radius: 50%; border: 2px dashed #CDBFA5; display: grid; place-items: center; font-family: "Shippori Mincho B1", serif; font-weight: 800; color: #8C8170; }
 .facility-near-mark.is-done { border: 2.5px solid var(--accent); color: var(--accent); transform: rotate(-10deg); }
 .facility-near-mark.is-wish { border-style: solid; border-color: var(--teal2); color: var(--teal2); }
@@ -10943,7 +10946,7 @@ body {
 .facility-shelf-item { background: #fff; border: 1px solid #DCCFB6; border-radius: 12px; padding: 10px; text-decoration: none; color: var(--ink); }
 .facility-shelf-item strong { display: block; font-family: "Shippori Mincho B1", serif; font-size: 16px; margin-bottom: 2px; }
 .facility-shelf-item small { color: var(--ink-soft); font-size: 12px; }
-.facility-back-pref { margin: 18px 0 4px; width: 100%; height: 48px; border-radius: 12px; border: 1.5px solid var(--ink); background: #fff; font-size: 16px; font-weight: 700; cursor: pointer; }
+.facility-back-pref { display: grid; place-items: center; box-sizing: border-box; color: #000; text-align: center; text-decoration: none; margin: 18px 0 4px; width: 100%; height: 48px; border-radius: 12px; border: 1.5px solid var(--ink); background: #fff; font-size: 16px; font-weight: 700; cursor: pointer; }
 @media (max-width: 640px) { .facility-shelf { grid-template-columns: repeat(2, 1fr); } }
 
 /* 第2段階(d)：県ページのヘッダーと進捗帯（2026-11-16） */
@@ -11617,7 +11620,8 @@ figcaption { text-wrap: balance; }
 .explore-extras-content > * { min-width: 0; max-width: 100%; }
 .summary-band { grid-template-columns: minmax(0, 1fr) auto; }
 /* 残りの小さなタップ領域：施設詳細のパンくず（36px）、ホーム画面追加カードの閉じる（34px）、記事の目次（20px） */
-.facility-crumbs button { min-height: 44px; }
+.facility-crumbs :is(button, a) { min-height: 44px; }
+.facility-crumbs a { display: inline-flex; align-items: center; }
 .install-dismiss { min-width: 44px; min-height: 44px; }
 .news-toc li a { display: inline-block; padding: 10px 0; }
 /* 「次の一手」のボタン列が最小356pxの4列で、帳面（PC 560px の内側・430px幅）から「行きたい」「サ飯」がはみ出していた → 2×2 にそろえる */
@@ -12034,7 +12038,7 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 /* 施設詳細の「出典」40px・「情報修正を知らせる」43px・パンくず「サ印帳」幅 40px */
 .facility-facts dd a { padding-block: 12px; margin-block: -12px; }
 .facility-warn button { padding-block: 11px; margin-block: -11px; }
-.facility-crumbs button { padding-inline: 4px; margin-inline: -2px; }
+.facility-crumbs :is(button, a) { padding-inline: 4px; margin-inline: -2px; }
 /* ニュース記事の目次：見出し 32px・項目 42px */
 .news-toc summary { min-height: 44px; padding-block: 6px; margin-block: -6px; }
 .news-toc li a { padding-block: 11px; margin-block: -1px; }

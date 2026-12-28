@@ -170,13 +170,23 @@ function displayNote(facility) {
 }
 const INDEXABLE_FACILITIES = CANONICAL_FACILITIES.filter(isIndexableFacility);
 // city には「名古屋市西区浅間」のように住所の残りが混ざる値があるため、市区町村の単位まで正規化してグループ化する。
+// 市区町村名を取り出す。名前の途中に「市・町・村」を含む自治体（四日市市・十日町市・東村山市など）や、
+// 「西村山郡」「余市郡」のような郡名を、最初の「市・町・村」で切らない（2026-12-28）
+const MUNICIPALITY_WITH_INNER_SUFFIX = /^(?:四日市市|廿日市市|野々市市|東村山市|武蔵村山市|羽村市|十日町市|大町市|田村市|大村市|余市町|上市町|下市町|玉村町|大町町)/;
+function municipalityOf(text) {
+  const district = text.match(/^(.+?郡)(?!市)/)?.[1] || "";
+  const rest = text.slice(district.length);
+  const known = rest.match(MUNICIPALITY_WITH_INNER_SUFFIX);
+  if (known) return district + known[0];
+  const plain = rest.match(/^(.+?(?:市|町|村))/);
+  return plain ? district + plain[1] : "";
+}
 function cityKeyOf(facility) {
   const head = String(facility.city || "").split(/\s/)[0];
   if (!head) return "";
   const ward = head.match(/^(.+?区)/);
   if (ward) return ward[1];
-  const city = head.match(/^(.+?(?:市|町|村))/);
-  return city ? city[1] : head;
+  return municipalityOf(head) || head;
 }
 // city 欄が空の施設は、同市ピアの対象から漏れて被リンクが都道府県ページの
 // 1件だけになっていた（2026-12-27 実測で fac0 の大半がこの型）。住所欄には
@@ -187,13 +197,20 @@ function cityKeyFromAddress(facility) {
   const rest = raw.startsWith(facility.prefecture || "") ? raw.slice((facility.prefecture || "").length) : raw;
   const ward = rest.match(/^(.+?市.+?区)/);
   if (ward) return ward[1];
-  const city = rest.match(/^(.+?(?:市|町|村))/);
-  if (city) return city[1];
+  const city = municipalityOf(rest);
+  if (city) return city;
   const wardOnly = rest.match(/^(.+?区)/);
   return wardOnly ? wardOnly[1] : "";
 }
 function cityKeyForPeers(facility) {
   return cityKeyOf(facility) || cityKeyFromAddress(facility);
+}
+// 都道府県ページの見出し用。市だけで登録された政令指定都市の施設は、住所にある区まで分ける
+function cityKeyForPref(facility) {
+  const key = cityKeyForPeers(facility);
+  if (!key.endsWith("市")) return key;
+  const fromAddress = cityKeyFromAddress(facility);
+  return fromAddress.startsWith(key) && fromAddress.endsWith("区") ? fromAddress : key;
 }
 const CITY_PEERS = new Map();
 for (const peer of INDEXABLE_FACILITIES) {
@@ -600,8 +617,19 @@ await emitStaticRoute("/privacy/", "プライバシーポリシー | サ印帳",
 
 for (const pref of PREFECTURES) {
   const facilities = CANONICAL_FACILITIES.filter((facility) => facility.prefecture === pref.name && !isFitnessFacility(facility));
-  const verifiedFacilities = facilities.filter(isIndexableFacility).length;
-  await emitStaticRoute(`/pref/${pref.slug}/`, `${pref.name}のサウナ一覧【全${facilities.length}件】| サ印帳`, `${pref.name}のサウナ${facilities.length}件を市区町村別に一覧で紹介。うち${verifiedFacilities}件は住所・料金・営業時間を公式情報で確認済みで、個別ページで詳しく見られます。行った施設はサ印で記録できる無料のスタンプラリー対応です。押印した施設はサ印として記録され、県別の収集状況はサ印ページで確認できます。`, renderPrefSsr(pref, facilities), LASTMOD.data);
+  const checkedCount = facilities.filter((facility) => getFacilityEvidence(facility)).length;
+  // 題名と説明文では、区をまとめて「名古屋市」のように市の単位で数える（東京23区は区のまま）
+  const cityCounts = new Map();
+  for (const facility of facilities.filter(isIndexableFacility)) {
+    const city = cityKeyForPref(facility).replace(/^(.+?市).+区$/, "$1");
+    if (city) cityCounts.set(city, (cityCounts.get(city) || 0) + 1);
+  }
+  const topCities = [...cityCounts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ja")).slice(0, 3);
+  const featureCount = (name) => facilities.filter((facility) => (facility.features || []).includes(name)).length;
+  const featureText = ["温泉付き", "個室", "セルフロウリュ", "外気あり"].map((name) => [name, featureCount(name)]).filter(([, count]) => count > 0).map(([name, count]) => `${name}${count}件`).join("、");
+  const prefTitle = `${pref.name}のサウナ一覧【全${facilities.length}件】${topCities.slice(0, 2).map(([city]) => city).join("・")}など市区町村別 | サ印帳`;
+  const prefDescription = `${pref.name}のサウナ${facilities.length}件を市区町村別に掲載。多いのは${topCities.map(([city, count]) => `${city}${count}件`).join("、")}。${checkedCount}件は料金・営業時間などを公式情報と照合済みです。${featureText ? `特徴の登録は${featureText}。` : ""}各施設の住所と設備を個別ページで見比べられます。`;
+  await emitStaticRoute(`/pref/${pref.slug}/`, prefTitle, prefDescription, renderPrefSsr(pref, facilities), LASTMOD.data);
 }
 
 for (const { article, route } of ARTICLE_ROUTES) {
@@ -1170,7 +1198,7 @@ function renderPrefSsr(pref, facilities) {
   const withEvidence = facilities.filter((facility) => getFacilityEvidence(facility)).length;
   const cityGroups = new Map();
   for (const facility of indexableFacilities) {
-    const key = cityKeyOf(facility) || "その他";
+    const key = cityKeyForPref(facility) || "その他";
     if (!cityGroups.has(key)) cityGroups.set(key, []);
     cityGroups.get(key).push(facility);
   }

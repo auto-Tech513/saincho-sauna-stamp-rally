@@ -1156,6 +1156,8 @@ async function init() {
     }
     document.querySelector("#routeNotFound")?.remove();
     activeView = getViewFromLocation();
+    // トップへ戻ったときは、離れたときに見ていた県（または全国）の一覧へ戻す
+    if (activeView === "Explore" && !/^\/pref\//.test(location.pathname) && event.state?.pref) selectedPrefecture = event.state.pref;
     applyActiveView(activeView);
     updateDocumentMetaForView(activeView);
     renderAll();
@@ -1623,7 +1625,15 @@ function bindEvents() {
 
   el.main.addEventListener("click", (event) => {
     const target = event.target instanceof Element ? event.target : null;
-    const titleLink = target?.closest(".facility-title-link");
+    const plainClick = !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey && event.button === 0;
+    const prefLink = target?.closest("a[data-pref-link]");
+    if (prefLink && plainClick) {
+      event.preventDefault();
+      selectedPrefecture = prefLink.dataset.prefLink;
+      setView("Explore");
+      return;
+    }
+    const titleLink = target?.closest(".facility-title-link, a.facility-near-row");
     if (titleLink && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey && event.button === 0) {
       const facility = getFacilityById(titleLink.closest("[data-detail-card]")?.dataset.detailCard);
       if (facility) { event.preventDefault(); openFacilityDetail(facility); return; }
@@ -4193,7 +4203,7 @@ function renderFacilityDetail() {
   el.facilityDetail.innerHTML = `
     <article class="facility-detail facility-workspace">
       <nav class="facility-crumbs" aria-label="パンくず">
-        <button type="button" data-open-view="Explore">サ印帳</button><span aria-hidden="true">›</span>${facility.prefecture ? `<button type="button" data-action="crumb-prefecture" data-prefecture="${escapeAttr(facility.prefecture)}">${escapeHtml(facility.prefecture)}のサウナ</button><span aria-hidden="true">›</span>` : ""}<span aria-current="page">${escapeHtml(facility.name)}</span>
+        <button type="button" data-open-view="Explore">サ印帳</button><span aria-hidden="true">›</span>${facility.prefecture ? `<a href="${escapeAttr(getPrefecturePath(facility.prefecture))}" data-pref-link="${escapeAttr(facility.prefecture)}">${escapeHtml(facility.prefecture)}のサウナ</a><span aria-hidden="true">›</span>` : ""}<span aria-current="page">${escapeHtml(facility.name)}</span>
       </nav>
       <header class="facility-dh">
         <p class="facility-dh-eyebrow">SAUNA DETAIL</p>
@@ -4252,7 +4262,7 @@ function renderFacilityDetail() {
         <p class="facility-provenance">周辺サ飯は${address ? "掲載住所" : "施設名・エリア（住所未確認）"}を基準にGoogle Mapsで飲食店を検索します。距離・営業時間は検索先で確認してください。</p>
         ${!visited ? renderCheckinPanel(facility) : `<button class="tiny-undo-button" type="button" data-action="unstamp" data-id="${id}">押印を取り消す</button>`}
       </details>
-      ${facility.prefecture ? `<button class="facility-back-pref" type="button" data-action="crumb-prefecture" data-prefecture="${escapeAttr(facility.prefecture)}">← ${escapeHtml(facility.prefecture)}のサウナ一覧へ</button>` : ""}
+      ${facility.prefecture ? `<a class="facility-back-pref" href="${escapeAttr(getPrefecturePath(facility.prefecture))}" data-pref-link="${escapeAttr(facility.prefecture)}">← ${escapeHtml(facility.prefecture)}のサウナ一覧へ</a>` : ""}
     </article>`;
   loadFacilityReviews(facility.id);
 }
@@ -4270,13 +4280,23 @@ function showFacilityDetailTab(facility, tab, { focus = false } = {}) {
   if (focus) el.facilityDetail.querySelector(`[data-tab="${tab}"]`)?.focus({ preventScroll: true });
 }
 
+// 市区町村名を取り出す。名前の途中に「市・町・村」を含む自治体（四日市市・十日町市・東村山市など）や、
+// 「西村山郡」「余市郡」のような郡名を、最初の「市・町・村」で切らない（2026-12-28）
+const MUNICIPALITY_WITH_INNER_SUFFIX = /^(?:四日市市|廿日市市|野々市市|東村山市|武蔵村山市|羽村市|十日町市|大町市|田村市|大村市|余市町|上市町|下市町|玉村町|大町町)/;
+function municipalityOf(text) {
+  const district = text.match(/^(.+?郡)(?!市)/)?.[1] || "";
+  const rest = text.slice(district.length);
+  const known = rest.match(MUNICIPALITY_WITH_INNER_SUFFIX);
+  if (known) return district + known[0];
+  const plain = rest.match(/^(.+?(?:市|町|村))/);
+  return plain ? district + plain[1] : "";
+}
 function getFacilityCityKey(facility) {
   const head = String(facility?.city || "").split(/\s/)[0];
   if (!head) return "";
   const ward = head.match(/^(.+?区)/);
   if (ward) return ward[1];
-  const city = head.match(/^(.+?(?:市|町|村))/);
-  return city ? city[1] : head;
+  return municipalityOf(head) || head;
 }
 
 function renderFacilityNearbySection(facility) {
@@ -4294,7 +4314,7 @@ function renderFacilityNearbySection(facility) {
       const mark = peerVisited ? "済" : peerWished ? "行" : "印";
       const markClass = peerVisited ? "is-done" : peerWished ? "is-wish" : "";
       const sub = peerVisited ? "押印済み" : peerWished ? "行きたい" : (peer.city || peer.prefecture || "");
-      return `<button type="button" class="facility-near-row" data-detail-card="${escapeAttr(peer.id)}"><span class="facility-near-mark ${markClass}" aria-hidden="true">${mark}</span><span class="facility-near-main"><strong${nameRunStyle(peer.name)}>${escapeHtml(peer.name)}</strong><small>${escapeHtml(sub)}</small></span><span class="facility-near-arrow" aria-hidden="true">→</span></button>`;
+      return `<a class="facility-near-row" href="${escapeAttr(getFacilityDetailPath(peer))}" data-detail-card="${escapeAttr(peer.id)}"><span class="facility-near-mark ${markClass}" aria-hidden="true">${mark}</span><span class="facility-near-main"><strong${nameRunStyle(peer.name)}>${escapeHtml(peer.name)}</strong><small>${escapeHtml(sub)}</small></span><span class="facility-near-arrow" aria-hidden="true">→</span></button>`;
     }).join("")}</div>
   </section>`;
 }
@@ -4514,6 +4534,11 @@ function getDistanceFromFacilityMeters(position, facility) {
 
 function getFacilityById(id) {
   return getFacilities({ includeFitness: true }).find((facility) => facility.id === id || (facility.legacyIds || []).includes(id));
+}
+
+function getPrefecturePath(name) {
+  const slug = PREFECTURES.find((item) => item.name === name)?.slug;
+  return slug ? `/pref/${slug}/` : "/pref/";
 }
 
 function getFacilityDetailPath(facility) {
@@ -10091,10 +10116,12 @@ function pushViewUrl(view) {
     ? `/facility/${encodeURIComponent(activeFacilityId)}/`
     : view === "NewsArticle" && activeNewsSlug
       ? `/news/${encodeURIComponent(activeNewsSlug)}/`
-      : VIEW_META[view]?.path || "/";
+      : view === "Explore" && selectedPrefecture !== "全国"
+        ? getPrefecturePath(selectedPrefecture)
+        : VIEW_META[view]?.path || "/";
   if (location.pathname !== path) {
     // 戻るで戻ったときに、離れたときの帳面のスクロール位置（検索結果のどこを見ていたか）へ戻せるよう、今の履歴に控える
-    try { history.replaceState({ ...(history.state || {}), mainScrollTop: scrollTopBeforeViewChange }, ""); } catch { /* 控えられなくても移動は続ける */ }
+    try { history.replaceState({ ...(history.state || {}), mainScrollTop: scrollTopBeforeViewChange, pref: renderedPrefecture }, ""); } catch { /* 控えられなくても移動は続ける */ }
     history.pushState({ view }, "", path);
   }
   updateDocumentMetaForView(view);
@@ -10986,6 +11013,42 @@ function renderRenewalChrome() {
   }
 }
 
+// 県の一覧の下に、市区町村ごとの全施設を畳んで置く。一覧は36件ずつの表示なので、
+// 地域から探す人と検索エンジンが、残りの施設へも1回でたどり着けるようにする
+function getPrefListCityKey(facility) {
+  const key = getFacilityCityKey(facility);
+  const raw = String(facility.address || "").replace(/^〒\s*\d{3}[-−‐－ー]?\d{4}\s*/, "").replace(/\s+/g, "");
+  const rest = raw.startsWith(facility.prefecture || "") ? raw.slice((facility.prefecture || "").length) : raw;
+  const fromAddress = rest.match(/^(.+?市.+?区)/)?.[1] || municipalityOf(rest) || rest.match(/^(.+?区)/)?.[1] || "";
+  if (!key) return fromAddress;
+  return key.endsWith("市") && fromAddress.startsWith(key) && fromAddress.endsWith("区") ? fromAddress : key;
+}
+
+function renderPrefCityIndex(pref, active) {
+  const section = document.querySelector("#prefCityIndex");
+  if (!section) return;
+  const show = active && !searchTerm.trim();
+  section.hidden = !show;
+  if (!show) { section.innerHTML = ""; section.dataset.pref = ""; return; }
+  if (section.dataset.pref === pref) return;
+  const groups = new Map();
+  for (const facility of getFacilities()) {
+    if (facility.prefecture !== pref) continue;
+    const key = getPrefListCityKey(facility) || "その他";
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(facility);
+  }
+  const rows = [...groups].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], "ja"));
+  section.dataset.pref = pref;
+  section.innerHTML = rows.length ? `
+    <h2 class="facility-h3"><span class="facility-h3-title">市区町村から探す</span><span class="facility-h3-label" aria-hidden="true">CITY</span></h2>
+    ${rows.map(([city, list]) => `<details class="facility-disclosure"><summary>${escapeHtml(city)}（${list.length}件）</summary>
+      <ul class="pref-city-list">${list.map((facility) => `<li data-detail-card="${escapeAttr(facility.id)}"><a class="facility-title-link" href="${escapeAttr(getFacilityDetailPath(facility))}">${escapeHtml(facility.name)}</a></li>`).join("")}</ul></details>`).join("")}` : "";
+}
+
+// いま帳面に出している県（「全国」を含む）。履歴に控えて、戻ったときに同じ一覧を出す
+let renderedPrefecture = "全国";
+
 function renderPrefBand() {
   const band = document.querySelector("#prefBand");
   const view = document.querySelector("#viewExplore");
@@ -10993,6 +11056,8 @@ function renderPrefBand() {
   const pref = selectedPrefecture;
   const active = Boolean(pref && pref !== "全国");
   view.classList.toggle("is-pref-mode", active);
+  if (activeView === "Explore") renderedPrefecture = pref || "全国";
+  renderPrefCityIndex(pref, active);
   if (el.searchInput) el.searchInput.placeholder = active ? `${shortPrefName(pref)}の施設名・特徴` : "施設名・県・特徴で探す";
   if (!active) {
     band.hidden = true;
