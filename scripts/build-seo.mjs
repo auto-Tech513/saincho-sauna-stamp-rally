@@ -618,12 +618,7 @@ const facilityOgId = (facility) =>
   [facility.id, ...(OG_ALIAS_BY_CANONICAL.get(facility.id) || [])].find((id) => FACILITY_OG_FILES.has(`${id}.jpg`));
 for (const facility of CANONICAL_FACILITIES) {
   const titleArea = [facility.prefecture, facility.city].filter(Boolean).join("・");
-  const fullTitle = `${facility.name}${titleArea ? `（${titleArea}）` : ""} | サ印帳 施設詳細`;
-  // 60字を超える場合は「 施設詳細」→地域表記→施設名の区切りの順に落として収める（h1は不変）。
-  let title = fullTitle;
-  if (title.length > 60) title = `${facility.name}${titleArea ? `（${titleArea}）` : ""} | サ印帳`;
-  if (title.length > 60) title = `${facility.name} | サ印帳`;
-  if (title.length > 60) title = `${Array.from(facility.name).slice(0, 53).join("")}… | サ印帳`;
+  const title = facilityTitle(facility);
   const ogId = facilityOgId(facility);
   const meta = {
     ...pageMeta(title, getFacilityDescription(facility)),
@@ -1898,50 +1893,90 @@ function pageMeta(title, description) {
   return { title, description: cleanMeta(description) };
 }
 
+// 確認済みの項目から、検索で尋ねられる語（料金・営業時間・定休日・サウナ設備）を選ぶ。無い項目は題名でも説明でも名乗らない。
+function facilityTopicRules() {
+  return [
+    ["料金", /料金/],
+    ["営業時間", /営業時間|利用時間/],
+    ["定休日", /定休日|休館日/],
+    ["サウナ", /サウナ/],
+    ["水風呂", /水風呂/],
+  ];
+}
+
+function facilityFact(facility, pattern) {
+  return (getFacilityEvidence(facility)?.facts || []).find((row) => pattern.test(row.label) && String(row.value || "").trim());
+}
+
+function facilityTitle(facility) {
+  const area = [facility.prefecture, facility.city].filter(Boolean).join("・");
+  const place = area ? `（${area}）` : "";
+  const topics = facilityTopicRules().slice(0, 3).filter(([, pattern]) => facilityFact(facility, pattern)).map(([label]) => label);
+  const hasSauna = facilityFact(facility, /サウナ/) || /サウナ/.test(String(facilityFact(facility, /^設備/)?.value || ""));
+  if (hasSauna) topics.push("サウナ設備");
+  // 60字に収める。項目を後ろから減らし、それでも長ければ地域表記→施設名の順に落とす（h1は不変）。
+  for (let count = Math.min(3, topics.length); count > 0; count -= 1) {
+    const title = `${facility.name}${place}の${topics.slice(0, count).join("・")} | サ印帳`;
+    if (title.length <= 60) return title;
+  }
+  const plain = [`${facility.name}${place}の場所・サウナ情報 | サ印帳`, `${facility.name}${place} | サ印帳`, `${facility.name} | サ印帳`].find((title) => title.length <= 60);
+  return plain || `${Array.from(facility.name).slice(0, 53).join("")}… | サ印帳`;
+}
+
+// 長い値は「。／、」の切れ目で収め、切れ目が無ければ使わない（文の途中で切らない）。
+function fitFactValue(value, max) {
+  const text = String(value || "").normalize("NFKC").replace(/\s+/g, " ").trim()
+    .replace(/~/g, "〜").replace(/(\d:\d{2})\s*[−–-]\s*(?=\d)/g, "$1〜")
+    .replace(/^(?:営業時間|利用時間|料金|定休日|休館日)は/, "")
+    .replace(/。$/, "").replace(/があり$/, "がある");
+  if (text.length <= max) return text;
+  const parts = [];
+  for (const part of text.split(/(?<=[。/、])/)) {
+    if ((parts.join("") + part).length > max) break;
+    parts.push(part);
+  }
+  // 「〜は、」「〜が、」のように続きを待つ形で終わる断片は落とす
+  while (parts.length && /(?:は|が|の|を|に|で|と|や|も|から|より|※[^。]*)[。/、]?$/.test(parts.at(-1))) parts.pop();
+  const result = parts.join("").replace(/[。/、]$/, "");
+  // 括弧が閉じていない切れ方は採らない
+  const open = (result.match(/[(（「]/g) || []).length;
+  const close = (result.match(/[)）」]/g) || []).length;
+  return result && open === close ? result : "";
+}
+
 function getFacilityDescription(facility) {
+  const BUDGET = 155;
+  const area = `${facility.prefecture || ""}${facility.city || ""}`;
+  const evidence = getFacilityEvidence(facility);
+  // 施設名と場所の後に、探されている順で確認済みの事実を言い切る
+  const subject = `${facility.name}${area ? `（${area}）` : ""}`;
+  let text = "";
+  const used = [];
+  const add = (sentence) => {
+    const next = text ? sentence : `${subject}の${sentence}`;
+    if (sentence && !text.includes(sentence) && (text + next).length <= BUDGET) { text += next; return true; }
+    return false;
+  };
+  for (const [label, pattern] of facilityTopicRules()) {
+    const fact = facilityFact(facility, pattern);
+    const value = fact && fitFactValue(fact.value, 46);
+    const noHoliday = label === "定休日" && text && /^(?:年中無休|無休|定休日なし|休館日なし)/.test(value);
+    if (value && add(noHoliday ? `${value}。` : `${label}は${value}。`)) used.push(label);
+  }
+  const equipment = fitFactValue(facilityFact(facility, /^設備/)?.value, 40);
+  if (equipment && !used.includes("サウナ")) add(`設備は${equipment}。`);
   const address = getAddress(facility);
-  const tags = displayTags(facility).slice(0, 4).join("、");
-  const facts = getFacilityEvidence(facility)?.facts.slice(0, 2) || [];
-  const head = `${facility.name}のサ印帳施設詳細。${facility.prefecture}${facility.city ? ` / ${facility.city}` : ""}の候補です。${address ? `住所は${address}。` : "住所未確認の候補は参照元とGoogle Maps検索で確認できます。"}`;
-  const noteFor = (rows) => rows.length ? `施設情報は${rows.map((row) => `${row.label}: ${row.value}`).join("。")}。` : "";
-  const tagPart = tags ? `特徴は${tags}。` : "";
-  const suffix = "押印、行きたい、メモ、口コミ、経路、周辺サ飯、Gear導線を確認できます。";
-  // 予算制: 180字の機械切断で文が途切れるのを防ぐ。超過時は決まった順序で落とす
-  // （固定サフィックス → 特徴タグ → fact 2件目を文境界で短縮、それでも長ければ丸ごと落とす）。
-  const BUDGET = 150;
-  let text = head + noteFor(facts) + tagPart + suffix;
-  if (text.length > BUDGET) text = head + noteFor(facts) + tagPart;
-  if (text.length > BUDGET) text = head + noteFor(facts);
-  if (text.length > BUDGET && facts.length > 1) {
-    const shortened = { ...facts[1], value: String(facts[1].value).split("。")[0] };
-    text = head + noteFor([facts[0], shortened]);
-    if (text.length > BUDGET) text = head + noteFor([facts[0]]);
-  }
-  if (text.length > BUDGET && facts.length) {
-    // fact 1件目自体が長い場合は文境界で短縮し、それでも収まらなければ見出し部のみにする。
-    const shortened = { ...facts[0], value: String(facts[0].value).split("。")[0] };
-    text = head + noteFor([shortened]);
-    if (text.length > BUDGET) text = head;
-  }
-  // 短すぎる説明文（見出し部のみに落ちた場合）は、予算内で補足を足して最低限の情報量を確保する
-  if (text.length < 60) {
-    const extra = "押印、行きたい、メモ、経路、周辺の宿情報を確認できます。";
-    if ((text + extra).length <= BUDGET) text += extra;
-  }
-  // 100字未満の説明文は、確認済みの事実だけで組み立てた補足文を予算内で足して底上げする（第4段, 2026-12-23）
+  if (address) add(`住所は${address.normalize("NFKC").replace(/−/g, "-")}。`);
+  const checked = (evidence?.facts || []).map((row) => String(row.checkedAt || "").slice(0, 10)).filter((day) => /^\d{4}-\d{2}-\d{2}$/.test(day)).sort().at(-1);
+  if (used.length && checked) add(`公式情報を${checked}に確認。`);
+  if (!text) text = `${subject}のサウナ情報。`;
   if (text.length < 100) {
-    const extras = [];
-    if (facts.length > 2) extras.push(`施設情報は${facts[2].label}: ${facts[2].value}。`);
-    const quality = getFacilityQuality(facility).description;
-    if (quality && !text.includes(quality)) extras.push(quality);
+    const tags = displayTags(facility).slice(0, 4).join("、");
+    if (tags) add(`特徴は${tags}。`);
+    if (!address) add("番地までの住所は未確認です。");
+    add("近くのサウナ、周辺のサ飯、地図も確認できます。");
     const prefCount = PREF_FACILITY_COUNTS.get(facility.prefecture);
-    if (prefCount) extras.push(`${facility.prefecture}のサウナ候補は全${prefCount}件を掲載しています。`);
-    const moreTags = displayTags(facility).slice(4).join("、");
-    if (moreTags) extras.push(`ほかに${moreTags}の設備・特徴があります。`);
-    for (const extra of extras) {
-      if (text.length >= 100) break;
-      if ((text + extra).length <= BUDGET) text += extra;
-    }
+    if (text.length < 100 && prefCount) add(`${facility.prefecture}のサウナは${prefCount}件を掲載しています。`);
   }
   return cleanMeta(text);
 }

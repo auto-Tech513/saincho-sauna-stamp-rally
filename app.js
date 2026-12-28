@@ -10206,7 +10206,7 @@ function getFacilityMetaTags(facility) {
   const address = getFacilityAddress(facility);
   const features = getDisplayTags(facility).slice(0, 3).join("、");
   const areaSuffix = area ? `（${area.replace(" / ", "・")}）` : "";
-  const fullFacilityTitle = `${facility.name}${areaSuffix} | サ印帳 施設詳細`;
+  const fullFacilityTitle = `${facility.name}${areaSuffix}の営業情報・サウナ設備 | サ印帳`;
   const title = fullFacilityTitle.length > 60 ? `${facility.name}${areaSuffix} | サ印帳` : fullFacilityTitle;
   const description = [
     `${facility.name}のサ印帳施設詳細。`,
