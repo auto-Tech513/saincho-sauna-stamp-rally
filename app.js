@@ -1157,7 +1157,8 @@ async function init() {
     document.querySelector("#routeNotFound")?.remove();
     activeView = getViewFromLocation();
     // トップへ戻ったときは、離れたときに見ていた県（または全国）の一覧へ戻す
-    if (activeView === "Explore" && !/^\/pref\//.test(location.pathname) && event.state?.pref) selectedPrefecture = event.state.pref;
+    if (activeView === "Explore" && location.pathname === "/pref/") selectedPrefecture = "全国";
+    else if (activeView === "Explore" && !/^\/pref\//.test(location.pathname) && event.state?.pref) selectedPrefecture = event.state.pref;
     applyActiveView(activeView);
     updateDocumentMetaForView(activeView);
     renderAll();
@@ -2419,25 +2420,25 @@ function newsCardHtml(article, options = {}) {
   if (options.featured) {
     return `
     <article class="news-card news-card-featured">
-      <button type="button" class="news-card-main" data-news-open="${escapeAttr(article.slug)}">
+      <a class="news-card-main" href="/news/${escapeAttr(article.slug)}/" data-news-open="${escapeAttr(article.slug)}">
         <img class="news-card-hero" src="${hero}" alt="${escapeAttr(article.heroAlt)}" width="1280" height="720" />
         <span class="news-card-body">
           <span class="news-card-meta">${newsCategoryChip(article)}<time datetime="${article.publishedAt}">${formatDate(article.publishedAt)}</time></span>
           <span class="news-card-title">${escapeHtml(article.title)}</span>
           <span class="news-card-lead">${escapeHtml(article.lead)}</span>
         </span>
-      </button>
+      </a>
     </article>`;
   }
   return `
   <article class="news-card">
-    <button type="button" class="news-card-main" data-news-open="${escapeAttr(article.slug)}">
+    <a class="news-card-main" href="/news/${escapeAttr(article.slug)}/" data-news-open="${escapeAttr(article.slug)}">
       <img class="news-card-thumb" src="/assets/news/${article.slug}-thumb.webp" alt="" width="640" height="400" loading="lazy" />
       <span class="news-card-body">
         <span class="news-card-meta">${newsCategoryChip(article)}<time datetime="${article.publishedAt}">${formatDate(article.publishedAt)}</time></span>
         <span class="news-card-title">${escapeHtml(article.title)}</span>
       </span>
-    </button>
+    </a>
   </article>`;
 }
 
@@ -2660,6 +2661,22 @@ async function renderNewsRail() {
   trackNewsOnce("rail", "news_list_view", { surface: "home_rail" });
 }
 
+// 一覧は10件ずつの表示なので、月ごとの見出しに全記事へのリンクを畳んで置く
+function newsArchiveHtml(articles) {
+  const months = new Map();
+  for (const article of articles) {
+    const key = article.publishedAt.slice(0, 7);
+    if (!months.has(key)) months.set(key, []);
+    months.get(key).push(article);
+  }
+  return `
+    <section class="link-index" aria-label="月別のニュース">
+      <h2 class="facility-h3"><span class="facility-h3-title">月別のニュース</span><span class="facility-h3-label" aria-hidden="true">ARCHIVE</span></h2>
+      ${[...months].map(([key, list]) => `<details class="facility-disclosure"><summary>${Number(key.slice(0, 4))}年${Number(key.slice(5))}月（${list.length}件）</summary>
+        <ul class="link-index-list">${list.map((article) => `<li><a href="/news/${escapeAttr(article.slug)}/" data-news-open="${escapeAttr(article.slug)}">${escapeHtml(article.title)}</a></li>`).join("")}</ul></details>`).join("")}
+    </section>`;
+}
+
 async function renderNewsList() {
   const root = document.getElementById("newsListRoot");
   if (!root) return;
@@ -2682,7 +2699,8 @@ async function renderNewsList() {
     <div class="news-list">
       ${shown.map((article, index) => newsCardHtml(article, { featured: newsCategoryFilter === "all" && index === 0 })).join("") || `<div class="empty-state"><h2>このカテゴリのニュースはまだありません</h2></div>`}
     </div>
-    ${filtered.length > shown.length ? `<button type="button" class="ghost-button full-button" data-news-more>さらに${Math.min(10, filtered.length - shown.length)}件表示</button>` : ""}`;
+    ${filtered.length > shown.length ? `<button type="button" class="ghost-button full-button" data-news-more>さらに${Math.min(10, filtered.length - shown.length)}件表示</button>` : ""}
+    ${newsCategoryFilter === "all" ? newsArchiveHtml(all) : ""}`;
   trackNewsOnce(`list:${newsCategoryFilter}`, "news_list_view", { surface: "list", category: newsCategoryFilter });
 }
 
@@ -2915,7 +2933,7 @@ function syncMainHeading() {
     return next;
   };
   const own = activeView === "Facility" || activeView === "NewsArticle"
-    || (activeView === "Explore" && selectedPrefecture !== "全国");
+    || (activeView === "Explore" && (selectedPrefecture !== "全国" || isPrefIndexRoute()));
   const target = own ? null : document.querySelector(`#view${activeView}`)
     ?.querySelector(".section-title h1, .section-title h2, .intent-page > h1, .intent-page > h2, .book-cover-title");
   document.querySelectorAll("h1[data-main-heading]").forEach((node) => {
@@ -4767,7 +4785,7 @@ function maybeShowHandoverNotice() {
   if (isArticleRoute()) return;
   // 引き継ぐ記録がない初めての人が、検索から施設やニュースを開いた回は、読みたい内容を
   // 隠さない。見たことにはせず、トップを開いた回か、記録ができた後の起動で知らせる。
-  const deepLanding = activeView !== "Explore" || selectedPrefecture !== "全国";
+  const deepLanding = location.pathname !== "/" || activeView !== "Explore" || selectedPrefecture !== "全国";
   if (deepLanding && !location.hostname.endsWith(".pages.dev") && !isProfileComplete() && !hasAnyRecords(state)) return;
   const dialog = document.querySelector("#handoverDialog");
   if (!dialog) return;
@@ -7325,6 +7343,13 @@ function setCommunityStatus(message, isError) {
   el.communityStatus.classList.toggle("is-error", Boolean(isError));
 }
 
+// 記事ページの URL。scripts/build-seo.mjs の ARTICLE_ROUTES・slugify と同じ規則
+function getArticlePath(article) {
+  const slug = String(article.title).normalize("NFC").toLowerCase()
+    .replace(/[^\p{Letter}\p{Number}]+/gu, "-").replace(/^-+|-+$/g, "").slice(0, 80);
+  return `/guide/${encodeURIComponent(`${SAUNA_ARTICLES.indexOf(article) + 1}-${slug}`)}/`;
+}
+
 const GUIDE_STARTER_KEYS = ["洗う、温める、拭く", "出るサイン", "共通マナー"];
 
 function renderGuideStarter() {
@@ -7344,18 +7369,9 @@ function renderGuideStarter() {
     <section class="guide-starter" aria-label="初めての人向けの記事">
       <h3>初めての人はこの3本から</h3>
       <ol>
-        ${starters.map((index, order) => `<li><button type="button" class="guide-starter-item" data-guide-starter="${index}"><span class="guide-starter-num">${order + 1}</span><span class="guide-starter-title">${escapeHtml(SAUNA_ARTICLES[index].title)}</span><span class="guide-starter-cat">${escapeHtml(SAUNA_ARTICLES[index].category)}</span></button></li>`).join("")}
+        ${starters.map((index, order) => `<li><a class="guide-starter-item" href="${escapeAttr(getArticlePath(SAUNA_ARTICLES[index]))}"><span class="guide-starter-num">${order + 1}</span><span class="guide-starter-title">${escapeHtml(SAUNA_ARTICLES[index].title)}</span><span class="guide-starter-cat">${escapeHtml(SAUNA_ARTICLES[index].category)}</span></a></li>`).join("")}
       </ol>
     </section>`;
-  el.guideStarter.querySelectorAll("[data-guide-starter]").forEach((button) => {
-    button.addEventListener("click", () => {
-      const index = Number(button.dataset.guideStarter);
-      const card = el.articleList.children[index];
-      const details = card ? card.querySelector("details") : null;
-      if (details) details.open = true;
-      if (card) card.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-  });
 }
 
 function renderGuidePage() {
@@ -7459,7 +7475,6 @@ function renderArticleCard(article, index) {
           <ul>
             ${article.points.map((point) => `<li>${escapeHtml(point)}</li>`).join("")}
           </ul>
-          ${(article.detail || []).map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("")}
           <div class="article-action">
             <b>実践</b>
             <span>${escapeHtml(article.action)}</span>
@@ -7468,14 +7483,7 @@ function renderArticleCard(article, index) {
             <b>注意</b>
             <span>${escapeHtml(article.caution)}</span>
           </div>
-          ${(article.sources || []).length ? `
-          <div class="article-sources">
-            <b>出典・参考資料</b>
-            <ul>
-              ${article.sources.map((source) => `<li><a href="${escapeAttr(source.url)}" target="_blank" rel="noopener">${escapeHtml(source.label)}</a></li>`).join("")}
-            </ul>
-            <p>この記事の内容の根拠とした資料です。${escapeHtml(formatJaDate(article.sourcesCheckedAt || "2026-11-04"))}に各出典を確認しています。</p>
-          </div>` : ""}
+          <a class="article-page-link" href="${escapeAttr(getArticlePath(article))}">くわしい解説と出典を記事ページで読む →</a>
           <div class="article-gear">
             <div class="article-gear-head">
               <b>関連Gear</b>
@@ -10086,7 +10094,7 @@ function getViewFromLocation() {
   activeFacilityId = "";
   activeNewsSlug = "";
   const found = Object.entries(VIEW_META).find(([, meta]) => meta.path === path);
-  if (!found && path !== "/") showRouteNotFoundNotice();
+  if (!found && path !== "/" && path !== "/pref/") showRouteNotFoundNotice();
   return found?.[0] || "Explore";
 }
 
@@ -11024,9 +11032,29 @@ function getPrefListCityKey(facility) {
   return key.endsWith("市") && fromAddress.startsWith(key) && fromAddress.endsWith("区") ? fromAddress : key;
 }
 
+// 都道府県ページへのリンク一覧。/pref/ では開いた状態で先頭に、トップでは畳んで末尾に置く
+function renderPrefectureIndex(section, expanded) {
+  const key = expanded ? "全国（一覧）" : "全国";
+  section.hidden = false;
+  if (section.dataset.pref === key) return;
+  const counts = new Map();
+  for (const facility of getFacilities()) counts.set(facility.prefecture, (counts.get(facility.prefecture) || 0) + 1);
+  const regions = new Map();
+  for (const item of PREFECTURES) {
+    if (!regions.has(item.region)) regions.set(item.region, []);
+    regions.get(item.region).push(item);
+  }
+  section.dataset.pref = key;
+  section.innerHTML = `
+    ${expanded ? "" : `<h2 class="facility-h3"><span class="facility-h3-title">都道府県から探す</span><span class="facility-h3-label" aria-hidden="true">PREFECTURE</span></h2>`}
+    ${[...regions].map(([region, list]) => `<details class="facility-disclosure"${expanded ? " open" : ""}><summary>${escapeHtml(region)}（${list.length}都道府県）</summary>
+      <ul class="link-index-list link-index-grid">${list.map((item) => `<li><a href="/pref/${escapeAttr(item.slug)}/" data-pref-link="${escapeAttr(item.name)}">${escapeHtml(item.name)}のサウナ（${counts.get(item.name) || 0}件）</a></li>`).join("")}</ul></details>`).join("")}`;
+}
+
 function renderPrefCityIndex(pref, active) {
   const section = document.querySelector("#prefCityIndex");
   if (!section) return;
+  if (!active && !searchTerm.trim() && PREFECTURES.length) { renderPrefectureIndex(section, isPrefIndexRoute()); return; }
   const show = active && !searchTerm.trim();
   section.hidden = !show;
   if (!show) { section.innerHTML = ""; section.dataset.pref = ""; return; }
@@ -11043,7 +11071,11 @@ function renderPrefCityIndex(pref, active) {
   section.innerHTML = rows.length ? `
     <h2 class="facility-h3"><span class="facility-h3-title">市区町村から探す</span><span class="facility-h3-label" aria-hidden="true">CITY</span></h2>
     ${rows.map(([city, list]) => `<details class="facility-disclosure"><summary>${escapeHtml(city)}（${list.length}件）</summary>
-      <ul class="pref-city-list">${list.map((facility) => `<li data-detail-card="${escapeAttr(facility.id)}"><a class="facility-title-link" href="${escapeAttr(getFacilityDetailPath(facility))}">${escapeHtml(facility.name)}</a></li>`).join("")}</ul></details>`).join("")}` : "";
+      <ul class="link-index-list">${list.map((facility) => `<li data-detail-card="${escapeAttr(facility.id)}"><a class="facility-title-link" href="${escapeAttr(getFacilityDetailPath(facility))}">${escapeHtml(facility.name)}</a></li>`).join("")}</ul></details>`).join("")}` : "";
+}
+
+function isPrefIndexRoute() {
+  return activeView === "Explore" && selectedPrefecture === "全国" && location.pathname === "/pref/";
 }
 
 // いま帳面に出している県（「全国」を含む）。履歴に控えて、戻ったときに同じ一覧を出す
@@ -11055,10 +11087,25 @@ function renderPrefBand() {
   if (!band || !view) return;
   const pref = selectedPrefecture;
   const active = Boolean(pref && pref !== "全国");
-  view.classList.toggle("is-pref-mode", active);
+  const prefIndex = isPrefIndexRoute();
+  view.classList.toggle("is-pref-mode", active || prefIndex);
+  view.classList.toggle("is-pref-index", prefIndex);
   if (activeView === "Explore") renderedPrefecture = pref || "全国";
   renderPrefCityIndex(pref, active);
   if (el.searchInput) el.searchInput.placeholder = active ? `${shortPrefName(pref)}の施設名・特徴` : "施設名・県・特徴で探す";
+  if (prefIndex) {
+    band.innerHTML = `
+    <nav class="facility-crumbs" aria-label="パンくず">
+      <button type="button" data-open-view="Explore">サ印帳</button><span aria-hidden="true">›</span><span aria-current="page">都道府県からサウナを探す</span>
+    </nav>
+    <div class="pref-dh">
+      <p class="facility-dh-eyebrow">PREFECTURE</p>
+      <h1>都道府県からサウナを探す</h1>
+      <p class="facility-dh-loc">都道府県を開くと、市区町村ごとの施設一覧を見られます。</p>
+    </div>`;
+    band.hidden = false;
+    return;
+  }
   if (!active) {
     band.hidden = true;
     band.innerHTML = "";

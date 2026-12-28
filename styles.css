@@ -9529,7 +9529,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
 .news-count { margin: 2px 2px 10px; font-size: 0.78rem; color: rgb(17 24 23 / 0.6); }
 .news-list { display: grid; gap: 10px; }
 .news-card { background: rgb(255 255 255 / 0.78); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-.news-card-main { display: flex; gap: 12px; width: 100%; padding: 0; background: none; border: 0; font: inherit; color: var(--ink); text-align: left; cursor: pointer; }
+.news-card-main { display: flex; gap: 12px; width: 100%; padding: 0; background: none; border: 0; font: inherit; color: var(--ink); text-align: left; text-decoration: none; cursor: pointer; }
 .news-card-thumb { flex: 0 0 120px; width: 120px; height: 90px; align-self: center; object-fit: cover; }
 .news-card-body { display: grid; gap: 6px; align-content: start; padding: 10px 12px 10px 0; }
 .news-card-meta { display: flex; align-items: center; gap: 8px; font-size: 12px; color: rgb(17 24 23 / 0.6); }
@@ -9710,6 +9710,8 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
   background: #fff;
   cursor: pointer;
   font: inherit;
+  color: #000;
+  text-decoration: none;
 }
 .guide-starter-num {
   flex: none;
@@ -10282,8 +10284,14 @@ body {
 #viewExplore .facility-list { order: 16; }
 #viewExplore .book-map-sp { order: 17; }
 #viewExplore .pref-city-index { order: 16; flex: 1 1 100%; min-width: 0; margin-top: 24px; }
-.pref-city-list { list-style: none; margin: 0 0 12px; padding: 0; }
-.pref-city-list a { display: flex; align-items: center; min-height: 44px; color: var(--primary); font-size: 15px; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; }
+/* 県ページは検索から来た人が多いので、使い始めの案内は施設一覧の後に置く */
+#viewExplore.is-pref-mode .beginner-checklist { order: 17; }
+#viewExplore.is-pref-index .pref-city-index { order: 3; margin-top: 0; }
+.link-index { margin-top: 28px; min-width: 0; }
+.link-index-list { list-style: none; margin: 0 0 12px; padding: 0; }
+.link-index-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); column-gap: 12px; }
+.article-page-link { display: flex; align-items: center; min-height: 44px; color: var(--primary); font-weight: 700; text-decoration: none; }
+.link-index-list a { display: flex; align-items: center; min-height: 44px; color: var(--primary); font-size: 15px; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; }
 .book-map-sp { display: none; }
 
 #viewExplore .explore-title {
