@@ -599,7 +599,7 @@ const VIEW_META = {
   },
   Guide: {
     path: "/guide/",
-    title: "サウナ入門 | 入り方・水風呂・持ち物・マナー",
+    title: "サウナの入り方・水風呂・持ち物・マナー｜初心者向け入門ガイド | サ印帳",
     description: "初めてのサウナでも迷わない入り方、水風呂、休憩、水分補給、ロウリュ、サウナグッズ、マナーを記事とFAQで確認できます。",
   },
   News: {
@@ -855,6 +855,14 @@ let lastImeEnterAt = -Infinity;
 // 404.html として配信されたとき（canonical が /404.html）の head を控える。
 // その URL にいる間は、表示用にホーム（探す）を描いても robots・canonical・title などを書き換えない（noindex のまま）
 const SERVED_404_HEAD = captureServed404Head();
+// 配信されたHTMLの題名と説明文。着地したページでは、描画後もこれを正とする
+// （描画側の短い定型文で上書きすると、検索エンジンに2種類の題名が見えてしまう）。
+const SERVED_HEAD = SERVED_404_HEAD ? null : {
+  path: location.pathname,
+  title: document.title,
+  metas: [...document.querySelectorAll('meta[name="description"], meta[property="og:title"], meta[property="og:description"], meta[name="twitter:title"], meta[name="twitter:description"]')]
+    .map((node) => [node, node.getAttribute("content")]),
+};
 let memoDrafts = {};
 let facilitiesCache = null;
 let discoveryFacilitiesCache = null;
@@ -10181,6 +10189,10 @@ function updateDocumentMetaForView(view, facility = null) {
       updateMeta("property", "og:image", ogUrl);
       updateMeta("name", "twitter:image", ogUrl);
     }
+  }
+  if (SERVED_HEAD?.title && location.pathname === SERVED_HEAD.path) {
+    document.title = SERVED_HEAD.title;
+    SERVED_HEAD.metas.forEach(([node, content]) => node.setAttribute("content", content || ""));
   }
   const canonical = document.querySelector('link[rel="canonical"]');
   if (canonical) canonical.href = url;
