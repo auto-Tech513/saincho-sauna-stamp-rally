@@ -1150,7 +1150,7 @@ async function init() {
   maybeShowOnboarding();
   window.setTimeout(maybeShowHandoverNotice, 600);
   window.addEventListener("popstate", (event) => {
-    if ((/^\/guide\/[^/]+\/$/.test(location.pathname) || /^\/news\/[^/]+\/$/.test(location.pathname)) && !document.getElementById("ssrContent")) {
+    if (isStaticContentPath() && !document.getElementById("ssrContent")) {
       location.reload();
       return;
     }
@@ -6649,7 +6649,7 @@ function renderAboutPage() {
     <div class="section-title">
       <div>
         <p class="eyebrow">TRUST & METHODOLOGY</p>
-        <h2>運営・データ方針</h2>
+        <h1 data-main-heading>運営・データ方針</h1>
       </div>
       <span class="count-badge">透明性</span>
     </div>
@@ -6691,6 +6691,7 @@ function renderAboutPage() {
         <h3>記録と個人情報</h3>
         <p>押印、行きたい、お気に入り、メモは原則として端末内に保存します。ランキングのメールアドレスはサーバー側でハッシュ化し、画面には表示しません。押印した施設の一覧は、本人が公開設定をオンにした場合に限りサーバーへ送信され、他の参加者に表示されます。オフにするとサーバー上の一覧は消去されます。お問い合わせ内容は返信対応のため保存される場合があります。</p>
         <p>利用状況の把握と改善のため、Google Analytics（Google LLC）を利用しています。Google Analytics は Cookie を使用してアクセス情報を収集しますが、IP アドレスの匿名化を行っており、個人を特定する情報は収集しません。ブラウザの設定で Cookie を無効にするか、Google アナリティクス オプトアウト アドオンで計測を停止できます。取得した情報を、法令に基づく場合を除いて第三者へ提供することはありません。</p>
+        <a class="secondary-button" href="/privacy/">プライバシーポリシーを読む</a>
       </section>
       <section class="about-card">
         <p class="eyebrow">MONETIZATION</p>
@@ -10085,6 +10086,10 @@ function getViewFromLocation() {
     activeFacilityId = "";
     return "Guide";
   }
+  if (path === "/privacy/") {
+    activeFacilityId = "";
+    return "About";
+  }
   const newsMatch = path.match(/^\/news\/([^/]+)\/$/);
   if (newsMatch) {
     activeFacilityId = "";
@@ -10111,8 +10116,13 @@ function showRouteNotFoundNotice() {
   view.prepend(notice);
 }
 
+// 配信したHTMLの本文をそのまま見せるページ（入門・ニュースの記事、プライバシーポリシー）
+function isStaticContentPath() {
+  return /^\/(?:guide|news)\/[^/]+\/$/.test(location.pathname) || location.pathname === "/privacy/";
+}
+
 function isArticleRoute() {
-  return (/^\/guide\/[^/]+\/$/.test(location.pathname) || /^\/news\/[^/]+\/$/.test(location.pathname)) && Boolean(document.getElementById("ssrContent"));
+  return isStaticContentPath() && Boolean(document.getElementById("ssrContent"));
 }
 
 function pushViewUrl(view) {

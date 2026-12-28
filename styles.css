@@ -10184,7 +10184,7 @@ body {
   justify-content: center;
   padding: 34px 20px calc(110px + env(safe-area-inset-bottom));
 }
-.stage-foot button {
+.stage-foot :is(button, a) {
   background: none;
   border: none;
   color: rgb(255 250 242 / 0.6);
@@ -10995,7 +10995,7 @@ body {
 .app-shell .bottom-nav > button.nav-active .nav-icon { color: #7FD6CB; }
 @media (max-width: 1023px) {
   .app-shell .stage-foot { display: flex; padding: 26px 10px 30px; border-top: 1px dashed #CFC3AC; margin-top: 26px; }
-  .app-shell .stage-foot button { color: var(--ink-soft); }
+  .app-shell .stage-foot :is(button, a) { color: var(--ink-soft); }
 }
 
 /* =====================================================================
@@ -11512,7 +11512,7 @@ figcaption { text-wrap: balance; }
 .fact-badge,
 .facility-h3-label { font-size: 12px; }
 .tile-cell { font-size: 12px; line-height: 1; color: rgb(255 250 242 / 0.72); }
-.stage-foot button { min-height: 44px; padding: 10px 2px; }
+.stage-foot :is(button, a) { min-height: 44px; padding: 10px 2px; }
 .book-section-link,
 .facility-h3-link { min-height: 44px; display: inline-flex; align-items: center; }
 .tiny-share-button,
