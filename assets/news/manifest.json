@@ -1096,5 +1096,23 @@
     "og": "/assets/news/aichi-spa-newyear-hours-2027-og.png",
     "thumb": "/assets/news/aichi-spa-newyear-hours-2027-thumb.webp",
     "generatedAt": "2026-12-29"
+  },
+  "chiba-spa-sauna-newyear-hours-2027": {
+    "hero": "/assets/news/chiba-spa-sauna-newyear-hours-2027-hero.webp",
+    "og": "/assets/news/chiba-spa-sauna-newyear-hours-2027-og.png",
+    "thumb": "/assets/news/chiba-spa-sauna-newyear-hours-2027-thumb.webp",
+    "generatedAt": "2026-12-29"
+  },
+  "saitama-spa-sauna-newyear-hours-2027": {
+    "hero": "/assets/news/saitama-spa-sauna-newyear-hours-2027-hero.webp",
+    "og": "/assets/news/saitama-spa-sauna-newyear-hours-2027-og.png",
+    "thumb": "/assets/news/saitama-spa-sauna-newyear-hours-2027-thumb.webp",
+    "generatedAt": "2026-12-29"
+  },
+  "tokyo-spa-sauna-newyear-hours-2027": {
+    "hero": "/assets/news/tokyo-spa-sauna-newyear-hours-2027-hero.webp",
+    "og": "/assets/news/tokyo-spa-sauna-newyear-hours-2027-og.png",
+    "thumb": "/assets/news/tokyo-spa-sauna-newyear-hours-2027-thumb.webp",
+    "generatedAt": "2026-12-29"
   }
 }
