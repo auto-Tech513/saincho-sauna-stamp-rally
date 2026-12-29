@@ -1096,6 +1096,15 @@ async function init() {
   renderInstallPrompt();
   renderBootLoading();
   await waitForNextFrame();
+  // 記事・一覧の本文は配信したHTMLで読めるので、広告枠と計測を先に動かし、
+  // 全国の候補データ（大きい）は読み込みが落ち着いてから取りに行く。
+  const readFirst = isArticleRoute();
+  if (readFirst) {
+    initAds();
+    trackPageView();
+    loadAnalyticsWhenIdle();
+    await waitForReaderIdle();
+  }
 
   try {
     await loadAppModules();
@@ -1118,10 +1127,10 @@ async function init() {
   renderAll();
   warmSearchIndex();
   restoreUpdateSearch();
-  trackPageView();
+  if (!readFirst) trackPageView();
   prepareSearchIndexOnIntent();
   registerServiceWorkerWhenIdle();
-  loadAnalyticsWhenIdle();
+  if (!readFirst) loadAnalyticsWhenIdle();
   if (IS_STATIC_LOCAL_PREVIEW) {
     sharedFacilitiesConfigured = false;
     rankingConfigured = false;
@@ -1146,7 +1155,7 @@ async function init() {
   }
   resumeActiveCheckin();
   checkNearbyOnLaunch();
-  initAds();
+  if (!readFirst) initAds();
   maybeShowOnboarding();
   window.setTimeout(maybeShowHandoverNotice, 600);
   window.addEventListener("popstate", (event) => {
@@ -1211,6 +1220,18 @@ function importWithTimeout(specifier, timeoutMs, label) {
     timeoutId = window.setTimeout(() => reject(new Error(`${label}の読み込みが時間切れです`)), timeoutMs);
   });
   return Promise.race([import(specifier), timeout]).finally(() => window.clearTimeout(timeoutId));
+}
+
+// ページの読み込みが終わって少し落ち着くか、読者が画面を押したら進む。
+function waitForReaderIdle() {
+  return new Promise((resolve) => {
+    const done = () => { window.removeEventListener("pointerdown", done, true); window.removeEventListener("keydown", done, true); resolve(); };
+    window.addEventListener("pointerdown", done, true);
+    window.addEventListener("keydown", done, true);
+    const settle = () => window.setTimeout(() => runWhenIdle(done, 1500), 1200);
+    if (document.readyState === "complete") settle();
+    else window.addEventListener("load", settle, { once: true });
+  });
 }
 
 function waitForNextFrame() {
@@ -1291,6 +1312,7 @@ function renderBootLoading() {
 
 function renderBootError(error) {
   console.error(error);
+  document.body.classList.remove("is-home-booting");
   if (el.collectionScope) el.collectionScope.textContent = "候補データの更新待ち";
   if (el.facilityList) {
     el.facilityList.innerHTML = `
@@ -2850,6 +2872,7 @@ function handleNewsClick(event) {
 function renderAll() {
   renderRenewalChrome();
   document.body.classList.toggle("is-article", isArticleRoute());
+  document.body.classList.remove("is-booting", "is-home-booting");
   if (isArticleRoute()) return;
   removeSsrContent();
   syncMainHeading();

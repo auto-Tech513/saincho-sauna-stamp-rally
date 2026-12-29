@@ -9029,8 +9029,11 @@ body { color: var(--ink); background: #e6ece7; }
 .review-form { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .review-form .review-text-label, .review-form > button { grid-column: 1 / -1; }
 .profile-form button:disabled, .review-form button:disabled { cursor: wait; opacity: .65; }
-.is-article .summary-band, .is-article .view { display: none; }
-.is-article #ssrContent {
+.is-article .summary-band, .is-article .view,
+.is-booting .summary-band, .is-booting .view { display: none; }
+.is-home-booting .popular-pages { visibility: hidden; }
+.is-article #ssrContent,
+.is-booting #ssrContent {
   display: grid;
   position: static;
   width: auto;
@@ -10284,6 +10287,9 @@ body {
 #viewExplore .facility-list { order: 16; }
 #viewExplore .book-map-sp { order: 17; }
 #viewExplore .pref-city-index { order: 16; flex: 1 1 100%; min-width: 0; margin-top: 24px; }
+#viewExplore .popular-pages { order: 18; flex: 0 0 auto; min-width: 0; }
+#viewExplore.is-pref-mode .popular-pages { display: none; }
+.is-booting #viewExplore.view-active { display: none; }
 /* 県ページは検索から来た人が多いので、使い始めの案内は施設一覧の後に置く */
 #viewExplore.is-pref-mode .beginner-checklist { order: 17; }
 #viewExplore.is-pref-index .pref-city-index { order: 3; margin-top: 0; }

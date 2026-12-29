@@ -1,4 +1,8 @@
 import { createHash } from "node:crypto";
+import * as dataSource from "../data.js";
+import * as contentSource from "../content.js";
+import * as newsSource from "../news.js";
+import * as evidenceSource from "../facility-evidence.js";
 import { execFile } from "node:child_process";
 import { promises as fs, readFileSync } from "node:fs";
 import path from "node:path";
@@ -507,11 +511,38 @@ const LASTMOD = {
   news: await getGitLastModified(["news.js"]),
 };
 
+// app.js の isStaticContentPath と同じ範囲
+const STATIC_CONTENT_ROUTE = /^\/(?:(?:guide|news)\/[^/]+|area\/[^/]+\/[^/]+|new-saunas|nenmatsu-nenshi|privacy)\/$/;
+// 大きな配列は、JavaScript の式のままより JSON.parse の方が端末での読み取りが速い。値は変えない。
+function packArrays(source, values) {
+  let out = source;
+  for (const [name, value] of Object.entries(values)) {
+    const head = `export const ${name} = [`;
+    const start = out.indexOf(head);
+    const end = out.indexOf("\n];", start);
+    if (start < 0 || end < 0) throw new Error(`packArrays: ${name} が見つかりません`);
+    const json = JSON.stringify(value);
+    if (JSON.stringify(JSON.parse(json)) !== json) throw new Error(`packArrays: ${name} を JSON にできません`);
+    const text = json.replace(/\\/g, "\\\\").replace(/'/g, "\\'").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
+    out = `${out.slice(0, start)}export const ${name} = JSON.parse('${text}');${out.slice(end + 3)}`;
+  }
+  return out;
+}
+async function squeeze(source, loader) {
+  try {
+    const { transform } = await import("esbuild");
+    return (await transform(source, { loader, charset: "utf8", legalComments: "none", minifyWhitespace: true, minifySyntax: false, minifyIdentifiers: loader === "js" })).code;
+  } catch (error) {
+    console.warn(`圧縮を省略: ${error.message}`);
+    return source;
+  }
+}
+
 const sourceIndex = await read("index.html");
-const sourceStyles = await read("styles.css");
-const sourceData = await read("data.js");
-const sourceContent = await read("content.js");
-const sourceNews = await read("news.js");
+const sourceStyles = await squeeze(await read("styles.css"), "css");
+const sourceData = packArrays(await read("data.js"), { PREFECTURES: dataSource.PREFECTURES, SEED_FACILITIES: dataSource.SEED_FACILITIES });
+const sourceContent = packArrays(await read("content.js"), { GEAR_PRODUCTS: contentSource.GEAR_PRODUCTS, SAMESHI_SPOTS: contentSource.SAMESHI_SPOTS, SAUNA_ARTICLES: contentSource.SAUNA_ARTICLES });
+const sourceNews = packArrays(await read("news.js"), { SAUNA_NEWS: newsSource.SAUNA_NEWS });
 const sourcePopular = await read("content/popular-pages.json");
 const sourceNearby = await read("nearby.js");
 const sourcePhrase = await read("phrase.js");
@@ -522,7 +553,7 @@ const sourceRecentlyViewed = await read("recently-viewed.js");
 const sourceReadings = await read("search-readings.js");
 const sourceOfficialEvidence = await read("official-page-evidence.js");
 const officialEvidenceFile = `official-page-evidence.${hash(sourceOfficialEvidence)}.js`;
-const sourceEvidence = (await read("facility-evidence.js")).replace('from "./official-page-evidence.js";', `from "./${officialEvidenceFile}";`);
+const sourceEvidence = packArrays(await read("facility-evidence.js"), { CURATED_FACILITY_EVIDENCE: evidenceSource.CURATED_FACILITY_EVIDENCE }).replace('from "./official-page-evidence.js";', `from "./${officialEvidenceFile}";`);
 const sourceSw = await read("sw.js");
 const dataFile = `data.${hash(sourceData)}.js`;
 const contentFile = `content.${hash(sourceContent)}.js`;
@@ -537,7 +568,9 @@ const saunaCalendarFile = `sauna-calendar.${hash(sourceSaunaCalendar)}.js`;
 const recentlyViewedFile = `recently-viewed.${hash(sourceRecentlyViewed)}.js`;
 const readingsFile = `search-readings.${hash(sourceReadings)}.js`;
 const evidenceFile = `facility-evidence.${hash(sourceEvidence)}.js`;
-const appSource = (await read("app.js"))
+let evidenceNames = [];
+const sourceApp = await read("app.js");
+const appSource = await squeeze((await read("app.js"))
   .replace("const AREA_PAGE_CITIES = {};", `const AREA_PAGE_CITIES = ${JSON.stringify(Object.fromEntries(PREFECTURES.map((pref) => [pref.name, AREA_PAGES.filter((area) => area.pref === pref).map((area) => area.city)]).filter(([, list]) => list.length)))};`)
   .replace('from "./nearby.js";', `from "./${nearbyFile}";`)
   .replace('from "./phrase.js";', `from "./${phraseFile}";`)
@@ -545,11 +578,18 @@ const appSource = (await read("app.js"))
   .replace('from "./my-goal.js";', `from "./${myGoalFile}";`)
   .replace('from "./sauna-calendar.js";', `from "./${saunaCalendarFile}";`)
   .replace('from "./recently-viewed.js";', `from "./${recentlyViewedFile}";`)
-  .replace('from "./facility-evidence.js";', `from "./${evidenceFile}";`)
+  .replace(/^import \{ ([^}]+) \} from "\.\/facility-evidence\.js";/m, (_, names) => {
+    const stubs = { applyFacilityEvidence: "(facility) => facility", getFacilityEvidence: "() => null", getVerifiedFeatures: "() => []", getMissingEvidenceFields: "() => []", isFitnessFacility: "() => false", splitPostalCodeFromAddress: "(address) => ({ streetAddress: address.trim() })" };
+    evidenceNames = names.split(",").map((name) => name.trim());
+    return `let ${evidenceNames.map((name) => { if (!stubs[name]) throw new Error(`facility-evidence: ${name} の初期値がありません`); return `${name} = ${stubs[name]}`; }).join(", ")};`;
+  })
+  .replace("  const version = encodeURIComponent(APP_BUILD_ID);\n  const [dataModule, contentModule] = await Promise.all([\n", () => `  const version = encodeURIComponent(APP_BUILD_ID);\n  const [evidenceModule, dataModule, contentModule] = await Promise.all([\n    importWithTimeout("./${evidenceFile}", DATA_IMPORT_TIMEOUT_MS, "施設の確認情報"),\n`)
+  .replace("  invalidateFacilityCaches();\n  appModulesReady = true;\n", () => `  ({ ${evidenceNames.join(", ")} } = evidenceModule);\n  invalidateFacilityCaches();\n  appModulesReady = true;\n`)
   .replace('const DATA_MODULE_PATH = "./data.js";', `const DATA_MODULE_PATH = "./${dataFile}";`)
   .replace('const CONTENT_MODULE_PATH = "./content.js";', `const CONTENT_MODULE_PATH = "./${contentFile}";`)
   .replace('const NEWS_MODULE_PATH = "./news.js";', `const NEWS_MODULE_PATH = "./${newsFile}";`)
-  .replace('const PLACE_READINGS_MODULE_PATH = "./search-readings.js";', `const PLACE_READINGS_MODULE_PATH = "./${readingsFile}";`);
+  .replace('const PLACE_READINGS_MODULE_PATH = "./search-readings.js";', `const PLACE_READINGS_MODULE_PATH = "./${readingsFile}";`), "js");
+if (!appSource.includes(evidenceFile)) throw new Error("施設の確認情報の読み込みが app に入っていません");
 const appFile = `app.${hash(appSource)}.js`;
 
 await write(dataFile, sourceData);
@@ -613,7 +653,7 @@ const template = (jstToday() > "2027-01-07" ? sourceIndex.replace(NEW_YEAR_LINK,
 const POPULAR_PAGES = (() => {
   const items = JSON.parse(sourcePopular).items.slice(0, 24);
   if (items.length < 4) return "";
-  return `<section class="link-index" aria-labelledby="popularPagesTitle">
+  return `<section class="link-index popular-pages" aria-labelledby="popularPagesTitle">
             <h2 class="facility-h3" id="popularPagesTitle"><span class="facility-h3-title">検索でよく見られているページ</span></h2>
             <ul class="link-index-list link-index-wide">${items.map((item) => `<li><a href="${escapeAttr(item.path)}">${escapeHtml(item.label)}</a></li>`).join("")}</ul>
           </section>`;
@@ -794,6 +834,20 @@ function renderHtml(route, meta, ssrHtml) {
     // 404（エラーページ）には広告を載せない（AdSense ポリシー）。テンプレート共通の
     // AdSense ベーススクリプトだけをこのページから取り除く。
     html = html.replace(/<script async src="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-[0-9]+" (?:data-overlays="bottom" )?crossorigin="anonymous"><\/script>/, "");
+  }
+  // 起動が終わるまで、トップの画面ではなくそのページの本文を見せる（記事は最後までこのまま）
+  const boot = route === "/" ? "is-home-booting" : STATIC_CONTENT_ROUTE.test(route) ? "is-article" : ssrHtml ? "is-booting" : "";
+  if (boot) html = html.replace("<body>", `<body class="${boot}">`);
+  if (route === "/") {
+    // 初めての人に出る「はじめの4つ」を最初から置き、起動後に表紙が下へずれないようにする。記録がある人には出さない
+    const block = sourceApp.slice(sourceApp.indexOf("function getBeginnerChecklistItems"));
+    const steps = [...block.slice(0, block.indexOf("\n}\n")).matchAll(/key: "([^"]+)",[^}]*?label: "([^"]+)",[^}]*?view: "([^"]+)"/g)];
+    if (steps.length < 3) throw new Error("はじめの項目を読み取れません");
+    html = html.replace('<section class="beginner-checklist" id="beginnerChecklist" hidden', '<section class="beginner-checklist" id="beginnerChecklist"')
+      .replace('id="beginnerChecklistProgress"></span>', `id="beginnerChecklistProgress">0/${steps.length} 達成</span>`)
+      .replace(/<div class="beginner-checklist-items" id="beginnerChecklistItems"><\/div>\s*<\/section>/, () => `<div class="beginner-checklist-items" id="beginnerChecklistItems">${steps.map(([, key, label, view]) => `<button type="button" class="beginner-checklist-item" data-action="beginner-step" data-step="${escapeAttr(key)}" data-view-target="${escapeAttr(view)}"><span class="beginner-checklist-box" aria-hidden="true"></span><span class="beginner-checklist-label">${escapeHtml(label)}</span><span class="beginner-checklist-go" aria-hidden="true">→</span></button>`).join("")}</div>
+          </section>
+          <script>try{if(localStorage.getItem("saincho-state-v1"))document.getElementById("beginnerChecklist").hidden=true}catch(e){}</script>`);
   }
   return html.replace("<!-- SSR:SLOT -->", ssrHtml);
 }
