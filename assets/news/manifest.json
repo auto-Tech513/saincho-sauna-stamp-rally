@@ -1072,5 +1072,23 @@
     "og": "/assets/news/yokohama-spa-newyear-hours-2027-og.png",
     "thumb": "/assets/news/yokohama-spa-newyear-hours-2027-thumb.webp",
     "generatedAt": "2026-12-28"
+  },
+  "fuua-special-guest-aufguss-2027": {
+    "hero": "/assets/news/fuua-special-guest-aufguss-2027-hero.webp",
+    "og": "/assets/news/fuua-special-guest-aufguss-2027-og.png",
+    "thumb": "/assets/news/fuua-special-guest-aufguss-2027-thumb.webp",
+    "generatedAt": "2026-12-29"
+  },
+  "spa-herbs-january-events-2027": {
+    "hero": "/assets/news/spa-herbs-january-events-2027-hero.webp",
+    "og": "/assets/news/spa-herbs-january-events-2027-og.png",
+    "thumb": "/assets/news/spa-herbs-january-events-2027-thumb.webp",
+    "generatedAt": "2026-12-29"
+  },
+  "tonbo-no-yu-sauna-day-2027": {
+    "hero": "/assets/news/tonbo-no-yu-sauna-day-2027-hero.webp",
+    "og": "/assets/news/tonbo-no-yu-sauna-day-2027-og.png",
+    "thumb": "/assets/news/tonbo-no-yu-sauna-day-2027-thumb.webp",
+    "generatedAt": "2026-12-29"
   }
 }
