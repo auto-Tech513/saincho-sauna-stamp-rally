@@ -512,6 +512,7 @@ const sourceStyles = await read("styles.css");
 const sourceData = await read("data.js");
 const sourceContent = await read("content.js");
 const sourceNews = await read("news.js");
+const sourcePopular = await read("content/popular-pages.json");
 const sourceNearby = await read("nearby.js");
 const sourcePhrase = await read("phrase.js");
 const sourceTourPlanRaw = await read("tour-plan.js");
@@ -607,6 +608,16 @@ const template = (jstToday() > "2027-01-07" ? sourceIndex.replace(NEW_YEAR_LINK,
   .replaceAll("__CATALOG_FACILITIES__", SEARCHABLE_FACILITIES.length.toLocaleString("en-US"))
   .replaceAll("__CATALOG_LISTED__", LISTED_FACILITIES_COUNT.toLocaleString("en-US"))
   .replaceAll("__CATALOG_VERIFIED__", VERIFIED_PROFILES_COUNT.toLocaleString("en-US"));
+
+// トップの「検索でよく見られているページ」。元データは運用側が週1回、検索の実測から作り直す（content/popular-pages.json）
+const POPULAR_PAGES = (() => {
+  const items = JSON.parse(sourcePopular).items.slice(0, 24);
+  if (items.length < 4) return "";
+  return `<section class="link-index" aria-labelledby="popularPagesTitle">
+            <h2 class="facility-h3" id="popularPagesTitle"><span class="facility-h3-title">検索でよく見られているページ</span></h2>
+            <ul class="link-index-list link-index-wide">${items.map((item) => `<li><a href="${escapeAttr(item.path)}">${escapeHtml(item.label)}</a></li>`).join("")}</ul>
+          </section>`;
+})();
 
 const urls = [];
 let generatedPages = 0;
@@ -745,6 +756,7 @@ function renderHtml(route, meta, ssrHtml) {
     `    <meta name="twitter:image:alt" content="${escapeAttr(meta.imageAlt || "サ印帳の共有カード。全国のサウナを押印して集める。")}" />`,
   ].join("\n");
   let html = template
+    .replace(/ *<!-- POPULAR_PAGES -->\n/, () => (route === "/" && POPULAR_PAGES ? `          ${POPULAR_PAGES}\n` : ""))
     .replace(/<!-- SEO:BEGIN -->[\s\S]*?<!-- SEO:END -->/, `<!-- SEO:BEGIN -->\n${seo}\n    <!-- SEO:END -->`)
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(meta.title)}</title>`);
   if (route !== "/") {

@@ -10289,6 +10289,7 @@ body {
 #viewExplore.is-pref-index .pref-city-index { order: 3; margin-top: 0; }
 .link-index { margin-top: 28px; min-width: 0; }
 .link-index-list { list-style: none; margin: 0 0 12px; padding: 0; }
+.link-index-wide { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); column-gap: 20px; }
 .link-index-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); column-gap: 12px; }
 .article-page-link { display: flex; align-items: center; min-height: 44px; color: var(--primary); font-weight: 700; text-decoration: none; }
 .link-index-list a { display: flex; align-items: center; min-height: 44px; color: var(--primary); font-size: 15px; line-height: 1.5; text-decoration: none; overflow-wrap: anywhere; }
