@@ -599,7 +599,9 @@ await write("_redirects", [
   "",
 ].join("\n"));
 
-const template = sourceIndex
+// 年末年始の一覧へのフッターの道は、時期が過ぎたら出さない
+const NEW_YEAR_LINK = /\s*<li><a href="\/nenmatsu-nenshi\/">[^<]*<\/a><\/li>/;
+const template = (jstToday() > "2027-01-07" ? sourceIndex.replace(NEW_YEAR_LINK, "") : sourceIndex)
   .replace(/href="\.\/styles\.css\?v=[^"]+"/, `href="./${stylesFile}"`)
   .replace(/src="\.\/app\.js\?v=[^"]+"/, `src="./${appFile}"`)
   .replaceAll("__CATALOG_FACILITIES__", SEARCHABLE_FACILITIES.length.toLocaleString("en-US"))
@@ -658,6 +660,10 @@ for (const pref of PREFECTURES) {
 for (const area of AREA_PAGES) {
   const { title, description } = areaMeta(area);
   await emitStaticRoute(area.route, title, description, renderAreaSsr(area), LASTMOD.data);
+}
+
+for (const hub of [openingHub(), newYearHub()].filter(Boolean)) {
+  await emitStaticRoute(hub.route, hub.title, hub.description, hub.html, LASTMOD.news, { breadcrumb: [["サ印帳", APP_URL], [hub.name, `${APP_URL}${hub.route}`]] });
 }
 
 for (const { article, route } of ARTICLE_ROUTES) {
@@ -1332,11 +1338,108 @@ function areaMeta({ city, pref, facilities }) {
   const checked = facilities.filter((facility) => areaFacts(facility).length).length;
   const counts = AREA_FEATURES.slice(0, 3).map(([key]) => [key, facilities.filter((facility) => (facility.features || []).includes(key)).length]).filter(([, count]) => count >= 3);
   const wards = [...facilities.reduce((map, facility) => map.set(cityKeyForPref(facility), (map.get(cityKeyForPref(facility)) || 0) + 1), new Map())].filter(([key]) => key.endsWith("区") && key !== city).sort((a, b) => b[1] - a[1]).slice(0, 3);
+  const base = `${pref.name}${city}のサウナ${facilities.length}件を一覧で掲載。${checked ? `${checked}件は公式情報で確認した料金・営業時間・定休日を並べて見比べられます。` : ""}${wards.length ? `多いのは${wards.map(([key, count]) => `${key.slice(city.length)}${count}件`).join("、")}。` : ""}${counts.length ? `特徴の登録は${counts.map(([key, count]) => `${key}${count}件`).join("、")}。` : ""}`;
+  const names = [...facilities].filter((facility) => !facility.status).sort((a, b) => areaFacts(b).length - areaFacts(a).length).map((facility) => facility.name);
+  let shown = "";
+  for (let count = 1; count <= Math.min(6, names.length); count += 1) {
+    const next = `掲載施設は${names.slice(0, count).join("、")}など。`;
+    if ((base + next).length > 160) break;
+    shown = next;
+  }
   return {
     checked, counts, wards,
     title: `${city}のサウナ一覧【${facilities.length}件】料金・営業時間を比較 | サ印帳`,
-    description: `${pref.name}${city}のサウナ${facilities.length}件を一覧で掲載。${checked ? `${checked}件は公式情報で確認した料金・営業時間・定休日を並べて見比べられます。` : ""}${wards.length ? `多いのは${wards.map(([key, count]) => `${key.slice(city.length)}${count}件`).join("、")}。` : ""}${counts.length ? `特徴の登録は${counts.map(([key, count]) => `${key}${count}件`).join("、")}。` : ""}住所と地図は各施設のページで確認できます。`,
+    description: base + shown,
   };
+}
+
+// ---- ニュースから作る一覧（検索用の題名 searchTitle の「名称｜答え」をそのまま並べる。日付は題名に書いてあるものだけを使う） ----
+function newsHubParts(article) {
+  const [name, ...rest] = String(article.searchTitle || article.title).split("｜");
+  const detail = rest.join("｜");
+  const match = detail.match(/(20\d{2})年(\d{1,2})月(\d{1,2})日/);
+  const day = match ? `${match[1]}-${match[2].padStart(2, "0")}-${match[3].padStart(2, "0")}` : "";
+  return { article, name, detail, day };
+}
+
+function newsHubItem({ article, name, detail }) {
+  const facilities = (article.facilityIds || []).slice(0, 3).map(newsFacilityById).filter(Boolean);
+  return `<li><strong><a href="/news/${escapeAttr(article.slug)}/">${escapeHtml(name)}</a></strong>${detail ? `<br>${escapeHtml(detail)}` : ""}<br><span>${[article.prefecture, `${formatJaDate(article.publishedAt)}掲載`].filter(Boolean).map(escapeHtml).join("・")}</span>${facilities.length === 1 ? ` <a href="/facility/${encodeURIComponent(facilities[0].id)}/">施設の料金・設備</a>` : ""}</li>`;
+}
+
+function newsHubPage({ route, name, title, description, h1, lead, note, groups, eyebrow }) {
+  const url = `${APP_URL}${route}`;
+  const all = groups.flatMap((group) => group.items);
+  const jsonLd = JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      breadcrumbJsonLd([["サ印帳", `${APP_URL}/`], ["サウニュ〜（サウナニュース）", `${APP_URL}/news/`], [name, url]]),
+      { "@type": "ItemList", "@id": `${url}#list`, name: h1, numberOfItems: all.length, itemListElement: all.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.name, url: `${APP_URL}/news/${item.article.slug}/` })) },
+    ],
+  }, null, 2);
+  const html = wrapSsr(`
+    <nav aria-label="パンくず"><a href="/">サ印帳</a> › <a href="/news/">サウニュ〜（サウナニュース）</a> › ${escapeHtml(name)}</nav>
+    <p class="eyebrow">${eyebrow}</p>
+    <h1>${escapeHtml(h1)}</h1>
+    <p>${lead}</p>
+    <p>${note}</p>
+    ${groups.map((group) => `<h2>${escapeHtml(group.label)}（${group.items.length}件）</h2><ul class="ssr-list area-list">${group.items.map(newsHubItem).join("")}</ul>`).join("")}
+    <h2>地域からサウナを探す</h2>
+    <p><a href="/pref/">都道府県の一覧</a>　<a href="/news/">サウナニュースの一覧</a>　<a href="/guide/">サウナの入り方・持ち物・マナー</a></p>
+  `, { jsonLd });
+  return { route, name, title, description, html };
+}
+
+function openingHub() {
+  const today = jstToday();
+  const parts = PUBLISHED_NEWS.filter((article) => ["opening", "renewal", "closure"].includes(article.category)).map(newsHubParts);
+  // 同じ施設の続報は、日付の分かる新しい記事だけを残す
+  const seen = new Set();
+  const list = parts.sort((a, b) => Number(Boolean(b.day)) - Number(Boolean(a.day)) || b.article.publishedAt.localeCompare(a.article.publishedAt)).filter((item) => {
+    const key = (item.article.facilityIds || []).length === 1 ? `${item.article.facilityIds[0]}|${item.article.category === "closure"}` : item.article.slug;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  const newest = (a, b) => (b.day || b.article.publishedAt).localeCompare(a.day || a.article.publishedAt);
+  const upcoming = list.filter((item) => item.day >= today && item.article.category !== "closure").sort((a, b) => a.day.localeCompare(b.day));
+  const rest = list.filter((item) => !upcoming.includes(item));
+  const by = (category) => rest.filter((item) => item.article.category === category).sort(newest);
+  const opened = by("opening");
+  const renewed = by("renewal");
+  const closed = by("closure");
+  const groups = [["これから開業・リニューアルする施設", upcoming], ["新しく開業した施設・開業予定の続報", opened], ["リニューアルした施設", renewed], ["閉店・営業を終えた施設", closed]].filter(([, items]) => items.length).map(([label, items]) => ({ label, items }));
+  const total = groups.reduce((sum, group) => sum + group.items.length, 0);
+  const next = upcoming.slice(0, 3).map((item) => `${escapeHtml(item.name.replace(/の(?:オープン|リニューアル).*$/, ""))}（${formatJaDate(item.day)}）`).join("、");
+  const year = Number(today.slice(0, 4));
+  return newsHubPage({
+    route: "/new-saunas/", name: "新店・リニューアル一覧", eyebrow: "NEW & RENEWAL",
+    title: `サウナの新店オープン・リニューアル一覧【${year}〜${year + 1}年・${total}件】閉店情報も | サ印帳`,
+    description: `サウナ・銭湯・スーパー銭湯の新規オープン、リニューアル、閉店を${total}件まとめました。これから開業・再開するのは${upcoming.length}件、開業は${opened.length}件、リニューアルは${renewed.length}件、閉店は${closed.length}件です。${upcoming.length ? `次は${upcoming.slice(0, 2).map((item) => item.name.replace(/の(?:オープン|リニューアル).*$/, "")).join("、")}。` : ""}日付と料金は公式発表で確認しています。`,
+    h1: `サウナの新店オープン・リニューアル・閉店一覧（${year}〜${year + 1}年）`,
+    lead: `サウナ・銭湯・スーパー銭湯の新規オープンとリニューアル、閉店を${total}件まとめています。${next ? `次に予定されているのは、${next}です。` : ""}`,
+    note: "日付と料金は、施設や運営会社の公式発表で確認したものです。予定は変わることがあるため、訪問前に各記事の公式リンクを確認してください。",
+    groups,
+  });
+}
+
+function newYearHub() {
+  const pattern = /年末年始|元日|大晦日|大みそか|正月|初湯|年越し|年始|新春/;
+  const items = PUBLISHED_NEWS.filter((article) => article.publishedAt >= "2026-11-15" && pattern.test(`${article.searchTitle || ""}${article.title}`)).map(newsHubParts);
+  const newest = (a, b) => b.article.publishedAt.localeCompare(a.article.publishedAt);
+  const areas = items.filter((item) => /newyear-hours/.test(item.article.slug)).sort(newest);
+  const single = items.filter((item) => !areas.includes(item)).sort(newest);
+  if (areas.length < 3) return null;
+  const places = [...new Set(areas.map((item) => item.article.prefecture).filter(Boolean))];
+  return newsHubPage({
+    route: "/nenmatsu-nenshi/", name: "年末年始の営業時間", eyebrow: "NEW YEAR 2027",
+    title: "サウナ・銭湯の年末年始営業時間 2026-2027｜大晦日・元日の地域別まとめ | サ印帳",
+    description: `サウナ・スーパー銭湯・銭湯の年末年始（2026年12月31日〜2027年1月3日）の営業時間を、地域別${areas.length}本と施設別${single.length}本の記事にまとめました。${places.slice(0, 7).join("・")}などで、大晦日の夜や元日の朝に入れる施設、特別料金、休みの日を、施設の公式の告知で確認できます。`,
+    h1: "サウナ・スーパー銭湯・銭湯の年末年始の営業時間（2026-2027年）",
+    lead: `大晦日と元日に営業するサウナ・スーパー銭湯・銭湯を、地域別の早見表${areas.length}本と、施設別の記事${single.length}本から探せます。営業時間・特別料金・休みの日は、施設の公式の告知で確かめたものだけを載せています。`,
+    note: "年末年始は、最終受付が早まる、特別料金になる、入場を制限するなど、ふだんと違うことがあります。出かける前に、各記事にある公式の告知を確認してください。",
+    groups: [{ label: "地域別の営業時間", items: areas }, { label: "施設別の年末年始", items: single }].filter((group) => group.items.length),
+  });
 }
 
 function renderAreaSsr(area) {
@@ -2005,12 +2108,15 @@ function guideDescription(article) {
   return shortened;
 }
 
-// ニュースの description は lead を160字以内に収め、100字未満の場合はニュース運用の事実の範囲で補足文を足す（指示259 P3, 2026-12-27）。
+// ニュースの description は lead の後に、記事の要点（points）を入るだけ足す（2026-12-29。定型文は足さない）。
 function newsDescription(article) {
-  const base = shortenDescription(article.lead);
-  if (base.length >= 100) return base;
-  const extra = "サ印帳のニュースは、施設や主催者の公式発表にもとづいて毎日更新しています。";
-  return base.length + extra.length <= 160 ? base + extra : base;
+  let text = shortenDescription(article.lead);
+  for (const point of article.points || []) {
+    if (text.length >= 150) break;
+    const sentence = `${String(point).trim().replace(/。$/, "")}。`;
+    if (text.length + sentence.length <= 160 && !text.includes(sentence)) text += sentence;
+  }
+  return text;
 }
 
 function pageMeta(title, description) {
@@ -2068,8 +2174,25 @@ function fitFactValue(value, max) {
   return result && open === close ? result : "";
 }
 
+// 画面の「近くのサウナ（直線距離）」と同じ並び。座標が無い施設は、同じ市区町村の施設名を使う
+function nearbyPeersForMeta(facility) {
+  const lat = Number(facility.lat);
+  const lng = Number(facility.lng);
+  if (lat >= 20 && lat <= 46 && lng >= 122 && lng <= 154) {
+    const near = (COORD_FACILITIES_BY_PREF.get(facility.prefecture) || [])
+      .filter((entry) => entry.facility.id !== facility.id)
+      .map((entry) => ({ name: entry.facility.name, km: haversineDistanceKm(lat, lng, entry.lat, entry.lng) }))
+      .sort((a, b) => a.km - b.km).slice(0, 3);
+    if (near.length) return near.map((entry) => `${entry.name}（約${entry.km.toFixed(1)}km）`);
+  }
+  const cityList = CITY_PEERS.get(`${facility.prefecture}|${cityKeyForPeers(facility)}`) || [];
+  const index = cityList.findIndex((peer) => peer.id === facility.id);
+  const others = cityList.filter((peer) => peer.id !== facility.id);
+  return Array.from({ length: Math.min(3, others.length) }, (_, offset) => others[((index < 0 ? 0 : index) + offset) % others.length].name);
+}
+
 function getFacilityDescription(facility) {
-  const BUDGET = 155;
+  const BUDGET = 160;
   const area = `${facility.prefecture || ""}${facility.city || ""}`;
   const evidence = getFacilityEvidence(facility);
   // 施設名と場所の後に、探されている順で確認済みの事実を言い切る
@@ -2094,14 +2217,17 @@ function getFacilityDescription(facility) {
   const checked = (evidence?.facts || []).map((row) => String(row.checkedAt || "").slice(0, 10)).filter((day) => /^\d{4}-\d{2}-\d{2}$/.test(day)).sort().at(-1);
   if (used.length && checked) add(`公式情報を${checked}に確認。`);
   if (!text) text = `${subject}のサウナ情報。`;
-  if (text.length < 100) {
+  if (text.length < 130) {
     const tags = displayTags(facility).slice(0, 4).join("、");
     if (tags) add(`特徴は${tags}。`);
-    if (!address) add("番地までの住所は未確認です。");
-    add("近くのサウナ、周辺のサ飯、地図も確認できます。");
-    const prefCount = PREF_FACILITY_COUNTS.get(facility.prefecture);
-    if (text.length < 100 && prefCount) add(`${facility.prefecture}のサウナは${prefCount}件を掲載しています。`);
   }
+  if (text.length < 145) {
+    const peers = nearbyPeersForMeta(facility);
+    for (let count = Math.min(3, peers.length); count > 0; count -= 1) {
+      if (add(`近くのサウナは${peers.slice(0, count).join("、")}。`)) break;
+    }
+  }
+  if (text.length < 110) add("周辺のサ飯と地図も確認できます。");
   return cleanMeta(text);
 }
 
