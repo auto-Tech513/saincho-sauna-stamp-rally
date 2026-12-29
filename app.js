@@ -4280,6 +4280,7 @@ function renderFacilityDetail() {
         <p class="facility-provenance">周辺サ飯は${address ? "掲載住所" : "施設名・エリア（住所未確認）"}を基準にGoogle Mapsで飲食店を検索します。距離・営業時間は検索先で確認してください。</p>
         ${!visited ? renderCheckinPanel(facility) : `<button class="tiny-undo-button" type="button" data-action="unstamp" data-id="${id}">押印を取り消す</button>`}
       </details>
+      ${getAreaPage(facility) ? `<a class="facility-back-pref" href="${escapeAttr(getAreaPage(facility).path)}">${escapeHtml(getAreaPage(facility).city)}のサウナを料金で見比べる →</a>` : ""}
       ${facility.prefecture ? `<a class="facility-back-pref" href="${escapeAttr(getPrefecturePath(facility.prefecture))}" data-pref-link="${escapeAttr(facility.prefecture)}">← ${escapeHtml(facility.prefecture)}のサウナ一覧へ</a>` : ""}
     </article>`;
   loadFacilityReviews(facility.id);
@@ -4552,6 +4553,14 @@ function getDistanceFromFacilityMeters(position, facility) {
 
 function getFacilityById(id) {
   return getFacilities({ includeFitness: true }).find((facility) => facility.id === id || (facility.legacyIds || []).includes(id));
+}
+
+// 市区ごとの一覧ページがある地域（{県名: [市区名]}）。ビルド時に scripts/build-seo.mjs が埋める
+const AREA_PAGE_CITIES = {};
+function getAreaPage(facility) {
+  const city = getPrefListCityKey(facility).replace(/^(.+?市).+区$/, "$1").replace(/^.+?郡(?=.+[町村]$)/, "");
+  const slug = PREFECTURES.find((item) => item.name === facility.prefecture)?.slug;
+  return slug && (AREA_PAGE_CITIES[facility.prefecture] || []).includes(city) ? { city, path: `/area/${slug}/${encodeURIComponent(city)}/` } : null;
 }
 
 function getPrefecturePath(name) {
@@ -10086,6 +10095,10 @@ function getViewFromLocation() {
     activeFacilityId = "";
     return "Guide";
   }
+  if (/^\/area\/[^/]+\/[^/]+\/$/.test(path)) {
+    activeFacilityId = "";
+    return "Explore";
+  }
   if (path === "/privacy/") {
     activeFacilityId = "";
     return "About";
@@ -10116,9 +10129,9 @@ function showRouteNotFoundNotice() {
   view.prepend(notice);
 }
 
-// 配信したHTMLの本文をそのまま見せるページ（入門・ニュースの記事、プライバシーポリシー）
+// 配信したHTMLの本文をそのまま見せるページ（入門・ニュースの記事、市区ごとの一覧、プライバシーポリシー）
 function isStaticContentPath() {
-  return /^\/(?:guide|news)\/[^/]+\/$/.test(location.pathname) || location.pathname === "/privacy/";
+  return /^\/(?:guide|news)\/[^/]+\/$/.test(location.pathname) || /^\/area\/[^/]+\/[^/]+\/$/.test(location.pathname) || location.pathname === "/privacy/";
 }
 
 function isArticleRoute() {
@@ -11078,8 +11091,11 @@ function renderPrefCityIndex(pref, active) {
   }
   const rows = [...groups].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0], "ja"));
   section.dataset.pref = pref;
+  const slug = PREFECTURES.find((item) => item.name === pref)?.slug;
+  const areas = (AREA_PAGE_CITIES[pref] || []).map((city) => `<li><a href="/area/${escapeAttr(slug)}/${encodeURIComponent(city)}/">${escapeHtml(city)}のサウナ</a></li>`).join("");
   section.innerHTML = rows.length ? `
     <h2 class="facility-h3"><span class="facility-h3-title">市区町村から探す</span><span class="facility-h3-label" aria-hidden="true">CITY</span></h2>
+    ${areas ? `<p>料金・営業時間を見比べられる地域</p><ul class="link-index-list link-index-grid">${areas}</ul>` : ""}
     ${rows.map(([city, list]) => `<details class="facility-disclosure"><summary>${escapeHtml(city)}（${list.length}件）</summary>
       <ul class="link-index-list">${list.map((facility) => `<li data-detail-card="${escapeAttr(facility.id)}"><a class="facility-title-link" href="${escapeAttr(getFacilityDetailPath(facility))}">${escapeHtml(facility.name)}</a></li>`).join("")}</ul></details>`).join("")}` : "";
 }
@@ -11550,6 +11566,11 @@ function placeInlineAds() {
     const body = heads.filter((h) => h.id && h.id.startsWith("news-h2-"));
     if (body.length >= 3) body[1].before(createInlineAd("article-mid"));
     if (endAt) endAt.before(createInlineAd("article-end"));
+    // 市区ごとの一覧は、区切りの見出しの前だけに置く（一覧の途中には挟まない）
+    if (location.pathname.startsWith("/area/")) {
+      if (heads.length >= 4) heads[2].before(createInlineAd("article-mid"));
+      heads.at(-1)?.before(createInlineAd("article-end"));
+    }
     return;
   }
   if (activeView === "Facility") {
