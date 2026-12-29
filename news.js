@@ -92,6 +92,7 @@ export function renderNewsBlocks(blocks, options = {}) {
 export const SAUNA_NEWS = [
   {
     slug: "tenet-sauna-mixed-use",
+    searchTitle: "TENET SAUNAが男女共用に（名古屋・栄）｜2026年11月から、90分12,000円（平日）から",
     status: "published",
     category: "renewal",
     title: "名古屋・栄の個室サウナが「男女OK」に。TENET SAUNA全6室、水着でふたり一緒にととのえる",
@@ -151,6 +152,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "beb5-karuizawa-ashidake-sauna",
+    searchTitle: "BEB5軽井沢の足だけサウナ｜2026年12月8日〜2027年3月31日、体験は1名300円",
     status: "published",
     category: "event",
     title: "300円で服のままサウナ。軽井沢BEB5の「足だけサウナ」12月8日開幕、今年は雪の日も入れる屋根付き",
@@ -205,6 +207,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "mimata-onsen-ururu-opening",
+    searchTitle: "美又温泉うるる（島根・浜田市）の開業予定｜2026年12月、男湯にサウナと水風呂、旧保養センターの後継",
     status: "published",
     category: "opening",
     title: "pH9.7「美肌の湯」にサウナ付きの新外湯。島根・美又温泉「うるる」12月開業へ、56年続いた保養センターから世代交代",
@@ -263,6 +266,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "saunachelin-2026",
+    searchTitle: "サウナシュラン2026の結果｜1位は博多のTOTOPA、受賞11施設と特別賞",
     status: "published",
     category: "award",
     title: "サウナシュラン2026発表。1位は博多のTOTOPA、11施設と特別賞の顔ぶれが決まった",
@@ -334,6 +338,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "nifty-onsen-stamp-rally-2026",
+    searchTitle: "ニフティ温泉スタンプラリー「おふろへ行こう2026」｜2026年11月30日で終了、15スタンプで全員プレゼント",
     status: "published",
     category: "event",
     title: "11月30日で終了。ニフティ温泉の全国スタンプラリー、15スタンプの全員プレゼントを取り切る最終ガイド",
@@ -397,6 +402,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "steams-closure-2026",
+    searchTitle: "SteaMs.（赤坂の女性専用サウナ）の閉店｜2026年11月30日クローズ、最終受付は20時",
     status: "published",
     category: "closure",
     title: "SteaMs.、11月30日でクローズ。最終受付は20時、赤坂の静かなサウナへ最後の案内",
@@ -440,6 +446,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "totopa-hakata-spotlight",
+    searchTitle: "TOTOPA博多駅前店の料金｜基本2時間2,480円、8時〜23時営業の千年サウナ",
     status: "published",
     category: "award",
     title: "幹の太さ1m37cm、一本の樹がサウナになった。TOTOPA博多駅前店の「千年サウナ」",
@@ -493,6 +500,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "kanayama-hotel-sauna-renewal",
+    searchTitle: "名古屋金山ホテルのサウナ新設（リニューアル）｜2026年7月、大浴場は15時30分〜24時",
     status: "published",
     category: "renewal",
     title: "金山のホテルにサウナが誕生。名古屋金山ホテル、2026年7月の大浴場リニューアルで新設",
@@ -539,6 +547,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "kumamoto-gosaincho-2026",
+    searchTitle: "御サ印帳（熊本のサウナ巡り）のスタンプラリー｜配布21か所、プレゼント応募は2027年3月12日まで",
     status: "published",
     category: "event",
     title: "熊本のサウナ巡りは冊子で集める。「御サ印帳」の配布は21か所、プレゼント応募は2027年3月12日まで",
@@ -594,6 +603,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "koganeyu-shinjuku-spotlight",
+    searchTitle: "黄金湯 新宿の料金とサウナ（東新宿の銭湯）｜入浴料600円、サウナは＋800円から",
     status: "published",
     category: "opening",
     title: "築50年の銭湯が、黄金湯の2号店になった。東新宿の「THE CAVE」は男女で別の顔を見せる",
@@ -644,6 +654,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "takanawa-saunas-opening",
+    searchTitle: "高輪SAUNASのオープン｜2026年2月9日開業、平日4時間は男性3,700円・女性3,200円",
     status: "published",
     category: "opening",
     title: "サウナ室8室と2種の水風呂。高輪ゲートウェイ駅直結「高輪SAUNAS」が2026年2月9日に開業",
@@ -781,6 +792,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "saunametsa-oimachi-opening",
+    searchTitle: "サウナメッツァ大井町トラックスのオープン｜2026年3月28日、平日は男性70分1,980円から",
     status: "published",
     category: "opening",
     title: "日本初のトラムサウナが大井町に。駅直結・朝6時から入れる「サウナメッツァ大井町トラックス」が2026年3月28日オープン",
@@ -917,6 +929,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "mainichi-sauna-makuhari-opening",
+    searchTitle: "毎日サウナ東京 幕張店のオープン｜2026年5月1日、千葉市美浜区で24時間営業",
     status: "published",
     category: "opening",
     title: "薪・ケロ・遠赤、5つのサウナと3種の水風呂。24時間営業「毎日サウナ東京 幕張店」が2026年5月1日オープン",
@@ -1057,6 +1070,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "jin6-sauna-opening",
+    searchTitle: "JIN6サウナ（唐津・呼子）のオープン｜2025年11月28日、日帰りは平日2,970円",
     status: "published",
     category: "opening",
     title: "イカの生け簀が水風呂に。呼子の港町に生まれた男女兼用サウナ「JIN6サウナ」が2025年11月28日オープン",
@@ -1200,6 +1214,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "kyujitsuyu-jozankei-opening",
+    searchTitle: "休日湯（定山渓）のオープン｜2025年4月24日開業、大浴場は10時から翌9時",
     status: "published",
     category: "opening",
     title: "水深130cmの“浴びる水風呂”と、限りなく源泉100%の湯。定山渓「休日湯」が2025年4月24日に開業",
@@ -1335,6 +1350,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "sauna-sakurado-opening",
+    searchTitle: "SAUNA SAKURADO（博多）のオープン｜2025年1月24日、全6室個室、2名用9,000円〜",
     status: "published",
     category: "opening",
     title: "全6室が完全個室、超軟水の水風呂は深さ最大110cm。博多「SAUNA SAKURADO」が2025年1月24日にオープン",
@@ -1508,6 +1524,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "onari-sauna-opening",
+    searchTitle: "御成桑拿（鎌倉）のオープン｜2025年10月13日開業、鎌倉駅から徒歩約3分",
     status: "published",
     category: "opening",
     title: "日本初導入のスチームジェネレーターで“蒸気”を設計する。鎌倉駅徒歩3分「御成桑拿」が2025年10月13日に開業",
@@ -1626,6 +1643,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "sauna-ten-new-log-sauna",
+    searchTitle: "SAUNA TEN（長野・小海町）の新サウナ｜2026年5月1日オープン、120分4,500円から",
     status: "published",
     category: "opening",
     title: "標高1,450mの白樺の森に、ホワイトスモークのログサウナ。「SAUNA TEN」の新サウナが2026年5月に登場",
@@ -1736,6 +1754,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "rakuspa-musashikoganei-opening",
+    searchTitle: "RAKU SPA Station 武蔵小金井のオープン｜2025年12月5日、フリータイムは平日2,100円",
     status: "published",
     category: "opening",
     title: "改札から徒歩1分、高架下のスーパー銭湯。男湯サウナ4種の「RAKU SPA Station 武蔵小金井」が2025年12月5日にオープン",
@@ -1871,6 +1890,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "ryusenji-chigasaki-renewal",
+    searchTitle: "竜泉寺の湯 湘南茅ヶ崎店のリニューアル｜2025年9月14日、入浴は平日980円",
     status: "published",
     category: "renewal",
     title: "14連バズーカロウリュ新設｜湘南RESORT SPA 竜泉寺の湯、2025年9月14日リニューアルで13項目を一新",
@@ -1990,6 +2010,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "manyo-minatomirai-renewal",
+    searchTitle: "横浜みなとみらい万葉倶楽部のリニューアル｜2025年6月24日営業再開、入館料3,500円",
     status: "published",
     category: "renewal",
     title: "開業20周年の横浜みなとみらい万葉倶楽部、サウナに自動ロウリュ新設｜改修休館を経て2025年6月24日営業再開",
@@ -2108,6 +2129,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "terume-kanazawa-renewal",
+    searchTitle: "テルメ金沢のリニューアル｜男湯にスタジアムサウナ、85インチTVとオートロウリュ",
     status: "published",
     category: "renewal",
     title: "テルメ金沢の男湯が『スタジアムサウナ』に｜85インチTVとオートロウリュの大幅リニューアル",
@@ -2316,6 +2338,7 @@ export const SAUNA_NEWS = [
     prefecture: "兵庫県",
     publishedAt: "2026-11-12",
     slug: "kobe-sauna-main-renewal",
+    searchTitle: "神戸サウナ＆スパのリニューアル｜メインサウナは2025年11月14日9時に再開",
     sources: [
       {
         label: "神戸サウナ＆スパ 公式お知らせ（メインサウナ改修工事の案内）（2026年11月12日確認）",
@@ -2464,6 +2487,7 @@ export const SAUNA_NEWS = [
     prefecture: "東京都",
     publishedAt: "2026-11-12",
     slug: "kairyouyu-womens-renewal",
+    searchTitle: "改良湯（渋谷）女性エリアのリニューアル｜2025年11月15日、入浴料600円・サウナ550円",
     sources: [
       {
         label: "改良湯 公式サイト（2026年11月12日確認）",
@@ -2605,6 +2629,7 @@ export const SAUNA_NEWS = [
     prefecture: "兵庫県",
     publishedAt: "2026-11-12",
     slug: "safi-spa-maiko-renewal",
+    searchTitle: "さふぃスパ舞子（舞子ビラ神戸）のオープン｜2025年8月1日、男性サウナは地下1階",
     sources: [
       {
         label: "明海グループ／サフィールリゾート プレスリリース（PR TIMES、2025年7月11日発表）（2026年11月12日確認）",
@@ -2733,6 +2758,7 @@ export const SAUNA_NEWS = [
     prefecture: "愛知県",
     publishedAt: "2026-11-12",
     slug: "midori-rakunoyu-renewal",
+    searchTitle: "みどり楽の湯のリニューアル｜2025年11月29日完了、コンテナサウナと水深75cmの水風呂",
     sources: [
       {
         label: "株式会社ナカシロ（楽の湯グループ）プレスリリース（「二湯流サウナ」完成の発表）（2026年11月12日確認）",
@@ -2894,6 +2920,7 @@ export const SAUNA_NEWS = [
     prefecture: "長野県",
     publishedAt: "2026-11-12",
     slug: "shinshu-yunomichi-rally-2026",
+    searchTitle: "湯ノ道2026 湯怪万来（長野の温浴スタンプラリー）｜49施設、2026年10月10日〜12月12日",
     sources: [
       {
         label: "信州湯ノ道実行委員会 プレスリリース（PR TIMES、2026年10月9日発表）（2026年11月12日確認）",
@@ -3027,6 +3054,7 @@ export const SAUNA_NEWS = [
     prefecture: "福島県",
     publishedAt: "2026-11-12",
     slug: "shirakawa-sauna-village-rally",
+    searchTitle: "サウナヴィレッジしらかわ スタンプラリー｜福島の50スポット、2026年10月1日〜11月30日",
     sources: [
       {
         label: "矢祭町公式ホームページ「サウナヴィレッジしらかわスタンプラリー開催について」（2026年11月12日確認）",
@@ -3044,6 +3072,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "kaga-onsen-sauna-rally",
+    searchTitle: "加賀温泉郷サウナのスタンプラリー｜13施設、2026年1月19日〜12月25日、3スタンプで抽選",
     status: "published",
     category: "event",
     title: "加賀温泉郷のサウナを巡るスタンプラリーは12月25日まで。スタンプ3つで「加賀温泉郷サウナ部」オリジナルグッズ抽選",
@@ -3183,6 +3212,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "tokyo-sauna-tribe-stage3",
+    searchTitle: "TOKYO SAUNA TRIBE第3弾（新橋×赤坂のコラボ）｜2026年11月14日〜12月13日、熱波師共演は全8日程",
     status: "published",
     category: "event",
     title: "新橋×赤坂、男性専用サウナ2施設の「ハシゴ」企画第3弾は11月14日〜12月13日。熱波師の共演は全8日程、2施設制覇で特注サウナハットの抽選も",
@@ -3342,6 +3372,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "aufguss-festival-spaworld-2nd",
+    searchTitle: "アウフグース祭り第2回（スパワールド）｜2026年11月14日、前売は男性8,000円・女性5,500円",
     status: "published",
     category: "event",
     title: "タナカカツキ監修「アウフグース祭り」第2回は11月14日、スパワールドのリニューアル1周年記念。熱波師15名が4つの会場に集結、前売は男性8,000円・女性5,500円",
@@ -3513,6 +3544,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "yurakunosato-iyofuro-campaign",
+    searchTitle: "湯楽の里・喜楽里のいい風呂キャンペーン｜2026年11月21〜29日、ご湯印巡り手形は2,000円",
     status: "published",
     category: "event",
     title: "湯楽の里・喜楽里の全22店舗で「いい風呂キャンペーン」11月21〜29日。2,000円で3店舗を巡れる「ご湯印巡り手形」と、6年目の岩下の新生姜コラボ",
@@ -3644,6 +3676,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "candeo-atsumeguri-sauna",
+    searchTitle: "カンデオホテルズの熱めぐりサウナ｜2026年11月20日〜12月3日、サウナ約95℃・水風呂約15℃",
     status: "published",
     category: "event",
     title: "カンデオホテルズ10施設で「熱めぐりサウナ」。いい風呂の日に合わせ、サウナ+5℃の約95℃・水風呂−5℃の約15℃に、11月20日〜12月3日",
@@ -3813,6 +3846,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "hotel-biaclyn-saunachelin-2026",
+    searchTitle: "HOTEL 白林 HAKODATEがサウナシュラン2026で8位｜旧ロシア領事館の全6室に個室サウナ",
     status: "published",
     category: "award",
     title: "1908年の旧ロシア領事館がサウナシュラン2026の8位に。函館「HOTEL 白林」は全6室スイート＋全室プライベートサウナ",
@@ -3931,6 +3965,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "reboot-tenjin-spotlight",
+    searchTitle: "REBOOT!（福岡・天神）がサウナシュラン2026の特別賞｜入居企業専用で一般は利用不可",
     status: "published",
     category: "award",
     title: "入居者しか入れないサウナが、なぜサウナシュラン特別賞に？ 天神のオフィス最上階「REBOOT!」のルーフトップサウナ",
@@ -4072,6 +4107,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "sauna-tokyo-spotlight",
+    searchTitle: "サウナ東京（赤坂）の料金とサウナシュラン｜平日1時間1,900円から、3年連続で第2位",
     status: "published",
     category: "award",
     title: "サウナシュランで3年連続2位。赤坂「サウナ東京」の5つのサウナ室と、設定8℃の水風呂「凍」",
@@ -4242,6 +4278,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "karumaru-ikebukuro-spotlight",
+    searchTitle: "かるまる池袋の料金｜一般3,480円、会員2,980円、サウナシュラン2020年2位",
     status: "published",
     category: "award",
     title: "サウナシュラン2020年2位・2021年3位。池袋「かるまる」の4種のサウナと、1桁水温まで選べる4種の水風呂",
@@ -4407,6 +4444,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "skyspa-yokohama-spotlight",
+    searchTitle: "スカイスパYOKOHAMAの料金｜平日2,600円・土日祝3,300円（5時間）、サウナシュラン3年連続",
     status: "published",
     category: "award",
     title: "横浜駅直結・地上14階、サウナシュラン3年連続受賞。スカイスパYOKOHAMAの90℃メインサウナと65℃のサウナシアター",
@@ -4550,6 +4588,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "atsugi-kenko-center-closure",
+    searchTitle: "東名厚木健康センターの閉店｜2025年8月31日に営業終了、28年間の営業（神奈川・厚木）",
     status: "published",
     category: "closure",
     title: "28年間ありがとう――湯乃泉 東名厚木健康センターが2025年8月31日に閉店。老朽化と、最後の日の営業記録",
@@ -4690,6 +4729,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "koshinoyu-tsuruga-closure",
+    searchTitle: "越のゆ敦賀店の閉店と回数券の返金｜越前若狭御湯印めぐりは2026年3月31日まで",
     status: "published",
     category: "closure",
     title: "越のゆ敦賀店が閉店。回数券の返金手続きと「越前若狭御湯印めぐり」の扱いを公式発表で確認",
@@ -4796,6 +4836,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "joto5-sento-stamp-rally-2026",
+    searchTitle: "城東五区銭湯スタンプラリー2026｜銭湯94軒、2026年12月1日〜2027年1月31日",
     status: "published",
     category: "event",
     title: "城東五区銭湯スタンプラリー2026｜94軒、巡りきれるか？ 下町5区の銭湯が総結集する巨大スタンプラリーが12月1日開幕",
@@ -4982,6 +5023,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "cocofuro-plus-misato-opening",
+    searchTitle: "COCOFURO plus みさと温泉（高崎市箕郷町）の開業予定｜2026年12月、箕郷元湯47.4℃の温泉",
     status: "published",
     category: "opening",
     title: "「静」の溶岩×「動」のミュージックロウリュ。高崎・箕郷に源泉47.4℃の温泉サウナが12月グランドオープン",
@@ -5156,6 +5198,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "kocoo-wa-hiroo-opening",
+    searchTitle: "Kocoo和（広尾の女性専用個室サウナ）のオープン｜2026年11月16日開業、トライアル9,900円から",
     status: "published",
     category: "opening",
     title: "6秒の声紋解析から始まる120分。広尾に女性専用・完全個室サウナ「Kocoo和」が11月16日開業",
@@ -5298,6 +5341,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "renaissance-kamiooka-renewal",
+    searchTitle: "ルネサンス上大岡のリニューアル｜2026年11月5日オープン、男性露天にととのいエリア増設",
     status: "published",
     category: "renewal",
     title: "露天風呂にととのいエリア増設、整い椅子は男性12脚に。横浜・上大岡の天然温泉スパが11月5日にリニューアル",
@@ -5438,6 +5482,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "iifuro-matsuri-2026",
+    searchTitle: "いいふろまつり2026（東京ドームシティ ラクーア）｜2026年11月21〜23日、入場無料",
     status: "published",
     category: "event",
     title: "千年に一度の「お風呂の日」が来る。純烈もタナカカツキも集結、「いいふろまつり2026」は11月21〜23日にラクーアで入場無料",
@@ -5592,6 +5637,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "anytime-sauna-iizaka-opening",
+    searchTitle: "いつでもサウナ（福島・飯坂温泉）のオープン｜2026年12月1日、旧銀行の金庫室がサウナ室",
     status: "published",
     category: "opening",
     title: "本物の金庫室がサウナ室に。深さ140cmの水風呂と飯坂温泉の湯、福島・飯坂温泉「いつでもサウナ」は12月1日開業",
@@ -5738,6 +5784,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "okuureshino-mumeidaki-opening",
+    searchTitle: "奥嬉野 無名滝（佐賀・嬉野）のオープン｜2026年11月24日、客室サウナ付きスイートの全22室",
     status: "published",
     category: "opening",
     title: "滝を眺めながらサウナに入る宿が佐賀に誕生。220㎡スイートの客室サウナと16〜17℃の水風呂、11月24日グランドオープン",
@@ -5878,6 +5925,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "yudokoro-minori-iifuro-thanks-2026",
+    searchTitle: "湯どころみのりのいい風呂の日 秋の感謝祭｜2026年11月20〜26日、入浴料は平日800円",
     status: "published",
     category: "event",
     title: "買ったその日は入浴料が実質無料に。岐阜・湯どころみのりが「いい風呂の日 秋の感謝祭」を11月20日から開催、ゆず湯も登場",
@@ -6019,6 +6067,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "yunessun-iifuro-special-day-2026",
+    searchTitle: "箱根小涌園ユネッサンのいい風呂の日｜2026年11月26日限定、入場料は大人1,126円",
     status: "published",
     category: "event",
     title: "通常2,500円が1,126円に。箱根小涌園ユネッサン、11月26日「いい風呂の日」限定で入場料が半額以下に",
@@ -6151,6 +6200,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "hadano-yukaraku-refresh-open-2026",
+    searchTitle: "ととのいの郷 秦野湯花楽のリフレッシュオープン｜2026年11月17日、アウフグースは4回から8回",
     status: "published",
     category: "renewal",
     title: "アウフグースが4回から8回に倍増。秦野湯花楽が11月17日リフレッシュオープン、雪見だいふくの湯と150円モーニングも",
@@ -6305,6 +6355,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "core-sauna-hiroshima-opening",
+    searchTitle: "CORE SAUNA ANAクラウンプラザホテル広島店のオープン｜2026年11月24日、広島初の没入型サウナ",
     status: "published",
     category: "opening",
     title: "7℃のシングル水風呂と星空の休憩空間。広島初の没入型サウナ「CORE SAUNA」がANAクラウンプラザホテル広島に11月24日誕生",
@@ -6457,6 +6508,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "soratomori-korpi-opening",
+    searchTitle: "東道後のそらともり サウナスイートKORPIのオープン｜2026年11月21日、素泊まり72,400円から",
     status: "published",
     category: "opening",
     title: "1室限定、水深140cmの水風呂つき客室。音と香りに没入するサウナスイート「KORPI」が松山・東道後のそらともりに11月21日誕生",
@@ -6593,6 +6645,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "sapporo-cabin-tsubaki-stamp-rally",
+    searchTitle: "プレミアホテル-CABIN-札幌のサウナ×グルメ スタンプラリー｜2026年11月29日開始、5個で特典1つ",
     status: "published",
     category: "event",
     title: "スタンプ5個で入浴もランチも無料に。札幌の2ホテルを巡る「サウナ×グルメ スタンプラリー」が11月29日スタート",
@@ -6726,6 +6779,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "ofurocafe-yusa-fuyugomori-2026",
+    searchTitle: "おふろcafe yusaの冬ごもりイベント｜2026年11月16日〜2027年2月28日、3mのクリスマスツリー",
     status: "published",
     category: "event",
     title: "雪の山形で「冬ごもり」。おふろcafe yusaに3mの特大ツリーとクリスマス熱波が登場、2月28日まで",
@@ -6870,6 +6924,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "kisuke-chibikko-aufguss-2026",
+    searchTitle: "喜助の湯のいつもお疲れ様アウフグース（松山）｜2026年11月23日、親子6組×2回のイベント",
     status: "published",
     category: "event",
     title: "子どもが熱波を届ける日。松山・喜助の湯「いつもお疲れ様アウフグース」は11月23日、親子6組×2回だけの特別開催",
@@ -7003,6 +7058,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "onsen-dojo-iifuro-day-2026",
+    searchTitle: "温泉道場の埼玉6店舗のいい風呂の日｜2026年11月26日、小学生以下は入館無料",
     status: "published",
     category: "event",
     title: "小学生以下は入館無料、名前入りアヒルは1,126個。埼玉6店舗で迎える「いい風呂の日」は11月26日",
@@ -7153,6 +7209,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "dormy-inn-naha-opening",
+    searchTitle: "ドーミーイン那覇＜県庁前＞のオープン｜2027年2月3日プレオープン、朝食付き1名12,000円から",
     status: "published",
     category: "opening",
     title: "ドーミーインが沖縄に初上陸。那覇・県庁前にサウナ付き天然温泉大浴場、2027年2月3日プレオープンで予約開始",
@@ -7306,6 +7363,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "ofurocafe-arabian-night-season2",
+    searchTitle: "おふろcafeのサウナミュージカル『アラビアンナイト』season2｜2026年11月23日開幕、参加料300円",
     status: "published",
     category: "event",
     title: "サウナ室が砂漠と洞窟になる。おふろcafeのサウナミュージカル『アラビアンナイト』season2が11月23日開幕",
@@ -7410,6 +7468,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "flexkey-saunner-of-the-year-2026",
+    searchTitle: "FLEXKEY（サウナのサブスク）がSaunner of the Year 2026を受賞｜提携54施設、月額6,490円",
     status: "published",
     category: "award",
     title: "サブスクFLEXKEYが「Saunner of the Year 2026」を受賞。名古屋・高田馬場の2施設が新たに提携し、提携54施設へ",
@@ -7534,6 +7593,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "syakenoko-yoshidaya-sannoukaku-2026",
+    searchTitle: "吉田屋山王閣のしゃけのこ×北欧コラボイベント｜2026年11月30日・12月1日、宿泊者限定で男女各20名",
     status: "published",
     category: "event",
     title: "「日本一予約が取れない熱波師」が石川に初降臨。吉田屋山王閣で「しゃけのこ」×北欧の2日間、男女各20名限定の宿泊者サウナイベント",
@@ -7677,6 +7737,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "goodsauna-sapporo-1st-anniversary-2026",
+    searchTitle: "goodsauna & spa SAPPORO開業1周年のイベント｜2026年11月20〜23日、入館料は1時間1,780円まで",
     status: "published",
     category: "event",
     title: "すすきの駅直結のサウナが開業1周年。最大23時間滞在「goodsauna & spa SAPPORO」で熱波・音楽・北海道グルメの4日間感謝祭",
@@ -7798,6 +7859,7 @@ export const SAUNA_NEWS = [
   },
   {
     slug: "capsule-spa-replus-sendai-renewal",
+    searchTitle: "Capsule & Spa Re.Plus（仙台・国分町）のリニューアル｜2026年11月11日、宿泊は平日3,800円から",
     status: "published",
     category: "renewal",
     title: "平日3,800円でサウナも快眠も。仙台・国分町にカプセル＆スパ「Re.Plus」が11月11日リニューアルオープン",
@@ -7918,6 +7980,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "centurion-sauna-edo-tokyo-renewal",
+    "searchTitle": "ザ・センチュリオンサウナ 江戸東京（上野）のリニューアル｜2026年12月12日、100℃超の大型サウナ",
     "status": "published",
     "category": "renewal",
     "title": "上野で40年の老舗サウナが別物に。100℃超の大型サウナと2種の水風呂で「ザ・センチュリオンサウナ 江戸東京」が12月12日に生まれ変わる",
@@ -8016,6 +8079,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "karinnoyu-iifuro-day-2026",
+    "searchTitle": "おふろcafe かりんの湯のいい風呂の日｜2026年11月26日、ポイント10倍とコラボアウフグース全4回",
     "status": "published",
     "category": "event",
     "title": "「お風呂の年」のいい風呂の日はポイント10倍。おふろcafe かりんの湯で11月26日にコラボアウフグース全4回",
@@ -8140,6 +8204,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "yuranosato-kirari-iifuro-campaign-2026",
+    "searchTitle": "湯楽の里・喜楽里の岩下の新生姜コラボ｜全22店舗、新生姜の香り湯は2026年11月26日、6年目",
     "status": "published",
     "category": "event",
     "title": "3店舗めぐって2,000円。湯楽の里・喜楽里の全22店舗で「ご湯印めぐり手形」と新生姜コラボのいい風呂キャンペーン",
@@ -8243,6 +8308,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "sendai-korona-no-yu-refresh-2026",
+    "searchTitle": "仙台コロナの湯のリフレッシュオープン｜2026年11月19日、オートロウリュ連動の送風機を新設",
     "status": "published",
     "category": "renewal",
     "title": "オートロウリュに合わせて風と光が動く。仙台コロナの湯が11月19日にリフレッシュオープン、記念イベントは30日まで",
@@ -8340,6 +8406,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "cocofuro-misato-onsen-sauna-details",
+    "searchTitle": "COCOFURO plus みさと温泉の料金とサウナ｜溶岩サウナ蒸禅、営業8時〜24時、平日880円",
     "status": "published",
     "category": "opening",
     "title": "溶岩サウナ「蒸禅」と音楽ロウリュ。COCOFURO plus みさと温泉のサウナと料金が公開、12月のグランドオープンへ",
@@ -8464,6 +8531,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "fit-easy-tonarie-kurihama-opening-2026",
+    "searchTitle": "FIT-EASY トナリエ久里浜店のオープン｜2026年12月8日、月会費7,678円で個室サウナ",
     "status": "published",
     "category": "opening",
     "title": "月会費7,678円で個室サウナもゴルフも使い放題。FIT-EASY トナリエ久里浜店が12月8日にグランドオープン、プレオープンは11月28日から",
@@ -8592,6 +8660,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "spa-herbs-iifuro-thanksgiving-2026",
+    "searchTitle": "美楽温泉 SPA-HERBSの年末感謝祭｜2026年11月26日、イヨシコーラのアロマ熱波とメガ熱波",
     "status": "published",
     "category": "event",
     "title": "イヨシコーラの香りと爆風メガ熱波。ニフティ温泉6連覇の美楽温泉 SPA-HERBSが11月26日「いい風呂の日」限定で年末感謝祭",
@@ -8717,6 +8786,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "tamagawa-onsen-iifuro-day-2026",
+    "searchTitle": "玉川温泉（ときがわ町）のいい風呂の日｜2026年11月26日、小学生以下は入館無料",
     "status": "published",
     "category": "event",
     "title": "「千年に一度のいい風呂の日」は子ども入館無料。玉川温泉が11月26日に源泉パックと景品1.5倍ビンゴで迎える、開湯33周年の特別な一日",
@@ -8858,6 +8928,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "onsendojo-saitama-kids-free-iifuro-2026",
+    "searchTitle": "おふろcafe ハレニワの湯の子供あひる風呂｜2026年11月26日〜12月2日、あひる1126個",
     "status": "published",
     "category": "event",
     "title": "埼玉の温泉道場6施設、小学生以下は入館無料。11月26日「いい風呂の日」は、あひる1126個の風呂と「こども銭湯」で締める千年に一度のお風呂の年",
@@ -9005,6 +9076,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "goldenkamuy-rakuspa-collab-2026",
+    "searchTitle": "RAKU SPAのゴールデンカムイコラボ「湯上黄金郷」｜2026年12月10日〜2027年1月5日、13店舗",
     "status": "published",
     "category": "event",
     "title": "『ゴールデンカムイ』が極楽湯・RAKU SPAに「湯上黄金郷」。12月10日からコラボ風呂4種と鶴見中尉の鶴見ジャック、描き下ろしサウナイラストも登場",
@@ -9139,6 +9211,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "spa-herbs-bonen-onkatsu-2026",
+    "searchTitle": "美楽温泉 SPA-HERBSの忘年温活｜2026年12月22日は生ゆず湯、12月1日〜13日はフライング忘年会",
     "status": "published",
     "category": "event",
     "title": "SPA-HERBSの12月は「忘年温活」。冬至の生ゆず湯、週替わりのイベント風呂、1杯目がお得なフライング忘年会で年の瀬を温める",
@@ -9273,6 +9346,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "korona-no-yu-anjo-renewal-2026",
+    "searchTitle": "天然温泉コロナの湯 安城店のリニューアル｜2026年12月18日オープン、入泉料は平日1,000円から",
     "status": "published",
     "category": "renewal",
     "title": "安城コロナの湯、12月18日にリニューアルオープン。男女サウナ全面刷新と「ととのいエリア」大幅増設、フリーラウンジ新設で戻ってくる",
@@ -9536,6 +9610,7 @@ export const SAUNA_NEWS = [
     "prefecture": "石川県",
     "publishedAt": "2026-11-24",
     "slug": "iyashinoyu-nanao-reopening-1st-anniversary-2026",
+    "searchTitle": "なかじま猿田彦温泉いやしの湯の営業再開1周年｜2026年11月26日〜29日、入浴料は大人600円",
     "sources": [
       {
         "label": "株式会社エムアンドエムサービス プレスリリース「なかじま猿田彦温泉 いやしの湯 営業再開1周年記念イベント」（PR TIMES、2026年11月24日確認）",
@@ -9677,6 +9752,7 @@ export const SAUNA_NEWS = [
     "prefecture": "北海道",
     "publishedAt": "2026-11-24",
     "slug": "yunni-no-yu-december-events-2026",
+    "searchTitle": "ユンニの湯の2026年12月イベント｜熱波は4回、12月1日〜3日は休館、日帰り平日800円",
     "sources": [
       {
         "label": "ユンニの湯 公式サイト イベントページ（2026年11月24日確認）",
@@ -9817,6 +9893,7 @@ export const SAUNA_NEWS = [
     "prefecture": "愛知県",
     "publishedAt": "2026-11-25",
     "slug": "fit-easy-okazakiminami-opening-2026",
+    "searchTitle": "FIT-EASY 岡崎南店のオープン｜2026年12月15日、月会費7,678円、個室サウナと個室岩盤浴",
     "sources": [
       {
         "label": "フィットイージー株式会社 プレスリリース「FIT-EASY 岡崎南店 12/15（火）グランドオープン決定」（PR TIMES、2026年11月25日確認）",
@@ -9961,6 +10038,7 @@ export const SAUNA_NEWS = [
     "prefecture": "兵庫県",
     "publishedAt": "2026-11-25",
     "slug": "be-wanderlust-hotel-awaji-opening-2026",
+    "searchTitle": "BE WANDERLUST HOTEL（淡路島）のオープン｜2026年12月1日開業、1室2名朝食付90,000円〜",
     "sources": [
       {
         "label": "株式会社バルニバービ プレスリリース「BE WANDERLUST HOTEL 2026年12月1日（火）開業」（PR TIMES、2026年11月25日確認）",
@@ -10089,6 +10167,7 @@ export const SAUNA_NEWS = [
     "prefecture": "神奈川県",
     "publishedAt": "2026-11-25",
     "slug": "saunahouse-share-sauna-day-2026",
+    "searchTitle": "saunahouse（川崎）のシェアサウナDAY｜2026年12月25日・26日、女性は入館料500円OFF",
     "sources": [
       {
         "label": "saunahouse 公式サイト「〖12月25~26日〗男女利用OK！会話と体験を楽しむシェアサウナ開催」（2026年11月25日確認）",
@@ -10254,6 +10333,7 @@ export const SAUNA_NEWS = [
   "prefecture": "埼玉県",
   "publishedAt": "2026-11-26",
   "slug": "yunoizumi-souka-bakido-collab-2026",
+  "searchTitle": "湯乃泉 草加健康センターの刃牙道コラボ｜2026年11月27日〜12月27日、メニュー10品・グッズ9種",
   "sources": [
     {
       "label": "株式会社リバーポンド プレスリリース「『刃牙道』×『湯乃泉 草加健康センター』コラボイベント11月27日より開催」（PR TIMES、2026年11月20日発表、2026年11月26日確認）",
@@ -10402,6 +10482,7 @@ export const SAUNA_NEWS = [
   "prefecture": "東京都",
   "publishedAt": "2026-11-26",
   "slug": "sengenyu-ekoda-renewal-2026",
+  "searchTitle": "浅間湯（江古田）の事業承継とリニューアル予告｜2026年12月上旬、クラウドファンディング目標100万円",
   "sources": [
     {
       "label": "合同会社OFURO WORKS プレスリリース「約100年続く江古田の銭湯「浅間湯」を事業承継。2026年12月にリニューアルオープン」（PR TIMES、2026年10月22日発表、2026年11月26日確認）",
@@ -10542,6 +10623,7 @@ export const SAUNA_NEWS = [
   "prefecture": "山梨県",
   "publishedAt": "2026-11-26",
   "slug": "saden-fujiyoshida-opening-2026",
+  "searchTitle": "サ電（SADEN）のオープン（富士吉田・下吉田駅）｜2026年12月中旬、日本初のサウナ電車",
   "sources": [
     {
       "label": "サ電 SADEN 公式サイト（2026年11月26日確認）",
@@ -10675,6 +10757,7 @@ export const SAUNA_NEWS = [
     "prefecture": "千葉県",
     "publishedAt": "2026-11-27",
     "slug": "ofurocafe-karin-mellow-sauna-day-2026",
+    "searchTitle": "おふろcafé かりんの湯のMellow Sauna Day｜2026年12月1日・10日、参加無料で入館料は別",
     "sources": [
       {
         "label": "株式会社ザファーム プレスリリース「昼は農園のハーブ、夜はしっかり熱いサウナを。千葉・香取「おふろcafé かりんの湯」にて「Mellow Sauna Day」開催」（PR TIMES、2026年11月26日発表、2026年11月27日確認）",
@@ -10813,6 +10896,7 @@ export const SAUNA_NEWS = [
     "prefecture": "沖縄県",
     "publishedAt": "2026-11-27",
     "slug": "haimurubushi-yearend-2026",
+    "searchTitle": "はいむるぶし（小浜島）の年末年始のサウナ｜2026年12月31日に月桃のウィスキング、無料",
     "sources": [
       {
         "label": "株式会社はいむるぶし プレスリリース「日本最南端のアイランドビーチリゾートでイヤーエンド＆ニューイヤーを祝福する“癒やし”と“感動”の島時間」（PR TIMES、2026年11月18日発表、2026年11月27日確認）",
@@ -10952,6 +11036,7 @@ export const SAUNA_NEWS = [
     "prefecture": "神奈川県",
     "publishedAt": "2026-11-27",
     "slug": "saunahouse-december-ladies-2026",
+    "searchTitle": "saunahouse（川崎）の女性フロア12月イベント｜夜のご自愛サウナは12月9日、温活DAYは12月20日",
     "sources": [
       {
         "label": "saunahouse 公式サイト「イベント&キャンペーン開催のお知らせ」（2026年11月27日確認）",
@@ -11058,6 +11143,7 @@ export const SAUNA_NEWS = [
     "prefecture": "千葉県",
     "publishedAt": "2026-11-28",
     "slug": "fit-easy-arigaen-chiba-opening-2026",
+    "searchTitle": "FIT-EASY 有賀園千葉店のオープン｜2026年12月1日、月会費7,678円（千葉市美浜区）",
     "sources": [
       {
         "label": "フィットイージー株式会社 プレスリリース「FIT-EASY 有賀園千葉店 2026年12月1日（火）グランドオープン」",
@@ -11171,6 +11257,7 @@ export const SAUNA_NEWS = [
     "prefecture": "神奈川県",
     "publishedAt": "2026-11-28",
     "slug": "spa-eas-baystars-talk-event-2026",
+    "searchTitle": "SPA EAS（横浜）のベイスターズ選手トークイベント｜2026年12月18日、5,000円以上の利用で応募",
     "sources": [
       {
         "label": "横浜天然温泉SPA EAS 公式イベントページ「横浜DeNAベイスターズSpecial Talk Event2026」",
@@ -11284,6 +11371,7 @@ export const SAUNA_NEWS = [
     "prefecture": "全国",
     "publishedAt": "2026-11-28",
     "slug": "nijisanji-gokurakuyu-rakuspa-4th-2026",
+    "searchTitle": "にじさんじ×極楽湯・RAKU SPAのコラボ第4弾｜2026年11月12日〜12月8日、39店舗",
     "sources": [
       {
         "label": "株式会社極楽湯ホールディングス プレスリリース「にじさんじ×極楽湯・RAKU SPA 第4弾『ととのうにじさんじ』」（2026年10月22日）",
@@ -11393,6 +11481,7 @@ export const SAUNA_NEWS = [
     "prefecture": "東京都",
     "publishedAt": "2026-11-29",
     "slug": "ofuro-no-ousama-hanakoganei-renewal-2026",
+    "searchTitle": "おふろの王様 花小金井店のリニューアル｜2026年12月9日オープン、平日1,100円、黒湯と3種のサウナ",
     "sources": [
       {
         "label": "東京建物リゾート株式会社 プレスリリース「『おふろの王様 花小金井店』開業以来初の大規模リニューアル」（2026年11月27日）",
@@ -11506,6 +11595,7 @@ export const SAUNA_NEWS = [
     "prefecture": "福島県",
     "publishedAt": "2026-11-29",
     "slug": "anytime-sauna-fukushima-iizaka-opening-2026",
+    "searchTitle": "いつでもサウナの料金（福島・飯坂温泉）｜平日60分1,200円・90分1,500円、金庫室サウナ",
     "sources": [
       {
         "label": "いつでもサウナ 公式サイト",
@@ -11615,6 +11705,7 @@ export const SAUNA_NEWS = [
     "prefecture": "石川県",
     "publishedAt": "2026-11-29",
     "slug": "shakenoko-hokuo-yoshidaya-sannoukaku-2026",
+    "searchTitle": "吉田屋山王閣の宿泊限定サウナイベントの日程｜2026年11月30日17時アウフグース、12月1日おはようロウリュ",
     "sources": [
       {
         "label": "一般社団法人加賀市観光交流機構 プレスリリース「しゃけのこ×北欧×吉田屋山王閣 加賀温泉郷の老舗旅館で新感覚サウナイベント開催！」（2026年11月16日）",
@@ -11632,6 +11723,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "gachisauna-yamagata-opening-2026",
+    "searchTitle": "本気サウナ（山形市嶋北）のオープン｜2026年12月19日、60分900円から、薪火の大型ストーブ",
     "status": "published",
     "category": "opening",
     "title": "600kgの石を薪で熱する“本気”のサウナ、山形に12月19日誕生！ 毎日先着100名に次回60分無料券",
@@ -11738,6 +11830,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "kusuriya-gokurakuyu-rakuspa-2nd-2026",
+    "searchTitle": "薬屋の湯（極楽湯・RAKU SPAのコラボ）｜2026年12月10日〜2027年1月5日、馬閃の湯は1月4〜5日",
     "status": "published",
     "category": "event",
     "title": "『薬屋のひとりごと』×極楽湯・RAKU SPA「薬屋の湯」、コラボ風呂は5種を順番に――最後は1月4〜5日の馬閃の湯",
@@ -11894,6 +11987,7 @@ export const SAUNA_NEWS = [
   },
   {
     "slug": "manyo-numazu-december-events-2026",
+    "searchTitle": "沼津・湯河原温泉 万葉の湯の12月イベント｜歳末謝恩祭、ゆず湯は2026年12月19日・20日・22日",
     "status": "published",
     "category": "event",
     "title": "歳末謝恩祭は宝くじとゆず湯で！ 万葉の湯・沼津館の12月はアロマアウフグースからビンゴ大会まで全部入り",
@@ -12000,6 +12094,7 @@ export const SAUNA_NEWS = [
   },
 {
   "slug": "kinnokame-8am-open-december-2026",
+  "searchTitle": "生姜サウナ 金の亀（赤坂）の営業時間変更｜2026年12月1日から全日8時オープン",
   "status": "published",
   "category": "event",
   "title": "朝ウナが毎日になる！ 赤坂「金の亀」が12月1日から全日8時オープン、毎朝1鍋限定で「赤サミソ」無料",
@@ -12097,6 +12192,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "spa-eas-guest-aufguss-december-2026",
+  "searchTitle": "SPA EAS（横浜）のゲストアウフグース｜2026年12月6日・13日、各日3回、参加費300円",
   "status": "published",
   "category": "event",
   "title": "熱波師2人が横浜に集結！ SPA EASのゲストアウフグースは12月6日・13日、各日3回・定員30名・参加費300円",
@@ -12203,6 +12299,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "naniwa-utopia-fukubukuro-2026",
+  "searchTitle": "なにわ健康ランド 湯〜トピアの福袋｜2026年12月1日〜2027年1月11日、湯〜トピア金券入り",
   "status": "published",
   "category": "event",
   "title": "初の「湯～トピア金券」が入った！ なにわ健康ランドの『なにけん福袋』は12月1日から1月11日まで、なくなり次第終了",
@@ -12389,6 +12486,7 @@ export const SAUNA_NEWS = [
  "prefecture": "東京都",
  "publishedAt": "2026-12-02",
  "slug": "carappo-toranomon-bath-house-renewal-2026",
+ "searchTitle": "CARAPPO 虎ノ門ヒルズのリニューアル｜2026年12月14日にBATH HOUSEへ、堀田湯×TTNE監修",
  "sources": [
   {
    "label": "株式会社ルネサンス プレスリリース「CARAPPOが温浴を目的に通うウェルビーイング拠点へ進化」（2026年12月1日発表、PR TIMES配信・時事ドットコム掲載）",
@@ -12490,6 +12588,7 @@ export const SAUNA_NEWS = [
  "prefecture": "沖縄県",
  "publishedAt": "2026-12-02",
  "slug": "okinawa-marriott-rizzan-opening-2026",
+ "searchTitle": "沖縄マリオット・リザン・リゾート＆スパのオープン｜2026年12月1日、スパ浜の湯は16時〜23時30分",
  "sources": [
   {
    "label": "マリオット・インターナショナル プレスリリース「沖縄に831室のビーチフロントリゾート『沖縄マリオット・リザン・リゾート＆スパ』を開業」（2026年12月1日発表、PR TIMES）",
@@ -12595,6 +12694,7 @@ export const SAUNA_NEWS = [
  "prefecture": "石川県",
  "publishedAt": "2026-12-02",
  "slug": "hotel-zen-wakura-spa-reveal-2027",
+ "searchTitle": "HOTEL ZEN SAUNA RESORT -和倉-のオープン時期｜2027年3月に変更、水深約140cmの水風呂",
  "sources": [
   {
    "label": "株式会社ゼン・ランド プレスリリース「能登・和倉温泉のサウナ特化型ホテル『HOTEL ZEN SAUNA RESORT -和倉-』、男女が一緒に入れる水着サウナなどSPAエリアの全貌を公開」（2026年11月26日発表）",
@@ -12609,6 +12709,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "saden-sauna-train-shimoyoshida-opening-2026",
+  "searchTitle": "サ電（SADEN）の料金と開業日｜2026年12月22日、平日2,900円・土日祝3,300円（120分）",
   "status": "published",
   "category": "opening",
   "title": "電車がサウナになった！ 引退車両を丸ごと使う「サ電（SADEN）」が12月22日に下吉田駅で開業、平日2,900円・120分制",
@@ -12710,6 +12811,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "centurion-sauna-edo-tokyo-renewal-2026",
+  "searchTitle": "ザ・センチュリオンサウナ 江戸東京のサウナ設備｜上野、2026年12月12日、最大26人のデュアルヒーター",
   "status": "published",
   "category": "renewal",
   "title": "上野で40年のサウナが「江戸下町の稽古場」に！ センチュリオンサウナ江戸東京が12月12日にリニューアル、最大26人のデュアルヒーターサウナ",
@@ -12819,6 +12921,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "totonoi-osama-2026-facility-battle",
+  "searchTitle": "ととのい王決定戦2026（サの国）｜2026年12月1日〜31日、施設対抗戦を新設、参加無料",
   "status": "published",
   "category": "event",
   "title": "推し施設を全国一にできる！ 「ととのい王決定戦 2026」が12月1日開幕、今年は施設対抗戦が新設・参加費無料",
@@ -12923,6 +13026,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "fuua-atami-tenbo-sauna-renewal-2026",
+  "searchTitle": "オーシャンスパ Fuua（熱海）展望サウナのリニューアル｜2026年12月20日、約70〜90℃に高温化",
   "status": "published",
   "category": "renewal",
   "title": "海を見ながら90℃！ 熱海Fuuaの展望サウナが12月20日に生まれ変わる、清水みさと監修・約45℃から高温化",
@@ -13028,6 +13132,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "awakamura-tateyama-opening-2026",
+  "searchTitle": "安房神邨（館山・波左間）のオープン｜2026年12月22日開業、Sea Sauna Shackから徒歩約3分",
   "status": "published",
   "category": "opening",
   "title": "古民家が「養生」の宿に！ Sea Sauna Shackのバリカラーが館山・波左間に『安房神邨』を12月22日開業",
@@ -13133,6 +13238,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "okazaki-rakunoyu-traffic-safety-2026",
+  "searchTitle": "おかざき楽の湯の交通安全フェア（岡崎警察署とコラボ）｜2026年12月1日〜25日",
   "status": "published",
   "category": "event",
   "title": "金色の湯と赤い塩！ おかざき楽の湯で岡崎警察署と「湯断大敵！交通安全フェア」、12月25日まで・6日はパトカー展示",
@@ -13243,6 +13349,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "obu-matsumoto-24th-anniversary-2026",
+  "searchTitle": "林檎の湯屋おぶ～の24周年祭（松本）｜2026年12月9日〜20日、生りんご風呂は12月10日",
   "status": "published",
   "category": "event",
   "title": "生りんご風呂は開湯日の1日だけ！ 松本「林檎の湯屋おぶ～」24周年祭は12月9日〜20日、景品総額30万円相当の大抽選会も",
@@ -13350,6 +13457,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "karinnoyu-singing-bowl-sauna-2026",
+  "searchTitle": "おふろcafé かりんの湯のシンギングボウルサウナ｜2026年12月15日、16名限定・参加無料",
   "status": "published",
   "category": "event",
   "title": "約60℃のサウナで「音を浴びる」！ おふろcafé かりんの湯「シンギングボウルサウナ」は12月15日、16名限定・参加無料",
@@ -13453,6 +13561,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "karinnoyu-yuzu-toji-buro-2026",
+  "searchTitle": "おふろcafé かりんの湯の柚子イベント｜柚子2kg持参で入館1,000円、冬至のゆず風呂は12月19〜25日",
   "status": "published",
   "category": "event",
   "title": "柚子2kgで入館料が1,000円に！ かりんの湯「柚子、ゆずってください」は12月9日・16日、冬至のゆず風呂は19日〜25日",
@@ -13651,6 +13760,7 @@ export const SAUNA_NEWS = [
   "prefecture": "栃木県",
   "publishedAt": "2026-12-06",
   "slug": "tochigi-yurutto-digital-stamp-rally-2026",
+  "searchTitle": "湯るっととちぎ デジタルスタンプラリー｜栃木14スポット、2026年12月1日〜2027年2月28日",
   "sources": [
     {
       "label": "栃木県 公式ページ「『湯るっととちぎデジタルスタンプラリー』の実施について」",
@@ -13757,6 +13867,7 @@ export const SAUNA_NEWS = [
   "prefecture": "愛知県",
   "publishedAt": "2026-12-06",
   "slug": "ozone-yunoshiro-16th-anniversary-2026",
+  "searchTitle": "大曽根温泉 湯の城の16周年イベント｜2026年12月15日は生ビール300円、回数券の特別販売",
   "sources": [
     {
       "label": "株式会社真城ホールディングス プレスリリース「大曽根温泉 湯の城が16周年」（2026年11月30日発表、PR TIMES）",
@@ -13863,6 +13974,7 @@ export const SAUNA_NEWS = [
   "prefecture": "大阪府",
   "publishedAt": "2026-12-06",
   "slug": "suisyun-hattori-yuzu-toji-2026",
+  "searchTitle": "SPA&SAUNA水春 服部緑地のゆず企画｜ゆず2kgで入浴招待券、冬至のゆず風呂は2026年12月22日",
   "sources": [
     {
       "label": "SPA&SAUNA水春 服部緑地 公式案内「『温まりすぎます あなたのゆずは』＆『冬至 ゆず風呂』」",
@@ -13880,6 +13992,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "kariyushi-kanai-sauna-opening-2027",
+  "searchTitle": "KANΛI（沖縄・恩納村のサウナ）のオープン｜2026年12月19日プレオープン、2027年1月16日グランドオープン",
   "status": "published",
   "category": "opening",
   "title": "沖縄・恩納村に県内最大級のサウナエリア「KANΛI」誕生へ！ 12月19日にプレオープン、グランドオープンは2027年1月16日",
@@ -13982,6 +14095,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "karinnoyu-premium-aufguss-yushi-mashimo-2026",
+  "searchTitle": "おふろcafe かりんの湯のPREMIUM AUFGUSS｜2026年12月13日、ユーシましも氏、参加料300円",
   "status": "published",
   "category": "event",
   "title": "ハーバルカップ王者が香取に来る！ かりんの湯「PREMIUM AUFGUSS」は12月13日、ユーシましも氏が16時・18時・20時の3回登場",
@@ -14088,6 +14202,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "nifty-onsen-annual-ranking-2026",
+  "searchTitle": "ニフティ温泉 年間ランキング2026（第21回）｜結果発表は2026年12月17日、投票は11月30日まで",
   "status": "published",
   "category": "award",
   "title": "第21回「ニフティ温泉 年間ランキング2026」は12月17日発表！ 投票は11月30日で締切、10月の注目1位は横濱スパヒルズ竜泉寺の湯",
@@ -14196,6 +14311,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "saukatsu-stamp-rally-8-tokai-2026",
+  "searchTitle": "第8回 サウ活スタンプラリー（東海71店舗）｜2026年11月1日〜2027年2月28日、3ポイントから抽選",
   "status": "published",
   "category": "event",
   "title": "東海71店舗を巡る「第8回 サウ活スタンプラリー」開催中！ 3ポイントから抽選、応募してもポイントは減らない",
@@ -14306,6 +14422,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "success-sauna-collection-ryusenji-2026",
+  "searchTitle": "サクセスサウナコレクション第4弾（竜泉寺の湯6施設）｜2026年12月7日〜2027年1月6日、5個でサウナハット",
   "status": "published",
   "category": "event",
   "title": "サウナ納めもサウナ初めも竜泉寺で！「サクセスサウナコレクション」第4弾は12月7日から6施設、スタンプ5個で特製サウナハット",
@@ -14474,6 +14591,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "tanada-sauna-kamimomi-detox-plan-2026",
+  "searchTitle": "THE TANADA SAUNA（岡山・上籾）の冬限定デトックスプラン｜2026年12月12日開始、デイユース2名12,000円から",
   "status": "published",
   "category": "event",
   "title": "棚田を見ながら柚子サウナと柚子水風呂！岡山・上籾「THE TANADA SAUNA」の冬限定デトックスプランは12月12日開始、デイユース2名12,000円から",
@@ -14577,6 +14695,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "ondo-dojo-yuzu-saitama-2026",
+  "searchTitle": "温泉道場の埼玉6店舗のゆずキャンペーン｜2026年12月11日〜18日、柚子2kgで無料招待券",
   "status": "published",
   "category": "event",
   "title": "埼玉6店舗で柚子2kgが無料招待券に！温泉道場「ゆず、ゆずってください！」は12月11日から18日、集めた柚子は冬至のゆず風呂へ",
@@ -14723,6 +14842,7 @@ export const SAUNA_NEWS = [
 ,
 {
   "slug": "aquaignis-kataoka-sauna-renewal-2026",
+  "searchTitle": "アクアイグニス片岡温泉のサウナ新設（リニューアル）｜2026年12月8日オープン、定員12名",
   "status": "published",
   "category": "renewal",
   "title": "源泉100％かけ流しに、ついにサウナができた！ アクアイグニス片岡温泉が12月8日に全面リニューアル、ikiのストーブに100kgの石",
@@ -14863,6 +14983,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "cocofuro-plus-misato-open-date-2026",
+  "searchTitle": "COCOFURO plus みさと温泉のオープン日｜2026年12月15日グランドオープン、プレオープンは大人500円",
   "status": "published",
   "category": "opening",
   "title": "開業日が決まった！「COCOFURO plus みさと温泉」は12月15日グランドオープン、プレオープンは12月13日・14日で大人500円",
@@ -14996,6 +15117,7 @@ export const SAUNA_NEWS = [
 ,
 {
   "slug": "spa-laqua-wonjungyo-christmas-2026",
+  "searchTitle": "スパ ラクーアのWonjungyoクリスマスコラボ｜2026年12月1日〜27日、館内3か所のスタンプラリー",
   "status": "published",
   "category": "event",
   "title": "サウナの後の「ご褒美」が主役！ スパ ラクーア×Wonjungyoのクリスマスコラボは12月27日まで、館内3か所のスタンプラリーも",
@@ -15128,6 +15250,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "buko-onsen-wine-toji-week-2026",
+  "searchTitle": "秩父湯元 武甲温泉のワイン湯治ウィーク（秩父ワインとコラボ）｜2026年12月11日〜22日、ドリンク各500円",
   "status": "published",
   "category": "event",
   "title": "ワインの香りでロウリュ！ 秩父湯元 武甲温泉「ワイン湯治ウィーク」は12月22日まで、限定ドリンクは各500円",
@@ -15260,6 +15383,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "gokurakuyu-yuzu-toji-2026",
+  "searchTitle": "極楽湯・RAKU SPAの冬至ゆず湯｜2026年12月22日、全国39店舗、ゆず持参で入館無料券",
   "status": "published",
   "category": "event",
   "title": "冬至のゆず湯は全国39店舗！ 極楽湯・RAKU SPA「ゆずを譲ってください」は12月20日まで、ゆず持参で入館無料券",
@@ -15390,6 +15514,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "suisyun-higashikori-renewal-2026",
+  "searchTitle": "東香里湯元水春のリニューアル｜2026年12月23日、薪サウナ「ゆらぎ」登場、平日1,050円",
   "status": "published",
   "category": "renewal",
   "title": "東香里湯元水春が12月23日にリニューアル、薪サウナ「ゆらぎ」が登場――大人の入浴は平日1,050円に",
@@ -15542,6 +15667,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "yunessun-shishi-yuzu-toji-2026",
+  "searchTitle": "箱根小涌園ユネッサンの獅子ゆず風呂｜冬至の2026年12月22日限定、獅子ゆず100個",
   "status": "published",
   "category": "event",
   "title": "約300㎡の浴槽に獅子ゆず100個！ 箱根小涌園ユネッサン、冬至12月22日限定で獅子ゆず風呂＆森の湯ゆず湯を同時開催",
@@ -15679,6 +15805,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "mizuhanoyu-tenkawa-renewal-2026",
+  "searchTitle": "天川薬湯センター みずはの湯のリニューアル｜2026年12月4日オープン、入浴料は大人800円",
   "status": "published",
   "category": "renewal",
   "title": "薬湯露天とハーブサウナが帰ってきた！ 天川薬湯センターみずはの湯、12月4日にリニューアルオープン",
@@ -15789,6 +15916,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "spametsa-otaka-renewal-price-2026",
+  "searchTitle": "スパメッツァおおたか竜泉寺の湯のリニューアル｜12月26日オープン、新料金は平日1,200円",
   "status": "published",
   "category": "renewal",
   "title": "12日間休んで生まれ変わる！ スパメッツァおおたか竜泉寺の湯、12月26日リニューアルオープン――新料金は平日1,200円",
@@ -15923,6 +16051,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "fit-easy-ichigaya-opening-2027",
+  "searchTitle": "FIT-EASY 市ヶ谷店のオープン｜2027年1月12日、月会費8,778円、個室サウナと個室岩盤浴",
   "status": "published",
   "category": "opening",
   "title": "個室サウナと個室岩盤浴が都内初そろい踏み！ FIT-EASY市ヶ谷店、2027年1月12日グランドオープン――プレオープンは12月18日から",
@@ -16053,6 +16182,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "sugoi-magma-sauna-yoyogi-opening-2027",
+  "searchTitle": "スゴイマグマサウナ 代々木駅前店のオープン｜2027年2月予定、代々木駅から徒歩1分",
   "status": "published",
   "category": "opening",
   "title": "富士山の溶岩×霧の新マグマ室！ 「スゴイマグマサウナ」1号店が代々木駅徒歩1分に2027年2月オープン予定",
@@ -16183,6 +16313,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "oiden-toyota-18th-anniversary-2026",
+  "searchTitle": "豊田挙母温泉 おいでんの湯の18周年創業祭｜2026年12月10〜13日、回数券特売は12月27日まで",
   "status": "published",
   "category": "event",
   "title": "5人に1人当たる総額150万円の大抽選会！ 豊田挙母温泉おいでんの湯、18周年創業祭は12月13日まで、回数券特売は27日まで",
@@ -16307,6 +16438,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "okazaki-rakunoyu-yuzu-recruit-2026",
+  "searchTitle": "おかざき楽の湯のゆず募集｜2026年12月14〜20日、3kgで入泉招待券、ゆず湯は21〜23日",
   "status": "published",
   "category": "event",
   "title": "ゆず3kgで入泉招待券がもらえる！ おかざき楽の湯、ゆず湯のゆず募集は12月14日から20日まで、ゆず湯本番は21日から3日間",
@@ -16428,6 +16560,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "kamakura-hotel-tea-sauna-winter-2027",
+  "searchTitle": "KAMAKURA HOTELの貸切茶室サウナ｜宿泊者限定、2027年1月1日〜2月28日は3,000円から",
   "status": "published",
   "category": "event",
   "title": "新年は鎌倉で緑茶ロウリュのサウナ初め！ KAMAKURA HOTEL「貸切茶室サウナ」が2027年1月・2月は3,000円から、宿泊者限定",
@@ -16541,6 +16674,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "sengenyu-ekoda-renewal-open-2026",
+  "searchTitle": "浅間湯（江古田の銭湯）がリニューアル｜2026年12月12日オープン、セルフロウリュ対応のサウナ",
   "status": "published",
   "category": "renewal",
   "title": "約100年の江古田の銭湯が復活！ 浅間湯、12月12日にリニューアルオープン――メトス製ヒーターでセルフロウリュ、クラウドファンディングは181人・168万円",
@@ -16661,6 +16795,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "ooarai-sauna-terrace-opening-2027",
+  "searchTitle": "大洗サウナテラス（大洗パークホテル）のオープン｜2027年5月14日予定、日帰り平日2,500円",
   "status": "published",
   "category": "opening",
   "title": "客船気分で巡るサウナが大洗に！ 大洗サウナテラス、2027年5月14日オープン――サウナ3種・水風呂3種、日帰り平日2,500円で手ぶらOK",
@@ -16780,6 +16915,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "rakuten-stay-villa-furano-opening-2026",
+  "searchTitle": "Rakuten STAY VILLA 富良野のオープン｜2026年12月10日、サウナ付き客室あり、1室39,600円から",
   "status": "published",
   "category": "opening",
   "title": "全室100平米超のヴィラにサウナ付き客室！ Rakuten STAY VILLA 富良野、12月10日にグランドオープン――道内3施設目、1室39,600円から",
@@ -16900,6 +17036,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "karinnoyu-countdown-aufguss-2026",
+  "searchTitle": "おふろcafé かりんの湯の年末年始の営業｜大晦日は翌朝5時まで、23時30分からカウントダウンアウフグース",
   "status": "published",
   "category": "event",
   "title": "熱波で年越し！ おふろcafé かりんの湯、大晦日は翌朝5時まで営業――カウントダウンアウフグースは23時30分から、深夜料金は2,000円",
@@ -17021,6 +17158,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "livemax-echigoyuzawa-renewal-2026",
+  "searchTitle": "リブマックスリゾート越後湯沢のリニューアル｜2026年12月19日、日帰り温泉開始、バレルサウナ新設",
   "status": "published",
   "category": "renewal",
   "title": "日帰り温泉が12月19日スタート！ リブマックスリゾート越後湯沢がリニューアルオープン――セルフロウリュの新設サウナとバレルサウナで雪見のととのい",
@@ -17150,6 +17288,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "kawayu-senninburo-winter-2026",
+  "searchTitle": "川湯温泉の仙人風呂｜2026年12月1日〜2月末、入浴料は無料、水着で入る大露天風呂",
   "status": "published",
   "category": "event",
   "title": "川そのものが湯船！ 川湯温泉の冬の風物詩「仙人風呂」が12月1日にオープン――73℃の源泉を清流で40℃前後に、水着で入る大露天風呂",
@@ -17279,6 +17418,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "mimata-onsen-ururu-opening-2026",
+  "searchTitle": "美又温泉うるる（島根・浜田市）のオープン｜2026年12月20日、貸切風呂3室とサウナ",
   "status": "published",
   "category": "opening",
   "title": "「美肌の湯」に待望の新外湯！ 美又温泉うるる、12月20日にオープン――56年の歴史を継ぐ日帰り施設にフィンランド式サウナと貸切風呂3室",
@@ -17512,6 +17652,7 @@ export const SAUNA_NEWS = [
   "prefecture": "山梨県",
   "publishedAt": "2026-12-16",
   "slug": "fuji-yurari-yuzu-toji-2026",
+  "searchTitle": "富士眺望の湯ゆらりのゆず湯｜2026年12月22日と26日の2日限定、パノラマ風呂",
   "sources": [
     {
       "label": "富士観光開発「富士眺望の湯ゆらりにて12月22日・26日限定で『ゆず湯』を開催」（運営会社の公式発表、2026年12月14日）",
@@ -17650,6 +17791,7 @@ export const SAUNA_NEWS = [
   "prefecture": "岡山県",
   "publishedAt": "2026-12-16",
   "slug": "yamakou-reborn-2026-sauna-2027",
+  "searchTitle": "瀬戸大橋温泉 やま幸のリニューアル「Re-Born 2026」｜全8項目が完成、2027年春にオートロウリュ導入",
   "sources": [
     {
       "label": "山本幸株式会社プレスリリース「瀬戸大橋温泉やま幸『Re-Born 2026』の全8つのアップデートが順次完成」（PR TIMES、2026年12月8日配信）",
@@ -17773,6 +17915,7 @@ export const SAUNA_NEWS = [
   "prefecture": "埼玉県",
   "publishedAt": "2026-12-16",
   "slug": "buko-onsen-omotenashi-week-2026",
+  "searchTitle": "秩父湯元 武甲温泉の感謝のおもてなし週間｜2026年12月25日〜31日、三助の背中流し",
   "sources": [
     {
       "label": "株式会社ONDOホールディングス／温泉道場プレスリリース「温泉総選挙2026で秩父温泉郷が『おもてなし部門』で1位になったことを記念して、武甲温泉で感謝イベントを実施します」（時事ドットコム配信、2026年12月15日）",
@@ -17906,6 +18049,7 @@ export const SAUNA_NEWS = [
   "prefecture": "群馬県",
   "publishedAt": "2026-12-17",
   "slug": "mizunuma-village-thanks-festival-2027",
+  "searchTitle": "水沼ヴィレッジ（桐生市）の感謝祭｜2027年1月4日〜3月31日、日帰りサウナ全5種が1,000円引き",
   "sources": [
     {
       "label": "株式会社ホットランドホールディングスのプレスリリース「日帰りサウナ全5種が1,000円引き！楽天トラベルのグランピング高評価ランキング第1位獲得を記念し『水沼ヴィレッジ感謝祭』を開催！」（PR TIMES、2026年12月16日配信）",
@@ -18033,6 +18177,7 @@ export const SAUNA_NEWS = [
   "prefecture": "東京都",
   "publishedAt": "2026-12-17",
   "slug": "yue-hatsuyumoude-2027",
+  "searchTitle": "曙湯・しずのゆの初湯詣（年始企画）｜2027年1月1日〜3日はおみくじでタオル、ゆみくじは7日まで",
   "sources": [
     {
       "label": "株式会社yueのプレスリリース「初詣、初日の出、そして『初湯詣』。」（PR TIMES、2026年12月14日配信）",
@@ -18162,6 +18307,7 @@ export const SAUNA_NEWS = [
   "prefecture": "京都府",
   "publishedAt": "2026-12-17",
   "slug": "choyo-yuzu-toji-2026",
+  "searchTitle": "壬生温泉 はなの湯・ほたるの湯・つばきの湯のゆず募集｜2026年12月16日・17日、3kgで招待券",
   "sources": [
     {
       "label": "朝陽物産株式会社のプレスリリース「捨てられるかもしれない『ゆず』に、もう一度活躍の場を。朝陽物産が地域と取り組む冬至のゆず湯プロジェクト」（PR TIMES原文、産経ニュース配信）",
@@ -18292,6 +18438,7 @@ export const SAUNA_NEWS = [
   "prefecture": "新潟県",
   "publishedAt": "2026-12-18",
   "slug": "naspa-new-year-hatsuyu-2027",
+  "searchTitle": "NASPAニューオータニの年末年始（初湯）｜2027年1月1日・2日、元日朝のおとそは無料",
   "sources": [
     {
       "label": "NASPAニューオータニ（越後湯沢リゾートホテル）公式サイト「2026-2027 お正月イベント」",
@@ -18422,6 +18569,7 @@ export const SAUNA_NEWS = [
   "prefecture": "埼玉県",
   "publishedAt": "2026-12-18",
   "slug": "rilakkuma-ofurocafe-collab-2027",
+  "searchTitle": "おふろcafé×リラックマのコラボ｜2027年1月8日〜4月4日、全国12店舗",
   "sources": [
     {
       "label": "サンエックス株式会社のプレスリリース「リラックマ × おふろcafé コラボレーションイベント『おふろあがりのごゆるりタイム 2027』が1月8日（金）からスタート！」（PR TIMES、2026年12月17日配信）",
@@ -18440,6 +18588,7 @@ export const SAUNA_NEWS = [
 ,
 {
   "slug": "nifty-onsen-annual-ranking-2026-result",
+  "searchTitle": "ニフティ温泉 年間ランキング2026の結果｜全国1位は竜泉寺の湯 草加谷塚店、殿堂入りはSPA-HERBS",
   "status": "published",
   "category": "award",
   "prefecture": "埼玉県",
@@ -18564,6 +18713,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "carappo-gym-bath-house-renewal-2026",
+  "searchTitle": "CARAPPO GYM & BATH HOUSE（虎ノ門ヒルズ）の料金｜限定50名のメンバー、入会金33,000円・月会費28,000円",
   "status": "published",
   "category": "renewal",
   "prefecture": "東京都",
@@ -18661,6 +18811,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "ofuro-no-osama-machida-renewal-2026",
+  "searchTitle": "おふろの王様 町田店のリニューアル｜2026年12月21日、キングスサウナと冷浴SISU COOLING",
   "status": "published",
   "category": "renewal",
   "prefecture": "神奈川県",
@@ -18762,6 +18913,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "goodsauna-sapporo-yuzu-campaign-2026",
+  "searchTitle": "goodsauna & spa SAPPOROのゆずキャンペーン｜2026年12月14日〜20日、ゆずロウリュは週末3日間",
   "status": "published",
   "category": "event",
   "prefecture": "北海道",
@@ -18859,6 +19011,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "ofurocafe-bijinyu-renewal-2026",
+  "searchTitle": "おふろcafe bijinyuのリニューアル｜2026年12月16日オープン、ボードゲーム約70種とDAZN導入",
   "status": "published",
   "category": "renewal",
   "prefecture": "静岡県",
@@ -18957,6 +19110,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "yunohana-island-renewal-2026",
+  "searchTitle": "湯の華アイランド（可児・湯の華温泉）のリニューアル｜2026年12月16日、男湯にバレルサウナ2基",
   "status": "published",
   "category": "renewal",
   "prefecture": "岐阜県",
@@ -19055,6 +19209,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "hotel-ichinose-sauna-renewal-2026",
+  "searchTitle": "ホテル一乃瀬（志賀高原）の大浴場リニューアル｜2026年12月、ロウリュサウナと貸切檜風呂を新設",
   "status": "published",
   "category": "renewal",
   "prefecture": "長野県",
@@ -19153,6 +19308,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "kinnokame-santa-festival-2026",
+  "searchTitle": "生姜サウナ 金の亀（赤坂）のクリスマスイベント｜2026年12月21〜25日、ガチャ1回3,700円",
   "status": "published",
   "category": "event",
   "prefecture": "東京都",
@@ -19248,6 +19404,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "spa-eas-daiku-aufguss-2026",
+  "searchTitle": "SPA EAS（横浜）の第九アウフグース｜2026年12月28日・31日、フルート熱波師ヨシカワ、各回30名",
   "status": "published",
   "category": "event",
   "prefecture": "神奈川県",
@@ -19350,6 +19507,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "karinnoyu-shinshun-garapon-2027",
+  "searchTitle": "おふろcafé かりんの湯の新春ガラポン｜2027年1月1日〜3日、1回1,000円、1等は金券10,000円分",
   "status": "published",
   "category": "event",
   "prefecture": "千葉県",
@@ -19453,6 +19611,7 @@ export const SAUNA_NEWS = [
 
 {
   "slug": "kobe-sauna-yuzuyu-2026",
+  "searchTitle": "神戸サウナ＆スパのゆず湯｜2026年12月20日〜22日、ゆず3,000個を使用",
   "status": "published",
   "category": "event",
   "prefecture": "兵庫県",
@@ -19547,6 +19706,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "machida-okurayu-yuzuyu-2026",
+  "searchTitle": "大蔵湯（町田の銭湯）のゆず湯｜2026年12月22日16時から、入浴料は大人600円",
   "status": "published",
   "category": "event",
   "prefecture": "東京都",
@@ -19645,6 +19805,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "narakenkoland-naraneppa-december-2026",
+  "searchTitle": "奈良健康ランドのナラ熱波（2026年12月）｜25日はMerry Aufguss、大晦日は23時55分からカウントダウン",
   "status": "published",
   "category": "event",
   "prefecture": "奈良県",
@@ -19740,6 +19901,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "fuua-panoramic-sauna-renewal-2026",
+  "searchTitle": "オーシャンスパ Fuuaの展望サウナ料金改定｜2026年12月20日から土日祝の割増は大人550円",
   "status": "published",
   "category": "renewal",
   "title": "海を見ながら約90℃！ 熱海「オーシャンスパ Fuua」の展望サウナが12月20日にリニューアルオープン――清水みさと監修、オートロウリュと専用BGMが新登場",
@@ -19838,6 +20000,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "yunowa-ishinomaki-opening-2026",
+  "searchTitle": "ゆ～とぴあ温泉 YU NO WA（石巻）のオープン｜2026年12月26日、旧元気の湯に新サウナ2種",
   "status": "published",
   "category": "opening",
   "title": "石巻に「JUNGLE」と「FOREST」、2つの新サウナ誕生！ 「ゆ～とぴあ温泉 YU NO WA -湯の輪-」が12月26日にグランドオープン",
@@ -19937,6 +20100,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "makkari-onsen-renewal-2026",
+  "searchTitle": "まっかり温泉（北海道真狩村）のリニューアル｜2026年12月24日11時、入館料は大人600円",
   "status": "published",
   "category": "renewal",
   "title": "羊蹄山を望む源泉かけ流しが帰ってくる！ 北海道・まっかり温泉が12月24日11時にリニューアルオープン――男性浴室にサウナ棟を増築、女性サウナも改装",
@@ -20043,6 +20207,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "akebono-no-sauna-opening-2027",
+  "searchTitle": "akebono no shop and sauna（会津坂下）のオープン｜2027年1月14日、曙酒造のサウナ、60分2,000円から",
   "status": "published",
   "category": "opening",
   "title": "酒蔵にサウナが誕生！ 福島・会津坂下の曙酒造「akebono no shop and sauna」が2027年1月14日にオープン――水風呂は酒を搾った「槽」の再利用、仕込み水と同じ地下70mの地下水",
@@ -20142,6 +20307,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "urban-qua-overnight-newyear-2026",
+  "searchTitle": "天然温泉アーバンクアの年末年始の営業｜2026年12月25日〜2027年1月3日オーバーナイト、大晦日は24時間",
   "status": "published",
   "category": "event",
   "title": "名古屋で朝まで「サウナ納め」！ 天然温泉アーバンクアが12月25日から10日間連続オーバーナイト営業、大晦日は深夜料金なしの24時間入泉",
@@ -20244,6 +20410,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "hareniwa-newyear-events-2026",
+  "searchTitle": "おふろcafé ハレニワの湯の年末年始イベント｜2026年12月26日〜2027年1月3日、休まず営業",
   "status": "published",
   "category": "event",
   "title": "年越しはおふろでカウントダウン！ おふろcafé ハレニワの湯が12月26日〜1月3日に年末年始イベント――元日は日本酒風呂と新春朝熱波、餅つき、ビンゴまで",
@@ -20347,6 +20514,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "utatane-newyear-events-2026",
+  "searchTitle": "おふろcafe utataneの年末年始イベント｜2026年12月26日〜2027年1月3日、大晦日は108回の熱波",
   "status": "published",
   "category": "event",
   "title": "お年玉は湯船で受け取る！ おふろcafe utataneの年末年始イベントは12月26日〜1月3日、大晦日は108回の年納め熱波とカウントダウン",
@@ -20450,6 +20618,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "kanai-okinawa-grand-open-2027",
+  "searchTitle": "KANΛI（沖縄・恩納村）のサウナ4種と料金｜営業12時〜21時の3部制、ビジター2,000円",
   "status": "published",
   "category": "opening",
   "title": "沖縄に「サウナの目的地」が誕生！ 恩納村のKANΛI（カナイ）は4つのサウナで2027年1月16日グランドオープン、プレオープンは12月19日から",
@@ -20552,6 +20721,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "seagaia-shingetsu-renewal-2027",
+  "searchTitle": "松泉宮「新月」（宮崎シーガイア）のリニューアル｜2027年2月1日オープン、ヒノキ座面のサウナ",
   "status": "published",
   "category": "renewal",
   "title": "男女の壁を取り払い79名の大空間へ！ 宮崎シーガイア松泉宮「新月」が2027年2月1日にリニューアルオープン、ヒノキ座面のオートロウリュサウナも新設",
@@ -20654,6 +20824,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "safi-spa-maiko-newyear-events-2026",
+  "searchTitle": "さふぃスパ舞子の年末年始営業｜2026年12月30日〜2027年1月3日、元日は平日料金2,750円",
   "status": "published",
   "category": "event",
   "title": "年越しはカウントダウンアウフグースで！ さふぃスパ舞子の年末年始は12月30日〜1月3日、大晦日は翌1時まで営業で元日は平日料金2,750円のまま時間無制限",
@@ -20752,6 +20923,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "ogaki-yunoshiro-newyear-2027",
+  "searchTitle": "大垣天然温泉 湯の城の新春企画｜2027年1月1日、先着1,500名に干支タオル、豚汁150名無料",
   "status": "published",
   "category": "event",
   "title": "元日の初湯で先着1,500名に干支タオル！ 大垣天然温泉 湯の城の2027年新春企画は豚汁150名無料振る舞いと、1月11日までの「年明け麺フェア」",
@@ -20850,6 +21022,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "nengajo-buro-2027",
+  "searchTitle": "年賀状風呂（玉川温泉ほか全国27施設）｜2027年1月1日〜11日、ヒノキの入浴木を湯船に",
   "status": "published",
   "category": "event",
   "title": "湯船に浮かぶのはヒノキの年賀状！ 全国27施設の「年賀状風呂」は2027年1月1日〜11日、玉川温泉発の手書きの挨拶が1都1道10県に広がる",
@@ -20946,6 +21119,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "spa-eas-sauna-stretch-2026",
+  "searchTitle": "SPA EAS（横浜）のととのいサウナストレッチ｜2026年12月16日開始、毎日11時と19時、各回12名",
   "status": "published",
   "category": "event",
   "title": "サウナの中で体を動かす新習慣！ 横浜天然温泉SPA EASの「ととのいサウナストレッチ」は12月16日から毎日2回、男女共用イマーシアで約10分のストレッチとアロマ蒸気浴",
@@ -21066,6 +21240,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "kyoryu-oyado-renewal-2026",
+  "searchTitle": "恐竜のお宿＆SPA（勝山）のリニューアル｜2026年12月26日、大広間に半個室4区画とツイン2室",
   "status": "published",
   "category": "renewal",
   "title": "大広間が「恐竜の隠れ家」に変身！ 勝山「日帰り天然温泉 恐竜のお宿＆SPA」が12月26日にリニューアル、半個室4区画とツインルーム2室で泊まれる温泉になった",
@@ -21195,6 +21370,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "tokyo-sento-newyear-hours-2027",
+  "searchTitle": "東京の銭湯の年末年始営業｜港区は2027年1月1日休み・2日朝湯、江戸川区は元日全休",
   "status": "published",
   "category": "event",
   "title": "東京の銭湯の初湯は「何日に開くか」が全て違う！ 港区は全館が元日休みで1月2日に朝湯、江戸川区は大みそか21軒営業・元日全休・2日は22軒が朝湯中心の特別営業",
@@ -21327,6 +21503,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "yokohama-spa-newyear-hours-2027",
+  "searchTitle": "横浜の温浴施設の年末年始営業2026-27｜スカイスパと万葉倶楽部は元日も営業",
   "status": "published",
   "category": "event",
   "title": "横浜の年末年始営業2026-27：スカイスパと万葉倶楽部は元日も営業、新横浜BlueOceanは1月5日朝9時まで休み",
@@ -21504,6 +21681,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "osaka-spa-newyear-hours-2027",
+  "searchTitle": "大阪の温浴施設の年末年始営業2026-27｜日之出湯は年越しオールナイト、水春は朝6時から",
   "status": "published",
   "category": "event",
   "title": "大阪の年末年始営業2026-27：日之出湯は初の年越しオールナイト、水春4館は朝6時から朝風呂",
@@ -21677,6 +21855,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "sento-price-2027-kyoto-niigata-gunma",
+  "searchTitle": "銭湯の入浴料金改定（京都・新潟・群馬）｜2027年1月1日から、京都は大人580円、新潟・群馬は550円",
   "status": "published",
   "category": "event",
   "title": "銭湯の入浴料金が2027年1月1日に改定：京都は大人580円、新潟と群馬は550円に",
@@ -21830,6 +22009,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "spa-herbs-january-events-2027",
+  "searchTitle": "美楽温泉 SPA-HERBSの2027年1月イベント｜新春抽選会は1月1日〜11日、大寒撃退祭りは18日〜22日",
   "status": "published",
   "category": "event",
   "title": "新春ガラポンは1万円以上で1回、大寒の5日間はサウナ室を2℃アップ！ 美楽温泉 SPA-HERBSの1月イベント",
@@ -21957,6 +22137,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "tonbo-no-yu-sauna-day-2027",
+  "searchTitle": "星野温泉 トンボの湯のサウナDAY｜2027年2月12日・13日、6,000円でウィスキングとトークショー",
   "status": "published",
   "category": "event",
   "title": "ウィスキングとトークショー付き6,000円！ 星野温泉 トンボの湯のサウナDAYは2027年2月12・13日",
@@ -22075,6 +22256,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "fuua-special-guest-aufguss-2027",
+  "searchTitle": "オーシャンスパ Fuuaのゲストアウフグース｜2027年1月9日・23日、入館料のみで参加",
   "status": "published",
   "category": "event",
   "title": "ゲスト熱波師の熱波が入館料のみで！ 熱海Fuuaの展望サウナで2027年1月9日・23日に開催",
@@ -22203,6 +22385,7 @@ export const SAUNA_NEWS = [
 },
 {
   "slug": "aichi-spa-newyear-hours-2027",
+  "searchTitle": "愛知の温浴施設の年末年始の営業時間と料金2026-27｜安城コロナの湯は12月26日〜1月5日、大人1,300円",
   "status": "published",
   "category": "event",
   "title": "名古屋・愛知の年末年始 サウナ料金と営業時間2026-27：安城・半田コロナの湯は7時から、岡崎楽の湯は1月5日まで",

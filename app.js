@@ -10174,7 +10174,7 @@ function trackPageView() {
 
 function getNewsMetaTags(article) {
   return {
-    title: `${article.title} | サウニュ〜`,
+    title: `${article.searchTitle || article.title} | サウニュ〜`,
     description: String(article.lead || "").slice(0, 180),
   };
 }

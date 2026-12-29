@@ -618,7 +618,7 @@ await emitStaticRoute("/news/", "サウナニュース【サウニュ〜】新�
 for (const article of PUBLISHED_NEWS) {
   const heroUrl = `${APP_URL}/assets/news/${article.slug}-hero.webp`;
   await emitPage(`/news/${article.slug}/`, {
-    ...pageMeta(newsPageTitle(article.title), newsDescription(article)),
+    ...pageMeta(newsPageTitle(article.searchTitle || article.title), newsDescription(article)),
     lastmod: article.updatedAt,
     type: "article",
     image: `${APP_URL}/assets/news/${article.slug}-og.png`,
