@@ -1126,5 +1126,23 @@
     "og": "/assets/news/sapporo-hokkaido-spa-sauna-newyear-hours-2027-og.png",
     "thumb": "/assets/news/sapporo-hokkaido-spa-sauna-newyear-hours-2027-thumb.webp",
     "generatedAt": "2026-12-29"
+  },
+  "ryusenji-newyear-prices-2027": {
+    "hero": "/assets/news/ryusenji-newyear-prices-2027-hero.webp",
+    "og": "/assets/news/ryusenji-newyear-prices-2027-og.png",
+    "thumb": "/assets/news/ryusenji-newyear-prices-2027-thumb.webp",
+    "generatedAt": "2026-12-30"
+  },
+  "sauna-events-january-2027-schedule": {
+    "hero": "/assets/news/sauna-events-january-2027-schedule-hero.webp",
+    "og": "/assets/news/sauna-events-january-2027-schedule-og.png",
+    "thumb": "/assets/news/sauna-events-january-2027-schedule-thumb.webp",
+    "generatedAt": "2026-12-30"
+  },
+  "sauna-fukubukuro-hatsuuri-2027": {
+    "hero": "/assets/news/sauna-fukubukuro-hatsuuri-2027-hero.webp",
+    "og": "/assets/news/sauna-fukubukuro-hatsuuri-2027-og.png",
+    "thumb": "/assets/news/sauna-fukubukuro-hatsuuri-2027-thumb.webp",
+    "generatedAt": "2026-12-30"
   }
 }
