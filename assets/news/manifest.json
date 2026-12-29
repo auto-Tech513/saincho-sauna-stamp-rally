@@ -1144,5 +1144,23 @@
     "og": "/assets/news/sauna-fukubukuro-hatsuuri-2027-og.png",
     "thumb": "/assets/news/sauna-fukubukuro-hatsuuri-2027-thumb.webp",
     "generatedAt": "2026-12-30"
+  },
+  "hiroshima-okayama-hokuriku-nagano-newyear-hours-2027": {
+    "hero": "/assets/news/hiroshima-okayama-hokuriku-nagano-newyear-hours-2027-hero.webp",
+    "og": "/assets/news/hiroshima-okayama-hokuriku-nagano-newyear-hours-2027-og.png",
+    "thumb": "/assets/news/hiroshima-okayama-hokuriku-nagano-newyear-hours-2027-thumb.webp",
+    "generatedAt": "2026-12-30"
+  },
+  "miyagi-kitakanto-spa-sauna-newyear-hours-2027": {
+    "hero": "/assets/news/miyagi-kitakanto-spa-sauna-newyear-hours-2027-hero.webp",
+    "og": "/assets/news/miyagi-kitakanto-spa-sauna-newyear-hours-2027-og.png",
+    "thumb": "/assets/news/miyagi-kitakanto-spa-sauna-newyear-hours-2027-thumb.webp",
+    "generatedAt": "2026-12-30"
+  },
+  "shizuoka-gifu-mie-spa-sauna-newyear-hours-2027": {
+    "hero": "/assets/news/shizuoka-gifu-mie-spa-sauna-newyear-hours-2027-hero.webp",
+    "og": "/assets/news/shizuoka-gifu-mie-spa-sauna-newyear-hours-2027-og.png",
+    "thumb": "/assets/news/shizuoka-gifu-mie-spa-sauna-newyear-hours-2027-thumb.webp",
+    "generatedAt": "2026-12-30"
   }
 }
