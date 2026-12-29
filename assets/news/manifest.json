@@ -1114,5 +1114,17 @@
     "og": "/assets/news/tokyo-spa-sauna-newyear-hours-2027-og.png",
     "thumb": "/assets/news/tokyo-spa-sauna-newyear-hours-2027-thumb.webp",
     "generatedAt": "2026-12-29"
+  },
+  "fukuoka-kyushu-spa-sauna-newyear-hours-2027": {
+    "hero": "/assets/news/fukuoka-kyushu-spa-sauna-newyear-hours-2027-hero.webp",
+    "og": "/assets/news/fukuoka-kyushu-spa-sauna-newyear-hours-2027-og.png",
+    "thumb": "/assets/news/fukuoka-kyushu-spa-sauna-newyear-hours-2027-thumb.webp",
+    "generatedAt": "2026-12-29"
+  },
+  "sapporo-hokkaido-spa-sauna-newyear-hours-2027": {
+    "hero": "/assets/news/sapporo-hokkaido-spa-sauna-newyear-hours-2027-hero.webp",
+    "og": "/assets/news/sapporo-hokkaido-spa-sauna-newyear-hours-2027-og.png",
+    "thumb": "/assets/news/sapporo-hokkaido-spa-sauna-newyear-hours-2027-thumb.webp",
+    "generatedAt": "2026-12-29"
   }
 }
