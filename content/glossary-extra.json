@@ -216,6 +216,15 @@
     "checked": "2026-12-30"
   },
   {
+    "term": "非常用照明",
+    "reading": "ひじょうようしょうめい",
+    "category": "設備",
+    "definition": "停電時に自動で点灯し、避難を助けるための照明装置です。非常灯とも呼ばれます。一定時間点灯を続けられる予備電源を備えることが求められています。",
+    "sourceName": "大田区「非常用の照明装置について」",
+    "sourceUrl": "https://www.city.ota.tokyo.jp/seikatsu/sumaimachinami/kenchiku/emergency_lights_unit.html",
+    "checked": "2026-12-30"
+  },
+  {
     "term": "モルジュ",
     "reading": "もるじゅ",
     "category": "設備",
@@ -828,12 +837,84 @@
     "checked": "2026-12-30"
   },
   {
+    "term": "一般細菌",
+    "reading": "いっぱんさいきん",
+    "category": "制度と決まり",
+    "definition": "水質基準項目の一つで、検水に形成される細菌の集落数によって水の衛生状態を示します。水質検査で確かめられる、水道水の基準の項目です。",
+    "sourceName": "環境省「水質基準項目と基準値（52項目）」",
+    "sourceUrl": "https://www.env.go.jp/water/water_supply/kijun/kijunchi.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "乙種消防設備士",
+    "reading": "おつしゅしょうぼうせつびし",
+    "category": "制度と決まり",
+    "definition": "消防設備士の区分の一つで、消防用設備等の整備と点検のみを行えます。工事はできません。甲種との違いは、工事を行えるかどうかです。",
+    "sourceName": "千葉県「消防設備士試験について」",
+    "sourceUrl": "https://www.pref.chiba.lg.jp/shoubou/shikaku/syoubousetsubishi.html",
+    "checked": "2026-12-30"
+  },
+  {
     "term": "温泉法",
     "reading": "おんせんほう",
     "category": "制度と決まり",
     "definition": "温泉の保護や適正な利用、採取に伴う災害防止などを定めた法律です。温泉施設では、温泉の利用許可や成分・禁忌症の掲示に関わります。",
     "sourceName": "環境省「温泉法の概要」",
     "sourceUrl": "https://www.env.go.jp/nature/onsen/outline/",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "温泉利用施設",
+    "reading": "おんせんりようしせつ",
+    "category": "制度と決まり",
+    "definition": "温泉を浴用などに利用する施設のことです。公共の浴用に供する場合は、環境省が定める設備構造等の基準が適用されます。",
+    "sourceName": "環境省「「公共の浴用に供する場合の温泉利用施設の設備構造等に関する基準」について」",
+    "sourceUrl": "https://www.env.go.jp/press/6885.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "オーシスト",
+    "reading": "おーしすと",
+    "category": "制度と決まり",
+    "definition": "クリプトスポリジウムが消化管で増えて形成され、糞便とともに体外に排出される殻に包まれた形態です。この状態で排出されるため、感染源になります。",
+    "sourceName": "千葉県「クリプトスポリジウム等」",
+    "sourceUrl": "https://www.pref.chiba.lg.jp/eiken/eiseikenkyuu/seikatsu/kryptos.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "感知器",
+    "reading": "かんちき",
+    "category": "制度と決まり",
+    "definition": "廊下や居室などに設置され、火災で発生する熱や煙を感知すると、受信機に信号を送って火災の発生を知らせる機器です。人がボタンを押して知らせる発信機と違い、自動で感知する点が特徴です。",
+    "sourceName": "相模原市「自動火災報知設備について」",
+    "sourceUrl": "https://www.city.sagamihara.kanagawa.jp/kurashi/1026529/shobo/kasaiyobo/1008896/1025099.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "管理権原者",
+    "reading": "かんりけんげんしゃ",
+    "category": "制度と決まり",
+    "definition": "建物や施設を管理する権限をもつ人のことです。防火管理の責任を負い、複数の管理権原者がいる建物では、協議して統括防火管理者を選任します。",
+    "sourceName": "東京消防庁「～消防法第8条の2　統括防火・防災管理者制度～」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/lfe/office_adv/toukatsu/index.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "クリプトスポリジウム",
+    "reading": "くりぷとすぽりじうむ",
+    "category": "制度と決まり",
+    "definition": "ヒトを含む哺乳動物の消化管に寄生する原虫です。塩素消毒に強い耐性があり、飲料水の汚染で問題になる原虫の一つです。",
+    "sourceName": "千葉県「クリプトスポリジウム等」",
+    "sourceUrl": "https://www.pref.chiba.lg.jp/eiken/eiseikenkyuu/seikatsu/kryptos.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "クーリング・オフ",
+    "reading": "くーりんぐ・おふ",
+    "category": "制度と決まり",
+    "definition": "一定の期間内であれば、契約の申し込みを撤回したり、契約を解除したりできる制度です。契約の種類によって期間や対象が異なるため、利用前に確かめる必要があります。",
+    "sourceName": "国民生活センター「クーリング・オフ」",
+    "sourceUrl": "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html",
     "checked": "2026-12-30"
   },
   {
@@ -846,12 +927,183 @@
     "checked": "2026-12-30"
   },
   {
+    "term": "甲種消防設備士",
+    "reading": "こうしゅしょうぼうせつびし",
+    "category": "制度と決まり",
+    "definition": "消防設備士の区分の一つで、消防用設備等の工事、整備、点検を行えます。特類の資格者は、特殊消防用設備等も対象になります。乙種は整備と点検に限られます。",
+    "sourceName": "千葉県「消防設備士試験について」",
+    "sourceUrl": "https://www.pref.chiba.lg.jp/shoubou/shikaku/syoubousetsubishi.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "公正競争規約",
+    "reading": "こうせいきょうそうきやく",
+    "category": "制度と決まり",
+    "definition": "景品表示法第36条に基づく協定または規約で、事業者や事業者団体が、公正取引委員会と消費者庁長官の認定を受けて、表示や景品類に関する事項を自主的に設定するルールです。法律の規制とは違い、業界が自主的に定めるルールである点が特徴です。",
+    "sourceName": "消費者庁「公正競争規約」",
+    "sourceUrl": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/fair_competition_code/",
+    "checked": "2026-12-30"
+  },
+  {
     "term": "国民保養温泉地",
     "reading": "こくみんほようおんせんち",
     "category": "制度と決まり",
     "definition": "温泉法に基づき、国民の保健休養に重要な役割を果たす温泉地として環境大臣が指定する地域です。利用源泉が療養泉であることなどが選定の条件の一つになっています。",
     "sourceName": "環境省「国民保養温泉地」",
     "sourceUrl": "https://www.env.go.jp/nature/onsen/area/index.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "残留塩素",
+    "reading": "ざんりゅうえんそ",
+    "category": "制度と決まり",
+    "definition": "消毒のために加えた塩素のうち、水中に残っている塩素です。水道では給水栓で遊離残留塩素0.1mg/L以上を保つことが定められ、消毒効果の目安になります。",
+    "sourceName": "環境省「水質基準項目と基準値（52項目）」",
+    "sourceUrl": "https://www.env.go.jp/water/water_supply/kijun/kijunchi.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "収容人員",
+    "reading": "しゅうようじんいん",
+    "category": "制度と決まり",
+    "definition": "防火対象物に出入りする人、勤務する人、居住する人の数を合わせたものです。用途ごとの算定方法は消防法施行規則で定められており、防火管理者が必要かどうかの判断などに使われます。",
+    "sourceName": "東京消防庁「防火管理者が必要な防火対象物と資格」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/lfe/office_adv/jissen/p04.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "消火器",
+    "reading": "しょうかき",
+    "category": "制度と決まり",
+    "definition": "発生して間もない初期の火災を消すための器具です。消火の限界を超えた火災には対応が難しいため、初期消火に使うものとされています。",
+    "sourceName": "東京消防庁「第10章 消火」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/ts/bfc_manual/instructor/cp10.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "消火栓",
+    "reading": "しょうかせん",
+    "category": "制度と決まり",
+    "definition": "水道管につないで消火用の水を取り出す設備で、道路などに設置されています。地震で水道管が被害を受けると、使えないことがあります。",
+    "sourceName": "東京消防庁「第10章 消火」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/ts/bfc_manual/instructor/cp10.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "消費者契約法",
+    "reading": "しょうひしゃけいやくほう",
+    "category": "制度と決まり",
+    "definition": "消費者と事業者の間の契約について、不当な勧誘による契約は消費者が取り消せることなどを定めた法律です。契約トラブルの際に、消費者が使える主な根拠となる法律です。",
+    "sourceName": "消費者庁「消費生活の制度・環境づくり」",
+    "sourceUrl": "https://www.caa.go.jp/about_us/about/caa_pamphlet/jp_2026_004.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "消費者ホットライン",
+    "reading": "しょうひしゃほっとらいん",
+    "category": "制度と決まり",
+    "definition": "消費生活に関する困りごとを相談するための案内窓口です。188番にかけると、お住まいの地域の消費生活相談窓口を案内してもらえます。",
+    "sourceName": "消費者庁「消費者ホットライン」",
+    "sourceUrl": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/index.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "消費生活センター",
+    "reading": "しょうひせいかつせんたー",
+    "category": "制度と決まり",
+    "definition": "地方公共団体が設置している、消費生活に関する相談窓口です。消費者ホットライン（188番）で案内されるのは、この窓口です。",
+    "sourceName": "消費者庁「消費者ホットライン」",
+    "sourceUrl": "https://www.caa.go.jp/policies/policy/local_cooperation/local_consumer_administration/hotline/index.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "消防計画",
+    "reading": "しょうぼうけいかく",
+    "category": "制度と決まり",
+    "definition": "防火対象物ごとに、火災の予防や、火災が起きたときの通報・避難などの対応を定める計画です。防火管理者が作成し、所轄の消防署に届け出ます。",
+    "sourceName": "東京消防庁「消防計画に定める事項について」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/lfe/office_adv/jissen/p05.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "消防設備士",
+    "reading": "しょうぼうせつびし",
+    "category": "制度と決まり",
+    "definition": "消防用設備等の工事や整備を行うための国家資格です。点検にも従事できます。甲種と乙種の区分があり、工事ができるのは甲種だけです。",
+    "sourceName": "千葉県「消防設備士試験について」",
+    "sourceUrl": "https://www.pref.chiba.lg.jp/shoubou/shikaku/syoubousetsubishi.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "消防用設備等",
+    "reading": "しょうぼうようせつびとう",
+    "category": "制度と決まり",
+    "definition": "消防法令で防火対象物に設置・維持が求められる、消火設備・警報設備・避難設備、消防用水、消火活動上必要な施設の総称です。関係者は定期点検し、結果を消防署長などに報告します。",
+    "sourceName": "消防庁（ページ名未確認）",
+    "sourceUrl": "https://www.fdma.go.jp/mission/prevention/suisin/post23.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "ジアルジア",
+    "reading": "じあるじあ",
+    "category": "制度と決まり",
+    "definition": "ヒトを含む多くの哺乳動物の小腸に寄生する原虫です。ランブル鞭毛虫とも呼ばれ、飲料水の汚染で問題になる原虫の一つです。",
+    "sourceName": "千葉県「クリプトスポリジウム等」",
+    "sourceUrl": "https://www.pref.chiba.lg.jp/eiken/eiseikenkyuu/seikatsu/kryptos.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "自衛消防組織",
+    "reading": "じえいしょうぼうそしき",
+    "category": "制度と決まり",
+    "definition": "火災や地震などの災害時に、初期活動や応急対策を行うための組織です。消防法に基づいて設置され、統括管理者と自衛消防要員で構成されます。",
+    "sourceName": "東京消防庁「平成21年6月1日施行　自衛消防組織の設置」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/lfe/office_adv/jiei_shoubou/",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "自動火災報知設備",
+    "reading": "じどうかさいほうちせつび",
+    "category": "制度と決まり",
+    "definition": "火災の発生を、建物にいる人などに自動的に知らせる消防用設備です。感知器が熱や煙を感知すると受信機に信号が送られ、発信機のボタンを押しても同じように知らせることができます。",
+    "sourceName": "相模原市「自動火災報知設備について」",
+    "sourceUrl": "https://www.city.sagamihara.kanagawa.jp/kurashi/1026529/shobo/kasaiyobo/1008896/1025099.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "水道法",
+    "reading": "すいどうほう",
+    "category": "制度と決まり",
+    "definition": "水道の管理を適正にし、清浄で豊富かつ低廉な水を供給することを目的とした法律です。温泉施設が使う水道水や、専用水道などの規制の根拠になります。",
+    "sourceName": "環境省『健水発第0327001号「水道法の施行について」』",
+    "sourceUrl": "https://www.env.go.jp/water/water_supply/kaisei/tuuchi/k0327001.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "スタンドパイプ",
+    "reading": "すたんどぱいぷ",
+    "category": "制度と決まり",
+    "definition": "消火栓に差し込み、ホースと管そうを結合して放水するための消火用資器材です。消火栓と組み合わせて使い、多くの水を放水できる点が特徴です。",
+    "sourceName": "東京消防庁「第10章 消火」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/ts/bfc_manual/instructor/cp10.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "ステルスマーケティング",
+    "reading": "すてるすまーけてぃんぐ",
+    "category": "制度と決まり",
+    "definition": "広告であるにもかかわらず、広告であることを隠して行う宣伝のことです。消費者庁は、これを景品表示法の規制対象としています。広告と見分けにくい投稿や記事に出会ったときの判断材料になります。",
+    "sourceName": "消費者庁「ステルスマーケティング」",
+    "sourceUrl": "https://www.caa.go.jp/policies/policy/representation/fair_labeling/stealth_marketing/",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "スプリンクラー設備",
+    "reading": "すぷりんくらーせつび",
+    "category": "制度と決まり",
+    "definition": "天井に設置されたヘッドが火災の熱に反応し、そこからシャワーのように水を出して自動で消火する設備です。火災を知らせるだけの設備とは違い、水で消火まで行う点が特徴です。",
+    "sourceName": "東京消防庁「第12章 火災の時に役立つ建物の設備」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/ts/bfc_manual/instructor/cp12.html",
     "checked": "2026-12-30"
   },
   {
@@ -873,6 +1125,96 @@
     "checked": "2026-12-30"
   },
   {
+    "term": "総硫黄",
+    "reading": "そうりゅうおう",
+    "category": "制度と決まり",
+    "definition": "温泉の成分のうち、硫黄の総量を指す項目です。環境省の基準では、1キログラムあたりの総硫黄の量が一定以上の温泉が、硫化水素対策の基準の対象になります。",
+    "sourceName": "環境省「「公共の浴用に供する場合の温泉利用施設の設備構造等に関する基準」について」",
+    "sourceUrl": "https://www.env.go.jp/press/6885.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "措置命令",
+    "reading": "そちめいれい",
+    "category": "制度と決まり",
+    "definition": "景品表示法に違反する表示があるとされた事業者に、消費者庁が出す行政処分です。同法第7条第1項に基づいて行われます。",
+    "sourceName": "消費者庁「ダニの捕獲効果等を標ぼうする商品の販売事業者2社に対する景品表示法に基づく措置命令について」",
+    "sourceUrl": "https://www.caa.go.jp/notice/entry/041427/",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "耐塩素性病原生物",
+    "reading": "たいえんそせいびょうげんせいぶつ",
+    "category": "制度と決まり",
+    "definition": "塩素に対して強い耐性を示す病原生物を指す言葉です。クリプトスポリジウムなどが該当するとされ、塩素消毒が効きにくい点に注意が必要です。",
+    "sourceName": "千葉県「クリプトスポリジウム等」",
+    "sourceUrl": "https://www.pref.chiba.lg.jp/eiken/eiseikenkyuu/seikatsu/kryptos.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "濁度",
+    "reading": "だくど",
+    "category": "制度と決まり",
+    "definition": "水の濁りの程度を示す水質基準項目です。水の透明さを示す指標で、水道水の水質検査で基準値と比べて確認されます。",
+    "sourceName": "環境省「水質基準項目と基準値（52項目）」",
+    "sourceUrl": "https://www.env.go.jp/water/water_supply/kijun/kijunchi.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "蓄圧式",
+    "reading": "ちくあつしき",
+    "category": "制度と決まり",
+    "definition": "消火器の加圧方式の一つで、容器内に消火薬剤と圧縮した空気や窒素ガスをあらかじめ封入しておく方式です。圧力計で圧力が適正かを確認できます。",
+    "sourceName": "東京消防庁「第10章 消火」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/ts/bfc_manual/instructor/cp10.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "貯水槽水道",
+    "reading": "ちょすいそうすいどう",
+    "category": "制度と決まり",
+    "definition": "水道事業者から供給される水道水を、いったん受水槽に貯めてからポンプで建物内の住居や事務所へ送る給水設備の総称です。受水槽や高置水槽の清掃や点検など、設置者による管理が必要です。",
+    "sourceName": "さいたま市「貯水槽水道の管理」",
+    "sourceUrl": "https://www.city.saitama.lg.jp/001/006/002/046/002/p077126.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "適格消費者団体",
+    "reading": "てきかくしょうひしゃだんたい",
+    "category": "制度と決まり",
+    "definition": "消費者契約法に基づき内閣総理大臣の認定を受けた消費者団体です。事業者の不当な行為をやめさせるための差止請求を行います。消費者庁が一覧を公表しています。",
+    "sourceName": "消費者庁「全国の適格消費者団体一覧」",
+    "sourceUrl": "https://www.caa.go.jp/policies/policy/consumer_system/collective_litigation_system/about_qualified_consumer_organization/list/",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "溺水事故",
+    "reading": "できすいじこ",
+    "category": "制度と決まり",
+    "definition": "水におぼれて呼吸ができなくなる事故のことです。消費者庁は、特に乳幼児の入浴中の溺水事故が多いとして注意を呼びかけています。入浴後に浴槽の水を抜くなどの対策が勧められています。",
+    "sourceName": "消費者庁「御家庭内での子どもの溺水事故に御注意ください!」",
+    "sourceUrl": "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_052/",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "統括防火管理者",
+    "reading": "とうかつぼうかかんりしゃ",
+    "category": "制度と決まり",
+    "definition": "管理権原者が複数いる建物で、建物全体の防火管理をまとめて担う人です。管理権原者が協議して選任し、必要なときは各防火管理者に指示することができます。",
+    "sourceName": "東京消防庁「統括防火・防災管理制度について」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/lfe/office_adv/jissen/p09.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "特定適格消費者団体",
+    "reading": "とくていてきかくしょうひしゃだんたい",
+    "category": "制度と決まり",
+    "definition": "適格消費者団体のうち、消費者に代わって被害回復のための訴訟を行う資格を認められた団体です。消費者庁は、適格消費者団体と併せて一覧を公表しています。",
+    "sourceName": "消費者庁「全国の適格消費者団体一覧」",
+    "sourceUrl": "https://www.caa.go.jp/policies/policy/consumer_system/collective_litigation_system/about_qualified_consumer_organization/list/",
+    "checked": "2026-12-30"
+  },
+  {
     "term": "特定防火対象物",
     "reading": "とくていぼうかたいしょうぶつ",
     "category": "制度と決まり",
@@ -891,12 +1233,138 @@
     "checked": "2026-12-30"
   },
   {
+    "term": "発信機",
+    "reading": "はっしんき",
+    "category": "制度と決まり",
+    "definition": "火災を発見した人がボタンを押すと、受信機に信号を送って火災の発生を知らせる機器です。感知器が自動で感知するのに対し、人が手動で知らせる点が違います。",
+    "sourceName": "相模原市「自動火災報知設備について」",
+    "sourceUrl": "https://www.city.sagamihara.kanagawa.jp/kurashi/1026529/shobo/kasaiyobo/1008896/1025099.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "避難階段",
+    "reading": "ひなんかいだん",
+    "category": "制度と決まり",
+    "definition": "火災などの際に、安全に避難するため、防火上の構造基準を満たして設ける階段です。屋内避難階段、屋外避難階段、特別避難階段の3種類があります。",
+    "sourceName": "東京消防庁「第12章 火災の時に役立つ建物の設備」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/ts/bfc_manual/instructor/cp12.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "避難器具",
+    "reading": "ひなんきぐ",
+    "category": "制度と決まり",
+    "definition": "建物で火災が起きたとき、地下や2階以上にいる人が階段を使えず逃げ遅れた場合に、避難するために活用する器具です。階段が使えない場合の避難手段となります。",
+    "sourceName": "東京消防庁「第12章 火災の時に役立つ建物の設備」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/ts/bfc_manual/instructor/cp12.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "pH値",
+    "reading": "ぴーえっちち",
+    "category": "制度と決まり",
+    "definition": "水の酸性・アルカリ性の度合いを示す値で、水質基準項目の一つです。値が小さいほど酸性、大きいほどアルカリ性が強いことを示します。",
+    "sourceName": "環境省「水質基準項目と基準値（52項目）」",
+    "sourceUrl": "https://www.env.go.jp/water/water_supply/kijun/kijunchi.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "物価統制令",
+    "reading": "ぶっかとうせいれい",
+    "category": "制度と決まり",
+    "definition": "昭和21年3月に定められた勅令です。厚生労働省によると、一般公衆浴場の入浴料金は、この令によって統制されているとされています。",
+    "sourceName": "厚生労働省（ページ名未確認）",
+    "sourceUrl": "https://www.mhlw.go.jp/bunya/kenkou/seikatsu-eisei04/04.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "防炎性能",
+    "reading": "ぼうえんせいのう",
+    "category": "制度と決まり",
+    "definition": "防炎物品が備える性能で、小さな火源で着火しても炎が燃え広がらず、火源を離すと自然に消える性質をいいます。消防法で規制される物品では、この性能が求められます。",
+    "sourceName": "消防庁（ページ名未確認）",
+    "sourceUrl": "https://www.fdma.go.jp/relocation/html/life/yobou_contents/fire_retardant/index.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "防炎物品",
+    "reading": "ぼうえんぶっぴん",
+    "category": "制度と決まり",
+    "definition": "カーテンやじゅうたんなどの防炎対象物品のうち、一定の防炎性能をもつ物品です。一定の施設で使う場合は、防炎物品の使用が消防法で義務付けられています。",
+    "sourceName": "消防庁（ページ名未確認）",
+    "sourceUrl": "https://www.fdma.go.jp/relocation/html/life/yobou_contents/fire_retardant/index.html",
+    "checked": "2026-12-30"
+  },
+  {
     "term": "防火管理者",
     "reading": "ぼうかかんりしゃ",
     "category": "制度と決まり",
     "definition": "防火対象物の火災予防や避難誘導など、防火管理上必要な業務を行う責任者です。管理的・監督的な地位にあり所定の資格を持つ人で、甲種と乙種があり、規模や用途で必要な区分が異なります。",
     "sourceName": "東京消防庁「防火・防災管理者の資格」",
     "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/lfe/office_adv/qualification.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "防火対象物",
+    "reading": "ぼうかたいしょうぶつ",
+    "category": "制度と決まり",
+    "definition": "消防法で火災予防の対象とされる建築物などを指す言葉です。用途により特定用途と非特定用途に分けられ、防火管理者が必要かどうかの判断などに使われます。",
+    "sourceName": "東京消防庁「防火管理者が必要な防火対象物と資格」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/lfe/office_adv/jissen/p04.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "防火対象物点検報告制度",
+    "reading": "ぼうかたいしょうぶつてんけんほうこくせいど",
+    "category": "制度と決まり",
+    "definition": "一定の防火対象物の管理権原者が、防火対象物点検資格者に防火管理上の業務などを点検させ、その結果を消防長または消防署長に報告することを義務づける制度です。",
+    "sourceName": "東京消防庁「防火対象物点検報告制度」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/lfe/office_adv/tenken/index.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "防火戸",
+    "reading": "ぼうかど",
+    "category": "制度と決まり",
+    "definition": "火災のときに扉やシャッターが閉まり、炎や煙が広がらないようにする設備です。建物の中で火や煙の広がりを抑え、避難や消火の時間を確保するために設けられます。",
+    "sourceName": "東京消防庁「第12章 火災の時に役立つ建物の設備」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/ts/bfc_manual/instructor/cp12.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "防災管理",
+    "reading": "ぼうさいかんり",
+    "category": "制度と決まり",
+    "definition": "火災以外の地震や有毒物質の発散などの災害から被害を減らすための管理です。大規模な建物では、防災管理者の選任や防災管理に係る消防計画の作成が必要になります。",
+    "sourceName": "東京消防庁「防災管理制度について」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/lfe/office_adv/jissen/p07.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "防災管理者",
+    "reading": "ぼうさいかんりしゃ",
+    "category": "制度と決まり",
+    "definition": "防災管理が必要な建物で、防災管理に係る業務を担う人です。管理的な地位にあり、防災管理講習の修了が求められます。防災管理に係る消防計画の作成などを行います。",
+    "sourceName": "東京消防庁「防災管理制度について」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/lfe/office_adv/jissen/p07.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "誘導灯",
+    "reading": "ゆうどうとう",
+    "category": "制度と決まり",
+    "definition": "火災のときに、避難口や避難の方向を緑色の明かりで示す設備です。安全に屋外へ避難できるように、避難の目印となるものです。",
+    "sourceName": "東京消防庁「第12章 火災の時に役立つ建物の設備」",
+    "sourceUrl": "https://www.tfd.metro.tokyo.lg.jp/ts/bfc_manual/instructor/cp12.html",
+    "checked": "2026-12-30"
+  },
+  {
+    "term": "硫化水素",
+    "reading": "りゅうかすいそ",
+    "category": "制度と決まり",
+    "definition": "硫黄を含む温泉などから出ることがある、においのあるガスです。浴室内で濃度が上がると中毒事故につながるため、環境省は温泉利用施設の基準とガイドラインを定めています。",
+    "sourceName": "環境省「「公共の浴用に供する場合の温泉利用施設の設備構造等に関する基準」について」",
+    "sourceUrl": "https://www.env.go.jp/press/6885.html",
     "checked": "2026-12-30"
   },
   {
