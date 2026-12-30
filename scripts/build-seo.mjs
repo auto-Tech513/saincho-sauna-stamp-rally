@@ -1133,6 +1133,7 @@ function renderArticleSsr(article, route) {
     <p><strong>注意:</strong> ${escapeHtml(article.caution)}</p>
     ${sourcesHtml}
     ${guideFacilityList}
+    ${sharePanel(article.title, `${APP_URL}${route}`, "", "この記事をシェア")}
     ${relatedItems ? `<h2>関連する記事・ページ</h2><ul class="ssr-list">${relatedItems}</ul>` : ""}
     <p><a href="/guide/">サウナ入門の記事一覧へ戻る</a></p>
   `, { jsonLd });
@@ -1255,16 +1256,7 @@ function renderNewsArticleSsr(article, heroUrl) {
   ].join("");
   const siblingCards = siblings.map((entry) => newsNavCardSsr(entry, "")).join("");
   const shareUrl = `${APP_URL}/news/${article.slug}/`;
-  const shareHtml = `
-    <div class="news-share">
-      <span class="news-share-label">この記事をシェア</span>
-      <div class="news-share-buttons">
-        <a class="news-share-button news-share-x" href="https://twitter.com/intent/tweet?text=${encodeURIComponent(article.title)}&url=${encodeURIComponent(shareUrl)}" target="_blank" rel="noopener" data-news-share="x" data-news-slug="${article.slug}">Xでポスト</a>
-        <a class="news-share-button news-share-line" href="https://social-plugins.line.me/lineit/share?url=${encodeURIComponent(shareUrl)}" target="_blank" rel="noopener" data-news-share="line" data-news-slug="${article.slug}">LINEで送る</a>
-        <a class="news-share-button news-share-fb" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}" target="_blank" rel="noopener" data-news-share="facebook" data-news-slug="${article.slug}">Facebook</a>
-        <button type="button" class="news-share-button" data-news-share="copy" data-news-slug="${article.slug}" data-news-copy="${shareUrl}">リンクをコピー</button>
-      </div>
-    </div>`;
+  const shareHtml = sharePanel(article.title, shareUrl, article.slug, "この記事をシェア");
   const endedNote = article.eventEndDate && article.eventEndDate < jstToday()
     ? `<p class="news-ended-note">この記事で紹介したイベント・期間は終了しました。</p>` : "";
   return wrapSsr(`
@@ -1315,8 +1307,26 @@ function renderGlossarySsr() {
     ${[...groups].map(([name, entries]) => `
     <h2 id="g-${escapeAttr(encodeURIComponent(name))}">${escapeHtml(name)}</h2>
     <dl class="sauna-glossary">${entries.map((entry) => `<div id="${escapeAttr(encodeURIComponent(entry.term))}"><dt>${escapeHtml(entry.term)}<small>${escapeHtml(entry.reading)}</small></dt><dd>${escapeHtml(entry.definition)}<br><a href="${escapeAttr(entry.sourceUrl)}" target="_blank" rel="noopener">出典：${escapeHtml(entry.sourceName)}</a></dd></div>`).join("")}</dl>`).join("")}
+    ${sharePanel("サウナ用語集", `${APP_URL}/glossary/`)}
     <p><a href="/guide/">サウナの入り方・持ち物・マナー</a>　<a href="/news/">サウニュ〜（サウナニュース）</a></p>
   `, { jsonLd });
+}
+
+function sharePanel(title, url, slug = "", label = "このページをシェア") {
+  const t = encodeURIComponent(title);
+  const u = encodeURIComponent(url);
+  const attr = (method) => `data-news-share="${method}" data-news-slug="${escapeAttr(slug)}"`;
+  return `
+    <div class="news-share">
+      <span class="news-share-label">${escapeHtml(label)}</span>
+      <div class="news-share-buttons">
+        <button type="button" class="news-share-button" ${attr("native")} data-news-copy="${escapeAttr(url)}">共有する</button>
+        <a class="news-share-button news-share-line" href="https://social-plugins.line.me/lineit/share?url=${u}" target="_blank" rel="noopener" ${attr("line")}>LINEで送る</a>
+        <a class="news-share-button news-share-x" href="https://twitter.com/intent/tweet?text=${t}&url=${u}" target="_blank" rel="noopener" ${attr("x")}>Xでポスト</a>
+        <a class="news-share-button news-share-fb" href="https://www.facebook.com/sharer/sharer.php?u=${u}" target="_blank" rel="noopener" ${attr("facebook")}>Facebook</a>
+        <button type="button" class="news-share-button" ${attr("copy")} data-news-copy="${escapeAttr(url)}">リンクをコピー</button>
+      </div>
+    </div>`;
 }
 
 function renderPrefSsr(pref, facilities) {
@@ -1579,6 +1589,7 @@ function renderAreaSsr(area) {
     ${news.length ? `<h2>${escapeHtml(city)}のサウナのニュース</h2><ul class="ssr-list">${news.map((article) => `<li><a href="/news/${escapeAttr(article.slug)}/">${escapeHtml(article.title)}</a> <span>${article.publishedAt}</span></li>`).join("")}</ul>` : ""}
     <h2>${escapeHtml(pref.name)}のほかの地域</h2>
     <ul class="ssr-list">${neighbors.map((other) => `<li><a href="${other.route}">${escapeHtml(other.city)}のサウナ</a> <span>${other.facilities.length}件</span></li>`).join("")}<li><a href="/pref/${pref.slug}/">${escapeHtml(pref.name)}のサウナをすべて見る</a></li></ul>
+    ${sharePanel(`${city}のサウナの料金・営業時間`, `${APP_URL}${route}`)}
     <p><a href="/guide/">サウナの入り方・持ち物・マナーを確認する</a></p>
   `, { jsonLd });
 }

@@ -1254,17 +1254,32 @@ function track(name, params = {}) {
   }
 }
 
+// 検索の索引は、画面の動きを止めないように空き時間だけで少しずつ作っておく（2026-12-30）。
+// 検索欄に触れた・入力したときは待ち時間を無くして一気に仕上げる（searchBuildUrgent）。
+let searchBuildUrgent = false;
+let releaseSearchIdle = null;
+function hurrySearchIndex() {
+  searchBuildUrgent = true;
+  releaseSearchIdle?.();
+}
+
 function warmSearchIndex() {
   if (facilitySearchCache || searchWarmScheduled) return;
   searchWarmScheduled = true;
-  runWhenIdle(() => ensureFacilitySearchRecords().finally(() => {
+  const start = () => runWhenIdle(() => ensureFacilitySearchRecords({ background: true }).finally(() => {
     searchWarmScheduled = false;
-  }), 1200);
+  }), 2500);
+  // 記事や施設のページでは、検索を使わない人が多いので、画面に触れてから準備を始める
+  if (isArticleRoute() || activeView === "Facility") {
+    ["pointerdown", "keydown"].forEach((name) => window.addEventListener(name, start, { once: true, passive: true }));
+    return;
+  }
+  start();
 }
 
 function prepareSearchIndexOnIntent() {
   if (!el.searchInput) return;
-  const scheduleWarmup = () => warmSearchIndex();
+  const scheduleWarmup = () => { hurrySearchIndex(); warmSearchIndex(); };
   el.searchInput.addEventListener("focus", scheduleWarmup, { once: true });
   el.searchInput.addEventListener("pointerdown", scheduleWarmup, { once: true });
 }
@@ -2734,6 +2749,7 @@ function newsShareHtml(article) {
     <div class="news-share">
       <span class="news-share-label">この記事をシェア</span>
       <div class="news-share-buttons">
+        <button type="button" class="news-share-button" data-news-share="native" data-news-slug="${escapeAttr(article.slug)}" data-news-copy="${escapeAttr(url)}">共有する</button>
         <a class="news-share-button news-share-x" href="https://twitter.com/intent/tweet?text=${encTitle}&url=${encUrl}" target="_blank" rel="noopener" data-news-share="x" data-news-slug="${escapeAttr(article.slug)}">Xでポスト</a>
         <a class="news-share-button news-share-line" href="https://social-plugins.line.me/lineit/share?url=${encUrl}" target="_blank" rel="noopener" data-news-share="line" data-news-slug="${escapeAttr(article.slug)}">LINEで送る</a>
         <a class="news-share-button news-share-fb" href="https://www.facebook.com/sharer/sharer.php?u=${encUrl}" target="_blank" rel="noopener" data-news-share="facebook" data-news-slug="${escapeAttr(article.slug)}">Facebook</a>
@@ -2833,8 +2849,16 @@ function handleNewsClick(event) {
   const shareButton = event.target instanceof Element ? event.target.closest("[data-news-share]") : null;
   if (shareButton) {
     const method = shareButton.dataset.newsShare;
+    // スマホの共有画面（LINE・メール・メモなど、入っているアプリを選べる）。使えない環境ではリンクのコピー
+    if (method === "native" && navigator.share) {
+      event.preventDefault();
+      navigator.share({ title: document.title.replace(/ \| サ印帳$/, ""), url: shareButton.dataset.newsCopy || location.href })
+        .then(() => track("share", { method: "webshare_page", slug: shareButton.dataset.newsSlug || "" }))
+        .catch(() => {});
+      return;
+    }
     track("news_share", { method, slug: shareButton.dataset.newsSlug || activeNewsSlug || "" });
-    if (method === "copy") {
+    if (method === "copy" || method === "native") {
       event.preventDefault();
       const url = shareButton.dataset.newsCopy || location.href;
       const done = () => showToast("リンクをコピーしました");
@@ -8622,7 +8646,8 @@ function getFacilitySearchRecords() {
   return facilitySearchCache || [];
 }
 
-function ensureFacilitySearchRecords() {
+function ensureFacilitySearchRecords({ background = false } = {}) {
+  if (!background) hurrySearchIndex();
   const memoSignature = getFacilityMemoSearchSignature();
   if (facilitySearchCache && facilitySearchMemoSignature === memoSignature) return Promise.resolve(facilitySearchCache);
   if (facilitySearchBuild) return facilitySearchBuild;
@@ -8635,11 +8660,13 @@ function ensureFacilitySearchRecords() {
     const buildStart = performance.now();
     let sliceStart = performance.now();
     let yieldWaitMs = 0;
+    let idleBudget = 6; // 空き時間のときに一度に使う時間（ミリ秒）。ブラウザが知らせる空きに合わせ、長くても24
     for (const facility of facilities) {
       records.push(createFacilitySearchRecord(facility));
-      if (performance.now() - sliceStart >= 16) {
+      if (performance.now() - sliceStart >= (searchBuildUrgent ? 16 : idleBudget)) {
         const waitStart = performance.now();
-        await yieldSearchWork();
+        if (searchBuildUrgent) await yieldSearchWork();
+        else idleBudget = await waitForSearchIdle();
         yieldWaitMs += performance.now() - waitStart;
         if (version !== facilityCacheVersion) return null;
         sliceStart = performance.now();
@@ -8656,6 +8683,18 @@ function ensureFacilitySearchRecords() {
     return records;
   })().finally(() => { facilitySearchBuild = null; });
   return facilitySearchBuild.then(records => records || ensureFacilitySearchRecords());
+}
+
+function waitForSearchIdle() {
+  return new Promise((resolve) => {
+    const done = (deadline) => {
+      releaseSearchIdle = null;
+      resolve(Math.max(4, Math.min(24, deadline?.timeRemaining?.() ?? 8)));
+    };
+    releaseSearchIdle = done;
+    if ("requestIdleCallback" in window) window.requestIdleCallback(done);
+    else window.setTimeout(done, 24);
+  });
 }
 
 function yieldSearchWork() {
@@ -10553,6 +10592,7 @@ function addSearchBlobTokens(tokens, value) {
   added.forEach(token => tokens.add(token));
 }
 
+const synonymHitCache = new Map();
 function addMatchedSynonymTokens(tokens) {
   const currentTokens = [...tokens];
   searchSynonymTokens ||= SEARCH_SYNONYM_GROUPS.map(group => ({ group, groupTokens: uniqueStrings(group.flatMap((term) => [
@@ -10561,13 +10601,21 @@ function addMatchedSynonymTokens(tokens) {
       normalizeKanaLongVowels(term),
       romanizeSearchText(term),
     ])).filter(Boolean) }));
-  searchSynonymTokens.forEach(({group, groupTokens}) => {
-    const matched = groupTokens.some((groupToken) => currentTokens.some((token) => {
-      if (token === groupToken) return true;
-      return groupToken.length >= 4 && token.length >= 4 && (token.includes(groupToken) || groupToken.includes(token));
-    }));
-    if (!matched) return;
-    group.forEach((term) => addSearchBlobTokens(tokens, term));
+  // 同じ言葉が何度も出るので、言葉ごとに「どの言いかえの組に当たるか」を覚えておく
+  const matchedGroups = new Set();
+  currentTokens.forEach((token) => {
+    let hits = synonymHitCache.get(token);
+    if (!hits) {
+      hits = [];
+      searchSynonymTokens.forEach(({ groupTokens }, index) => {
+        if (groupTokens.some((groupToken) => token === groupToken || (groupToken.length >= 4 && token.length >= 4 && (token.includes(groupToken) || groupToken.includes(token))))) hits.push(index);
+      });
+      if (token.length <= 24) synonymHitCache.set(token, hits);
+    }
+    hits.forEach((index) => matchedGroups.add(index));
+  });
+  searchSynonymTokens.forEach(({ group }, index) => {
+    if (matchedGroups.has(index)) group.forEach((term) => addSearchBlobTokens(tokens, term));
   });
 }
 
