@@ -39,6 +39,8 @@ const DATA_IMPORT_TIMEOUT_MS = 20000;
 const DATA_MODULE_PATH = "./data.js";
 const CONTENT_MODULE_PATH = "./content.js";
 const NEWS_MODULE_PATH = "./news.js";
+// トップのニュース帯は新しい5件の題名だけ使う。全記事の本文（圧縮後で約450KB）を最初に受け取らないよう、ビルドで帯専用の小さいファイルに差し替える
+const NEWS_RAIL_MODULE_PATH = "./news.js#rail";
 // 地名の読み（総務省 全国地方公共団体コードのカナ）。検索の索引を作るときに読み込み、ひらがな・カタカナの地名を漢字の地名にもつなぐ
 const PLACE_READINGS_MODULE_PATH = "./search-readings.js";
 const GA_MEASUREMENT_ID = "G-FHGXDGF0M7";
@@ -809,6 +811,7 @@ let activeView = "Explore";
 let activeFacilityId = "";
 let activeNewsSlug = "";
 let newsModule = null;
+let newsRailModule = null;
 let newsModulePromise = null;
 let newsCategoryFilter = "all";
 let newsVisibleCount = 10;
@@ -2432,9 +2435,18 @@ async function ensureNewsModule() {
   return newsModulePromise;
 }
 
-function getPublishedNewsList() {
-  if (!newsModule) return [];
-  return newsModule.getPublishedNews(newsModule.SAUNA_NEWS || []);
+async function ensureNewsRailModule() {
+  if (newsModule) return newsModule;
+  if (!newsRailModule) {
+    if (NEWS_RAIL_MODULE_PATH.endsWith("#rail")) return ensureNewsModule();
+    newsRailModule = await importWithTimeout(getVersionedModuleSpecifier(NEWS_RAIL_MODULE_PATH, encodeURIComponent(APP_BUILD_ID)), DATA_IMPORT_TIMEOUT_MS, "ニュース");
+  }
+  return newsRailModule;
+}
+
+function getPublishedNewsList(module = newsModule) {
+  if (!module) return [];
+  return module.getPublishedNews(module.SAUNA_NEWS || []);
 }
 
 function openNewsArticle(slug) {
@@ -2449,7 +2461,7 @@ function openNewsArticle(slug) {
 }
 
 function newsCategoryChip(article) {
-  return `<span class="news-chip news-chip-${escapeAttr(article.category)}">${escapeHtml(newsModule?.NEWS_CATEGORIES?.[article.category] || "ニュース")}</span>`;
+  return `<span class="news-chip news-chip-${escapeAttr(article.category)}">${escapeHtml((newsModule || newsRailModule)?.NEWS_CATEGORIES?.[article.category] || "ニュース")}</span>`;
 }
 
 function newsCardHtml(article, options = {}) {
@@ -2655,15 +2667,16 @@ async function renderNewsRail() {
     rail.hidden = true;
     return;
   }
+  let railModule;
   try {
-    await ensureNewsModule();
+    railModule = await ensureNewsRailModule();
   } catch {
     stopNewsRailAutoScroll();
     rail.hidden = true;
     return;
   }
   if (activeView !== "Explore") return;
-  const articles = getPublishedNewsList().slice(0, 5);
+  const articles = getPublishedNewsList(railModule).slice(0, 5);
   if (!articles.length) {
     stopNewsRailAutoScroll();
     rail.hidden = true;

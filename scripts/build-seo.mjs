@@ -558,6 +558,11 @@ const sourceSw = await read("sw.js");
 const dataFile = `data.${hash(sourceData)}.js`;
 const contentFile = `content.${hash(sourceContent)}.js`;
 const newsFile = `news.${hash(sourceNews)}.js`;
+// トップの帯が使う分だけ（公開日の新しい12件と、これから公開される記事）。本文・出典などは入れない
+const railNewsItems = SAUNA_NEWS.filter((article) => article.status === "published").sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug));
+const railNewsFrom = (getPublishedNews(SAUNA_NEWS)[11] || railNewsItems.at(-1)).publishedAt;
+const sourceNewsRail = `export const NEWS_CATEGORIES = ${JSON.stringify(NEWS_CATEGORIES)};\nexport ${getPublishedNews.toString()}\nexport const SAUNA_NEWS = ${JSON.stringify(railNewsItems.filter((article) => article.publishedAt >= railNewsFrom).map(({ body, sources, points, caution, action, lead, searchTitle, facilityIds, ...rest }) => rest))};\n`;
+const newsRailFile = `news-rail.${hash(sourceNewsRail)}.js`;
 const stylesFile = `styles.${hash(sourceStyles)}.css`;
 const nearbyFile = `nearby.${hash(sourceNearby)}.js`;
 const phraseFile = `phrase.${hash(sourcePhrase)}.js`;
@@ -588,6 +593,7 @@ const appSource = await squeeze((await read("app.js"))
   .replace('const DATA_MODULE_PATH = "./data.js";', `const DATA_MODULE_PATH = "./${dataFile}";`)
   .replace('const CONTENT_MODULE_PATH = "./content.js";', `const CONTENT_MODULE_PATH = "./${contentFile}";`)
   .replace('const NEWS_MODULE_PATH = "./news.js";', `const NEWS_MODULE_PATH = "./${newsFile}";`)
+  .replace('const NEWS_RAIL_MODULE_PATH = "./news.js#rail";', `const NEWS_RAIL_MODULE_PATH = "./${newsRailFile}";`)
   .replace('const PLACE_READINGS_MODULE_PATH = "./search-readings.js";', `const PLACE_READINGS_MODULE_PATH = "./${readingsFile}";`), "js");
 if (!appSource.includes(evidenceFile)) throw new Error("施設の確認情報の読み込みが app に入っていません");
 const appFile = `app.${hash(appSource)}.js`;
@@ -595,6 +601,8 @@ const appFile = `app.${hash(appSource)}.js`;
 await write(dataFile, sourceData);
 await write(contentFile, sourceContent);
 await write(newsFile, sourceNews);
+if (!appSource.includes(newsRailFile)) throw new Error("ニュース帯の小さいファイルが app に入っていません");
+await write(newsRailFile, sourceNewsRail);
 await write(stylesFile, sourceStyles);
 await write(nearbyFile, sourceNearby);
 await write(phraseFile, sourcePhrase);
