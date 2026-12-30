@@ -662,7 +662,7 @@ const POPULAR_PAGES = (() => {
   const items = JSON.parse(sourcePopular).items.slice(0, 24);
   if (items.length < 4) return "";
   return `<section class="link-index popular-pages" aria-labelledby="popularPagesTitle">
-            <h2 class="facility-h3" id="popularPagesTitle"><span class="facility-h3-title">検索でよく見られているページ</span></h2>
+            <h2 class="facility-h3" id="popularPagesTitle"><span class="facility-h3-title">よく検索されるテーマ</span></h2>
             <ul class="link-index-list link-index-wide">${items.map((item) => `<li><a href="${escapeAttr(item.path)}">${escapeHtml(item.label)}</a></li>`).join("")}</ul>
           </section>`;
 })();
@@ -2484,7 +2484,7 @@ async function emitFeed() {
     `    <link>${APP_URL}/</link>`,
     "    <description>サウナスタンプラリー、サウナ御朱印、サウナの安全な入り方と記録方法を更新します。</description>",
     "    <language>ja</language>",
-    `    <atom:link href="${APP_URL}/feed.xml" rel="self" type="application/rss+xml" />`,
+    `    <atom:link href="${APP_URL}/feed.xml" rel="self" type="application/rss+xml" />    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />`,
     ...items.map((item) => [
       "    <item>",
       `      <title>${escapeXml(item.title)}</title>`,
@@ -2510,7 +2510,7 @@ async function emitNewsFeed() {
     `    <link>${APP_URL}/news/</link>`,
     "    <description>サウナの新店、リニューアル、イベント、受賞、閉店のニュースを公式発表にもとづいて伝えます。</description>",
     "    <language>ja</language>",
-    `    <atom:link href="${APP_URL}/feed-news.xml" rel="self" type="application/rss+xml" />`,
+    `    <atom:link href="${APP_URL}/feed-news.xml" rel="self" type="application/rss+xml" />    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />`,
     ...items.map((article) => [
       "    <item>",
       `      <title>${escapeXml(article.title)}</title>`,
