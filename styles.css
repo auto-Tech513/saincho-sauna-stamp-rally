@@ -12940,3 +12940,53 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 .sauna-terms p { margin: 8px 0 0; }
 .sauna-terms p a { display: inline-flex; align-items: center; min-height: 44px; color: #1f6f62; font-weight: 700; }
 @media (min-width: 900px) { .sauna-terms dl, .sauna-glossary { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; } }
+
+/* メニュー（2026-12-30）：検索 → よく使う6つ → 3つのボタン → 折りたたみ。機能はそのままで、1画面に全部の入口を出す */
+#settingsDialog.menu-book .mb-ic { flex: none; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#settingsDialog.menu-book .mb-tiles,
+#settingsDialog.menu-book .mb-minis { list-style: none; margin: 0 0 12px; padding: 0; display: grid; }
+#settingsDialog.menu-book .mb-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+#settingsDialog.menu-book .mb-tile {
+  display: flex; align-items: center; gap: 10px; width: 100%; min-height: 60px; margin: 0; padding: 8px 10px; box-sizing: border-box;
+  border: 1.5px solid var(--ink); border-radius: 12px; background: #fff; color: var(--ink); font: inherit; text-align: left; box-shadow: none; cursor: pointer;
+}
+#settingsDialog.menu-book .mb-tile .mb-ic { box-sizing: content-box; width: 20px; height: 20px; padding: 8px; border-radius: 9px; background: #dff0ed; color: var(--primary); }
+#settingsDialog.menu-book .mb-tile span { min-width: 0; }
+#settingsDialog.menu-book .mb-tile b { display: block; font-size: 15px; font-weight: 700; line-height: 1.35; }
+#settingsDialog.menu-book .mb-tile small { display: block; font-size: 12px; line-height: 1.4; color: var(--ink-soft); }
+#settingsDialog.menu-book .mb-tile.is-current { box-shadow: inset 0 0 0 2px var(--accent); }
+#settingsDialog.menu-book .mb-minis { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; overflow: hidden; border-radius: 12px; background: rgb(255 255 255 / 0.3); }
+#settingsDialog.menu-book .mb-mini {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; width: 100%; min-height: 62px; margin: 0; padding: 8px 4px; box-sizing: border-box;
+  border: 0; border-radius: 0; background: var(--primary); color: #fff; font: inherit; box-shadow: none; cursor: pointer;
+}
+#settingsDialog.menu-book .mb-mini b { font-size: 13px; font-weight: 700; line-height: 1.3; }
+#settingsDialog.menu-book .mb-groups { border-top: 1px solid #CFC3AC; }
+#settingsDialog.menu-book .mb-group { margin: 0; border: 0; border-bottom: 1px solid #CFC3AC; }
+#settingsDialog.menu-book .mb-group summary { display: flex; align-items: center; gap: 12px; min-height: 50px; padding: 4px; box-sizing: border-box; list-style: none; cursor: pointer; font-size: 15px; font-weight: 700; color: var(--ink); }
+#settingsDialog.menu-book .mb-group summary::-webkit-details-marker { display: none; }
+#settingsDialog.menu-book .mb-group summary .mb-ic { width: 20px; height: 20px; color: var(--primary); }
+#settingsDialog.menu-book .mb-group summary span { flex: 1; min-width: 0; }
+#settingsDialog.menu-book .mb-chev { flex: none; width: 8px; height: 8px; margin: -4px 6px 0 0; border-right: 2px solid var(--ink-soft); border-bottom: 2px solid var(--ink-soft); transform: rotate(45deg); }
+#settingsDialog.menu-book .mb-group[open] .mb-chev { margin-top: 4px; transform: rotate(225deg); }
+#settingsDialog.menu-book .mb-group .mb-list { padding: 0 0 10px 28px; }
+#settingsDialog.menu-book .mb-group .mb-list li { border: 0; }
+#settingsDialog.menu-book .mb-group .mb-item { min-height: 46px; padding: 6px 8px 6px 12px; grid-template-areas: "name" "desc"; grid-template-columns: minmax(0, 1fr); border-radius: 8px; }
+#settingsDialog.menu-book .mb-group .mb-item-name { font-size: 14px; }
+#settingsDialog.menu-book .mb-group .mb-item-desc { font-size: 12px; }
+#settingsDialog.menu-book .mb-group .mb-settings { padding: 4px 0 14px; }
+#settingsDialog.menu-book .mb-net { padding: 0 0 10px 28px; }
+#settingsDialog.menu-book .mb-net li { border: 0; }
+#settingsDialog.menu-book .mb-net .mb-site { color: var(--ink); }
+#settingsDialog.menu-book .mb-net .mb-site > span { color: var(--ink-soft); }
+#settingsDialog.menu-book .mb-net .mb-site em { color: var(--accent); border-color: var(--accent); }
+#settingsDialog.menu-book .mb-tile:focus-visible,
+#settingsDialog.menu-book .mb-mini:focus-visible,
+#settingsDialog.menu-book .mb-group summary:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+#settingsDialog.menu-book .mb-mini:focus-visible { outline-color: var(--ink); outline-offset: -3px; }
+@media (hover: hover) {
+  #settingsDialog.menu-book .mb-tile:hover { background: #eef7f5; }
+  #settingsDialog.menu-book .mb-mini:hover { filter: brightness(1.12); }
+}
+#settingsDialog.menu-book .mb-here.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); border: 0; white-space: nowrap; }
+#settingsDialog.menu-book .mb-body { min-height: calc(100dvh - 76px); box-sizing: border-box; }

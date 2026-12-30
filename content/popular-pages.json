@@ -1,22 +1,18 @@
 {
- "note": "検索（Bing・Google）とAIの引用の実測から選んだページ。~/llm-work/ops/bin/popular.py が週1回作り直す。手で直さない。",
- "updatedAt": "2026-12-29",
+ "note": "検索（Bing・Google）とAIの引用の実測から選んだページ。~/llm-work/ops/bin/popular.py が毎日作り直す。手で直さない。",
+ "updatedAt": "2026-12-30",
  "items": [
-  {
-   "path": "/news/yunohana-island-renewal-2026/",
-   "label": "湯の華アイランド（可児・湯の華温泉）のリニューアル"
-  },
   {
    "path": "/news/spametsa-otaka-renewal-price-2026/",
    "label": "スパメッツァおおたか竜泉寺の湯のリニューアル"
   },
   {
-   "path": "/news/akebono-no-sauna-opening-2027/",
-   "label": "akebono no shop and sauna（会津坂下）のオープン"
+   "path": "/news/yunohana-island-renewal-2026/",
+   "label": "湯の華アイランド（可児・湯の華温泉）のリニューアル"
   },
   {
-   "path": "/news/oiden-toyota-18th-anniversary-2026/",
-   "label": "豊田挙母温泉 おいでんの湯の18周年創業祭"
+   "path": "/news/akebono-no-sauna-opening-2027/",
+   "label": "akebono no shop and sauna（会津坂下）のオープン"
   },
   {
    "path": "/news/urban-qua-overnight-newyear-2026/",
@@ -27,28 +23,44 @@
    "label": "浅間湯（江古田の銭湯）がリニューアル"
   },
   {
-   "path": "/news/yunni-no-yu-december-events-2026/",
-   "label": "ユンニの湯の2026年12月イベント"
+   "path": "/news/goldenkamuy-rakuspa-collab-2026/",
+   "label": "RAKU SPAのゴールデンカムイコラボ「湯上黄金郷」"
   },
   {
-   "path": "/news/gachisauna-yamagata-opening-2026/",
-   "label": "本気サウナ（山形市嶋北）のオープン"
+   "path": "/facility/manual-fukushima-akebono-no-sauna/",
+   "label": "akebono no shop and sauna（福島県・河沼郡会津坂下町）"
+  },
+  {
+   "path": "/news/manyo-numazu-december-events-2026/",
+   "label": "沼津・湯河原温泉 万葉の湯の12月イベントと年末年始"
   },
   {
    "path": "/news/makkari-onsen-renewal-2026/",
    "label": "まっかり温泉（北海道真狩村）のリニューアル"
   },
   {
-   "path": "/news/onsendojo-saitama-kids-free-iifuro-2026/",
-   "label": "おふろcafe ハレニワの湯の子供あひる風呂"
+   "path": "/news/yunni-no-yu-december-events-2026/",
+   "label": "ユンニの湯の2026年12月イベント"
   },
   {
-   "path": "/news/manyo-numazu-december-events-2026/",
-   "label": "沼津・湯河原温泉 万葉の湯の12月イベント"
+   "path": "/news/kanai-okinawa-grand-open-2027/",
+   "label": "KANΛI（沖縄・恩納村）のサウナ4種と料金"
   },
   {
-   "path": "/news/goldenkamuy-rakuspa-collab-2026/",
-   "label": "RAKU SPAのゴールデンカムイコラボ「湯上黄金郷」"
+   "path": "/news/gachisauna-yamagata-opening-2026/",
+   "label": "本気サウナ（山形市嶋北）のオープン"
+  },
+  {
+   "path": "/news/oiden-toyota-18th-anniversary-2026/",
+   "label": "豊田挙母温泉 おいでんの湯の18周年創業祭"
+  },
+  {
+   "path": "/facility/manual-mie-hot-space/",
+   "label": "ホットスペース（三重県・四日市市）"
+  },
+  {
+   "path": "/facility/st-hokkaido-4690/",
+   "label": "SNOWY（北海道）の料金・営業時間・サウナ設備"
   },
   {
    "path": "/facility/shiga-user-1a6n533/",
@@ -59,104 +71,116 @@
    "label": "湯パークレビランド（東京都・世田谷区）"
   },
   {
-   "path": "/facility/si-60439/",
-   "label": "多良見のぞみ会館（長崎県・諫早市）"
-  },
-  {
-   "path": "/facility/manual-tokyo-setagaya-fujimiyu/",
-   "label": "太子堂 富士見湯（東京都・世田谷区）"
-  },
-  {
-   "path": "/facility/manual-aichi-ozone-yunoshiro/",
-   "label": "大曽根温泉 湯の城（愛知県・名古屋市東区）"
-  },
-  {
-   "path": "/facility/osaka-user-d9b62s/",
-   "label": "ニュージャパン梅田 (カプセルイン大阪)（大阪府・大阪市北区）"
-  },
-  {
-   "path": "/facility/si-78568/",
-   "label": "BASE Private sauna福岡薬院店（福岡県・福岡市 事前予約制）"
-  },
-  {
-   "path": "/facility/si-568/",
-   "label": "五輪坂温泉としとらんど（秋田県・雄勝郡羽後町）"
-  },
-  {
    "path": "/facility/si-4867/",
    "label": "八尾温泉 喜多の湯（大阪府・八尾市）"
-  },
-  {
-   "path": "/facility/si-867/",
-   "label": "ミオンなかさと（新潟県・十日町市）"
-  },
-  {
-   "path": "/facility/manual-osaka-kashima-yu/",
-   "label": "鹿島湯（大阪府・大阪市東成区）"
-  },
-  {
-   "path": "/guide/31-%E3%82%B5%E3%82%A6%E3%83%8A%E3%81%AE%E5%BE%A1%E6%9C%B1%E5%8D%B0-%E6%B9%AF%E6%9C%B1%E5%8D%B0%E3%81%A8%E3%81%AF-%E5%AE%9F%E7%89%A9%E3%81%AE%E9%9B%86%E3%82%81%E6%96%B9%E3%81%A8-%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%81%A7%E6%AE%8B%E3%81%99%E6%96%B9%E6%B3%95/",
-   "label": "サウナの御朱印・湯朱印とは？ 実物の集め方と、デジタルで残す方法"
-  },
-  {
-   "path": "/facility/kyoto-user-k0uymp/",
-   "label": "改進浴場（京都府・京都市左京区）"
   },
   {
    "path": "/guide/96-%E9%87%91%E5%B1%9E%E3%81%AE%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B5%E3%83%AA%E3%83%BC%E3%82%92%E5%A4%96%E3%81%99%E7%90%86%E7%94%B1%E3%81%AF-%E9%87%91%E5%B1%9E%E3%81%AF%E7%A9%BA%E6%B0%97%E3%82%88%E3%82%8A%E7%86%B1%E3%82%92%E6%8C%81%E3%81%A1-%E3%82%84%E3%81%91%E3%81%A9%E3%81%A8%E5%A4%89%E5%BD%A2%E3%81%AE%E6%81%90%E3%82%8C%E3%81%8C%E3%81%82%E3%82%8B%E3%81%8B%E3%82%89/",
    "label": "金属のアクセサリーを外す理由は「金属は空気より熱を持ち、やけどと変形の恐れがあるから」"
   },
   {
-   "path": "/news/centurion-sauna-edo-tokyo-renewal/",
-   "label": "ザ・センチュリオンサウナ 江戸東京（上野）のリニューアル"
+   "path": "/facility/manual-tipness-shp069/",
+   "label": "ティップネス練馬店（東京都・練馬区）"
+  },
+  {
+   "path": "/facility/manual-tokyo-setagaya-fujimiyu/",
+   "label": "太子堂 富士見湯（東京都・世田谷区）"
+  },
+  {
+   "path": "/facility/osaka-user-d9b62s/",
+   "label": "ニュージャパン梅田 (カプセルイン大阪)（大阪府・大阪市北区）"
+  },
+  {
+   "path": "/facility/si-60439/",
+   "label": "多良見のぞみ会館（長崎県・諫早市）"
+  },
+  {
+   "path": "/facility/manual-aichi-ozone-yunoshiro/",
+   "label": "大曽根温泉 湯の城（愛知県・名古屋市東区）"
+  },
+  {
+   "path": "/facility/si-568/",
+   "label": "五輪坂温泉としとらんど（秋田県・雄勝郡羽後町）"
+  },
+  {
+   "path": "/guide/31-%E3%82%B5%E3%82%A6%E3%83%8A%E3%81%AE%E5%BE%A1%E6%9C%B1%E5%8D%B0-%E6%B9%AF%E6%9C%B1%E5%8D%B0%E3%81%A8%E3%81%AF-%E5%AE%9F%E7%89%A9%E3%81%AE%E9%9B%86%E3%82%81%E6%96%B9%E3%81%A8-%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%81%A7%E6%AE%8B%E3%81%99%E6%96%B9%E6%B3%95/",
+   "label": "サウナの御朱印・湯朱印とは？ 実物の集め方と、デジタルで残す方法"
+  },
+  {
+   "path": "/guide/36-%E9%A3%B2%E9%85%92%E5%89%8D%E5%BE%8C%E3%81%AE%E3%82%B5%E3%82%A6%E3%83%8A%E3%81%AF%E9%81%BF%E3%81%91%E3%82%8B/",
+   "label": "飲酒前後のサウナは避ける"
   },
   {
    "path": "/news/yunoizumi-souka-bakido-collab-2026/",
    "label": "湯乃泉 草加健康センターの刃牙道コラボ"
   },
   {
+   "path": "/news/capsule-spa-replus-sendai-renewal/",
+   "label": "Capsule & Spa Re.Plus（仙台・国分町）のリニューアル"
+  },
+  {
+   "path": "/news/centurion-sauna-edo-tokyo-renewal/",
+   "label": "ザ・センチュリオンサウナ 江戸東京（上野）のリニューアル"
+  },
+  {
+   "path": "/news/kusuriya-gokurakuyu-rakuspa-2nd-2026/",
+   "label": "薬屋の湯（極楽湯・RAKU SPAのコラボ）｜2026年12月10日〜2027年1月5日"
+  },
+  {
+   "path": "/news/onsendojo-saitama-kids-free-iifuro-2026/",
+   "label": "おふろcafe ハレニワの湯の子供あひる風呂"
+  },
+  {
+   "path": "/news/sengenyu-ekoda-renewal-2026/",
+   "label": "浅間湯（江古田）の事業承継とリニューアル予告"
+  },
+  {
+   "path": "/news/suisyun-higashikori-renewal-2026/",
+   "label": "東香里湯元水春のリニューアル"
+  },
+  {
+   "path": "/news/kariyushi-kanai-sauna-opening-2027/",
+   "label": "KANΛI（沖縄・恩納村のサウナ）のオープン｜2026年12月19日プレオープン"
+  },
+  {
    "path": "/news/yunowa-ishinomaki-opening-2026/",
    "label": "ゆ～とぴあ温泉 YU NO WA（石巻）のオープン"
-  },
-  {
-   "path": "/news/spa-laqua-wonjungyo-christmas-2026/",
-   "label": "スパ ラクーアのWonjungyoクリスマスコラボ｜2026年12月1日〜27日"
-  },
-  {
-   "path": "/news/karinnoyu-countdown-aufguss-2026/",
-   "label": "おふろcafé かりんの湯の年末年始の営業｜大晦日は翌朝5時まで"
   },
   {
    "path": "/news/fit-easy-arigaen-chiba-opening-2026/",
    "label": "FIT-EASY 有賀園千葉店のオープン"
   },
   {
-   "path": "/news/hotel-ichinose-sauna-renewal-2026/",
-   "label": "ホテル一乃瀬（志賀高原）の大浴場リニューアル"
+   "path": "/news/karinnoyu-countdown-aufguss-2026/",
+   "label": "おふろcafé かりんの湯の年末年始の営業｜大晦日は翌朝5時まで"
   },
   {
-   "path": "/news/jin6-sauna-opening/",
-   "label": "JIN6サウナ（唐津・呼子）のオープン｜2025年11月28日、日帰りは平日2,970円"
+   "path": "/news/spa-laqua-wonjungyo-christmas-2026/",
+   "label": "スパ ラクーアのWonjungyoクリスマスコラボ｜2026年12月1日〜27日"
   },
   {
-   "path": "/news/capsule-spa-replus-sendai-renewal/",
-   "label": "Capsule & Spa Re.Plus（仙台・国分町）のリニューアル"
+   "path": "/facility/si-78568/",
+   "label": "BASE Private sauna福岡薬院店（福岡県・福岡市 事前予約制）"
   },
   {
-   "path": "/news/yuranosato-kirari-iifuro-campaign-2026/",
-   "label": "湯楽の里・喜楽里の岩下の新生姜コラボ"
+   "path": "/facility/manual-osaka-kashima-yu/",
+   "label": "鹿島湯（大阪府・大阪市東成区）"
   },
   {
-   "path": "/news/renaissance-kamiooka-renewal/",
-   "label": "ルネサンス上大岡のリニューアル"
+   "path": "/facility/si-2969/",
+   "label": "レスパール藤ヶ鳴（岡山県・岡山市）"
   },
   {
-   "path": "/news/kobe-sauna-yuzuyu-2026/",
-   "label": "神戸サウナ＆スパのゆず湯｜2026年12月20日〜22日、ゆず3,000個を使用"
+   "path": "/facility/si-867/",
+   "label": "ミオンなかさと（新潟県・十日町市）"
   },
   {
-   "path": "/facility/manual-mie-hot-space/",
-   "label": "ホットスペース（三重県・四日市市）"
+   "path": "/facility/kyoto-user-k0uymp/",
+   "label": "改進浴場（京都府・京都市左京区）"
+  },
+  {
+   "path": "/facility/si-466/",
+   "label": "新安比温泉 静流閣（岩手県・八幡平市）"
   },
   {
    "path": "/facility/si-775/",
@@ -167,32 +191,8 @@
    "label": "Smart Stay SHIZUKU 品川大井町（東京都・品川区）"
   },
   {
-   "path": "/facility/si-yamagata-12825/",
-   "label": "SOLENA(ソレナ)（山形県・山形市）"
-  },
-  {
-   "path": "/facility/st-ishikawa-451/",
-   "label": "テルメ金沢（石川県・金沢市）"
-  },
-  {
-   "path": "/facility/si-9240/",
-   "label": "桜花の郷 ラ･フォーレ庄原（広島県・庄原市）"
-  },
-  {
-   "path": "/facility/si-466/",
-   "label": "新安比温泉 静流閣（岩手県・八幡平市）"
-  },
-  {
-   "path": "/facility/si-akita-512/",
-   "label": "天然温泉 ホテルこまち（秋田県・秋田市）"
-  },
-  {
    "path": "/facility/si-6241/",
    "label": "出雲ドーム健康温泉（島根県・出雲市）"
-  },
-  {
-   "path": "/facility/si-2176/",
-   "label": "野天湯元 湯快爽快 ざま（神奈川県・座間市）"
   }
  ]
 }
