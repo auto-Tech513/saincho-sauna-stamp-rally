@@ -105933,5 +105933,90 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://www.apahotel.com/hotel/tokai/mie/suzuka_shirokoekimae/",
     "officialUrl": "https://www.apahotel.com/hotel/tokai/mie/suzuka_shirokoekimae/"
+  },
+  {
+    "id": "manual-tokyo-hottayu-kamimeguro",
+    "name": "堀田湯 上目黒",
+    "prefecture": "東京都",
+    "city": "目黒区",
+    "address": "東京都目黒区上目黒4丁目25番10号",
+    "addressSource": "公式プレスリリース",
+    "addressCheckedAt": "2026-12-31",
+    "trait": "urban",
+    "tags": [
+      "開業予定"
+    ],
+    "features": [
+      "銭湯",
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000014.000181347.html",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000014.000181347.html"
+  },
+  {
+    "id": "manual-osaka-dormy-stay-umedahigashi",
+    "name": "堂島川温泉 天神の湯 ドーミーSTAY梅田東",
+    "prefecture": "大阪府",
+    "city": "大阪市北区",
+    "address": "大阪府大阪市北区西天満3丁目5-35",
+    "addressSource": "公式サイト",
+    "addressCheckedAt": "2026-12-31",
+    "trait": "hotel",
+    "tags": [
+      "開業予定"
+    ],
+    "features": [
+      "宿泊可",
+      "温泉付き",
+      "オートロウリュ",
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/umedahigashi/",
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/umedahigashi/"
+  },
+  {
+    "id": "manual-iwate-dormy-inn-express-rikuzentakata",
+    "name": "天然温泉 松原の湯 ドーミーインEXPRESS陸前高田",
+    "prefecture": "岩手県",
+    "city": "陸前高田市",
+    "address": "岩手県陸前高田市高田町並杉303",
+    "addressSource": "公式サイト",
+    "addressCheckedAt": "2026-12-31",
+    "trait": "hotel",
+    "tags": [
+      "開業予定"
+    ],
+    "features": [
+      "宿泊可",
+      "日帰り可",
+      "温泉付き",
+      "オートロウリュ",
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://dormy-hotels.com/dormyinn/hotels/rikuzentakata/",
+    "officialUrl": "https://dormy-hotels.com/dormyinn/hotels/rikuzentakata/"
+  },
+  {
+    "id": "manual-nagasaki-base-layer-hotel",
+    "name": "BASE LAYER HOTEL 長崎",
+    "prefecture": "長崎県",
+    "city": "長崎市",
+    "address": "長崎県長崎市常盤町2-24",
+    "addressSource": "公式サイト",
+    "addressCheckedAt": "2026-12-31",
+    "trait": "hotel",
+    "tags": [
+      "開業予定"
+    ],
+    "features": [
+      "宿泊可",
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://baselayerhotel.com/nagasaki/",
+    "officialUrl": "https://baselayerhotel.com/nagasaki/"
   }
 ];

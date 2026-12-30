@@ -1210,5 +1210,29 @@
     "og": "/assets/news/kimetsu-gokurakuyu-rakuspa-5th-2027-og.png",
     "thumb": "/assets/news/kimetsu-gokurakuyu-rakuspa-5th-2027-thumb.webp",
     "generatedAt": "2026-12-30"
+  },
+  "base-layer-hotel-nagasaki-sauna-opening-2027": {
+    "hero": "/assets/news/base-layer-hotel-nagasaki-sauna-opening-2027-hero.webp",
+    "og": "/assets/news/base-layer-hotel-nagasaki-sauna-opening-2027-og.png",
+    "thumb": "/assets/news/base-layer-hotel-nagasaki-sauna-opening-2027-thumb.webp",
+    "generatedAt": "2026-12-30"
+  },
+  "dormy-inn-express-rikuzentakata-opening-2027": {
+    "hero": "/assets/news/dormy-inn-express-rikuzentakata-opening-2027-hero.webp",
+    "og": "/assets/news/dormy-inn-express-rikuzentakata-opening-2027-og.png",
+    "thumb": "/assets/news/dormy-inn-express-rikuzentakata-opening-2027-thumb.webp",
+    "generatedAt": "2026-12-30"
+  },
+  "dormy-stay-umedahigashi-opening-2027": {
+    "hero": "/assets/news/dormy-stay-umedahigashi-opening-2027-hero.webp",
+    "og": "/assets/news/dormy-stay-umedahigashi-opening-2027-og.png",
+    "thumb": "/assets/news/dormy-stay-umedahigashi-opening-2027-thumb.webp",
+    "generatedAt": "2026-12-30"
+  },
+  "hottayu-kamimeguro-opening-2027": {
+    "hero": "/assets/news/hottayu-kamimeguro-opening-2027-hero.webp",
+    "og": "/assets/news/hottayu-kamimeguro-opening-2027-og.png",
+    "thumb": "/assets/news/hottayu-kamimeguro-opening-2027-thumb.webp",
+    "generatedAt": "2026-12-30"
   }
 }
