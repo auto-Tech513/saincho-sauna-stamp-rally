@@ -24,8 +24,10 @@ export function escapeNewsHtml(value) {
 
 // 本文に書かれた URL・サイト内のパスを、押せるリンクにする（2026-12-30）。
 // 記事のパスは、その記事が何の記事か分かる短い題名で見せる。URL の無い文はこれまでと同じ出力。
-const NEWS_LINK_RE = /(https?:\/\/[\w./?=&%#~+-]*[\w/]|\/(?:news|guide|facility|area)\/[^\s、。）)「」]+?\/(?=[^\w%-]|$))/;
+const NEWS_LINK_RE = /(https?:\/\/[\w./?=&%#~+-]*[\w/]|\/(?:news|guide|facility|area)\/[^\s、。）)「」]+?\/(?=[^\w%-]|$)|\/(?:new-saunas|nenmatsu-nenshi)\/)/;
+const HUB_LABELS = { "/new-saunas/": "新店・リニューアル一覧", "/nenmatsu-nenshi/": "年末年始の営業時間まとめ" };
 function newsLinkLabel(path) {
+  if (HUB_LABELS[path]) return HUB_LABELS[path];
   const found = path.startsWith("/news/") ? SAUNA_NEWS.find((article) => `/news/${article.slug}/` === path) : null;
   if (!found) return path.startsWith("/news/") ? "記事を開く" : "ページを開く";
   return String(found.searchTitle || found.title).split("｜")[0];
