@@ -10,7 +10,7 @@ import { promisify } from "node:util";
 import { fileURLToPath } from "node:url";
 import { DATASET_META, PREFECTURES, SEED_FACILITIES } from "../data.js";
 import { GEAR_PRODUCTS, GUIDE_FAQS, SAMESHI_SPOTS, SAUNA_ARTICLES, SAUNA_REFERENCES } from "../content.js";
-import { NEWS_CATEGORIES, SAUNA_NEWS, getPublishedNews, renderNewsBlocks } from "../news.js";
+import { NEWS_CATEGORIES, SAUNA_GLOSSARY, SAUNA_NEWS, getPublishedNews, renderNewsBlocks, renderSaunaTerms } from "../news.js";
 import { FACILITY_EVIDENCE, applyFacilityEvidence, getFacilityEvidence, getMissingEvidenceFields, getVerifiedFeatures, isFitnessFacility, splitPostalCodeFromAddress } from "../facility-evidence.js";
 import { haversineDistanceKm } from "../nearby.js";
 
@@ -717,6 +717,10 @@ for (const hub of [openingHub(), newYearHub()].filter(Boolean)) {
   await emitStaticRoute(hub.route, hub.title, hub.description, hub.html, LASTMOD.news, { breadcrumb: [["サ印帳", APP_URL], [hub.name, `${APP_URL}${hub.route}`]] });
 }
 
+if (SAUNA_GLOSSARY.length >= 30) {
+  await emitStaticRoute("/glossary/", `サウナ用語集${SAUNA_GLOSSARY.length}語｜ロウリュ・外気浴から温泉成分・料金の言葉まで | サ印帳`, `サウナと温浴施設で出会う言葉${SAUNA_GLOSSARY.length}語の意味を、公的機関や協会・メーカーの公式ページで確かめて短くまとめた用語集です。${SAUNA_GLOSSARY.slice(0, 60).filter((entry) => entry.term.length <= 7).slice(0, 10).map((entry) => entry.term).join("、")}など。各語に出典へのリンクを付けています。`, renderGlossarySsr(), LASTMOD.news, { breadcrumb: [["サ印帳", APP_URL], ["サウナ用語集", `${APP_URL}/glossary/`]] });
+}
+
 for (const { article, route } of ARTICLE_ROUTES) {
   await emitStaticRoute(route, guidePageTitle(article.title), guideDescription(article), renderArticleSsr(article, route), article.updated || LASTMOD.content);
 }
@@ -911,7 +915,7 @@ function renderHomeSsr() {
       ${prefLinks}
     </nav>
     <nav class="ssr-links" aria-label="主要ページ">
-      <a href="/guide/">サウナ入門</a><a href="/news/">サウニュ〜（サウナニュース）</a><a href="/gear/">Gear</a><a href="/sameshi/">サ飯</a><a href="/community/">サ活コミュニティ</a><a href="/stay/">サウナ合宿先</a><a href="/ranking/">ランキング</a><a href="/sauna-stamp-rally/">サウナスタンプラリーの始め方</a><a href="/sauna-goshuin/">サウナ御朱印とサ印の違い</a><a href="/about/">運営・データ方針</a><a href="/contact/">掲載・お問い合わせ</a>
+      <a href="/guide/">サウナ入門</a><a href="/news/">サウニュ〜（サウナニュース）</a>${SAUNA_GLOSSARY.length >= 30 ? `<a href="/glossary/">サウナ用語集</a>` : ""}<a href="/gear/">Gear</a><a href="/sameshi/">サ飯</a><a href="/community/">サ活コミュニティ</a><a href="/stay/">サウナ合宿先</a><a href="/ranking/">ランキング</a><a href="/sauna-stamp-rally/">サウナスタンプラリーの始め方</a><a href="/sauna-goshuin/">サウナ御朱印とサ印の違い</a><a href="/about/">運営・データ方針</a><a href="/contact/">掲載・お問い合わせ</a>
     </nav>
     <nav class="ssr-links" aria-label="集める・探すガイド">
       <a href="${ARTICLE_ROUTES[64]?.route || "/guide/"}">サウナスタンプラリーとは</a><a href="${ARTICLE_ROUTES[65]?.route || "/guide/"}">サウナの御朱印帳とは</a><a href="${ARTICLE_ROUTES[30]?.route || "/guide/"}">サウナの御朱印・湯朱印とは</a><a href="${ARTICLE_ROUTES[66]?.route || "/guide/"}">サウナの探し方</a>
@@ -1124,6 +1128,7 @@ function renderArticleSsr(article, route) {
     <p>${escapeHtml(article.lead)}</p>
     <ul>${article.points.map((point) => `<li>${escapeHtml(point)}</li>`).join("")}</ul>
     ${detailHtml}
+    ${renderSaunaTerms(article.title, JSON.stringify([article.lead, article.points, article.detail]))}
     <p><strong>実践:</strong> ${escapeHtml(article.action)}</p>
     <p><strong>注意:</strong> ${escapeHtml(article.caution)}</p>
     ${sourcesHtml}
@@ -1277,6 +1282,7 @@ function renderNewsArticleSsr(article, heroUrl) {
     ${tocHtml}
     ${renderNewsBlocks(article.body, { h2IdPrefix: "news-h2-" })}
     ${facilityList}
+    ${renderSaunaTerms(article.title, JSON.stringify([article.lead, article.points, article.body]))}
     <p><strong>次の一歩:</strong> ${escapeHtml(article.action)}</p>
     ${article.caution ? `<p><strong>注意:</strong> ${escapeHtml(article.caution)}</p>` : ""}
     ${sourcesHtml}
@@ -1288,6 +1294,28 @@ function renderNewsArticleSsr(article, heroUrl) {
       ${siblingCards ? `<h2 class="news-nav-heading">同じ「${escapeHtml(NEWS_CATEGORIES[article.category] || "ニュース")}」の記事</h2>${siblingCards}` : ""}
     </nav>` : ""}
     <p><a href="/news/">サウニュ〜の記事一覧へ戻る</a></p>
+  `, { jsonLd });
+}
+
+function renderGlossarySsr() {
+  const groups = new Map();
+  for (const entry of SAUNA_GLOSSARY) groups.set(entry.category, [...(groups.get(entry.category) || []), entry]);
+  const jsonLd = JSON.stringify({
+    "@context": "https://schema.org",
+    "@graph": [
+      breadcrumbJsonLd([["サ印帳", `${APP_URL}/`], ["サウナ用語集", `${APP_URL}/glossary/`]]),
+      { "@type": "DefinedTermSet", "@id": `${APP_URL}/glossary/#set`, name: "サウナ用語集", url: `${APP_URL}/glossary/`, inLanguage: "ja", hasDefinedTerm: SAUNA_GLOSSARY.map((entry) => ({ "@type": "DefinedTerm", name: entry.term, description: entry.definition, url: `${APP_URL}/glossary/#${encodeURIComponent(entry.term)}` })) },
+    ],
+  }, null, 2);
+  return wrapSsr(`
+    <nav aria-label="パンくず"><a href="/">サ印帳</a> › サウナ用語集</nav>
+    <h1>サウナ用語集 ${SAUNA_GLOSSARY.length}語</h1>
+    <p>施設の案内や記事で出会う言葉を、短い説明と出典つきでまとめました。意味が分かると、設備や料金の表示を読み違えにくくなります。</p>
+    <p>${[...groups.keys()].map((name) => `<a href="#g-${encodeURIComponent(name)}">${escapeHtml(name)}</a>`).join("　")}</p>
+    ${[...groups].map(([name, entries]) => `
+    <h2 id="g-${escapeAttr(encodeURIComponent(name))}">${escapeHtml(name)}</h2>
+    <dl class="sauna-glossary">${entries.map((entry) => `<div id="${escapeAttr(encodeURIComponent(entry.term))}"><dt>${escapeHtml(entry.term)}<small>${escapeHtml(entry.reading)}</small></dt><dd>${escapeHtml(entry.definition)}<br><a href="${escapeAttr(entry.sourceUrl)}" target="_blank" rel="noopener">出典：${escapeHtml(entry.sourceName)}</a></dd></div>`).join("")}</dl>`).join("")}
+    <p><a href="/guide/">サウナの入り方・持ち物・マナー</a>　<a href="/news/">サウニュ〜（サウナニュース）</a></p>
   `, { jsonLd });
 }
 

@@ -2805,6 +2805,7 @@ async function renderNewsArticle() {
     ${h2Texts.length >= 3 ? `<details class="news-toc"><summary>この記事の目次</summary><ol>${h2Texts.map((text, i) => `<li><a href="/news/${encodeURIComponent(article.slug)}/#news-h2-${i + 1}" data-toc-anchor="news-h2-${i + 1}">${escapeHtml(text)}</a></li>`).join("")}</ol></details>` : ""}
     <div class="news-article-body">${newsModule.renderNewsBlocks(article.body, { h2IdPrefix: "news-h2-" })}</div>
     ${facilities.length ? `<section class="news-facilities"><h2>この記事に関連する施設</h2><p class="news-facilities-note">${escapeHtml(facilitiesNote)}</p>${facilities.map((facility) => renderFacilityCard(facility)).join("")}</section>` : ""}
+    ${newsModule.renderSaunaTerms(article.title, JSON.stringify([article.lead, article.points, article.body]))}
     <p class="news-action"><strong>次の一歩:</strong> ${escapeHtml(article.action)}</p>
     ${article.caution ? `<p class="news-caution"><strong>注意:</strong> ${escapeHtml(article.caution)}</p>` : ""}
     <section class="news-sources">
@@ -10154,7 +10155,7 @@ function showRouteNotFoundNotice() {
 
 // 配信したHTMLの本文をそのまま見せるページ（入門・ニュースの記事、市区ごとの一覧、プライバシーポリシー）
 function isStaticContentPath() {
-  return /^\/(?:guide|news)\/[^/]+\/$/.test(location.pathname) || /^\/area\/[^/]+\/[^/]+\/$/.test(location.pathname) || /^\/(?:new-saunas|nenmatsu-nenshi)\/$/.test(location.pathname) || location.pathname === "/privacy/";
+  return /^\/(?:guide|news)\/[^/]+\/$/.test(location.pathname) || /^\/area\/[^/]+\/[^/]+\/$/.test(location.pathname) || /^\/(?:new-saunas|nenmatsu-nenshi|glossary)\/$/.test(location.pathname) || location.pathname === "/privacy/";
 }
 
 function isArticleRoute() {
