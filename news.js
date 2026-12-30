@@ -22,6 +22,23 @@ export function escapeNewsHtml(value) {
     .replaceAll('"', "&quot;");
 }
 
+// 本文に書かれた URL・サイト内のパスを、押せるリンクにする（2026-12-30）。
+// 記事のパスは、その記事が何の記事か分かる短い題名で見せる。URL の無い文はこれまでと同じ出力。
+const NEWS_LINK_RE = /(https?:\/\/[\w./?=&%#~+-]*[\w/]|\/(?:news|guide|facility|area)\/[^\s、。）)「」]+?\/(?=[^\w%-]|$))/;
+function newsLinkLabel(path) {
+  const found = path.startsWith("/news/") ? SAUNA_NEWS.find((article) => `/news/${article.slug}/` === path) : null;
+  if (!found) return path.startsWith("/news/") ? "記事を開く" : "ページを開く";
+  return String(found.searchTitle || found.title).split("｜")[0];
+}
+export function linkNewsText(text) {
+  const parts = String(text ?? "").split(NEWS_LINK_RE);
+  return parts.map((part, index) => {
+    if (index % 2 === 0) return escapeNewsHtml(part);
+    if (part.startsWith("/")) return `<a class="news-inline-link" href="${escapeNewsHtml(part)}">${escapeNewsHtml(newsLinkLabel(part))}</a>`;
+    return `<a class="news-inline-link" href="${escapeNewsHtml(part)}" target="_blank" rel="noopener noreferrer">${escapeNewsHtml(part.replace(/^https?:\/\/(?:www\.)?/, "").split("/")[0])}</a>`;
+  }).join("");
+}
+
 // 公開対象の記事を公開日の新しい順に返す（同日は slug 昇順）。
 export function getPublishedNews(articles, today) {
   const todayText = today || new Date().toISOString().slice(0, 10);
@@ -66,13 +83,13 @@ export function renderNewsBlocks(blocks, options = {}) {
   let h2Index = 0;
   for (const block of blocks || []) {
     if (block.type === "p") {
-      html.push(`<p>${escapeNewsHtml(block.text)}</p>`);
+      html.push(`<p>${linkNewsText(block.text)}</p>`);
     } else if (block.type === "h2") {
       h2Index += 1;
       const idAttr = options.h2IdPrefix ? ` id="${options.h2IdPrefix}${h2Index}"` : "";
       html.push(`<h2${idAttr}>${escapeNewsHtml(block.text)}</h2>`);
     } else if (block.type === "list") {
-      html.push(`<ul>${(block.items || []).map((item) => `<li>${escapeNewsHtml(item)}</li>`).join("")}</ul>`);
+      html.push(`<ul>${(block.items || []).map((item) => `<li>${linkNewsText(item)}</li>`).join("")}</ul>`);
     } else if (block.type === "table") {
       // 3列以上の表は、スマホでは1行を1枚のカードにして「項目名：内容」で見せる（styles.css の .news-table--cards）。
       // 表として読み上げられるよう role を付ける
@@ -86,7 +103,7 @@ export function renderNewsBlocks(blocks, options = {}) {
       const rows = (block.rows || []).map((row) => `<tr${role("row")}>${row.map((cell, index) => `<td${role("cell")}${cards && index ? ` data-label="${escapeNewsHtml(shortLabel(labels[index]))}"` : ""}>${escapeNewsHtml(cell)}</td>`).join("")}</tr>`).join("");
       html.push(`<figure class="news-table-wrap">${block.caption ? `<figcaption>${escapeNewsHtml(block.caption)}</figcaption>` : ""}<table class="news-table news-table--c${columns}${cards ? " news-table--cards" : ""}"${role("table")}>${head ? `<thead${role("rowgroup")}><tr${role("row")}>${head}</tr></thead>` : ""}<tbody${role("rowgroup")}>${rows}</tbody></table></figure>`);
     } else if (block.type === "factbox") {
-      const rows = (block.rows || []).map((row) => `<div class="news-factbox-row"><dt>${escapeNewsHtml(row.label)}</dt><dd>${escapeNewsHtml(row.value)}</dd></div>`).join("");
+      const rows = (block.rows || []).map((row) => `<div class="news-factbox-row"><dt>${escapeNewsHtml(row.label)}</dt><dd>${linkNewsText(row.value)}</dd></div>`).join("");
       html.push(`<aside class="news-factbox"><h3>${escapeNewsHtml(block.title)}</h3><dl>${rows}</dl></aside>`);
     } else if (block.type === "figure") {
       const src = String(block.src || "");

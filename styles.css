@@ -12924,3 +12924,6 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 .ad-inline-slot { width: 100%; min-height: 250px; }
 .ad-inline.is-empty { display: none; }
 @media print { .ad-inline { display: none; } }
+
+/* 本文中のリンク */
+.news-article-body .news-inline-link { color: #1f6f62; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
