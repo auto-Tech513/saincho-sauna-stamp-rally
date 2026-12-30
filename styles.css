@@ -12992,8 +12992,8 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 #settingsDialog.menu-book .mb-body { min-height: calc(100dvh - 76px); box-sizing: border-box; }
 
 /* 用語の枠に、記事全体向けの「.ssr-content dl（枠線・3列・小さな字）」が重なって、文字が内側の枠線にくっついていた → 用語の枠では打ち消す（2026-12-31） */
-.ssr-content .sauna-terms dl, .ssr-content dl.sauna-glossary { grid-template-columns: minmax(0, 1fr); overflow: visible; border: 0; border-radius: 0; }
-.ssr-content .sauna-terms dl > div, .ssr-content dl.sauna-glossary > div { display: block; padding: 12px 0; border: 0; border-top: 1px solid rgba(38, 33, 28, .14); }
-.ssr-content .sauna-terms dt, .ssr-content dl.sauna-glossary dt { color: var(--ink); font-size: 1rem; font-weight: 800; }
-.ssr-content .sauna-terms dd, .ssr-content dl.sauna-glossary dd { margin: 4px 0 0; color: var(--ink); font-size: .9375rem; font-weight: 400; line-height: 1.8; }
-@media (min-width: 900px) { .ssr-content .sauna-terms dl, .ssr-content dl.sauna-glossary { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; } }
+.ssr-content .sauna-terms dl { grid-template-columns: minmax(0, 1fr); overflow: visible; border: 0; border-radius: 0; }
+.ssr-content .sauna-terms dl > div { display: block; padding: 12px 0; border: 0; border-top: 1px solid rgba(38, 33, 28, .14); }
+.ssr-content .sauna-terms dt { color: var(--ink); font-size: 1rem; font-weight: 800; }
+.ssr-content .sauna-terms dd { margin: 4px 0 0; color: var(--ink); font-size: .9375rem; font-weight: 400; line-height: 1.8; }
+@media (min-width: 900px) { .ssr-content .sauna-terms dl { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; } }
