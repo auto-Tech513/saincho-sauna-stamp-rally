@@ -9566,6 +9566,31 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
 .news-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.85rem; line-height: 1.6; background: rgb(255 255 255 / 0.78); }
 .news-table th, .news-table td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
 .news-table th { font-weight: 800; background: var(--primary-soft); }
+/* 表の見せ方は、画面ではなく本文の幅で決める（パソコンでも本文は約470pxと狭い） */
+.news-table-wrap { container: news-table / inline-size; }
+@container news-table (max-width: 760px) {
+  /* 2列の表は、項目名を細く・内容を広く */
+  .news-table--c2 th:first-child, .news-table--c2 td:first-child { width: 34%; }
+}
+/* 列が多い表は、1行を1枚のカードにする（均等割りだと1マスに3文字ほどしか入らず縦に伸びるため） */
+@container news-table (max-width: 680px) {
+  .news-table--cards:not(.news-table--c3), .news-table--cards:not(.news-table--c3) tbody { display: block; width: 100%; background: none; }
+  .news-table--cards:not(.news-table--c3) thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .news-table--cards:not(.news-table--c3) tr { display: block; margin: 0 0 10px; border: 1px solid var(--line); border-radius: 6px; background: rgb(255 255 255 / 0.78); overflow: hidden; }
+  .news-table--cards:not(.news-table--c3) tr:last-child { margin-bottom: 0; }
+  .news-table--cards:not(.news-table--c3) td { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); column-gap: 10px; padding: 8px 12px; border: 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+  .news-table--cards:not(.news-table--c3) td:first-child { display: block; border-top: 0; font-weight: 800; background: var(--primary-soft); }
+  .news-table--cards:not(.news-table--c3) td[data-label]::before { content: attr(data-label); color: #425551; font-weight: 700; }
+}
+@container news-table (max-width: 420px) {
+  .news-table--cards.news-table--c3, .news-table--cards.news-table--c3 tbody { display: block; width: 100%; background: none; }
+  .news-table--cards.news-table--c3 thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .news-table--cards.news-table--c3 tr { display: block; margin: 0 0 10px; border: 1px solid var(--line); border-radius: 6px; background: rgb(255 255 255 / 0.78); overflow: hidden; }
+  .news-table--cards.news-table--c3 tr:last-child { margin-bottom: 0; }
+  .news-table--cards.news-table--c3 td { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); column-gap: 10px; padding: 8px 12px; border: 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+  .news-table--cards.news-table--c3 td:first-child { display: block; border-top: 0; font-weight: 800; background: var(--primary-soft); }
+  .news-table--cards.news-table--c3 td[data-label]::before { content: attr(data-label); color: #425551; font-weight: 700; }
+}
 @media (max-width: 640px) {
   .news-table th, .news-table td { padding: 8px; }
 }
