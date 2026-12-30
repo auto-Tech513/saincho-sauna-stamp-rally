@@ -1234,5 +1234,17 @@
     "og": "/assets/news/hottayu-kamimeguro-opening-2027-og.png",
     "thumb": "/assets/news/hottayu-kamimeguro-opening-2027-thumb.webp",
     "generatedAt": "2026-12-30"
+  },
+  "tabino-hotel-lit-akita-ekimae-opening-2027": {
+    "hero": "/assets/news/tabino-hotel-lit-akita-ekimae-opening-2027-hero.webp",
+    "og": "/assets/news/tabino-hotel-lit-akita-ekimae-opening-2027-og.png",
+    "thumb": "/assets/news/tabino-hotel-lit-akita-ekimae-opening-2027-thumb.webp",
+    "generatedAt": "2026-12-30"
+  },
+  "tabino-hotel-lit-sakata-opening-2027": {
+    "hero": "/assets/news/tabino-hotel-lit-sakata-opening-2027-hero.webp",
+    "og": "/assets/news/tabino-hotel-lit-sakata-opening-2027-og.png",
+    "thumb": "/assets/news/tabino-hotel-lit-sakata-opening-2027-thumb.webp",
+    "generatedAt": "2026-12-30"
   }
 }

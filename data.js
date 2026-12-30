@@ -106018,5 +106018,46 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://baselayerhotel.com/nagasaki/",
     "officialUrl": "https://baselayerhotel.com/nagasaki/"
+  },
+  {
+    "id": "manual-akita-tabino-hotel-lit-ekimae",
+    "name": "たびのホテルlit秋田駅前",
+    "prefecture": "秋田県",
+    "city": "秋田市",
+    "address": "秋田県秋田市中通四丁目262（地番）",
+    "addressSource": "公式プレスリリース",
+    "addressCheckedAt": "2026-12-31",
+    "trait": "hotel",
+    "tags": [
+      "開業予定"
+    ],
+    "features": [
+      "宿泊可",
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://akita.tabino-hotel.jp/",
+    "officialUrl": "https://akita.tabino-hotel.jp/"
+  },
+  {
+    "id": "manual-yamagata-tabino-hotel-lit-sakata",
+    "name": "たびのホテルlit酒田",
+    "prefecture": "山形県",
+    "city": "酒田市",
+    "address": "山形県酒田市中町3-1-15",
+    "addressSource": "公式プレスリリース",
+    "addressCheckedAt": "2026-12-31",
+    "trait": "hotel",
+    "tags": [
+      "開業予定"
+    ],
+    "features": [
+      "宿泊可",
+      "温泉付き",
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://sakata.tabino-hotel.jp/",
+    "officialUrl": "https://sakata.tabino-hotel.jp/"
   }
 ];
