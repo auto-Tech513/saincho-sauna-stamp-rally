@@ -1204,5 +1204,11 @@
     "og": "/assets/news/raku-spa-adachi-kohoku-opening-2027-og.png",
     "thumb": "/assets/news/raku-spa-adachi-kohoku-opening-2027-thumb.webp",
     "generatedAt": "2026-12-30"
+  },
+  "kimetsu-gokurakuyu-rakuspa-5th-2027": {
+    "hero": "/assets/news/kimetsu-gokurakuyu-rakuspa-5th-2027-hero.webp",
+    "og": "/assets/news/kimetsu-gokurakuyu-rakuspa-5th-2027-og.png",
+    "thumb": "/assets/news/kimetsu-gokurakuyu-rakuspa-5th-2027-thumb.webp",
+    "generatedAt": "2026-12-30"
   }
 }
