@@ -1515,19 +1515,28 @@ function openingHub() {
   });
   const newest = (a, b) => (b.day || b.article.publishedAt).localeCompare(a.day || a.article.publishedAt);
   const upcoming = list.filter((item) => item.day >= today && item.article.category !== "closure").sort((a, b) => a.day.localeCompare(b.day));
-  const rest = list.filter((item) => !upcoming.includes(item));
+  // 日付は未発表で、時期（◯月・春など）だけ分かるもの
+  const SEASON_END = { 春: 5, 夏: 8, 秋: 11, 冬: 12 };
+  const planned = list.map((item) => {
+    if (item.day || item.article.category === "closure") return null;
+    const match = item.detail.match(/(20\d{2})年(?:(\d{1,2})月|([春夏秋冬]))/);
+    if (!match) return null;
+    const month = String(match[2] || SEASON_END[match[3]]).padStart(2, "0");
+    return `${match[1]}-${month}` >= today.slice(0, 7) ? { item, month: `${match[1]}-${month}` } : null;
+  }).filter(Boolean).sort((a, b) => a.month.localeCompare(b.month)).map(({ item }) => item);
+  const rest = list.filter((item) => !upcoming.includes(item) && !planned.includes(item));
   const by = (category) => rest.filter((item) => item.article.category === category).sort(newest);
   const opened = by("opening");
   const renewed = by("renewal");
   const closed = by("closure");
-  const groups = [["これから開業・リニューアルする施設", upcoming], ["新しく開業した施設・開業予定の続報", opened], ["リニューアルした施設", renewed], ["閉店・営業を終えた施設", closed]].filter(([, items]) => items.length).map(([label, items]) => ({ label, items }));
+  const groups = [["これから開業・リニューアルする施設", upcoming], ["時期だけ発表されている施設（日付は未定）", planned], ["新しく開業した施設・開業予定の続報", opened], ["リニューアルした施設", renewed], ["閉店・営業を終えた施設", closed]].filter(([, items]) => items.length).map(([label, items]) => ({ label, items }));
   const total = groups.reduce((sum, group) => sum + group.items.length, 0);
   const next = upcoming.slice(0, 3).map((item) => `${escapeHtml(item.name.replace(/の(?:オープン|リニューアル).*$/, ""))}（${formatJaDate(item.day)}）`).join("、");
   const year = Number(today.slice(0, 4));
   return newsHubPage({
     route: "/new-saunas/", name: "新店・リニューアル一覧", eyebrow: "NEW & RENEWAL",
     title: `サウナの新店オープン・リニューアル一覧【${year}〜${year + 1}年・${total}件】閉店情報も | サ印帳`,
-    description: `サウナ・銭湯・スーパー銭湯の新規オープン、リニューアル、閉店を${total}件まとめました。これから開業・再開するのは${upcoming.length}件、開業は${opened.length}件、リニューアルは${renewed.length}件、閉店は${closed.length}件です。${upcoming.length ? `次は${upcoming.slice(0, 2).map((item) => item.name.replace(/の(?:オープン|リニューアル).*$/, "")).join("、")}。` : ""}日付と料金は公式発表で確認しています。`,
+    description: `サウナ・銭湯・スーパー銭湯の新規オープン、リニューアル、閉店を${total}件まとめました。これから開業・再開するのは${upcoming.length + planned.length}件、開業は${opened.length}件、リニューアルは${renewed.length}件、閉店は${closed.length}件です。${upcoming.length ? `次は${upcoming.slice(0, 2).map((item) => item.name.replace(/の(?:オープン|リニューアル).*$/, "")).join("、")}。` : ""}日付と料金は公式発表で確認しています。`,
     h1: `サウナの新店オープン・リニューアル・閉店一覧（${year}〜${year + 1}年）`,
     lead: `サウナ・銭湯・スーパー銭湯の新規オープンとリニューアル、閉店を${total}件まとめています。${next ? `次に予定されているのは、${next}です。` : ""}`,
     note: "日付と料金は、施設や運営会社の公式発表で確認したものです。予定は変わることがあるため、訪問前に各記事の公式リンクを確認してください。",

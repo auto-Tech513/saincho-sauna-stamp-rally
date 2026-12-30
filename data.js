@@ -46788,6 +46788,7 @@ export const SEED_FACILITIES = [
     "id": "si-51365",
     "name": "Re: PRIVATE SAUNA",
     "prefecture": "千葉県",
+    "status": "verify",
     "city": "船橋市 事前予約制",
     "trait": "urban",
     "source": "サウナイキタイ",
@@ -105816,5 +105817,121 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://urashimaresortsandspa.jp/wakayama-kawayumidoriya/",
     "officialUrl": "https://urashimaresortsandspa.jp/wakayama-kawayumidoriya/"
+  },
+  {
+    "id": "manual-chiba-bibury-sauna",
+    "name": "バイブリーサウナ",
+    "prefecture": "千葉県",
+    "city": "船橋市",
+    "address": "千葉県船橋市本町1-7-6 ドリーム船橋ビル7F",
+    "addressSource": "公式サイト",
+    "addressCheckedAt": "2026-12-30",
+    "trait": "private",
+    "tags": [
+      "開業予定"
+    ],
+    "features": [
+      "個室",
+      "男女共用",
+      "セルフロウリュ",
+      "水風呂あり"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://biburysauna.com/",
+    "officialUrl": "https://biburysauna.com/"
+  },
+  {
+    "id": "manual-yamanashi-masutomi-no-yu",
+    "name": "増富の湯",
+    "prefecture": "山梨県",
+    "city": "北杜市",
+    "address": "山梨県北杜市須玉町比志6438",
+    "addressSource": "公式プレスリリース",
+    "addressCheckedAt": "2026-12-30",
+    "trait": "onsen",
+    "tags": [
+      "再開予定"
+    ],
+    "features": [
+      "温泉付き"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://prtimes.jp/main/html/rd/p/000000179.000120806.html",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000179.000120806.html"
+  },
+  {
+    "id": "manual-gunma-bells-inn-midori-iwajuku",
+    "name": "ベルズイン・みどり岩宿駅前",
+    "prefecture": "群馬県",
+    "city": "みどり市",
+    "address": "群馬県みどり市笠懸町阿左美1491-17",
+    "addressSource": "公式サイト",
+    "addressCheckedAt": "2026-12-30",
+    "trait": "hotel",
+    "tags": [
+      "開業予定"
+    ],
+    "features": [
+      "宿泊可"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://midori.bells-inn.jp/",
+    "officialUrl": "https://midori.bells-inn.jp/"
+  },
+  {
+    "id": "manual-tokyo-raku-spa-adachi-kohoku",
+    "name": "RAKU SPA 足立江北（仮称）",
+    "prefecture": "東京都",
+    "city": "足立区",
+    "address": "東京都足立区江北五丁目592",
+    "addressSource": "公式プレスリリース",
+    "addressCheckedAt": "2026-12-30",
+    "trait": "urban",
+    "tags": [
+      "開業予定"
+    ],
+    "features": [],
+    "source": "公式",
+    "sourceUrl": "https://www.gokurakuyu.ne.jp/",
+    "officialUrl": "https://www.gokurakuyu.ne.jp/"
+  },
+  {
+    "id": "manual-shizuoka-hotel-new-akao",
+    "name": "ホテルニューアカオ",
+    "prefecture": "静岡県",
+    "city": "熱海市",
+    "address": "静岡県熱海市熱海1993-250",
+    "addressSource": "公式サイト",
+    "addressCheckedAt": "2026-12-30",
+    "trait": "hotel",
+    "tags": [
+      "サウナ開業予定"
+    ],
+    "features": [
+      "宿泊可",
+      "温泉付き"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://hotel-new-akao.com/",
+    "officialUrl": "https://hotel-new-akao.com/"
+  },
+  {
+    "id": "manual-mie-apa-suzuka-shiroko",
+    "name": "アパホテル〈鈴鹿白子駅前〉",
+    "prefecture": "三重県",
+    "city": "鈴鹿市",
+    "address": "三重県鈴鹿市白子駅前2955",
+    "addressSource": "公式サイト",
+    "addressCheckedAt": "2026-12-30",
+    "trait": "hotel",
+    "tags": [
+      "開業予定"
+    ],
+    "features": [
+      "宿泊可"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.apahotel.com/hotel/tokai/mie/suzuka_shirokoekimae/",
+    "officialUrl": "https://www.apahotel.com/hotel/tokai/mie/suzuka_shirokoekimae/"
   }
 ];
