@@ -1099,6 +1099,8 @@ async function init() {
   renderInstallPrompt();
   renderBootLoading();
   await waitForNextFrame();
+  // 初回案内は候補データを使わないので、大きいデータを待たずに先に出す（2027-01-01。遅い回線で出るまでが長かった）
+  maybeShowOnboarding();
   // 記事・一覧の本文は配信したHTMLで読めるので、広告枠と計測を先に動かし、
   // 全国の候補データ（大きい）は読み込みが落ち着いてから取りに行く。
   const readFirst = isArticleRoute();
@@ -1160,7 +1162,6 @@ async function init() {
   resumeActiveCheckin();
   checkNearbyOnLaunch();
   if (!readFirst) initAds();
-  maybeShowOnboarding();
   window.setTimeout(maybeShowHandoverNotice, 600);
   window.addEventListener("popstate", (event) => {
     if (isStaticContentPath() && !document.getElementById("ssrContent")) {
@@ -1278,7 +1279,16 @@ function warmSearchIndex() {
     ["pointerdown", "keydown"].forEach((name) => window.addEventListener(name, start, { once: true, passive: true }));
     return;
   }
-  start();
+  // トップでも、開いた直後は画面の動きを優先し、触れたとき（または12秒後）に準備する。検索欄に触れたら、すぐ仕上げる
+  let begun = false;
+  const begin = () => {
+    if (begun) return;
+    begun = true;
+    ["pointerdown", "keydown", "scroll"].forEach((name) => window.removeEventListener(name, begin, true));
+    start();
+  };
+  ["pointerdown", "keydown", "scroll"].forEach((name) => window.addEventListener(name, begin, { capture: true, passive: true }));
+  window.setTimeout(begin, 12000);
 }
 
 function prepareSearchIndexOnIntent() {
