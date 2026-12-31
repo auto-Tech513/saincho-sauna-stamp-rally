@@ -439,6 +439,21 @@ function renderFacilityRelations(facility) {
   }
   return sections.join("");
 }
+// 記事ごとの図解（content/zukai.json。本文と照合済み）を記事データに差し込む。ここで入れると、静的ページと、アプリ内で開いた記事の両方に出る
+{
+  const zukai = JSON.parse(await read("content/zukai.json").catch(() => "{}"));
+  for (const article of SAUNA_ARTICLES) if (zukai[`g:${article.title}`]) article.zukai = zukai[`g:${article.title}`];
+  for (const article of SAUNA_NEWS) {
+    const entries = zukai[`/news/${article.slug}/`];
+    if (!entries || !Array.isArray(article.body)) continue;
+    let order = -1;
+    article.body = article.body.flatMap((block) => {
+      if (block.type !== "h2") return [block];
+      order += 1;
+      return [block, ...entries.filter((entry) => entry.at === order).map((entry) => ({ type: "zukai", z: entry.z }))];
+    });
+  }
+}
 const ARTICLE_ROUTES = SAUNA_ARTICLES.map((article, index) => ({
   article,
   route: `/guide/${encodeURIComponent(`${index + 1}-${slugify(article.title)}`)}/`,
