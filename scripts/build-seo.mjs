@@ -629,6 +629,10 @@ await write(readingsFile, sourceReadings);
 await write(officialEvidenceFile, sourceOfficialEvidence);
 await write(evidenceFile, sourceEvidence);
 await write(appFile, appSource);
+await write("omakase.json", JSON.stringify([
+  ...getPublishedNews(SAUNA_NEWS).slice(0, 120).map((article) => [`/news/${article.slug}/`, article.title, NEWS_CATEGORIES[article.category] || "ニュース"]),
+  ...ARTICLE_ROUTES.map(({ route, article }) => [route, article.title, "サウナ入門"]),
+]));
 await write("version.json", JSON.stringify({ app: appFile, styles: stylesFile }));
 const shellModules = [appFile, stylesFile, dataFile, contentFile, nearbyFile, phraseFile, tourPlanFile, myGoalFile, saunaCalendarFile, recentlyViewedFile, readingsFile, evidenceFile, officialEvidenceFile];
 const builtSw = sourceSw
@@ -1160,6 +1164,7 @@ function renderArticleSsr(article, route) {
     ${sourcesHtml}
     ${guideFacilityList}
     ${sharePanel(article.title, `${APP_URL}${route}`, "", "この記事をシェア")}
+    ${omakasePanel(route)}
     ${relatedItems ? `<h2>関連する記事・ページ</h2><ul class="ssr-list">${relatedItems}</ul>` : ""}
     <p><a href="/guide/">サウナ入門の記事一覧へ戻る</a></p>
   `, { jsonLd });
@@ -1291,7 +1296,7 @@ function renderNewsArticleSsr(article, heroUrl) {
     <h1>${escapeHtml(article.title)}</h1>
     <p><small>公開 <time datetime="${article.publishedAt}">${formatJaDate(article.publishedAt)}</time>${article.updatedAt !== article.publishedAt ? `／最終更新 <time datetime="${article.updatedAt}">${formatJaDate(article.updatedAt)}</time>` : ""}</small></p>
     <p><img src="/assets/news/${article.slug}-hero.webp" alt="${escapeAttr(article.heroAlt)}" width="1280" height="720" /></p>
-    <p>${escapeHtml(article.lead)}</p>
+    ${renderParagraph(article.lead)}
     ${endedNote}
     <h2>要点</h2>
     ${renderSmartList(article.points)}
@@ -1306,6 +1311,7 @@ function renderNewsArticleSsr(article, heroUrl) {
     ${sourcesHtml}
     ${revisionsHtml}
     ${shareHtml}
+    ${omakasePanel(`/news/${article.slug}/`)}
     ${relatedCards || siblingCards ? `
     <nav class="news-article-nav" aria-label="前後の記事">
       ${relatedCards}
@@ -1338,6 +1344,14 @@ function renderGlossarySsr() {
   `, { jsonLd });
 }
 
+// 記事の終わりの「おまかせ3本」。押したときだけ /omakase.json を読み、まだ出していない記事から3本を出す（動きは app.js の drawOmakase）
+function omakasePanel(route) {
+  return `
+    <section class="omakase" aria-label="おまかせで記事を選ぶ" data-omakase-path="${escapeAttr(route)}">
+      <div class="omakase-head"><div><strong>次に読むもの、おまかせで選ぶ</strong><span>まだ出していない記事から、3本を引きます。</span></div><button type="button" data-omakase>3本を引く</button></div>
+      <div class="omakase-cards" aria-live="polite"></div>
+    </section>`;
+}
 function sharePanel(title, url, slug = "", label = "このページをシェア") {
   const t = encodeURIComponent(title);
   const u = encodeURIComponent(url);

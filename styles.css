@@ -13010,6 +13010,20 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 .news-factbox-row > dt { min-width: 0; white-space: normal; overflow-wrap: anywhere; word-break: auto-phrase; }
 .news-factbox-row > dd { min-width: 0; overflow-wrap: anywhere; }
 
+/* 記事の終わりの「おまかせ3本」（2026-12-31） */
+.omakase { margin: 22px 0; padding: 18px; border-radius: 12px; background: #eaf3ef; }
+.omakase-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+.omakase-head > div { flex: 1 1 200px; min-width: 0; display: grid; gap: 2px; }
+.omakase .omakase-head strong { font-size: 1.0625rem; font-weight: 800; line-height: 1.5; color: var(--ink); }
+.ssr-content .omakase .omakase-head span { font-size: .9375rem; font-weight: 400; line-height: 1.6; color: #5a544c; }
+.omakase button { min-height: 48px; padding: 10px 22px; border: 0; border-radius: 999px; background: #1f6f62; color: #fff; font: inherit; font-size: 1rem; font-weight: 800; cursor: pointer; }
+.omakase button:focus-visible, .omakase-cards a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.omakase-cards:not(:empty) { display: grid; gap: 10px; margin-top: 16px; }
+.omakase-cards a { display: grid; gap: 4px; padding: 14px 16px; border: 1px solid #d9d3c8; border-radius: 12px; background: #fff; color: var(--ink); text-decoration: none; }
+.omakase-cards a:hover b { text-decoration: underline; text-underline-offset: 4px; }
+.omakase-cards small { color: #5a544c; font-size: .8125rem; font-weight: 700; }
+.omakase-cards b { font-size: 1rem; font-weight: 700; line-height: 1.6; overflow-wrap: anywhere; }
+
 /* ▼図解（正本は ops/kit/zukai。ここは配布物） */
 .ssr-content .zk-fig span, .ssr-content .zk-auto span, .news-article-body .zk-fig span { color: inherit; font-size: inherit; font-weight: inherit; }
 

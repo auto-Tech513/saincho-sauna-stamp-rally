@@ -11679,3 +11679,36 @@ function initAds() {
   window.setInterval(measureAnchorAds, 2000);
   schedule();
 }
+
+// 記事の終わりの「おまかせ3本」（2026-12-31）。押したときだけ題名の一覧を読む
+let omakaseItems = null;
+async function drawOmakase(button) {
+  const panel = button.closest(".omakase");
+  const cards = panel.querySelector(".omakase-cards");
+  const load = () => { try { return JSON.parse(localStorage.getItem("omakase-seen") || "[]"); } catch { return []; } };
+  const save = (list) => { try { localStorage.setItem("omakase-seen", JSON.stringify(list.slice(-240))); } catch { /* 保存できない環境では、毎回ぜんぶから選ぶ */ } };
+  button.disabled = true;
+  try {
+    if (!omakaseItems) {
+      const response = await fetch("/omakase.json");
+      if (!response.ok) throw new Error(String(response.status));
+      omakaseItems = await response.json();
+    }
+    const seen = new Set(load());
+    const rest = omakaseItems.filter((item) => item[0] !== panel.dataset.omakasePath);
+    let pool = rest.filter((item) => !seen.has(item[0]));
+    if (pool.length < 3) { save([]); pool = rest; }
+    const next = [];
+    while (next.length < 3 && pool.length) next.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]);
+    save([...load(), ...next.map((item) => item[0])]);
+    cards.innerHTML = next.map(([href, title, kind]) => `<a href="${escapeAttr(href)}"><small>${escapeHtml(kind)}</small><b>${escapeHtml(title)}</b></a>`).join("");
+    button.textContent = "引き直す";
+  } catch {
+    cards.textContent = "読み込めませんでした。通信を確かめて、もう一度押してください。";
+  }
+  button.disabled = false;
+}
+document.addEventListener?.("click", (event) => {
+  const button = event.target instanceof Element ? event.target.closest("[data-omakase]") : null;
+  if (button) drawOmakase(button);
+});
