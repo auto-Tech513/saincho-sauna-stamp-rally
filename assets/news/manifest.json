@@ -1246,5 +1246,11 @@
     "og": "/assets/news/tabino-hotel-lit-sakata-opening-2027-og.png",
     "thumb": "/assets/news/tabino-hotel-lit-sakata-opening-2027-thumb.webp",
     "generatedAt": "2026-12-30"
+  },
+  "matsunoyu-shimura-closure-2026": {
+    "hero": "/assets/news/matsunoyu-shimura-closure-2026-hero.webp",
+    "og": "/assets/news/matsunoyu-shimura-closure-2026-og.png",
+    "thumb": "/assets/news/matsunoyu-shimura-closure-2026-thumb.webp",
+    "generatedAt": "2026-12-31"
   }
 }
