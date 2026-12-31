@@ -3012,13 +3012,15 @@ function keepFacilityInsight() {
   const match = location.pathname.match(/^\/facility\/([^/]+)\/$/);
   const block = document.querySelector("#ssrContent .fi");
   if (match && document.getElementById("ssrContent")) facilityInsight.set(decodeURIComponent(match[1]), block ? block.outerHTML : "");
+  const pref = location.pathname.match(/^\/pref\/[^/]+\/$/);
+  if (pref && document.getElementById("ssrContent")) facilityInsight.set(`pref:${pref[0]}`, block ? block.outerHTML : "");
 }
-async function fillFacilityInsight(id) {
-  const slot = () => el.facilityDetail?.querySelector(`[data-insight="${CSS.escape(id)}"]`);
+async function fillFacilityInsight(id, path = `/facility/${encodeURIComponent(id)}/`) {
+  const slot = () => document.querySelector(`[data-insight="${CSS.escape(id)}"]`);
   if (!slot()) return;
   if (!facilityInsight.has(id)) {
     try {
-      const response = await fetch(`/facility/${encodeURIComponent(id)}/`);
+      const response = await fetch(path);
       if (!response.ok) return;
       const page = new DOMParser().parseFromString(await response.text(), "text/html");
       facilityInsight.set(id, page.querySelector("#ssrContent .fi")?.outerHTML || "");
@@ -3289,7 +3291,12 @@ function renderExplore() {
   const moreButton = moreCount
     ? `<button class="load-more-button" type="button" data-show-more="true">さらに${Math.min(36, moreCount)}件表示</button>`
     : "";
-  el.facilityList.innerHTML = visibleFacilities.map(renderFacilityCard).join("") + moreButton;
+  // 県のページは、はじめの6件のあとに「図で見る」をはさむ（絞り込み・検索をしていないときだけ）
+  const prefPath = selectedPrefecture !== "全国" && !searchTerm.trim() && activeFilter === "all" && !selectedFeatureFilters.size ? getPrefecturePath(selectedPrefecture) : "";
+  const cards = visibleFacilities.map(renderFacilityCard);
+  if (prefPath && cards.length > 6) cards.splice(6, 0, `<div class="fi-slot" data-insight="${escapeAttr(`pref:${prefPath}`)}">${facilityInsight.get(`pref:${prefPath}`) || ""}</div>`);
+  el.facilityList.innerHTML = cards.join("") + moreButton;
+  if (prefPath && !facilityInsight.has(`pref:${prefPath}`)) fillFacilityInsight(`pref:${prefPath}`, prefPath);
 }
 
 function renderFilterButtons() {

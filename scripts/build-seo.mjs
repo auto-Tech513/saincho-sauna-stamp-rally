@@ -11,7 +11,7 @@ import { fileURLToPath } from "node:url";
 import { DATASET_META, PREFECTURES, SEED_FACILITIES } from "../data.js";
 import { GEAR_PRODUCTS, GUIDE_FAQS, SAMESHI_SPOTS, SAUNA_ARTICLES, SAUNA_REFERENCES } from "../content.js";
 import { NEWS_CATEGORIES, SAUNA_GLOSSARY, SAUNA_NEWS, getPublishedNews, renderNewsBlocks, renderParagraph, renderSaunaTerms, renderSmartList, renderZukai } from "../news.js";
-import { buildPriceIndex, insightOf, insightHtml } from "./facility-insight.mjs";
+import { buildPriceIndex, groupInsightHtml, insightOf, insightHtml, isGym } from "./facility-insight.mjs";
 import { FACILITY_EVIDENCE, applyFacilityEvidence, getFacilityEvidence, getMissingEvidenceFields, getVerifiedFeatures, isFitnessFacility, splitPostalCodeFromAddress } from "../facility-evidence.js";
 import { haversineDistanceKm } from "../nearby.js";
 
@@ -1461,6 +1461,7 @@ function renderPrefSsr(pref, facilities) {
     <h1>${escapeHtml(pref.name)}のサウナ検索</h1>
     <p>${escapeHtml(pref.name)}の候補${facilities.length}件をアプリ内で検索できます。この一覧では、番地住所・公式URL・固有の宿情報を確認できた${indexableFacilities.length}件を掲載しています。</p>
     <p>${escapeHtml(pref.name)}の掲載状況：候補${facilities.length}件のうち、番地住所まで確認できたもの${withAddress}件、公式URLがあるもの${withOfficial}件、料金・営業時間などを公式情報で照合したもの${withEvidence}件です。確認が進んだ候補から個別ページに掲載しています。</p>
+    ${groupInsightHtml(pref.name, indexableFacilities, insightContext(), getVerifiedFeatures)}
     ${facilityLinks}
     <p>未確認候補は検索画面で確認できます。番地、営業状況、料金は参照元または施設公式情報を訪問前に再確認してください。</p>
     <p>座標を確認できた施設は、<a href="/map/">ピン地図（サウナ地図）</a>でも探せます。</p>
@@ -1667,6 +1668,7 @@ function renderAreaSsr(area) {
     <h1>${escapeHtml(city)}のサウナ${facilities.length}件の料金・営業時間</h1>
     <p>${escapeHtml(pref.name)}${escapeHtml(city)}で掲載しているサウナは${facilities.length}件です。${checked ? `うち${checked}件は、料金・営業時間・定休日のいずれかを公式情報で確認しています${latest ? `（最新の確認日は${latest}）` : ""}。` : ""}${wards.length ? `区ごとでは${wards.map(([key, count]) => `${escapeHtml(key.slice(city.length))}（${count}件）`).join("、")}の順に多くなっています。` : ""}</p>
     <p>料金と営業時間は変わることがあります。訪問前に、各施設のページにある公式サイトのリンクで確認してください。</p>
+    ${groupInsightHtml(city, facilities.filter(isIndexableFacility), insightContext(), getVerifiedFeatures)}
     ${features ? `<h2>特徴から選ぶ</h2><ul class="ssr-list">${features}</ul><p><small>特徴は登録を確認できた施設だけを数えています。記載がない施設に設備が無いという意味ではありません。</small></p>` : ""}
     ${lists}
     ${news.length ? `<h2>${escapeHtml(city)}のサウナのニュース</h2><ul class="ssr-list">${news.map((article) => `<li><a href="/news/${escapeAttr(article.slug)}/">${escapeHtml(article.title)}</a> <span>${article.publishedAt}</span></li>`).join("")}</ul>` : ""}
@@ -1706,7 +1708,7 @@ function insightContext() {
 }
 function nearestFacilities(facility, count) {
   const lat = Number(facility.lat), lng = Number(facility.lng);
-  const open = (item) => item.id !== facility.id && !item.status && !isFitnessFacility(item);
+  const open = (item) => item.id !== facility.id && !item.status && !isFitnessFacility(item) && isGym(item) === isGym(facility);
   if (!(lat >= 20 && lat <= 46 && lng >= 122 && lng <= 154)) {
     // 座標が無い施設は、同じ市区町村の施設（料金・時間を確認できたものが先）とくらべる
     const known = (item) => (getFacilityEvidence(item)?.facts || []).filter((row) => /料金|営業時間/.test(row.label)).length;

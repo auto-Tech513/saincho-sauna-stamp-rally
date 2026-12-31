@@ -163,3 +163,29 @@ export function insightHtml(facility, info, ctx, nearby = [], verified = []) {
   const used = [info.priceSay && "料金は大人1人・平日（または最初に書かれている額）", info.temp?.sauna && "温度は最初に書かれているサウナ室の値"].filter(Boolean).join("、");
   return parts.length ? `<section class="fi" aria-label="図で見る"><h2 class="facility-h3"><span class="facility-h3-title">図で見る</span><span class="facility-h3-label" aria-hidden="true">AT A GLANCE</span></h2><div class="fi-grid">${parts.join("")}</div>${used ? `<p class="fi-note">${used}です。</p>` : ""}</section>` : "";
 }
+
+/** 会員制が中心のジム・フィットネス。日帰りで入れる施設とはくらべない */
+export const isGym = (f) => /FIT[-‐ ]?EASY|JOYFIT|ジョイフィット|エニタイム|ANYTIME|ゴールドジム|コナミスポーツ|ティップネス|メガロス|セントラル(?:スポーツ|フィットネス|ウェルネス)|スポーツクラブ|フィットネス|スポーツジム|ホリデイスポーツ|アクトス|東急スポーツオアシス|NAS(?![A-Za-z])|ジェクサー|ルネサンス|24GYM|GYM/i.test(f.name);
+
+/** 県・市区のページの「図で見る」：安い施設・遅くまで開いている施設・設備の数 */
+export function groupInsightHtml(name, facilities, ctx, verifiedOf) {
+  const open = facilities.filter((f) => !f.status && !isGym(f)), rows = open.map((f) => { const e = ctx.evidence(f); return { f, p: adultPrice(e), h: openHours(e), extra: saunaExtra(e) }; });
+  const parts = [], used = [], link = (f) => `<a href="/facility/${encodeURIComponent(f.id)}/">${esc(f.name)}</a>`;
+  const bars = (list, max) => `<ol class="fi-bars">${list.map(([label, value, v]) => `<li>${label}<b>${value}</b><i style="width:${Math.max(3, Math.round((v / max) * 100))}%"></i></li>`).join("")}</ol>`;
+  const priced = rows.filter((r) => r.p !== null).sort((a, b) => a.p - b.p || a.f.name.localeCompare(b.f.name, "ja"));
+  if (priced.length >= 5) {
+    const mid = median(priced.map((r) => r.p)), five = priced.slice(0, 5);
+    parts.push(`<figure><figcaption>大人料金が安い施設は？</figcaption>${bars([...five.map((r) => [link(r.f), yen(r.p) + (r.extra ? "＋サウナ" : ""), r.p]), [`<span>${esc(name)}の真ん中</span>`, yen(mid), mid]], Math.max(mid, five.at(-1).p))}<p>${esc(name)}で大人料金を確認できたのは${priced.length}施設で、真ん中は${yen(mid)}です。${five.some((r) => r.extra) ? "「＋サウナ」は、サウナに別の料金がかかる施設です。" : ""}</p></figure>`);
+    used.push("料金は大人1人・平日（または最初に書かれている額）");
+  }
+  const timed = rows.filter((r) => r.h).map((r) => ({ ...r, end: r.h.all ? 99 : r.h.to })).sort((a, b) => b.end - a.end || a.f.name.localeCompare(b.f.name, "ja"));
+  if (timed.length >= 5) {
+    const five = timed.slice(0, 5), all = timed.filter((r) => r.h.all).length, late = timed.filter((r) => !r.h.all && r.end >= 24).length, early = timed.filter((r) => !r.h.all && r.h.from <= 7).length;
+    parts.push(`<figure><figcaption>夜おそくまで入れる施設は？</figcaption>${bars(five.map((r) => [link(r.f), r.h.all ? "24時間" : `${clock(r.h.to)}まで`, r.h.all ? 34 : r.h.to]), 34)}<p>営業時間を確認できた${timed.length}施設のうち、24時間営業は${all}施設、深夜0時以降まで開いているのは${late}施設、朝7時までに開くのは${early}施設です。</p></figure>`);
+  }
+  const count = new Map();
+  for (const f of open) for (const x of featureList(f, ctx.evidence(f), verifiedOf(f))) if (x.on) count.set(x.name, (count.get(x.name) || 0) + 1);
+  const feats = [...count].sort((a, b) => b[1] - a[1]).slice(0, 6);
+  if (feats.length >= 3 && feats[0][1] >= 3) parts.push(`<figure><figcaption>どんな設備の施設が多い？</figcaption>${bars(feats.map(([n, c]) => [`<span>${n}</span>`, `${c}施設`, c]), feats[0][1])}<p>設備の記載を確認できた施設の数です。記載がない施設に、設備が無いという意味ではありません。</p></figure>`);
+  return parts.length ? `<section class="fi fi-group" aria-label="図で見る"><h2 class="facility-h3"><span class="facility-h3-title">図で見る、${esc(name)}のサウナ</span></h2><div class="fi-grid">${parts.join("")}</div><p class="fi-note">${used.length ? used.join("、") + "です。" : ""}会員制が中心のジム・フィットネスは入れていません。訪問前に、公式サイトで最新の料金と時間を確かめてください。</p></section>` : "";
+}
