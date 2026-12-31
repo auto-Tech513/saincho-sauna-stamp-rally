@@ -163,7 +163,7 @@ const zkYesNo = (z) => `<div class="zk-yesno"><div class="zk-yes"><div class="zk
 export function renderZukai(z) {
   let body = "";
   if (z.t === "nums") body = zkList("zk-nums", z.items.map((x) => `${zkIcon(x.v + (/%|％/.test(x.v) ? "" : x.l))}<span class="zk-numText"><strong>${zkE(x.v)}</strong><span>${zkE(x.l)}</span>${x.d ? `<small>${zkE(x.d)}</small>` : ""}</span>`));
-  else if (z.t === "bars") body = zkBars(z.items, Math.max(...z.items.map((x) => x.v)));
+  else if (z.t === "bars") body = zkBars(z.items, Math.max(...z.items.map((x) => x.v))) + (z.note ? `<p class="zk-note">${zkE(z.note)}</p>` : "");
   else if (z.t === "flow") body = zkList("zk-flow", z.items.map((x, i) => `<b>${i + 1}</b><span><strong>${zkE(x.h)}</strong>${x.s ? `<span>${zkE(x.s)}</span>` : ""}</span>`));
   else if (z.t === "line") body = zkLine(z.items);
   else if (z.t === "vs") body = `<div class="zk-vs" data-n="${z.cols.length}">${z.cols.map((c) => `<div><div class="zk-head">${zkE(c.h)}</div>${zkList("", c.items.map(zkE))}</div>`).join("")}</div>`;
