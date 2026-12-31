@@ -634,6 +634,7 @@ await write(evidenceFile, sourceEvidence);
 await write(appFile, appSource);
 await write("sauna-calc.js", await read("sauna-calc.js"));
 await write("net-search.js", await read("net-search.js"));
+await write("omikuji.js", await read("omikuji.js")); // 2027年元日だけのおみくじ
 await write("omakase.json", JSON.stringify([
   ...getPublishedNews(SAUNA_NEWS).slice(0, 120).map((article) => [`/news/${article.slug}/`, article.title, NEWS_CATEGORIES[article.category] || "ニュース"]),
   ...ARTICLE_ROUTES.map(({ route, article }) => [route, article.title, "サウナ入門"]),
