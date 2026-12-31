@@ -527,7 +527,7 @@ const LASTMOD = {
 };
 
 // app.js の isStaticContentPath と同じ範囲
-const STATIC_CONTENT_ROUTE = /^\/(?:(?:guide|news)\/[^/]+|area\/[^/]+\/[^/]+|new-saunas|nenmatsu-nenshi|privacy)\/$/;
+const STATIC_CONTENT_ROUTE = /^\/(?:(?:guide|news)\/[^/]+|area\/[^/]+\/[^/]+|new-saunas|nenmatsu-nenshi|calc|privacy)\/$/;
 // 大きな配列は、JavaScript の式のままより JSON.parse の方が端末での読み取りが速い。値は変えない。
 function packArrays(source, values) {
   let out = source;
@@ -629,6 +629,8 @@ await write(readingsFile, sourceReadings);
 await write(officialEvidenceFile, sourceOfficialEvidence);
 await write(evidenceFile, sourceEvidence);
 await write(appFile, appSource);
+await write("sauna-calc.js", await read("sauna-calc.js"));
+await write("net-search.js", await read("net-search.js"));
 await write("omakase.json", JSON.stringify([
   ...getPublishedNews(SAUNA_NEWS).slice(0, 120).map((article) => [`/news/${article.slug}/`, article.title, NEWS_CATEGORIES[article.category] || "ニュース"]),
   ...ARTICLE_ROUTES.map(({ route, article }) => [route, article.title, "サウナ入門"]),
@@ -716,6 +718,7 @@ await emitStaticRoute("/community/", "サウナ仲間・サ活募集を都道府
 await emitStaticRoute("/stay/", "サウナ付きの宿・サウナ合宿先を探す | サ印帳", "サウナ付きの宿や遠征先を探すためのサ印帳の専用ページです。日帰り施設の詳細とは分けて、泊まりでサウナを楽しむ宿泊先選びの比較導線をまとめています。サウナ付きの宿は施設一覧とは別枠で整理しているので、遠征の計画を立てやすくなっています。", renderGenericSsr("サウナ合宿先", "Airbnbなどのサウナ付き宿を、施設詳細とは別ページで比較できます。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["サウナ合宿先", `${APP_URL}/stay/`]] });
 await emitStaticRoute("/contact/", "掲載・お問い合わせ | サ印帳", "サウナ施設、旅館、民泊、飲食店の事業者向けに、広告バナー、プレミアム個別ページ、サ飯送客、サウナ合宿先掲載の相談を受け付けるサ印帳のお問い合わせページです。掲載内容の修正や権利に関する連絡もこちらからどうぞ。", renderGenericSsr("掲載・お問い合わせ", "広告掲載、プレミアム個別ページ、内容修正、権利連絡、サ飯掲載の相談窓口です。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["掲載・お問い合わせ", `${APP_URL}/contact/`]] });
 await emitStaticRoute("/about/", "運営・データ方針 | サ印帳", "サ印帳の施設データの確認基準と出典の扱い、更新方法、広告・アフィリエイトの方針、プライバシー、内容修正の窓口を公開しているページです。掲載施設の住所掲載率など、データの内訳も数字で示しています。施設情報は公式ページでの確認を基本とし、確認できない項目はその旨が分かる形で掲載しています。", renderAboutSsr(), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["運営・データ方針", `${APP_URL}/about/`]] });
+await emitStaticRoute("/calc/", "サウナの回数券・月会員は何回で得？元が取れる回数を計算 | サ印帳", "サウナや銭湯の回数券・月会員が、月に何回行けば得になるかを計算できます。1回の料金と月に行く回数を入れるだけで、毎回払う・回数券・月会員のうちいちばん安いものと、1年でいくら変わるかが分かります。料金と月会費から元が取れる回数の早見表つき。登録なし・無料で使えます。", renderCalcSsr(), "2026-12-31", { breadcrumb: [["サ印帳", APP_URL], ["回数券・月会員の計算", `${APP_URL}/calc/`]] });
 await emitStaticRoute("/privacy/", "プライバシーポリシー | サ印帳", "サ印帳のプライバシーポリシー。記録は端末内保存が基本であること、ランキング登録時の自動バックアップの仕組み、広告 Cookie と Google Analytics の利用、バックアップ削除と問い合わせの窓口を説明します。", renderPrivacySsr(), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["プライバシーポリシー", `${APP_URL}/privacy/`]] });
 
 for (const pref of PREFECTURES) {
@@ -1574,6 +1577,36 @@ function openingHub() {
     note: "日付と料金は、施設や運営会社の公式発表で確認したものです。予定は変わることがあるため、訪問前に各記事の公式リンクを確認してください。",
     groups,
   });
+}
+
+/** 回数券・月会員の損得（/calc/）。動く部分は sauna-calc.js */
+function renderCalcSsr() {
+  const fees = [500, 700, 1000, 1500, 2000, 2500, 3000], months = [3000, 5000, 8000, 10000, 15000];
+  const url = `${APP_URL}/calc/`, yen = (x) => `${x.toLocaleString("ja-JP")}円`;
+  const field = (name, label, value, unit, help = "") => `<label class="calc-field"><b>${label}</b><span><input name="${name}" type="number" inputmode="numeric" min="0" value="${value}">${unit}</span>${help ? `<small>${help}</small>` : ""}</label>`;
+  const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@type": "WebApplication", "@id": `${url}#app`, name: "サウナの回数券・月会員の計算", url, inLanguage: "ja", applicationCategory: "UtilitiesApplication", operatingSystem: "Web", isAccessibleForFree: true, dateModified: "2026-12-31", offers: { "@type": "Offer", price: 0, priceCurrency: "JPY" } });
+  return wrapSsr(`
+    <nav aria-label="パンくず"><a href="/">サ印帳</a> › 回数券・月会員の計算</nav>
+    <h1>サウナの回数券・月会員は、何回で得になる？</h1>
+    <p>1回の料金と、月に行く回数を入れるだけ。「毎回払う」「回数券」「月会員」のうち、いちばん安いものが分かります。</p>
+    <form class="sauna-calc" id="saunaCalc"><div class="calc-form">
+      ${field("one", "1回の料金", 1500, "円")}
+      ${field("times", "月に行く回数", 4, "回")}
+      <p class="calc-chips">${[1, 2, 4, 8, 12].map((x) => `<button type="button" data-times="${x}">月${x}回</button>`).join("")}</p>
+      ${field("book", "回数券の値段", 13500, "円", "無ければ空のままにする")}
+      ${field("sheets", "回数券の枚数", 10, "枚")}
+      ${field("month", "月会員の料金", 8000, "円", "無ければ空のままにする")}
+    </div><div class="calc-out" data-out aria-live="polite"><p>計算しています</p></div></form>
+    <h2>月会員は、月に何回行けば元が取れる？</h2>
+    <p>たての列が1回の料金、よこの列が月会費です。この回数から、毎回払うより安くなります。</p>
+    <div class="calc-table"><table><thead><tr><th scope="col">1回の料金</th>${months.map((m) => `<th scope="col">月${yen(m)}</th>`).join("")}</tr></thead><tbody>${fees.map((f) => `<tr><th scope="row">${yen(f)}</th>${months.map((m) => `<td>${Math.floor(m / f) + 1}回</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+    <h2>買う前に確かめること</h2>
+    <ul class="ssr-list"><li><strong>有効期限</strong><br>期限が決まっている回数券は、過ぎると使えません。枚数と、行くペースが合うかを見ます。</li><li><strong>使えない日</strong><br>土日・祝日・年末年始は、追加料金がかかったり、使えなかったりすることがあります。</li><li><strong>別にかかるお金</strong><br>タオル・館内着・深夜料金が、回数券に入っているかを見ます。</li><li><strong>値上げの前後</strong><br>値上げの前に買った回数券が、差額なしで使えるかは施設によって違います。</li></ul>
+    <h2>つぎに見るもの</h2>
+    <ul class="ssr-list"><li><a href="/">近くのサウナを探す</a></li><li><a href="/new-saunas/">新店・リニューアル・閉店の一覧</a></li><li><a href="/guide/">サウナの入り方・持ち物・マナー</a></li></ul>
+    ${sharePanel("サウナの回数券・月会員は、何回で得になる？", url)}
+    <script src="/sauna-calc.js" defer></script>
+  `, { jsonLd });
 }
 
 function newYearHub() {

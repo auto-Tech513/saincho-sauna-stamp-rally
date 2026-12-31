@@ -222,6 +222,7 @@
             <p class="rail-en">SAUNA STAMP RALLY</p>
           </div>
         </div>
+        <button type="button" class="net-search-open rail-net-search" data-net-search=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg><span>7サイトをまとめて検索</span></button>
         <nav class="rail-toc" aria-label="もくじ">
           <p class="rail-toc-title">もくじ</p>
           <button type="button" class="rail-toc-item is-current" data-open-view="Explore" data-toc-target="search"><span class="rail-toc-num">01</span>サウナを探す</button>
@@ -248,6 +249,7 @@
             </div>
           </div>
         </button>
+        <button type="button" class="net-search-open" data-net-search="" aria-label="7サイトをまとめて検索"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg><span>まとめて検索</span></button>
         <div class="topbar-actions">
           <button class="top-gear-button" type="button" data-open-view="Gear" aria-label="Gearページを開く">
             Gear
@@ -1111,6 +1113,7 @@
                 <ul>
                   <li><a href="/news/">サウニュ〜</a></li>
                   <li><a href="/new-saunas/">新店・リニューアル一覧</a></li>
+                  <li><a href="/calc/">回数券・月会員の計算</a></li>
                   <li><a href="/nenmatsu-nenshi/">年末年始の営業時間</a></li>
                   <li><a href="/guide/">サウナ入門</a></li>
                   <li><a href="/sauna-stamp-rally/">サウナスタンプラリーの始め方</a></li>
@@ -1479,5 +1482,6 @@
     </div>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <script type="module" src="./app.js?v=20260712-nearby-logshare-v3"></script>
-  </body>
+  <script id="net-search-loader">(function(){if(window.__nxs)return;window.__nxs=1;var p;function go(q,h){p=p||new Promise(function(a,b){var s=document.createElement('script');s.src='/net-search.js?v=438cac33';s.onload=a;s.onerror=function(){p=0;b()};document.head.appendChild(s)});p.then(function(){manapickSearch.open(q)},function(){if(h)location.href=h})}document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-net-search]');if(!b||e.button||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();e.stopPropagation();go(b.getAttribute('data-net-search'),b.getAttribute('href'))},true);document.addEventListener('keydown',function(e){var t=e.target;if(e.isComposing)return;if((e.key==='k'&&(e.metaKey||e.ctrlKey))||(e.key==='/'&&!/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)&&!t.isContentEditable)){e.preventDefault();go('')}})})()</script>
+</body>
 </html>
