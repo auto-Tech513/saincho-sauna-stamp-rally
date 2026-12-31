@@ -263,9 +263,15 @@ for (const peer of INDEXABLE_FACILITIES) {
 // リンクされない indexable 施設が実測で415件あったため、座標のある施設に
 // ついては最寄り施設の「近くのサウナ」リストへ追加して保証する。見出し・
 // 書式は従来どおりで、追加は1施設あたり最大5件（距離順）まで。
+// 2027-01-01：0件だけでなく、2件以下の施設（実測744件）も3件までそろえる。座標が無い
+// などで足りない施設は、同じ県の施設ページの「同じ県のほかのサウナ」で受ける（PREF_WEAK）。
 const NEARBY_EXTRA = new Map();
+const PREF_WEAK = new Map();
+const PREF_ORDER = new Map();
+const MIN_INBOUND = 3;
 {
   const relationsInbound = new Map();
+  const NEAR5 = new Map();
   const bump = (id) => relationsInbound.set(id, (relationsInbound.get(id) || 0) + 1);
   for (const source of CANONICAL_FACILITIES) {
     const key = cityKeyForPeers(source);
@@ -284,13 +290,18 @@ const NEARBY_EXTRA = new Map();
         .map((entry) => ({ facility: entry.facility, km: haversineDistanceKm(lat, lng, entry.lat, entry.lng) }))
         .sort((a, b) => a.km - b.km)
         .slice(0, 5)
-        .forEach((entry) => bump(entry.facility.id));
+        .forEach((entry) => {
+          bump(entry.facility.id);
+          if (!NEAR5.has(source.id)) NEAR5.set(source.id, new Set());
+          NEAR5.get(source.id).add(entry.facility.id);
+        });
     }
   }
   const extraCandidates = [];
   for (const facility of INDEXABLE_FACILITIES) {
     if (facility.status) continue;
-    if ((relationsInbound.get(facility.id) || 0) > 0) continue;
+    const need = MIN_INBOUND - (relationsInbound.get(facility.id) || 0);
+    if (need <= 0) continue;
     const lat = Number(facility.lat);
     const lng = Number(facility.lng);
     if (!(lat >= 20 && lat <= 46 && lng >= 122 && lng <= 154)) continue;
@@ -298,18 +309,33 @@ const NEARBY_EXTRA = new Map();
       .filter((entry) => entry.facility.id !== facility.id)
       .map((entry) => ({ facility: entry.facility, km: haversineDistanceKm(lat, lng, entry.lat, entry.lng) }))
       .sort((a, b) => a.km - b.km)
-      .slice(0, 3);
-    if (sources.length) extraCandidates.push({ targetId: facility.id, sources, km: sources[0].km });
+      .slice(0, 12);
+    if (sources.length) extraCandidates.push({ targetId: facility.id, need, sources, km: sources[0].km });
   }
   extraCandidates.sort((a, b) => a.km - b.km);
   const extraCountBySource = new Map();
   for (const candidate of extraCandidates) {
     // 最寄り施設の追加枠（5件）が埋まっている場合は、次に近い施設へ回す。
-    const source = candidate.sources.find((entry) => (extraCountBySource.get(entry.facility.id) || 0) < 5);
-    if (!source) continue;
-    extraCountBySource.set(source.facility.id, (extraCountBySource.get(source.facility.id) || 0) + 1);
-    if (!NEARBY_EXTRA.has(source.facility.id)) NEARBY_EXTRA.set(source.facility.id, new Set());
-    NEARBY_EXTRA.get(source.facility.id).add(candidate.targetId);
+    // もともと近隣5件でリンクしている施設は、数がふえないので飛ばす。
+    let left = candidate.need;
+    for (const source of candidate.sources) {
+      if (left <= 0) break;
+      const id = source.facility.id;
+      if ((extraCountBySource.get(id) || 0) >= 5 || (NEAR5.get(id) || new Set()).has(candidate.targetId)) continue;
+      extraCountBySource.set(id, (extraCountBySource.get(id) || 0) + 1);
+      if (!NEARBY_EXTRA.has(id)) NEARBY_EXTRA.set(id, new Set());
+      NEARBY_EXTRA.get(id).add(candidate.targetId);
+      relationsInbound.set(candidate.targetId, (relationsInbound.get(candidate.targetId) || 0) + 1);
+      left -= 1;
+    }
+  }
+  for (const facility of INDEXABLE_FACILITIES) {
+    const pref = facility.prefecture;
+    if (!PREF_ORDER.has(pref)) PREF_ORDER.set(pref, new Map());
+    PREF_ORDER.get(pref).set(facility.id, PREF_ORDER.get(pref).size);
+    if (facility.status || (relationsInbound.get(facility.id) || 0) >= MIN_INBOUND) continue;
+    if (!PREF_WEAK.has(pref)) PREF_WEAK.set(pref, []);
+    PREF_WEAK.get(pref).push(facility);
   }
 }
 // 実在するサウナスタンプラリー・御朱印企画の掲載データ（意図ページと県ページの単一データ源）。
@@ -438,6 +464,21 @@ function renderFacilityRelations(facility) {
     <h2>近くのサウナ（直線距離）</h2>
     <ul class="ssr-list">${nearby.map((entry) => `<li><a href="/facility/${encodeURIComponent(entry.facility.id)}/">${escapeHtml(entry.facility.name)}</a> <span>約${entry.km.toFixed(1)}km</span></li>`).join("")}</ul>
     <p><small>距離は掲載座標同士の直線距離です。道路距離や所要時間ではありません。</small></p>`);
+    }
+  }
+  const weak = PREF_WEAK.get(facility.prefecture) || [];
+  const order = PREF_ORDER.get(facility.prefecture)?.get(facility.id);
+  if (weak.length && order !== undefined) {
+    const shown = new Set([facility.id, ...peers.map((peer) => peer.id)]);
+    const picks = [];
+    for (let k = 0; k < weak.length && picks.length < 4; k += 1) {
+      const item = weak[(order * 4 + k) % weak.length];
+      if (!shown.has(item.id)) { shown.add(item.id); picks.push(item); }
+    }
+    if (picks.length) {
+      sections.push(`
+    <h2>${escapeHtml(facility.prefecture)}のほかのサウナ</h2>
+    <ul class="ssr-list">${picks.map((item) => `<li><a href="/facility/${encodeURIComponent(item.id)}/">${escapeHtml(item.name)}</a>${getAddress(item) ? ` <span>${escapeHtml(getAddress(item))}</span>` : ""}</li>`).join("")}</ul>`);
     }
   }
   return sections.join("");
