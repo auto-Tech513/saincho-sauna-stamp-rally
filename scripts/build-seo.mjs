@@ -1266,7 +1266,7 @@ function renderNewsArticleSsr(article, heroUrl) {
   const facilityList = facilities.length ? `
     <h2>この記事に関連する施設</h2>
     <p class="news-facilities-note">${escapeHtml(facilitiesNoteSsr)}</p>
-    <ul class="ssr-list">${facilities.map((facility) => `<li><a href="/facility/${encodeURIComponent(facility.id)}/">${escapeHtml(facility.name)}</a> <span>${escapeHtml(facility.prefecture || "")}</span>${facility.status ? ` <span>（${escapeHtml(NEWS_FACILITY_STATUS_LABELS[facility.status] || "")}）</span>` : ""}</li>`).join("")}</ul>` : "";
+    <ul class="ssr-list">${facilities.map((facility) => `<li><a href="/facility/${encodeURIComponent(facility.id)}/">${escapeHtml(facility.name)}</a> <span>${escapeHtml(facility.prefecture || "")}</span>${NEWS_FACILITY_STATUS_LABELS[facility.status] ? ` <span>（${escapeHtml(NEWS_FACILITY_STATUS_LABELS[facility.status] || "")}）</span>` : ""}</li>`).join("")}</ul>` : "";
   const sourcesHtml = `
     <h2>出典・参考資料</h2>
     <ul>${(article.sources || []).map((source) => `<li><a href="${escapeAttr(source.url)}" rel="noopener">${escapeHtml(source.label)}</a></li>`).join("")}</ul>
