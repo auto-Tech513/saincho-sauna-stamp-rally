@@ -3005,7 +3005,30 @@ function syncMainHeading() {
   if (target && target.tagName === "H2") swap(target, "h1").setAttribute("data-main-heading", "");
 }
 
+// 施設ページの「図で見る」（2026-12-31）。配信したHTMLに入っている図を、そのまま画面へ移す。
+// 別の施設へ移ったときは、その施設のページから図だけを読む
+const facilityInsight = new Map();
+function keepFacilityInsight() {
+  const match = location.pathname.match(/^\/facility\/([^/]+)\/$/);
+  const block = document.querySelector("#ssrContent .fi");
+  if (match && document.getElementById("ssrContent")) facilityInsight.set(decodeURIComponent(match[1]), block ? block.outerHTML : "");
+}
+async function fillFacilityInsight(id) {
+  const slot = () => el.facilityDetail?.querySelector(`[data-insight="${CSS.escape(id)}"]`);
+  if (!slot()) return;
+  if (!facilityInsight.has(id)) {
+    try {
+      const response = await fetch(`/facility/${encodeURIComponent(id)}/`);
+      if (!response.ok) return;
+      const page = new DOMParser().parseFromString(await response.text(), "text/html");
+      facilityInsight.set(id, page.querySelector("#ssrContent .fi")?.outerHTML || "");
+    } catch { return; }
+  }
+  if (slot()) slot().innerHTML = facilityInsight.get(id);
+}
+
 function removeSsrContent() {
+  keepFacilityInsight();
   document.getElementById("ssrContent")?.remove();
 }
 
@@ -4314,6 +4337,7 @@ function renderFacilityDetail() {
             : missingFields.map(field => `<div><dt>${escapeHtml(field)}</dt><dd><span class="fact-missing-note">公式照合で未確認</span><span class="fact-badge is-unverified">未確認</span></dd></div>`).join("")}
           ${!evidence && facility.access ? `<div><dt>掲載アクセス</dt><dd>${escapeHtml(facility.access)}</dd></div>` : ""}
         </dl>
+        <div data-insight="${id}">${facilityInsight.get(facility.id) || ""}</div>
         ${renderFacilityMapSection(facility)}
         <p class="facility-provenance">${evidence ? `${evidence.method === "official-labeled-fields" ? "公式ページで項目を確認した日" : "掲載した公式情報を照合した日"}: ${escapeHtml(getEvidenceDate(evidence))}。${facts.some(row => row.label === "施設営業時間") ? "施設営業時間と浴場・サウナの利用時間は異なる場合があります。" : ""}${facts.some(row => /℃|[0-9０-９]度/.test(row.value)) ? "温度は掲載値であり実測ではありません。" : ""}臨時変更は公式へ。` : "料金・設備は参照元でご確認ください。確認できた項目から順次掲載します。"}</p>
         <p class="facility-warn"><span class="facility-warn-text">営業時間・料金・休館日は、訪問前に公式ページで再確認してください。各項目の右の札は「公式照合の状態と確認日」です。</span><button type="button" data-action="report-facility" data-id="${id}">情報修正を知らせる</button></p>
@@ -4345,6 +4369,7 @@ function renderFacilityDetail() {
       ${facility.prefecture ? `<a class="facility-back-pref" href="${escapeAttr(getPrefecturePath(facility.prefecture))}" data-pref-link="${escapeAttr(facility.prefecture)}">← ${escapeHtml(facility.prefecture)}のサウナ一覧へ</a>` : ""}
     </article>`;
   loadFacilityReviews(facility.id);
+  if (!facilityInsight.has(facility.id)) fillFacilityInsight(facility.id);
 }
 
 function showFacilityDetailTab(facility, tab, { focus = false } = {}) {

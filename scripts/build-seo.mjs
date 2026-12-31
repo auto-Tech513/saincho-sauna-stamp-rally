@@ -11,6 +11,7 @@ import { fileURLToPath } from "node:url";
 import { DATASET_META, PREFECTURES, SEED_FACILITIES } from "../data.js";
 import { GEAR_PRODUCTS, GUIDE_FAQS, SAMESHI_SPOTS, SAUNA_ARTICLES, SAUNA_REFERENCES } from "../content.js";
 import { NEWS_CATEGORIES, SAUNA_GLOSSARY, SAUNA_NEWS, getPublishedNews, renderNewsBlocks, renderParagraph, renderSaunaTerms, renderSmartList, renderZukai } from "../news.js";
+import { buildPriceIndex, insightOf, insightHtml } from "./facility-insight.mjs";
 import { FACILITY_EVIDENCE, applyFacilityEvidence, getFacilityEvidence, getMissingEvidenceFields, getVerifiedFeatures, isFitnessFacility, splitPostalCodeFromAddress } from "../facility-evidence.js";
 import { haversineDistanceKm } from "../nearby.js";
 
@@ -1698,8 +1699,32 @@ function facilityFaqItems(facility, evidence, address) {
   return items.length >= 2 ? items.slice(0, 6) : [];
 }
 
+var INSIGHT_CTX; // ページ生成が先に走るので var（let だと初期化前になる）
+function insightContext() {
+  if (!INSIGHT_CTX) INSIGHT_CTX = { evidence: getFacilityEvidence, prices: buildPriceIndex(CANONICAL_FACILITIES, getFacilityEvidence) };
+  return INSIGHT_CTX;
+}
+function nearestFacilities(facility, count) {
+  const lat = Number(facility.lat), lng = Number(facility.lng);
+  const open = (item) => item.id !== facility.id && !item.status && !isFitnessFacility(item);
+  if (!(lat >= 20 && lat <= 46 && lng >= 122 && lng <= 154)) {
+    // 座標が無い施設は、同じ市区町村の施設（料金・時間を確認できたものが先）とくらべる
+    const known = (item) => (getFacilityEvidence(item)?.facts || []).filter((row) => /料金|営業時間/.test(row.label)).length;
+    return (CITY_PEERS.get(`${facility.prefecture}|${cityKeyForPeers(facility)}`) || []).filter(open)
+      .map((item) => ({ facility: item, km: null, n: known(item) })).sort((a, b) => b.n - a.n).slice(0, count);
+  }
+  // 近い順の15件から、料金か時間を確認できた施設を先に選び、近い順に並べ直す（未確認ばかりの表にしない）
+  const near = (COORD_FACILITIES_BY_PREF.get(facility.prefecture) || [])
+    .filter((entry) => open(entry.facility))
+    .map((entry) => ({ facility: entry.facility, km: haversineDistanceKm(lat, lng, entry.lat, entry.lng) }))
+    .sort((a, b) => a.km - b.km).slice(0, 15).filter((entry) => entry.km <= 40);
+  const known = (entry) => { const info = insightOf(entry.facility, getFacilityEvidence(entry.facility), insightContext()); return Number(info.price !== null) + Number(Boolean(info.hours)); };
+  return near.map((entry) => ({ ...entry, n: known(entry) })).sort((a, b) => b.n - a.n || a.km - b.km).slice(0, count).sort((a, b) => a.km - b.km);
+}
 function renderFacilitySsr(facility) {
   const evidence = getFacilityEvidence(facility);
+  const insight = insightOf(facility, evidence, insightContext());
+  const insightBlock = insightHtml(facility, insight, insightContext(), nearestFacilities(facility, 4), getVerifiedFeatures(facility));
   const tags = displayTags(facility);
   const address = getAddress(facility);
   const area = [facility.prefecture, facility.city].filter(Boolean).join(" / ");
@@ -1729,7 +1754,8 @@ function renderFacilitySsr(facility) {
           [facility.name, facilityUrl],
         ]),
   ];
-  const faqItems = isIndexableFacility(facility) ? facilityFaqItems(facility, evidence, address) : [];
+  const baseFaq = isIndexableFacility(facility) ? facilityFaqItems(facility, evidence, address) : [];
+  const faqItems = baseFaq.length ? [...baseFaq, ...insight.faq.map(([q, a]) => ({ q, a }))] : [];
   if (isIndexableFacility(facility)) graph.push(localBusinessJsonLd(facility));
   if (faqItems.length) {
     graph.push({
@@ -1776,6 +1802,7 @@ function renderFacilitySsr(facility) {
       <h2 class="facility-h3">地図<span class="facility-h3-label" aria-hidden="true">MAP</span><a class="facility-h3-more" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(mapQuery)}" rel="noreferrer">経路 ›</a></h2>
       <div class="facility-map-box"><iframe title="${escapeAttr(facility.name)}の地図" src="https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
     </section>` : ""}
+    ${insightBlock}
     <p>${escapeHtml(quality.description)}</p>
     ${faqItems.length ? `<h2>${escapeHtml(facility.name)}のよくある質問</h2>
     ${faqItems.map((item) => `<h3>${escapeHtml(item.q)}</h3>
