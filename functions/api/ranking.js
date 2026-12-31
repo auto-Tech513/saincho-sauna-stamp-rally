@@ -89,9 +89,14 @@ export async function onRequestPost(context) {
   // 端末側の記録が一時的に空の状態で同期しても、登録済みの数が減ることはない
   // （2026-12-22、移行直後の空の端末からの同期で登録が0件になった事故への対策）。
   // 増加分は通常の上限で頭打ちにする。
+  // 本人が押印を取り消した分だけは、下限も同じ数だけ動かす（取り消したのに数と一覧に
+  // 残り続ける不具合への対策）。同じ登録情報の端末からの申告だけを使う。
+  const removedShift = current && !recovered ? candidate.removedCount - (current.removedCount || 0) : 0;
+  const floor = current ? Math.max(0, current.stamps - removedShift) : 0;
   const effectiveStamps = current
-    ? Math.min(Math.max(candidate.stamps, current.stamps), current.stamps + MAX_SINGLE_UPDATE_GAIN)
+    ? Math.min(Math.max(candidate.stamps, floor), current.stamps + MAX_SINGLE_UPDATE_GAIN)
     : candidate.stamps;
+  const removedIds = new Set(candidate.removedIds);
   const withoutCurrent = entries.filter((entry) => entry.id !== candidate.id && entry.emailHash !== candidate.emailHash);
   const next = [
     ...withoutCurrent,
@@ -108,7 +113,8 @@ export async function onRequestPost(context) {
       // 公開一覧も登録済みと合算する（空・一部だけの端末からの同期で
       // 登録済みの一覧が消える・縮むのを防ぐ。サ印数の下限保持と同方針）。
       shareStamps: candidate.shareStamps,
-      ...(candidate.shareStamps ? { facilityIds: cleanFacilityIds([...(current?.facilityIds || []), ...candidate.facilityIds]) } : {}),
+      ...(candidate.shareStamps ? { facilityIds: cleanFacilityIds([...(current?.facilityIds || []).filter((id) => !removedIds.has(id)), ...candidate.facilityIds]) } : {}),
+      ...(candidate.removedCount ? { removedCount: candidate.removedCount } : {}),
     },
   ].sort(sortEntries).slice(0, MAX_RANKING_ENTRIES);
 
@@ -146,7 +152,13 @@ async function normalizeCandidate(value) {
     stamps,
     shareStamps,
     facilityIds: shareStamps ? cleanFacilityIds(value.facilityIds) : [],
+    removedIds: shareStamps ? cleanFacilityIds(value.removedIds) : [],
+    removedCount: cleanRemovedCount(value.removedCount),
   };
+}
+
+function cleanRemovedCount(value) {
+  return Math.max(0, Math.min(MAX_STAMPS, Math.floor(Number(value) || 0)));
 }
 
 function cleanFacilityIds(value) {
@@ -180,6 +192,7 @@ function normalizeStoredEntry(value) {
     stamps,
     title: getTitle(stamps),
     updatedAt: typeof value.updatedAt === "string" ? value.updatedAt : "",
+    ...(cleanRemovedCount(value.removedCount) ? { removedCount: cleanRemovedCount(value.removedCount) } : {}),
     shareStamps,
     facilityIds: shareStamps ? cleanFacilityIds(value.facilityIds) : [],
   };

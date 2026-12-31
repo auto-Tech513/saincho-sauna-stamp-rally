@@ -9249,6 +9249,15 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
 .card-verification { margin: 0; color: #52665c; font-size: 12px; line-height: 1.6; }
 .app-update-notice:not([hidden]) { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 10px 12px; margin-bottom: 12px; border: 1px solid #607d70; border-radius: 6px; color: #244537; background: #fff; font-size: 13px; line-height: 1.6; }
 .app-update-notice button { flex: 0 0 auto; min-height: 44px; }
+.settings-dialog.ranking-facilities-dialog,
+.settings-dialog.ranking-facilities-dialog[open] { inset: 0; margin: auto; width: min(480px, calc(100% - 32px)); height: fit-content; max-height: calc(100dvh - 48px); overflow: auto; border-radius: 12px; }
+.ranking-facilities-help { margin: 4px 0; color: var(--ink); font-size: 14px; line-height: 1.7; }
+.ranking-facilities-help a { display: inline-block; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.ranking-facility-own { display: grid; grid-template-columns: minmax(0, 1fr) 92px; gap: 8px; align-items: stretch; }
+.ranking-facility-own.is-removed .ranking-facility-row span { text-decoration: line-through; opacity: .6; }
+.ranking-facility-toggle { min-height: 48px; padding: 0 4px; border: 1px solid var(--line); border-radius: 8px; background: white; color: #9b2f24; font-size: 14px; font-weight: 700; cursor: pointer; }
+.is-removed .ranking-facility-toggle { color: var(--ink); }
+.stamp-sheet-button.is-stamped { background: white; color: #9b2f24; border: 1px solid currentColor; }
 .settings-dialog.app-update-dialog,
 .settings-dialog.app-update-dialog[open] { inset: 0; margin: auto; width: min(440px, calc(100vw - 32px)); height: fit-content; max-height: calc(100dvh - 32px); border-radius: 8px; animation: none; }
 

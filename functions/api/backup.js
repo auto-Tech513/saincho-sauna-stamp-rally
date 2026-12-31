@@ -126,6 +126,20 @@ function mergeStates(baseState, incomingState) {
       return true;
     });
   }
+  // 本人が取り消した押印は、合算しても戻さない。取り消しより後に押し直した分は残す。
+  const removed = {};
+  for (const source of [baseState?.removedStamps, incomingState?.removedStamps]) {
+    if (!source || typeof source !== "object" || Array.isArray(source)) continue;
+    for (const [id, at] of Object.entries(source)) if (typeof at === "string" && at > (removed[id] || "")) removed[id] = at;
+  }
+  for (const [id, at] of Object.entries(removed)) {
+    const stamp = merged.visited?.[id];
+    if (!stamp) continue;
+    if (String(stamp.at || "") > at) delete removed[id];
+    else delete merged.visited[id];
+  }
+  if (Object.keys(removed).length) merged.removedStamps = removed;
+  else delete merged.removedStamps;
   return merged;
 }
 

@@ -7987,6 +7987,7 @@ function stampFacility(facility) {
     at: new Date().toISOString(),
     aroma,
   };
+  delete state.removedStamps[facility.id];
   delete state.wishlist[facility.id];
   saveState();
   track("stamp_add", { facility_id: facility.id, prefecture: facility.prefecture || "", facility_name: facility.name, ...(activeView === "NewsArticle" ? { via: "news" } : {}) });
@@ -7998,7 +7999,7 @@ function stampFacility(facility) {
   const afterVisitedTotal = beforeVisitedTotal + 1;
   const afterTitle = getCurrentTitle(afterVisitedTotal);
   const prefMastered = !wasPrefMastered && isPrefectureMastered(facility.prefecture);
-  showToast(`${facility.name} を押印。今日の余韻は${aroma}`);
+  showToastWithAction(`${facility.name} を押印。今日の余韻は${aroma}`, "取り消す", () => unstampFacility(facility));
   if (prefMastered) {
     // 県マスターのときだけ短い祝福を先に出し、既存の認定ダイアログはその後に続ける
     showCelebration({
@@ -8033,6 +8034,7 @@ function unstampFacility(facility) {
   if (!state.visited[facility.id]) return;
   lastRemovedStamp = { facility, entry: state.visited[facility.id] };
   delete state.visited[facility.id];
+  state.removedStamps[facility.id] = new Date().toISOString();
   saveState();
   track("stamp_remove", { facility_id: facility.id, prefecture: facility.prefecture || "", facility_name: facility.name });
   queueRankingSync();
@@ -8045,6 +8047,7 @@ function undoLastUnstamp() {
   const { facility, entry } = lastRemovedStamp;
   lastRemovedStamp = null;
   state.visited[facility.id] = entry;
+  delete state.removedStamps[facility.id];
   saveState();
   queueRankingSync();
   renderAll();
@@ -9265,7 +9268,8 @@ function queueBackup() {
 
 function hasAnyRecords(value) {
   if (!value || typeof value !== "object") return false;
-  for (const field of RESTORE_MAP_FIELDS) {
+  // 取り消しの控えだけが残った端末からも送る（送らないと、取り消した押印がバックアップに残り、復元で戻る）
+  for (const field of [...RESTORE_MAP_FIELDS, "removedStamps"]) {
     const map = value[field];
     if (map && typeof map === "object" && Object.keys(map).length) return true;
   }
@@ -9313,6 +9317,8 @@ function mergeStateForRestore(serverState, localState) {
       merged[field] = { ...(serverMap || {}), ...(localMap || {}) };
     }
   }
+  merged.removedStamps = { ...(serverState?.removedStamps || {}) };
+  for (const [id, at] of Object.entries(localState?.removedStamps || {})) if (at > (merged.removedStamps[id] || "")) merged.removedStamps[id] = at;
   const serverCustom = Array.isArray(serverState?.customFacilities) ? serverState.customFacilities : [];
   const localCustom = Array.isArray(localState?.customFacilities) ? localState.customFacilities : [];
   if (serverCustom.length || localCustom.length) {
@@ -9392,6 +9398,9 @@ async function syncRanking({ announce, recover } = { announce: false, recover: f
         // サーバー側でも保持しない。
         shareStamps: profile.shareStamps === true,
         facilityIds: profile.shareStamps === true ? Object.keys(state.visited) : [],
+        // 取り消した押印。一覧を公開しているときだけ施設IDを、それ以外は数だけ送る。
+        removedIds: profile.shareStamps === true ? Object.keys(state.removedStamps) : [],
+        removedCount: Object.keys(state.removedStamps).length,
         // 登録し直しのときだけ、登録時のメールアドレスによる所有権の復活を依頼する。
         recover: recover === true,
       }),
@@ -9409,6 +9418,7 @@ async function syncRanking({ announce, recover } = { announce: false, recover: f
     rankingConfigured = true;
     leaderboardEntries = normalizeRankingEntries(payload.entries || []);
     rankingUpdatedAt = new Date().toISOString();
+    rankingFacilitiesCache.delete(profile.id);
     track("ranking_join", { stamps, title, announce: Boolean(announce) });
     if (announce) showToast("ランキングを更新しました");
   } catch (error) {
@@ -9448,6 +9458,7 @@ async function openRankingFacilities(participantId) {
   el.rankingFacilitiesTitle.textContent = entry ? `${entry.nickname}さんの押印した施設` : "押印した施設";
   el.rankingFacilitiesMeta.textContent = "読み込み中…";
   el.rankingFacilitiesList.innerHTML = "";
+  el.rankingFacilitiesList.onclick = null;
   if (typeof dialog.showModal === "function" && !dialog.open) dialog.showModal();
   try {
     let participant = rankingFacilitiesCache.get(participantId);
@@ -9475,7 +9486,17 @@ async function openRankingFacilities(participantId) {
     // 送られてきた順（押印した順）の新しい方から表示する
     facilities.reverse();
     const stamps = Number.isFinite(Number(participant.stamps)) ? Number(participant.stamps) : entry?.stamps;
-    el.rankingFacilitiesMeta.textContent = `${stamps ?? facilities.length}湯 / ${facilities.length}施設`;
+    const total = Number(stamps ?? facilities.length);
+    const own = participantId === profile.id;
+    const missing = Math.max(0, total - facilities.length);
+    const describe = (count, known) => count > known ? `サ印${count}湯。このうち施設の名前が分かるのは${known}施設です。` : `サ印${count}湯 / ${known}施設`;
+    el.rankingFacilitiesMeta.textContent = describe(total, facilities.length);
+    if (own) {
+      renderOwnRankingFacilities(facilities, missing, (removedCount) => {
+        el.rankingFacilitiesMeta.textContent = describe(Math.max(0, total - removedCount), facilities.length - removedCount);
+      });
+      return;
+    }
     el.rankingFacilitiesList.innerHTML = facilities.length
       ? facilities.map((facility) => `
         <button class="ranking-facility-row" type="button" data-ranking-facility-open="${escapeAttr(facility.id)}">
@@ -9486,6 +9507,55 @@ async function openRankingFacilities(participantId) {
   } catch {
     el.rankingFacilitiesMeta.textContent = "読み込めませんでした。通信状態を確認して、開き直してください。";
   }
+}
+
+// 自分の一覧だけは、行っていない施設をその場で外せるようにする。
+function renderOwnRankingFacilities(facilities, missing, onChange) {
+  const removed = new Set();
+  const draw = () => {
+    el.rankingFacilitiesList.innerHTML = `
+      ${facilities.length ? `<p class="ranking-facilities-help">行っていない施設があれば「外す」を押してください。サ印の数からも引かれます。</p>` : ""}
+      ${facilities.map((facility) => `
+        <div class="ranking-facility-own ${removed.has(facility.id) ? "is-removed" : ""}">
+          <button class="ranking-facility-row" type="button" data-ranking-facility-open="${escapeAttr(facility.id)}">
+            <span>${escapeHtml(facility.name)}</span>
+            <small>${removed.has(facility.id) ? "外しました" : escapeHtml([facility.prefecture, facility.city].filter(Boolean).join(" "))}</small>
+          </button>
+          <button class="ranking-facility-toggle" type="button" data-own-stamp="${escapeAttr(facility.id)}" aria-label="${escapeAttr(facility.name)}を${removed.has(facility.id) ? "元に戻す" : "外す"}">${removed.has(facility.id) ? "元に戻す" : "外す"}</button>
+        </div>`).join("")}
+      ${missing ? `<p class="ranking-facilities-help">残りの${missing}湯は、数だけが残っていて施設の名前が分かりません。2026年12月にサイトの住所が変わる前に押した分なら、前のサ印帳を使っていた端末で引き継ぐと戻ることがあります。<a href="/migrate-import/">記録を引き継ぐ</a></p>` : ""}
+      ${facilities.length ? "" : `<p class="ranking-facilities-empty">施設の名前が分かる記録はまだありません。</p>`}`;
+  };
+  const entries = new Map(facilities.map((facility) => [facility.id, state.visited[facility.id]]));
+  el.rankingFacilitiesList.onclick = (event) => {
+    const button = event.target.closest("[data-own-stamp]");
+    if (!button) return;
+    const facility = facilities.find((item) => item.id === button.dataset.ownStamp);
+    if (!facility) return;
+    const ids = [facility.id, ...(facility.legacyIds || [])];
+    if (removed.has(facility.id)) {
+      removed.delete(facility.id);
+      ids.forEach((id) => delete state.removedStamps[id]);
+      state.visited[facility.id] = entries.get(facility.id) || { at: new Date().toISOString() };
+    } else {
+      removed.add(facility.id);
+      const at = new Date().toISOString();
+      state.removedStamps[facility.id] = at;
+      ids.forEach((id) => {
+        if (id !== facility.id && !state.visited[id]) return;
+        delete state.visited[id];
+        state.removedStamps[id] = at;
+      });
+      track("stamp_remove", { facility_id: facility.id, prefecture: facility.prefecture || "", facility_name: facility.name, via: "ranking" });
+    }
+    saveState();
+    rankingFacilitiesCache.delete(profile.id);
+    queueRankingSync();
+    renderAll();
+    onChange(removed.size);
+    draw();
+  };
+  draw();
 }
 
 function mergeRankingEntries(entries, localEntry) {
@@ -9827,8 +9897,9 @@ function loadState() {
 function normalizeState(value) {
   const fallback = createState();
   if (!value || typeof value !== "object") return fallback;
-  return {
+  return applyRemovedStamps({
     visited: isPlainObject(value.visited) ? value.visited : fallback.visited,
+    removedStamps: value.removedStamps,
     wishlist: isPlainObject(value.wishlist) ? value.wishlist : fallback.wishlist,
     favorites: isPlainObject(value.favorites) ? value.favorites : fallback.favorites,
     facilityMemos: isPlainObject(value.facilityMemos) ? normalizeFacilityMemos(value.facilityMemos) : fallback.facilityMemos,
@@ -9842,12 +9913,28 @@ function normalizeState(value) {
     activeCheckin: normalizeActiveCheckin(value.activeCheckin),
     localCommunityEvents: Array.isArray(value.localCommunityEvents) ? value.localCommunityEvents.map(normalizeCommunityEvent).filter(Boolean).slice(0, 30) : [],
     joinedCommunityEvents: isPlainObject(value.joinedCommunityEvents) ? value.joinedCommunityEvents : {},
-  };
+  });
+}
+
+// 取り消した押印の控え（施設ID→取り消した時刻）。サーバーや別端末の記録と合算したときに、
+// 取り消した押印が戻ってしまうのを防ぐ。取り消しより後に押し直した分は残す。
+function applyRemovedStamps(value) {
+  const removed = {};
+  for (const [id, at] of Object.entries(isPlainObject(value.removedStamps) ? value.removedStamps : {})) {
+    if (typeof at !== "string") continue;
+    const stamp = value.visited[id];
+    if (stamp && String(stamp.at || "") > at) continue;
+    if (stamp) delete value.visited[id];
+    removed[id] = at;
+  }
+  value.removedStamps = removed;
+  return value;
 }
 
 function createState() {
   return {
     visited: {},
+    removedStamps: {},
     wishlist: {},
     favorites: {},
     facilityMemos: {},
@@ -11447,7 +11534,7 @@ function renderStampSheetList(candidates) {
           <strong>${escapeHtml(facility.name)}</strong>
           <span>${escapeHtml(facility.prefecture || "")}${facility.city ? `・${escapeHtml(facility.city)}` : ""} / 約${distanceKm.toFixed(1)}km</span>
         </div>
-        <button type="button" class="stamp-sheet-button" data-sheet-stamp="${escapeAttr(facility.id)}" ${stamped ? "disabled" : ""}>${stamped ? "押印済み" : "押印する"}</button>
+        <button type="button" class="stamp-sheet-button${stamped ? " is-stamped" : ""}" data-sheet-stamp="${escapeAttr(facility.id)}">${stamped ? "押印を取り消す" : "押印する"}</button>
       </div>`;
   }).join("");
 }
@@ -11514,7 +11601,8 @@ function bindRenewalEvents() {
     if (!button || button.disabled) return;
     const facility = getFacilityById(button.dataset.sheetStamp);
     if (!facility) return;
-    stampFacility(facility);
+    if (state.visited[facility.id]) unstampFacility(facility);
+    else stampFacility(facility);
     renderStampSheetList(lastSheetCandidates);
   });
   for (const tileSelect of document.querySelectorAll?.("#tileMapSpSelect, #tileMapSelect") || []) tileSelect.addEventListener?.("change", (event) => {

@@ -136,3 +136,34 @@ test("backup save never shrinks, even when the incoming set is larger but differ
   const wrongEmail=await (await backup.onRequestPost(context(kv,"POST","backup",{email:"nobody@example.test",nickname:prof.nickname,action:"restore"}))).json();
   assert.equal(wrongEmail.found,false);
 });
+
+test("removed stamps leave the shared list, the count and the backup, and can be stamped again", async () => {
+  const kv=storage();
+  const profile={participantId:"participant-remove",nickname:"取り消し",email:"remove@example.test",stamps:34,shareStamps:true,facilityIds:["fac-a","fac-b"]};
+  const post=async value=>assert.equal((await ranking.onRequestPost(context(kv,"POST","ranking",{...profile,...value}))).status,200);
+  const read=async()=>({entry:(await (await ranking.onRequestGet(context(kv,"GET","ranking"))).json()).entries[0],ids:(await (await ranking.onRequestGet(context(kv,"GET","ranking?participant=participant-remove"))).json()).participant.facilityIds});
+  await post({});
+  // 端末には2件しか無くても、取り消した1件だけが数と一覧から消える
+  await post({stamps:1,facilityIds:["fac-b"],removedIds:["fac-a"],removedCount:1});
+  let now=await read();
+  assert.equal(now.entry.stamps,33);
+  assert.deepEqual(now.ids,["fac-b"]);
+  // 同じ内容をもう一度送っても、それ以上は減らない
+  await post({stamps:1,facilityIds:["fac-b"],removedIds:["fac-a"],removedCount:1});
+  assert.equal((await read()).entry.stamps,33);
+  // 押し直すと戻る
+  await post({stamps:2,facilityIds:["fac-b","fac-a"],removedIds:[],removedCount:0});
+  now=await read();
+  assert.equal(now.entry.stamps,34);
+  assert.deepEqual(now.ids,["fac-b","fac-a"]);
+  assert.ok(!JSON.stringify(now.entry).includes("removed"));
+  // バックアップ：取り消した押印は合算しても戻らない。後から押し直した分は残る
+  const prof={email:"remove@example.test",nickname:"取り消し"};
+  const save=state=>backup.onRequestPost(context(kv,"POST","backup",{...prof,state}));
+  const restore=async()=>(await (await backup.onRequestPost(context(kv,"POST","backup",{...prof,action:"restore"}))).json()).state;
+  await save({visited:{a:{at:"2026-12-01T00:00:00Z"},b:{at:"2026-12-01T00:00:00Z"}}});
+  await save({visited:{b:{at:"2026-12-01T00:00:00Z"}},removedStamps:{a:"2026-12-31T00:00:00Z"}});
+  assert.deepEqual(Object.keys((await restore()).visited),["b"]);
+  await save({visited:{a:{at:"2026-12-31T09:00:00Z"},b:{at:"2026-12-01T00:00:00Z"}}});
+  assert.deepEqual(Object.keys((await restore()).visited).sort(),["a","b"]);
+});
