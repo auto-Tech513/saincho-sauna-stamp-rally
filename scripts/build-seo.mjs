@@ -10,7 +10,7 @@ import { promisify } from "node:util";
 import { fileURLToPath } from "node:url";
 import { DATASET_META, PREFECTURES, SEED_FACILITIES } from "../data.js";
 import { GEAR_PRODUCTS, GUIDE_FAQS, SAMESHI_SPOTS, SAUNA_ARTICLES, SAUNA_REFERENCES } from "../content.js";
-import { NEWS_CATEGORIES, SAUNA_GLOSSARY, SAUNA_NEWS, getPublishedNews, renderNewsBlocks, renderSaunaTerms } from "../news.js";
+import { NEWS_CATEGORIES, SAUNA_GLOSSARY, SAUNA_NEWS, getPublishedNews, renderNewsBlocks, renderParagraph, renderSaunaTerms, renderSmartList, renderZukai } from "../news.js";
 import { FACILITY_EVIDENCE, applyFacilityEvidence, getFacilityEvidence, getMissingEvidenceFields, getVerifiedFeatures, isFitnessFacility, splitPostalCodeFromAddress } from "../facility-evidence.js";
 import { haversineDistanceKm } from "../nearby.js";
 
@@ -1098,7 +1098,8 @@ function renderArticleSsr(article, route) {
       },
     ],
   }, null, 2);
-  const detailHtml = (article.detail || []).map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("");
+  const zukaiAt = (index) => (article.zukai || []).filter((entry) => entry.at === index).map((entry) => renderZukai(entry.z)).join("");
+  const detailHtml = (article.detail || []).map((paragraph, index) => zukaiAt(index) + renderParagraph(paragraph)).join("");
   const sourcesCheckedJa = formatJaDate(article.sourcesCheckedAt || "2026-11-04");
   const sourcesHtml = Array.isArray(article.sources) && article.sources.length ? `
     <h2>出典・参考資料</h2>
@@ -1133,12 +1134,14 @@ function renderArticleSsr(article, route) {
     <p class="eyebrow">${escapeHtml(article.category)}</p>
     <h1>${escapeHtml(article.title)}</h1>
     ${modifiedAt ? `<p><small>最終更新 <time datetime="${modifiedAt}">${modifiedAt}</time></small></p>` : ""}
-    <p>${escapeHtml(article.lead)}</p>
-    <ul>${article.points.map((point) => `<li>${escapeHtml(point)}</li>`).join("")}</ul>
-    ${detailHtml}
+    ${renderParagraph(article.lead)}
+    <h2>先に要点</h2>
+    ${renderSmartList(article.points)}
+    ${zukaiAt(-1)}
+    ${detailHtml ? `<h2>くわしく見る</h2>\n    ${detailHtml}` : ""}
     ${renderSaunaTerms(article.title, JSON.stringify([article.lead, article.points, article.detail]))}
-    <p><strong>実践:</strong> ${escapeHtml(article.action)}</p>
-    <p><strong>注意:</strong> ${escapeHtml(article.caution)}</p>
+    <div class="guide-do"><strong>やってみよう</strong>${renderParagraph(article.action)}</div>
+    <div class="guide-care"><strong>気をつけること</strong>${renderParagraph(article.caution)}</div>
     ${sourcesHtml}
     ${guideFacilityList}
     ${sharePanel(article.title, `${APP_URL}${route}`, "", "この記事をシェア")}
@@ -1276,15 +1279,15 @@ function renderNewsArticleSsr(article, heroUrl) {
     <p>${escapeHtml(article.lead)}</p>
     ${endedNote}
     <h2>要点</h2>
-    <ul>${article.points.map((point) => `<li>${escapeHtml(point)}</li>`).join("")}</ul>
+    ${renderSmartList(article.points)}
     ${facilityChips}
     ${article.statusNote ? `<p><small>${escapeHtml(article.statusNote)}</small></p>` : ""}
     ${tocHtml}
     ${renderNewsBlocks(article.body, { h2IdPrefix: "news-h2-" })}
     ${facilityList}
     ${renderSaunaTerms(article.title, JSON.stringify([article.lead, article.points, article.body]))}
-    <p><strong>次の一歩:</strong> ${escapeHtml(article.action)}</p>
-    ${article.caution ? `<p><strong>注意:</strong> ${escapeHtml(article.caution)}</p>` : ""}
+    <div class="guide-do"><strong>次の一歩</strong>${renderParagraph(article.action)}</div>
+    ${article.caution ? `<div class="guide-care"><strong>気をつけること</strong>${renderParagraph(article.caution)}</div>` : ""}
     ${sourcesHtml}
     ${revisionsHtml}
     ${shareHtml}

@@ -2827,7 +2827,7 @@ async function renderNewsArticle() {
     ${ended ? `<p class="news-ended-note">この記事で紹介したイベント・期間は終了しました。</p>` : ""}
     <section class="news-points" aria-label="この記事の要点">
       <h2>要点</h2>
-      <ul>${article.points.map((point) => `<li>${escapeHtml(point)}</li>`).join("")}</ul>
+      ${newsModule.renderSmartList(article.points)}
     </section>
     ${facilities.length ? `<p class="news-facility-chips">${facilities.map((facility) => `<a href="/facility/${encodeURIComponent(facility.id)}/" data-news-facility="${escapeAttr(facility.id)}">${escapeHtml(facility.name)}</a>`).join("")}</p>` : ""}
     ${article.statusNote ? `<p class="news-status-note">${escapeHtml(article.statusNote)}</p>` : ""}

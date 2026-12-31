@@ -12997,3 +12997,104 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 .ssr-content .sauna-terms dt { color: var(--ink); font-size: 1rem; font-weight: 800; }
 .ssr-content .sauna-terms dd { margin: 4px 0 0; color: var(--ink); font-size: .9375rem; font-weight: 400; line-height: 1.8; }
 @media (min-width: 900px) { .ssr-content .sauna-terms dl { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; } }
+
+/* 入門ガイドの「やってみよう」「気をつけること」（2026-12-31） */
+.ssr-content .guide-do, .ssr-content .guide-care { margin: 18px 0 0; padding: 16px 18px; border-radius: 12px; border: 2px solid #1c7c4a; background: #f1f8f3; }
+.ssr-content .guide-care { border-color: #b3372b; background: #fdf4f2; }
+.ssr-content .guide-do > strong, .ssr-content .guide-care > strong { display: block; margin-bottom: 6px; font-size: 1.0625rem; font-weight: 800; color: #0f5630; }
+.ssr-content .guide-care > strong { color: #8d251b; }
+.ssr-content .guide-do p, .ssr-content .guide-care p { margin: 0; font-size: 1rem; font-weight: 400; line-height: 1.85; color: var(--ink); }
+.ssr-content .guide-do p + p, .ssr-content .guide-care p + p { margin-top: .7em; }
+
+/* 要点枠の項目名 */
+.news-factbox-row > dt { min-width: 0; white-space: normal; overflow-wrap: anywhere; word-break: auto-phrase; }
+.news-factbox-row > dd { min-width: 0; overflow-wrap: anywhere; }
+
+/* ▼図解（正本は ops/kit/zukai。ここは配布物） */
+.ssr-content .zk-fig span, .ssr-content .zk-auto span, .news-article-body .zk-fig span { color: inherit; font-size: inherit; font-weight: inherit; }
+
+:root:root .zk-fig.zk-fig.zk-fig, :root:root .zk-auto.zk-auto.zk-auto { --a: #1f6f62; --on: #fff; --soft: #eaf3ef; --ink: #26211c; --sub: #5a544c; --line: #d9d3c8; --card: #fff; box-sizing: border-box; color: var(--ink); word-break: auto-phrase; overflow-wrap: anywhere; line-break: strict; }
+:root:root .zk-fig.zk-fig.zk-fig { width: 100%; margin: 24px 0 28px; padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+:root:root .zk-fig.zk-fig.zk-fig > figcaption { margin: 0 0 16px; padding: 0; color: var(--ink); font-size: 1.0625rem; font-weight: 800; line-height: 1.5; text-align: left; font-family: inherit; }
+:root:root .zk-auto.zk-auto.zk-auto { margin: 18px 0 24px; padding: 0; border: 0; }
+:root:root .zk-fig [role="list"], :root:root .zk-auto [role="list"] { list-style: none !important; margin: 0 !important; padding: 0 !important; }
+:root:root .zk-fig [role="listitem"], :root:root .zk-auto [role="listitem"] { margin: 0; padding: 0; font-size: 1rem; line-height: 1.65; background: none; border: 0; }
+:root:root .zk-fig [role="listitem"]::before, :root:root .zk-fig [role="listitem"]::after, :root:root .zk-auto [role="listitem"]::before, :root:root .zk-auto [role="listitem"]::after { content: none !important; }
+:root:root .zk-note { margin: 12px 0 0; color: var(--sub); font-size: .875rem; line-height: 1.6; }
+:root:root .zk-fig div.zk-nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; }
+:root:root .zk-fig div.zk-nums > [role="listitem"] { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; align-items: center; padding: 14px; border-radius: 10px; background: var(--soft); }
+:root:root .zk-icon { width: 44px; height: 44px; color: var(--a); flex: none; }
+:root:root .zk-pieBg { fill: #fff; stroke: var(--a); stroke-width: 1.5; }
+:root:root .zk-pie { stroke: var(--a); }
+:root:root .zk-numText { display: grid; gap: 1px; min-width: 0; }
+:root:root .zk-numText strong { font-size: 1.5rem; line-height: 1.25; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
+:root:root .zk-numText > span { font-size: .9375rem; line-height: 1.5; }
+:root:root .zk-numText small { font-size: .875rem; line-height: 1.5; color: var(--sub); }
+:root:root .zk-fig div.zk-bars, :root:root .zk-auto div.zk-bars { display: grid; gap: 16px; }
+:root:root .zk-auto div.zk-bars { padding: 18px !important; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+:root:root .zk-barHead { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; }
+:root:root .zk-barHead > span { min-width: 0; font-size: .9375rem; line-height: 1.5; }
+:root:root .zk-barHead strong { flex: none; font-size: 1.125rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+:root:root .zk-track { position: relative; display: block; height: 16px; margin-top: 6px; border-radius: 8px; background: var(--soft); }
+:root:root .zk-track i { display: block; height: 100%; border-radius: 8px; background: var(--a); }
+:root:root .zk-track em { position: absolute; top: -5px; bottom: -5px; width: 3px; border-radius: 2px; background: var(--ink); transform: translateX(-50%); }
+:root:root .zk-bars small { display: block; margin-top: 5px; color: var(--sub); font-size: .875rem; line-height: 1.55; }
+:root:root .zk-flow.zk-flow.zk-flow { display: grid; }
+:root:root .zk-flow.zk-flow.zk-flow > [role="listitem"] { position: relative; display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 14px; padding-bottom: 20px; }
+:root:root .zk-flow.zk-flow.zk-flow > [role="listitem"]:last-child { padding-bottom: 0; }
+:root:root .zk-flow.zk-flow.zk-flow > [role="listitem"]:not(:last-child)::after { content: "" !important; position: absolute; left: 17px; top: 38px; bottom: 0; width: 4px; background: var(--a); opacity: .35; }
+:root:root .zk-flow b { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--a); color: var(--on); font-size: 1.0625rem; font-weight: 800; }
+:root:root .zk-flow [role="listitem"] > span { display: grid; gap: 2px; padding-top: 5px; min-width: 0; }
+:root:root .zk-flow strong { font-size: 1.0625rem; line-height: 1.55; font-weight: 700; }
+:root:root .zk-flow [role="listitem"] > span > span:not(.zk-step) { color: var(--sub); font-size: .9375rem; line-height: 1.65; }
+:root:root .zk-fig div.zk-line, :root:root .zk-auto div.zk-line { display: grid; }
+:root:root .zk-line > [role="listitem"] { position: relative; display: grid; gap: 2px; padding: 0 0 18px 30px !important; }
+:root:root .zk-line > [role="listitem"]:last-child { padding-bottom: 0 !important; }
+:root:root .zk-fig div.zk-line > [role="listitem"]::before, :root:root .zk-auto div.zk-line > [role="listitem"]::before { content: "" !important; position: absolute; left: 0; top: 4px; width: 17px; height: 17px; box-sizing: border-box; border: 4px solid var(--a); border-radius: 50%; background: #fff; z-index: 1; }
+:root:root .zk-fig div.zk-line > [role="listitem"]:not(:last-child)::after, :root:root .zk-auto div.zk-line > [role="listitem"]:not(:last-child)::after { content: "" !important; position: absolute; left: 7px; top: 18px; bottom: -4px; width: 3px; background: var(--a); opacity: .35; }
+:root:root .zk-line b { font-size: 1rem; line-height: 1.6; font-weight: 800; }
+:root:root .zk-line [role="listitem"] > span { font-size: 1rem; line-height: 1.7; }
+:root:root .zk-vs, :root:root .zk-yesno { display: grid; gap: 12px; }
+@media (min-width: 640px) {
+:root:root .zk-vs, :root:root .zk-yesno { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+:root:root .zk-vs[data-n="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+:root:root .zk-vs > div, :root:root .zk-yesno > div { border: 2px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; }
+:root:root .zk-vs .zk-head, :root:root .zk-yesno .zk-head { display: flex; align-items: center; gap: 10px; margin: 0 !important; padding: 10px 14px; font-size: 1.0625rem; font-weight: 800; line-height: 1.5; background: var(--soft); color: var(--ink); }
+:root:root .zk-vs > div:nth-child(2) > .zk-head { background: var(--a); color: var(--on); }
+:root:root .zk-vs > div:nth-child(2) { border-color: var(--a); }
+:root:root .zk-vs [role="list"], :root:root .zk-yesno [role="list"] { display: grid; gap: 8px; padding: 14px !important; }
+:root:root .zk-vs [role="listitem"], :root:root .zk-yesno [role="listitem"] { position: relative; padding-left: 18px !important; font-size: .9688rem !important; }
+:root:root .zk-fig .zk-vs [role="listitem"]::before, :root:root .zk-fig .zk-yesno [role="listitem"]::before, :root:root .zk-auto .zk-yesno [role="listitem"]::before { content: "" !important; position: absolute; left: 2px; top: .68em; width: 7px; height: 7px; border-radius: 50%; background: var(--a); }
+:root:root .zk-yesno i { font-style: normal; font-size: 1.375rem; line-height: 1; font-weight: 800; }
+:root:root .zk-yes { border-color: #1c7c4a !important; }
+:root:root .zk-yes > .zk-head { background: #e3f4ea !important; color: #0f5630 !important; }
+:root:root .zk-no { border-color: #b3372b !important; }
+:root:root .zk-no > .zk-head { background: #fbe9e6 !important; color: #8d251b !important; }
+:root:root .zk-fig .zk-yes [role="listitem"]::before, :root:root .zk-auto .zk-yes [role="listitem"]::before { background: #1c7c4a !important; }
+:root:root .zk-fig .zk-no [role="listitem"]::before, :root:root .zk-auto .zk-no [role="listitem"]::before { background: #b3372b !important; }
+:root:root .zk-fig div.zk-branch { display: grid; gap: 10px; }
+:root:root .zk-fig div.zk-branch > [role="listitem"] { display: grid; grid-template-columns: minmax(0, 1fr); border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
+:root:root .zk-branch [role="listitem"] > span { padding: 10px 14px; background: var(--soft); font-size: .9688rem; }
+:root:root .zk-branch [role="listitem"] > strong { padding: 10px 14px; font-size: 1rem; font-weight: 700; background: #fff; }
+:root:root .zk-branch [role="listitem"] > i { display: none; }
+@media (min-width: 640px) {
+:root:root .zk-fig div.zk-branch > [role="listitem"] { grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr); align-items: stretch; }
+:root:root .zk-branch [role="listitem"] > i { display: block; background: linear-gradient(to top right, var(--soft) 49.5%, transparent 50%) bottom/100% 50% no-repeat, linear-gradient(to bottom right, var(--soft) 49.5%, transparent 50%) top/100% 50% no-repeat; transform: none; }
+:root:root .zk-branch [role="listitem"] > strong { display: flex; align-items: center; }
+:root:root .zk-branch [role="listitem"] > span { display: flex; align-items: center; } }
+:root:root .zk-auto.zk-cards { display: grid; gap: 10px; }
+:root:root .zk-cards > div { display: grid; gap: 4px; margin: 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+:root:root .zk-cards .zk-dt { margin: 0; font-size: 1rem; font-weight: 800; line-height: 1.55; color: var(--ink); }
+:root:root .zk-cards .zk-dd { margin: 0; font-size: .9688rem; line-height: 1.75; }
+@media (min-width: 760px) {
+:root:root .zk-cards > div { grid-template-columns: minmax(130px, 30%) minmax(0, 1fr); gap: 18px; } }
+@media (max-width: 480px) {
+:root:root .zk-fig.zk-fig.zk-fig { padding: 16px; }
+:root:root .zk-numText strong { font-size: 1.375rem; } }
+:root:root .zk-num { font-weight: 700; font-style: normal; }
+:root:root .zk-points { display: grid; gap: 10px; }
+:root:root .zk-points > div { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 12px; align-items: start; padding: 13px 15px !important; border-radius: 10px; background: var(--soft) !important; }
+:root:root .zk-points svg { width: 20px; height: 20px; margin-top: .22em; fill: var(--a); }
+:root:root .zk-points path { fill: none; stroke: var(--on); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+:root:root .zk-step { font-size: 1rem; line-height: 1.7; }
+/* ▲図解 */

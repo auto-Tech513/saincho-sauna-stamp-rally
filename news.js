@@ -70,12 +70,126 @@ export function newsBodyTextLength(article) {
   return length;
 }
 
+// ▼図解（正本は ops/kit/zukai。ここは配布物なので直接直さない）
+export function zkReadable(text, limit = 130, target = 78) {
+    if (!text || text.length <= limit)
+        return [text];
+    const sentences = [];
+    let depth = 0, cur = "";
+    for (const ch of text) {
+        cur += ch;
+        if ("「『（(【".includes(ch))
+            depth++;
+        else if ("」』）)】".includes(ch))
+            depth = Math.max(0, depth - 1);
+        else if (ch === "。" && depth === 0) {
+            sentences.push(cur);
+            cur = "";
+        }
+    }
+    if (cur)
+        sentences.push(cur);
+    const out = [];
+    for (const s of sentences) {
+        const last = out[out.length - 1];
+        if (last !== undefined && (last.length < target || s.length < 18) && last.length + s.length <= limit + 20)
+            out[out.length - 1] = last + s;
+        else
+            out.push(s);
+    }
+    return out;
+}
+const ZK_DATE = /^((?:(?:20\d\d|令和\d+)年(?:度)?(?:（[^）]{2,12}）)?)?(?:の?(?:\d{1,2}月(?:\d{1,2}日)?(?:（.）)?(?:上旬|中旬|下旬|末|ごろ|頃)?|春|夏|秋|冬))?(?:[〜～](?:\d{1,2}月)?(?:\d{1,2}日)?)?)\s*(?:：|:|—|―|–|\s-\s|、|に|から|は|まで)\s*(.+)$/;
+const ZK_LABEL = /^([^：:。]{2,30}?)\s*(?:：|:\s|\s?—\s?|\s?―\s?|\s–\s)\s*(.{4,})$/;
+const ZK_PAIRS = [
+    [/^(?:実績に)?なる(?:もの|活動)?$/, /^(?:実績に)?ならない(?:もの|活動)?$/, "なる", "ならない"],
+    [/^対象(?:になる.*)?$/, /^対象(?:外|に?ならない.*)$/, "対象", "対象外"],
+    [/^できる(?:こと)?$/, /^できない(?:こと)?$/, "できる", "できない"],
+    [/^含む(?:もの)?$|^含まれる(?:もの)?$/, /^含まない(?:もの)?$|^含まれない(?:もの)?$/, "含む", "含まない"],
+    [/^(?:OK|よい例|良い例)$/, /^(?:NG|悪い例|わるい例)$/, "よい例", "わるい例"],
+    [/^やること$|^する(?:こと)?$/, /^やらないこと$|^しない(?:こと)?$/, "やること", "やらないこと"]
+];
+function zkSmartList(items) {
+    if (!items || items.length < 2)
+        return { kind: "list", items };
+    const lab = items.map((x) => x.match(ZK_LABEL));
+    if (items.length === 2 && lab[0] && lab[1]) {
+        for (const [y, n, yl, nl] of ZK_PAIRS) {
+            const s = (t) => t.split(/[／、]/).map((v) => v.trim()).filter(Boolean);
+            if (y.test(lab[0][1].trim()) && n.test(lab[1][1].trim()))
+                return { kind: "yesno", yes: s(lab[0][2]), no: s(lab[1][2]), yesLabel: yl, noLabel: nl };
+        }
+    }
+    if (items.length >= 3) {
+        const dates = items.map((x) => { const m = x.match(ZK_DATE); return m && /[年月春夏秋冬]/.test(m[1]) && m[1].length >= 2 ? { d: m[1], h: x.slice(m[1].length).replace(/^\s*(?:：|:|—|―|–|\s-\s|、)\s*/, "") } : null; });
+        if (dates.every(Boolean))
+            return { kind: "line", items: dates };
+        if (lab.every(Boolean)) {
+            const val = lab.map((m) => { const nums = m[2].match(/[\d,]+(?:\.\d+)?\s*[%％]/g); return nums && nums.length === 1 && /^\s*(?:約)?[\d,.]+\s*[%％]/.test(m[2]) ? { l: m[1], v: parseFloat(nums[0].replace(/,/g, "")), s: nums[0], rest: m[2].replace(nums[0], "").trim() } : null; });
+            if (val.every((v) => v && v.v <= 100))
+                return { kind: "bars", unit: "%", items: val };
+        }
+    }
+    const head = items.map((x, i) => { const k = x.match(/^【([^】]{2,40})】\s*(.{4,})$/); return k ? { l: k[1].trim(), b: k[2].trim() } : lab[i] ? { l: lab[i][1].trim(), b: lab[i][2].trim() } : { l: "", b: x }; });
+    const named = head.filter((x) => x.l).length;
+    if (named === items.length || (items.length >= 3 && named / items.length >= 0.6))
+        return { kind: "cards", items: head };
+    return { kind: "list", items };
+}
+
+
+const ZK_NUM = /((?:約)?[\d,]+(?:\.\d+)?(?:兆|億|万|千)?(?:[\d,]+(?:\.\d+)?(?:億|万|千)?)*(?:円|％|%|人|件|倍|ポイント|社|時間|℃)(?:以上|以下|未満|超)?)/;
+const zkE = (value) => escapeNewsHtml(value);
+export const zkStrong = (html) => html.split(/(<[^>]+>)/).map((part) => (part.startsWith("<") ? part : part.split(ZK_NUM).map((t, i) => (i % 2 ? `<b class="zk-num">${t}</b>` : t)).join(""))).join("");
+const zkText = (text) => zkStrong(linkNewsText(text));
+function zkIcon(text) {
+  const pct = text.match(/^約?([\d.]+)\s*[%％]/);
+  if (pct && parseFloat(pct[1]) <= 100) { const c = 2 * Math.PI * 9; return `<svg class="zk-icon" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" class="zk-pieBg"/><circle cx="20" cy="20" r="9" fill="none" stroke-width="18" class="zk-pie" stroke-dasharray="${(parseFloat(pct[1]) / 100) * c} ${c}" transform="rotate(-90 20 20)"/></svg>`; }
+  const p = /℃|度|温/.test(text) ? '<path d="M17 22V9a4 4 0 0 1 8 0v13a7 7 0 1 1-8 0z"/><path d="M21 14v13"/>'
+    : /円|料|額/.test(text) ? '<circle cx="20" cy="20" r="14"/><path d="M14 12l6 8 6-8M20 20v10M15 22h10M15 26h10"/>'
+    : /時間|分間|分$|秒/.test(text) ? '<circle cx="20" cy="20" r="14"/><path d="M20 11v9l6 4"/>'
+    : /[年月日週]|期限|いつ/.test(text) ? '<rect x="7" y="9" width="26" height="24" rx="3"/><path d="M7 16h26M14 5v7M26 5v7M13 22h4M23 22h4M13 28h4"/>'
+    : /店|施設|室|棟/.test(text) ? '<path d="M8 34V9h14v25M22 17h10v17M5 34h30"/><path d="M13 15h4M13 21h4M13 27h4"/>'
+    : /人|名|者/.test(text) ? '<circle cx="20" cy="13" r="6"/><path d="M8 34c0-7 5-11 12-11s12 4 12 11"/>'
+    : /湯|水|風呂|サウナ/.test(text) ? '<path d="M7 24h26c0 6-5 10-13 10S7 30 7 24z"/><path d="M14 18c-3-4 3-6 0-10M21 18c-3-4 3-6 0-10M28 18c-3-4 3-6 0-10"/>'
+    : '<path d="M6 34h28M11 34V22M20 34V9M29 34V16"/>';
+  return `<svg class="zk-icon" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+}
+const zkList = (cls, items) => `<div role="list" class="${cls}">${items.map((x) => `<div role="listitem">${x}</div>`).join("")}</div>`;
+const zkBars = (items, max) => zkList("zk-bars", items.map((x) => `<span class="zk-barHead"><span>${zkE(x.l)}</span><strong>${zkE(x.s)}</strong></span><span class="zk-track"><i style="width:${Math.max(1.5, (x.v / max) * 100).toFixed(2)}%"></i></span>${x.rest ? `<small>${zkE(x.rest)}</small>` : ""}`));
+const zkLine = (items) => zkList("zk-line", items.map((x) => `<b>${zkE(x.d)}</b><span>${zkText(x.h)}</span>`));
+const zkYesNo = (z) => `<div class="zk-yesno"><div class="zk-yes"><div class="zk-head"><i aria-hidden="true">○</i>${zkE(z.yesLabel)}</div>${zkList("", z.yes.map(zkE))}</div><div class="zk-no"><div class="zk-head"><i aria-hidden="true">×</i>${zkE(z.noLabel)}</div>${zkList("", z.no.map(zkE))}</div></div>`;
+/** 記事ごとの図解 */
+export function renderZukai(z) {
+  let body = "";
+  if (z.t === "nums") body = zkList("zk-nums", z.items.map((x) => `${zkIcon(x.v + (/%|％/.test(x.v) ? "" : x.l))}<span class="zk-numText"><strong>${zkE(x.v)}</strong><span>${zkE(x.l)}</span>${x.d ? `<small>${zkE(x.d)}</small>` : ""}</span>`));
+  else if (z.t === "bars") body = zkBars(z.items, Math.max(...z.items.map((x) => x.v)));
+  else if (z.t === "flow") body = zkList("zk-flow", z.items.map((x, i) => `<b>${i + 1}</b><span><strong>${zkE(x.h)}</strong>${x.s ? `<span>${zkE(x.s)}</span>` : ""}</span>`));
+  else if (z.t === "line") body = zkLine(z.items);
+  else if (z.t === "vs") body = `<div class="zk-vs" data-n="${z.cols.length}">${z.cols.map((c) => `<div><div class="zk-head">${zkE(c.h)}</div>${zkList("", c.items.map(zkE))}</div>`).join("")}</div>`;
+  else if (z.t === "yesno") body = zkYesNo(z);
+  else if (z.t === "branch") body = zkList("zk-branch", z.items.map((x) => `<span>${zkE(x.if)}</span><i aria-hidden="true"></i><strong>${zkE(x.then)}</strong>`));
+  return body ? `<figure class="zk-fig"><figcaption>${zkE(z.title)}</figcaption>${body}</figure>` : "";
+}
+/** 長い段落を文の切れ目で分ける（文章は変えない） */
+export const renderParagraph = (text) => zkReadable(String(text ?? "")).map((t) => `<p>${zkText(t)}</p>`).join("");
+/** 箇条書きを、中身に合わせて年表・○×・グラフ・見出しつきカード・印つき一覧で見せる */
+export function renderSmartList(items) {
+  const s = zkSmartList((items || []).map(String));
+  if (s.kind === "line") return `<div class="zk-auto">${zkLine(s.items)}</div>`;
+  if (s.kind === "yesno") return `<div class="zk-auto">${zkYesNo(s)}</div>`;
+  if (s.kind === "bars") return `<div class="zk-auto">${zkBars(s.items, 100)}</div>`;
+  if (s.kind === "cards") return `<div class="zk-auto zk-cards">${s.items.map((x) => `<div>${x.l ? `<b class="zk-dt">${zkE(x.l)}</b>` : ""}<span class="zk-dd">${zkText(x.b)}</span></div>`).join("")}</div>`;
+  return `<div class="zk-auto">${zkList("zk-points", s.items.map((x) => `<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M5.5 10.4l3 3 6-6.6"/></svg><span>${zkText(x)}</span>`))}</div>`;
+}
+// ▲図解
+
 export function countNewsH2(article) {
   return (article.body || []).filter((block) => block.type === "h2").length;
 }
 
 export function hasNewsFigureBlock(article) {
-  return (article.body || []).some((block) => block.type === "table" || block.type === "factbox" || block.type === "figure");
+  return (article.body || []).some((block) => block.type === "table" || block.type === "factbox" || block.type === "figure" || block.type === "zukai");
 }
 
 // ブロック配列を HTML にする。figure の src は /assets/news/ 配下のみ許可する。
@@ -85,13 +199,15 @@ export function renderNewsBlocks(blocks, options = {}) {
   let h2Index = 0;
   for (const block of blocks || []) {
     if (block.type === "p") {
-      html.push(`<p>${linkNewsText(block.text)}</p>`);
+      html.push(renderParagraph(block.text));
+    } else if (block.type === "zukai") {
+      html.push(renderZukai(block.z));
     } else if (block.type === "h2") {
       h2Index += 1;
       const idAttr = options.h2IdPrefix ? ` id="${options.h2IdPrefix}${h2Index}"` : "";
       html.push(`<h2${idAttr}>${escapeNewsHtml(block.text)}</h2>`);
     } else if (block.type === "list") {
-      html.push(`<ul>${(block.items || []).map((item) => `<li>${linkNewsText(item)}</li>`).join("")}</ul>`);
+      html.push(renderSmartList(block.items));
     } else if (block.type === "table") {
       // 3列以上の表は、スマホでは1行を1枚のカードにして「項目名：内容」で見せる（styles.css の .news-table--cards）。
       // 表として読み上げられるよう role を付ける
