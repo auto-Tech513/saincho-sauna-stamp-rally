@@ -13187,3 +13187,7 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
   .fi-group .fi-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding-bottom: 8px; }
   .fi-group .fi-grid figure { flex: 0 0 88%; scroll-snap-align: center; }
 }
+
+/* 2026-12-31 スマホの崩れ（短い言葉の折れ・画面の外へのはみ出し）を直す */
+.sauna-calendar-nav .ghost-button { white-space: nowrap; flex: none; }
+.news-factbox-row { grid-template-columns: minmax(104px, 9.6em) minmax(0, 1fr); }
