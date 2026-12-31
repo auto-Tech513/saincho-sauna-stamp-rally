@@ -1145,6 +1145,7 @@ async function init() {
     loadRanking();
     loadCommunityEvents();
     startRankingPolling();
+    window.setTimeout(reconcileOldRemovals, 5000);
     // 登録済みなのに記録が空の端末（データ消失・移行直後など）は、起動時に復元を試す。
     if (isProfileComplete() && !Object.keys(state.visited || {}).length) {
       tryRestoreBackup();
@@ -9509,6 +9510,31 @@ async function openRankingFacilities(participantId) {
   }
 }
 
+// 2026-12-31 より前の版で取り消した押印は、取り消した控えが無いためサーバーの公開一覧に残っている。
+// 端末に記録があり、公開一覧とのちがいがちょうど1件のときだけ、取り消しとして1度だけ伝える
+// （記録が消えた端末から、残っている一覧まで消してしまわないため）。
+const REMOVAL_RECONCILE_KEY = "saincho-removal-reconciled-v1";
+async function reconcileOldRemovals() {
+  try {
+    if (!isProfileComplete() || profile.shareStamps !== true || localStorage.getItem(REMOVAL_RECONCILE_KEY)) return;
+    if (!Object.keys(state.visited).length) return;
+    const url = new URL(RANKING_ENDPOINT, document.baseURI || location.href);
+    url.searchParams.set("participant", profile.id);
+    const response = await fetch(url.href, { headers: { accept: "application/json" }, signal: AbortSignal.timeout(12000) });
+    if (!response.ok) return;
+    const { participant } = await response.json();
+    if (!participant?.shareStamps) return;
+    localStorage.setItem(REMOVAL_RECONCILE_KEY, "1");
+    const missing = (participant.facilityIds || []).filter((id) => !state.visited[id] && !state.removedStamps[id]);
+    if (missing.length !== 1) return;
+    state.removedStamps[missing[0]] = new Date().toISOString();
+    saveState();
+    queueRankingSync();
+  } catch {
+    // 通信できないときは、次に開いたときにもう一度確かめる。
+  }
+}
+
 // 自分の一覧だけは、行っていない施設をその場で外せるようにする。
 function renderOwnRankingFacilities(facilities, missing, onChange) {
   const removed = new Set();
@@ -11185,15 +11211,23 @@ async function checkAppUpdate({ force = false } = {}) {
 
 const UPDATE_GUARD_KEY = "saincho-update-guard-v1";
 const UPDATE_SEARCH_KEY = "saincho-update-search-v1";
+const UPDATE_VIEW_KEY = "saincho-update-view-v1";
+let lastTypedAt = 0;
+if (typeof document !== "undefined") document.addEventListener?.("input", () => { lastTypedAt = Date.now(); }, { capture: true, passive: true });
 
 // Apply a detected update without waiting for the banner tap-through, but only
-// when nothing the user is editing can be lost: Explore view only, no open
-// dialog, no IME composition, and no dirty activity draft. When any guard
+// when nothing the user is editing can be lost: any view, but no focused form
+// field, nothing typed in the last 10 minutes (search on the home view excepted),
+// no open dialog, no IME composition, and no dirty activity draft. When any guard
 // fails, the banner stays up and the manual flow remains available.
 function maybeAutoApplyUpdate(targetApp) {
   try {
-    if (activeView !== "Explore") return;
     if (isSearchComposing) return;
+    if (activeView !== "Explore") {
+      const field = document.activeElement;
+      if (field && /^(INPUT|TEXTAREA|SELECT)$/.test(field.tagName || "")) return;
+      if (Date.now() - lastTypedAt < 10 * 60 * 1000) return;
+    }
     if (document.querySelector("dialog[open]")) return;
     for (const draft of activityDrafts.values()) {
       if (draft?.dirty && (draft.text?.trim() || draft.recordVisit)) return;
@@ -11204,6 +11238,7 @@ function maybeAutoApplyUpdate(targetApp) {
     if (guard?.target === targetApp && now - Number(guard.at || 0) < 10 * 60 * 1000) return;
     sessionStorage.setItem(UPDATE_GUARD_KEY, JSON.stringify({ target: targetApp, at: now }));
     sessionStorage.setItem(UPDATE_SEARCH_KEY, el.searchInput?.value || "");
+    if (VIEW_META[activeView] && !/^(Explore|Facility|.*Article)$/.test(activeView)) sessionStorage.setItem(UPDATE_VIEW_KEY, activeView);
     reloadAppFresh();
   } catch {
     // Storage or reload unavailable: the banner remains as the manual path.
@@ -11213,6 +11248,11 @@ function maybeAutoApplyUpdate(targetApp) {
 // After an automatic update reload, put the interrupted search back so the
 // user lands on the results they were looking at, now on the new version.
 function restoreUpdateSearch() {
+  try {
+    const view = sessionStorage.getItem(UPDATE_VIEW_KEY) || "";
+    sessionStorage.removeItem(UPDATE_VIEW_KEY);
+    if (view && VIEW_META[view] && activeView !== view) setView(view);
+  } catch { /* 前の画面に戻せなくても、更新は終わっている */ }
   let term = "";
   try {
     term = sessionStorage.getItem(UPDATE_SEARCH_KEY) || "";
