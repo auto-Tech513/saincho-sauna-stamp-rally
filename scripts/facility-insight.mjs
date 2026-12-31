@@ -12,8 +12,12 @@ export function adultPrice(evidence) {
   const t = z2h(row.value).replace(/\s/g, "");
   if (/イベント|キャンペーン|限定|お得|デー|朝風呂|宿泊者/.test(t.slice(0, 14)) || /貸切|貸し切り|1棟|一棟|棟貸|宿泊料|1泊|個室料金|プラン|コース|名利用|2名以上/.test(t.slice(0, 60))) return null;
   const m = t.match(/(?:大人|おとな|一般|入浴料金?は?|入泉料|入館料|中学生以上)[^0-9円]{0,22}(?:\([^)]*\)|（[^）]*）)?[^0-9円]{0,14}?((?:\d{1,2},\d{3}|\d{3,4}))円/);
-  if (!m) return null;
-  const v = Number(m[1].replace(",", ""));
+  // 市民・町民だけの料金、高齢者だけの料金、貸し出し品の料金は「大人料金」にしない。市外の人の料金があれば、そちらを使う
+  const outside = t.match(/(?:市外|村外|町外|区外)(?:在住者?|大人|の方|者)?[^0-9円]{0,6}((?:\d{1,2},\d{3}|\d{3,4}))円/);
+  const kid = outside && /小学生|小人|こども|子ども|子供|中学生|高校生/.test(t.slice(Math.max(0, outside.index - 9), outside.index));
+  if (!m && (!outside || kid)) return null;
+  if ((!outside || kid) && /在住|市内|村内|町内|区内|レンタル|7[05]歳以上|65歳以上[^未]|会員(?!外)/.test(t.slice(Math.max(0, m.index - 14), m.index + m[0].length))) return null;
+  const v = Number((outside && !kid ? outside : m)[1].replace(",", ""));
   return v >= 200 && v <= 6000 ? v : null;
 }
 /** サウナに別料金がかかると書かれている施設 */
@@ -33,6 +37,10 @@ export function openHours(evidence) {
   const bands = [...t.matchAll(BAND)];
   if (!bands.length) return null;
   const m = bands[0], head = t.slice(0, m.index), more = bands.length > 1;
+  const rest = t.slice(m.index + m[0].length);
+  if (/^[^0-9、。]{0,8}(?:清掃|休止|停止|利用不可|以外|除く)/.test(rest)) return null;
+  // 「7:00〜10:00／15:00〜24:00」のように、同じ日に2回に分かれて開く施設は、1本の帯では表せない
+  if (/^(?:[(（][^)）]*[)）])*[、／/・,と&]*(?:と|及び)?\d{1,2}(?::\d{2}|時)/.test(rest)) return null;
   // 宿泊者だけ・岩盤浴だけ・季節の時間などを「施設の営業時間」と言わないため、前置きが下の言葉だけのときに限る
   if (head.replace(/平日|毎日|営業時間|営業|温浴施設|温浴|日帰り入浴|日帰り温泉|日帰り|入浴時間|入浴|通常|浴場|施設|サウナ|午前|月曜?日?~金曜?日?|月~金|は|・|:|【|】|\[|\]|\(|\)|（|）|※|■|◆|●/g, "")) return null;
   const weekday = /平日|月~金|月曜?日?~金/.test(head);
@@ -42,6 +50,7 @@ export function openHours(evidence) {
   const from = Number(m[1]) + mins(m[2], m[3]);
   let to = Number(m[5]) + mins(m[6], m[7]);
   if (/午後/.test(m[4] || "") && to < 12) to += 12;
+  if (/深夜/.test(m[4] || "") && to === 12) to = 24;
   if (to <= from) to += 24;
   if (from < 0 || from >= 24 || to - from < 1 || to - from > 24 || to > 34) return null;
   return { from, to, more, weekday, text: row.value };

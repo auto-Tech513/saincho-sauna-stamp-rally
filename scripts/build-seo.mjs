@@ -94,7 +94,9 @@ const LISTED_FACILITIES_COUNT = SEED_FACILITIES.length;
 const VERIFIED_PROFILES_COUNT = FACILITY_EVIDENCE.length;
 function getFacilityLastmod(facility) {
   const dates = [facility.sourceCheckedAt, facility.addressCheckedAt, ...((getFacilityEvidence(facility)?.facts || []).map((fact) => fact.checkedAt))].filter(Boolean).sort();
-  return dates.at(-1) || LASTMOD.data;
+  // 施設ページに「図で見る」を足した日。ページの中身が変わったので、最終更新日もそれより前にはしない
+  const added = getFacilityEvidence(facility) || facility.lat ? "2026-12-31" : "";
+  return [dates.at(-1) || LASTMOD.data, added].filter(Boolean).sort().at(-1);
 }
 // Relative labels ("確認からN日経過" / "本日確認") must NOT be baked in at build time:
 // they go stale the next day and start claiming a freshness the page does not have
