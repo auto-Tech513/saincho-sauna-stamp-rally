@@ -1258,5 +1258,11 @@
     "og": "/assets/news/oimachi-ousama-renewal-2027-og.png",
     "thumb": "/assets/news/oimachi-ousama-renewal-2027-thumb.webp",
     "generatedAt": "2026-12-31"
+  },
+  "closing-baths-march-2027": {
+    "hero": "/assets/news/closing-baths-march-2027-hero.webp",
+    "og": "/assets/news/closing-baths-march-2027-og.png",
+    "thumb": "/assets/news/closing-baths-march-2027-thumb.webp",
+    "generatedAt": "2026-12-31"
   }
 }
