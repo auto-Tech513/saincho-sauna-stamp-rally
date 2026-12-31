@@ -13026,6 +13026,7 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 
 /* ▼図解（正本は ops/kit/zukai。ここは配布物） */
 .ssr-content .zk-fig span, .ssr-content .zk-auto span, .news-article-body .zk-fig span { color: inherit; font-size: inherit; font-weight: inherit; }
+.ssr-content > .zk-fig.zk-fig.zk-fig.zk-fig, .ssr-content > .zk-auto.zk-auto.zk-auto.zk-auto { margin: 0; }
 
 :root:root .zk-fig.zk-fig.zk-fig, :root:root .zk-auto.zk-auto.zk-auto { --a: #1f6f62; --on: #fff; --soft: #eaf3ef; --ink: #26211c; --sub: #5a544c; --line: #d9d3c8; --card: #fff; box-sizing: border-box; color: var(--ink); word-break: auto-phrase; overflow-wrap: anywhere; line-break: strict; }
 :root:root .zk-fig.zk-fig.zk-fig { width: 100%; margin: 24px 0 28px; padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }

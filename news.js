@@ -145,7 +145,7 @@ const zkText = (text) => zkStrong(linkNewsText(text));
 function zkIcon(text) {
   const pct = text.match(/^約?([\d.]+)\s*[%％]/);
   if (pct && parseFloat(pct[1]) <= 100) { const c = 2 * Math.PI * 9; return `<svg class="zk-icon" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" class="zk-pieBg"/><circle cx="20" cy="20" r="9" fill="none" stroke-width="18" class="zk-pie" stroke-dasharray="${(parseFloat(pct[1]) / 100) * c} ${c}" transform="rotate(-90 20 20)"/></svg>`; }
-  const p = /℃|度|温/.test(text) ? '<path d="M17 22V9a4 4 0 0 1 8 0v13a7 7 0 1 1-8 0z"/><path d="M21 14v13"/>'
+  const p = /℃|温度|室温|水温/.test(text) ? '<path d="M17 22V9a4 4 0 0 1 8 0v13a7 7 0 1 1-8 0z"/><path d="M21 14v13"/>'
     : /円|料|額/.test(text) ? '<circle cx="20" cy="20" r="14"/><path d="M14 12l6 8 6-8M20 20v10M15 22h10M15 26h10"/>'
     : /時間|分間|分$|秒/.test(text) ? '<circle cx="20" cy="20" r="14"/><path d="M20 11v9l6 4"/>'
     : /[年月日週]|期限|いつ/.test(text) ? '<rect x="7" y="9" width="26" height="24" rx="3"/><path d="M7 16h26M14 5v7M26 5v7M13 22h4M23 22h4M13 28h4"/>'
