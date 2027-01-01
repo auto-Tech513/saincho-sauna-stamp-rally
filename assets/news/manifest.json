@@ -1282,5 +1282,11 @@
     "og": "/assets/news/fujisan-kuretake-so-seisui-opening-2027-og.png",
     "thumb": "/assets/news/fujisan-kuretake-so-seisui-opening-2027-thumb.webp",
     "generatedAt": "2027-01-01"
+  },
+  "tomuraushi-higashitaisetsuso-sauna-pause-2026": {
+    "hero": "/assets/news/tomuraushi-higashitaisetsuso-sauna-pause-2026-hero.webp",
+    "og": "/assets/news/tomuraushi-higashitaisetsuso-sauna-pause-2026-og.png",
+    "thumb": "/assets/news/tomuraushi-higashitaisetsuso-sauna-pause-2026-thumb.webp",
+    "generatedAt": "2027-01-01"
   }
 }

@@ -106099,5 +106099,22 @@ export const SEED_FACILITIES = [
       "開業予定"
     ],
     "trait": "hotel"
+  },
+  {
+    "id": "manual-hokkaido-tomuraushi-higashitaisetsuso",
+    "name": "トムラウシ温泉 東大雪荘",
+    "prefecture": "北海道",
+    "city": "新得町",
+    "address": "北海道上川郡新得町屈足トムラウシ",
+    "addressSource": "公式サイト",
+    "addressCheckedAt": "2027-01-01",
+    "trait": "onsen",
+    "features": [
+      "宿泊可",
+      "温泉付き"
+    ],
+    "source": "公式",
+    "sourceUrl": "https://www.tomuraushionsen.com/",
+    "officialUrl": "https://www.tomuraushionsen.com/"
   }
 ];
