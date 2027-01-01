@@ -2465,8 +2465,25 @@ function newsDescription(article) {
   return text;
 }
 
+/** 150字に届かない説明文に、どのページにも当てはまる短い事実を足す（160字まで。Bing の「説明文が短い」への対応、2027-01-01） */
+function fillDescription(text, facts) {
+  if (text.length >= 150 || !text) return text;
+  let best = text;
+  const walk = (i, acc) => {
+    if (acc.length > 160) return false;
+    if (acc.length > best.length) best = acc;
+    if (acc.length >= 150) return true;
+    return i < facts.length && (walk(i + 1, acc + facts[i]) || walk(i + 1, acc));
+  };
+  walk(0, /[。！？…]$/.test(text) ? text : `${text}。`);
+  return best;
+}
+function siteFacts() {
+  return ["行った施設は押印して記録できます。", "行きたい施設の保存もできます。", "地図でも探せます。", "会員登録は不要です。", "無料で使えます。", "全国47都道府県のサウナと銭湯を載せています。"];
+}
+
 function pageMeta(title, description) {
-  return { title, description: cleanMeta(description) };
+  return { title, description: fillDescription(cleanMeta(description), siteFacts()) };
 }
 
 // 確認済みの項目から、検索で尋ねられる語（料金・営業時間・定休日・サウナ設備）を選ぶ。無い項目は題名でも説明でも名乗らない。
