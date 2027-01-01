@@ -29,6 +29,7 @@ const RANKING_ENDPOINT = "./api/ranking";
 const BACKUP_ENDPOINT = "./api/backup";
 const COMMUNITY_ENDPOINT = "./api/community";
 const PUSH_ENDPOINT = "./api/push";
+const NOW_ENDPOINT = "./api/now";
 const VAPID_PUBLIC_KEY = "BDrZSIx8EnTWyOrHtUZqj5Gp90y_fk_cn0mgSD8oQWm_dsNmxfmAjOiyIwl5kSvdLvyELSoogO64SIMQlrJ8naM";
 const RANKING_REFRESH_MS = 10000;
 const AMAZON_ASSOCIATE_TAG = "saunastampral-22";
@@ -1976,6 +1977,7 @@ function bindEvents() {
     if (button.dataset.action === "report-facility") requestFacilityCorrection(facility);
     if (button.dataset.action === "retry-reviews") loadFacilityReviews(facility.id, { force: true });
     if (button.dataset.action === "delete-review") deleteFacilityReview(facility, button.dataset.reviewId);
+    if (button.dataset.action === "now-crowd" || button.dataset.action === "now-water") sendNowReport(facility, button);
     if (button.dataset.action === "stamp-review") stampFacilityReview(facility, button.dataset.reviewId, button);
     if (button.dataset.action === "delete-visit-log") deleteVisitLog(facility, button.dataset.logId);
     if (button.dataset.action === "share-visit-log") openVisitLogShare(facility, button.dataset.logId);
@@ -3242,6 +3244,7 @@ function renderExplore() {
   updateFirstStepsCard();
   renderBeginnerChecklist();
   renderNewsRail();
+  if (!nowRailRequested) { nowRailRequested = true; runWhenIdle(loadNowRail, 3000); }
   document.body.classList.toggle("has-search-query", Boolean(searchTerm.trim()));
   if (searchTerm.trim()) el.exploreExtras.open = false;
   renderFilterButtons();
@@ -4345,6 +4348,7 @@ function renderFacilityDetail() {
       </nav>
       <section id="facility-pane-info" class="facility-pane" aria-label="施設情報" ${facilityDetailTab !== "info" ? "hidden" : ""}>
         ${status ? `<p class="facility-notice">${escapeHtml(status.badge)} — 訪問前に公式で営業状況を確認してください。</p>` : ""}
+        ${status ? "" : `<div class="now-slot" id="nowSlot-${id}">${renderNowBox(facility)}</div>`}
         ${isFitnessFacility(facility) ? '<p class="facility-notice">ジム・フィットネス併設施設。通常のサウナ検索・近隣候補には表示していません。利用条件は運営元へご確認ください。</p>' : ""}
         <dl class="facility-facts">
           ${facts.map(row => `<div><dt>${escapeHtml(row.label)}</dt><dd><span>${escapeHtml(row.value)} <a href="${escapeAttr(row.sourceUrl)}" target="_blank" rel="noreferrer" aria-label="${escapeAttr(row.label)}の公式出典">出典</a></span>${row.checkedAt ? `<span class="fact-badge">照合済 ${escapeHtml(formatMonthDay(row.checkedAt))}</span>` : ""}</dd></div>`).join("")}
@@ -4388,6 +4392,7 @@ function renderFacilityDetail() {
       ${facility.prefecture ? `<a class="facility-back-pref" href="${escapeAttr(getPrefecturePath(facility.prefecture))}" data-pref-link="${escapeAttr(facility.prefecture)}">← ${escapeHtml(facility.prefecture)}のサウナ一覧へ</a>` : ""}
     </article>`;
   loadFacilityReviews(facility.id);
+  if (!status) loadNowReports(facility);
   if (!facilityInsight.has(facility.id)) fillFacilityInsight(facility.id);
 }
 
@@ -8240,6 +8245,99 @@ function deleteFacilityMemo(facility) {
   saveState();
   renderAll();
   showToast(`${facility.name} のメモを取り消しました`);
+}
+
+// 今日のようす：行った人が1タップで残す混み具合。選択式だけなので、書き込みの確認はいらない（2027-01-01）
+const NOW_CROWD = ["空いてる", "ふつう", "混んでる", "待ちあり"];
+const NOW_WATER = ["キンキン", "ちょうど", "ぬるめ"];
+const nowReports = new Map();
+const nowMine = new Map();
+let nowRailRequested = false;
+
+function nowAgo(time) {
+  const minutes = Math.max(0, Math.round((Date.now() - time) / 60000));
+  return minutes < 2 ? "たった今" : minutes < 60 ? `${minutes}分前` : `${Math.floor(minutes / 60)}時間前`;
+}
+
+function renderNowBox(facility) {
+  const id = escapeAttr(facility.id);
+  const data = nowReports.get(facility.id);
+  const mine = nowMine.get(facility.id);
+  const latest = data?.today?.[0];
+  const trend = (data?.trend || []).slice().sort((a, b) => b.n - a.n).slice(0, 4);
+  return `<section class="now-box" aria-label="今日のようす">
+    <h3 class="facility-h3">今日のようす</h3>
+    ${latest ? `<p class="now-latest"><b class="now-chip is-c${latest.c}">${NOW_CROWD[latest.c]}</b>${latest.w === null || latest.w === undefined ? "" : `<span>水風呂 ${NOW_WATER[latest.w]}</span>`}<small>${nowAgo(latest.t)}の報告${data.today.length > 1 ? `・24時間で${data.today.length}件` : ""}</small></p>`
+      : `<p class="now-empty">いま行っている人は、混み具合を1タップで教えてください。</p>`}
+    <div class="now-buttons" role="group" aria-label="いまの混み具合を報告">${NOW_CROWD.map((label, i) => `<button type="button" data-action="now-crowd" data-level="${i}" data-id="${id}" aria-pressed="${mine?.c === i}">${label}</button>`).join("")}</div>
+    ${mine ? `<div class="now-buttons now-water" role="group" aria-label="水風呂の冷たさを報告"><span>水風呂は？</span>${NOW_WATER.map((label, i) => `<button type="button" data-action="now-water" data-level="${i}" data-id="${id}" aria-pressed="${mine.w === i}">${label}</button>`).join("")}</div>` : ""}
+    ${trend.length ? `<ul class="now-trend">${trend.map((x) => `<li><span>${escapeHtml(x.slot)}</span><i aria-hidden="true"><u style="width:${Math.round(((x.level + 0.4) / 3.4) * 100)}%"></u></i><b>${NOW_CROWD[Math.round(x.level)]}</b><small>${x.n}件</small></li>`).join("")}</ul>` : ""}
+    <p class="now-note">行った人の報告です。サ印や口コミは付きません。</p>
+  </section>`;
+}
+
+function refreshNowBox(facility) {
+  const slot = document.getElementById(`nowSlot-${facility.id}`);
+  if (slot) slot.innerHTML = renderNowBox(facility);
+}
+
+async function loadNowReports(facility) {
+  if (IS_STATIC_LOCAL_PREVIEW) return;
+  try {
+    const url = new URL(NOW_ENDPOINT, document.baseURI || location.href);
+    url.searchParams.set("facilityId", facility.id);
+    const response = await fetch(url.href, { headers: { accept: "application/json" }, signal: AbortSignal.timeout(10000) });
+    const payload = await response.json();
+    if (!response.ok || !payload.configured) return;
+    nowReports.set(facility.id, payload);
+    refreshNowBox(facility);
+  } catch {
+    // 取得できないときは、報告ボタンだけを出したままにする
+  }
+}
+
+async function sendNowReport(facility, button) {
+  const level = Number(button.dataset.level);
+  const before = nowMine.get(facility.id);
+  const mine = button.dataset.action === "now-crowd" ? { c: level, w: before?.w ?? null } : { c: before?.c, w: level };
+  if (!Number.isInteger(mine.c)) return;
+  nowMine.set(facility.id, mine);
+  refreshNowBox(facility);
+  try {
+    const response = await fetch(new URL(NOW_ENDPOINT, document.baseURI || location.href).href, {
+      method: "POST",
+      headers: { "content-type": "application/json", accept: "application/json", authorization: `Bearer ${profile.authToken}` },
+      body: JSON.stringify({ facilityId: facility.id, crowd: mine.c, ...(mine.w === null ? {} : { water: mine.w }) }),
+      signal: AbortSignal.timeout(12000),
+    });
+    if (!response.ok) throw new Error(String(response.status));
+    nowReports.set(facility.id, await response.json());
+    refreshNowBox(facility);
+    showToast(button.dataset.action === "now-crowd" ? "ありがとうございます。今日のようすに載せました" : "水風呂の冷たさも載せました");
+    track("now_report", { facility_id: facility.id, prefecture: facility.prefecture || "", kind: button.dataset.action, level });
+  } catch (error) {
+    if (before) nowMine.set(facility.id, before); else nowMine.delete(facility.id);
+    refreshNowBox(facility);
+    showToast(String(error?.message) === "429" ? "続けて押しすぎました。10分ほど待ってからお願いします" : "送れませんでした。電波のよい所でもう一度お願いします");
+  }
+}
+
+// ホーム：24時間以内に届いたようすがあるときだけ出す（無いときは何も出さない）
+async function loadNowRail() {
+  const rail = document.getElementById("nowRail");
+  if (!rail || IS_STATIC_LOCAL_PREVIEW) return;
+  try {
+    const url = new URL(NOW_ENDPOINT, document.baseURI || location.href);
+    url.searchParams.set("recent", "1");
+    const response = await fetch(url.href, { headers: { accept: "application/json" }, signal: AbortSignal.timeout(10000) });
+    const payload = await response.json();
+    const items = (payload.recent || []).map((r) => ({ ...r, facility: getFacilityById(r.id) })).filter((r) => r.facility && NOW_CROWD[r.c]).slice(0, 8);
+    if (!items.length) return;
+    rail.innerHTML = `<h2>いま届いた、今日のようす</h2><div class="now-rail-list">${items.map((r) => `<a href="${escapeAttr(getFacilityDetailPath(r.facility))}" data-detail-card="${escapeAttr(r.facility.id)}"><b class="now-chip is-c${r.c}">${NOW_CROWD[r.c]}</b><strong>${escapeHtml(r.facility.name)}</strong><small>${escapeHtml(r.facility.prefecture || "")}・${nowAgo(r.t)}</small></a>`).join("")}</div>`;
+    rail.hidden = false;
+  } catch {
+    // 取得できないときは出さない
+  }
 }
 
 async function loadFacilityReviews(facilityId, { force = false } = {}) {
