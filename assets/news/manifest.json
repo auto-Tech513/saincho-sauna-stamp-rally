@@ -1264,5 +1264,23 @@
     "og": "/assets/news/closing-baths-march-2027-og.png",
     "thumb": "/assets/news/closing-baths-march-2027-thumb.webp",
     "generatedAt": "2026-12-31"
+  },
+  "yorozuya-hita-attack-on-titan-sauna-suite-2027": {
+    "hero": "/assets/news/yorozuya-hita-attack-on-titan-sauna-suite-2027-hero.webp",
+    "og": "/assets/news/yorozuya-hita-attack-on-titan-sauna-suite-2027-og.png",
+    "thumb": "/assets/news/yorozuya-hita-attack-on-titan-sauna-suite-2027-thumb.webp",
+    "generatedAt": "2027-01-01"
+  },
+  "hotel-platanus-yokohama-nishiguchi-opening-2027": {
+    "hero": "/assets/news/hotel-platanus-yokohama-nishiguchi-opening-2027-hero.webp",
+    "og": "/assets/news/hotel-platanus-yokohama-nishiguchi-opening-2027-og.png",
+    "thumb": "/assets/news/hotel-platanus-yokohama-nishiguchi-opening-2027-thumb.webp",
+    "generatedAt": "2027-01-01"
+  },
+  "fujisan-kuretake-so-seisui-opening-2027": {
+    "hero": "/assets/news/fujisan-kuretake-so-seisui-opening-2027-hero.webp",
+    "og": "/assets/news/fujisan-kuretake-so-seisui-opening-2027-og.png",
+    "thumb": "/assets/news/fujisan-kuretake-so-seisui-opening-2027-thumb.webp",
+    "generatedAt": "2027-01-01"
   }
 }

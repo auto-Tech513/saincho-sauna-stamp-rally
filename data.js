@@ -106059,5 +106059,45 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://sakata.tabino-hotel.jp/",
     "officialUrl": "https://sakata.tabino-hotel.jp/"
+  },
+  {
+    "address": "神奈川県横浜市西区北幸2丁目3-3",
+    "addressCheckedAt": "2027-01-01",
+    "addressSource": "公式サイト",
+    "city": "横浜市",
+    "features": [
+      "宿泊可"
+    ],
+    "id": "manual-kanagawa-hotel-platanus-yokohama-nishiguchi",
+    "name": "ホテル プラタナス横浜西口",
+    "officialUrl": "https://www.hotel-platanus.jp/nishiguchi/",
+    "prefecture": "神奈川県",
+    "source": "公式",
+    "sourceUrl": "https://www.hotel-platanus.jp/nishiguchi/",
+    "tags": [
+      "開業予定"
+    ],
+    "trait": "hotel"
+  },
+  {
+    "address": "静岡県富士宮市中央町15-10",
+    "addressCheckedAt": "2027-01-01",
+    "addressSource": "公式サイト",
+    "city": "富士宮市",
+    "features": [
+      "宿泊可",
+      "温泉付き",
+      "水風呂あり"
+    ],
+    "id": "manual-shizuoka-fujisan-kuretake-so-seisui",
+    "name": "富士山 呉竹荘 醒酔",
+    "officialUrl": "https://fujinomiya-stay.com",
+    "prefecture": "静岡県",
+    "source": "公式",
+    "sourceUrl": "https://fujinomiya-stay.com",
+    "tags": [
+      "開業予定"
+    ],
+    "trait": "hotel"
   }
 ];
