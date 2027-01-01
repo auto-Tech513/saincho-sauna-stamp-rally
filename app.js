@@ -846,6 +846,8 @@ let rankingPollTimer = 0;
 let searchRenderTimer = 0;
 let isSearchComposing = false;
 let visibleLimit = 36;
+const SP_FIRST_CARDS = 12;
+const isPhoneList = () => window.matchMedia("(max-width: 767px)").matches && visibleLimit <= 36;
 let lastExploreFacilities = [];
 let questFacilityId = "";
 let deferredInstallPrompt = null;
@@ -1736,7 +1738,7 @@ function bindEvents() {
 
     const moreButton = target.closest("[data-show-more]");
     if (moreButton) {
-      visibleLimit += 36;
+      visibleLimit += isPhoneList() ? SP_FIRST_CARDS : 36;
       renderExplore();
       return;
     }
@@ -3308,12 +3310,17 @@ function renderExplore() {
 
   const visibleFacilities = facilities.slice(0, visibleLimit);
   const moreCount = Math.max(0, facilities.length - visibleFacilities.length);
-  const moreButton = moreCount
-    ? `<button class="load-more-button" type="button" data-show-more="true">さらに${Math.min(36, moreCount)}件表示</button>`
+  const folded = isPhoneList() && visibleFacilities.length > SP_FIRST_CARDS;
+  const restCount = folded ? facilities.length - SP_FIRST_CARDS : moreCount;
+  const moreButton = restCount
+    ? `<button class="load-more-button" type="button" data-show-more="true">さらに${Math.min(36, restCount)}件表示</button>`
     : "";
   // 県のページは、はじめの6件のあとに「図で見る」をはさむ（絞り込み・検索をしていないときだけ）
   const prefPath = selectedPrefecture !== "全国" && !searchTerm.trim() && activeFilter === "all" && !selectedFeatureFilters.size ? getPrefecturePath(selectedPrefecture) : "";
-  const cards = visibleFacilities.map(renderFacilityCard);
+  const cards = visibleFacilities.map((facility, index) => {
+    const html = renderFacilityCard(facility);
+    return folded && index >= SP_FIRST_CARDS ? html.replace('class="facility-card"', 'class="facility-card sp-fold"') : html;
+  });
   if (prefPath && cards.length > 6) cards.splice(6, 0, `<div class="fi-slot" data-insight="${escapeAttr(`pref:${prefPath}`)}">${facilityInsight.get(`pref:${prefPath}`) || ""}</div>`);
   setFacilityListHtml(cards.join("") + moreButton);
   if (prefPath && !facilityInsight.has(`pref:${prefPath}`)) fillFacilityInsight(`pref:${prefPath}`, prefPath);
@@ -4200,6 +4207,7 @@ function renderFacilityCard(facility) {
     : `
       <button class="stamp-outline-button" type="button" data-action="stamp" data-id="${escapeAttr(facility.id)}" ${status ? "disabled" : ""}>${status ? escapeHtml(status.action) : "押印する"}</button>
       ${wishlistButton}
+      ${renderMapRouteLink(facility, { compact: true })}
     `;
 
   return `
@@ -4216,10 +4224,10 @@ function renderFacilityCard(facility) {
         ${renderSaunachelinAwardBadge(facility)}
         ${renderFacilityAddress(facility)}
         ${renderFacilityCardFacts(facility)}
-        <div class="facility-utility-actions">
-          ${visited ? `<button class="facility-detail-button" type="button" data-action="open-activity" data-id="${escapeAttr(facility.id)}">サ活を書く</button>` : ""}
+        ${visited ? `<div class="facility-utility-actions">
+          <button class="facility-detail-button" type="button" data-action="open-activity" data-id="${escapeAttr(facility.id)}">サ活を書く</button>
           ${renderMapRouteLink(facility, { compact: true })}
-        </div>
+        </div>` : ""}
         <div class="card-actions ${visited ? "card-actions-visited" : ""}">${actions}</div>
         <div class="card-evidence">${headBadge}${sourceBadge}${tags}</div>
         <details class="card-more-actions">
@@ -10610,7 +10618,7 @@ function getViewFromLocation() {
   activeFacilityId = "";
   activeNewsSlug = "";
   const found = Object.entries(VIEW_META).find(([, meta]) => meta.path === path);
-  if (!found && path !== "/" && path !== "/pref/") showRouteNotFoundNotice();
+  if (!found && path !== "/" && path !== "/pref/" && !isStaticContentPath()) showRouteNotFoundNotice();
   return found?.[0] || "Explore";
 }
 
