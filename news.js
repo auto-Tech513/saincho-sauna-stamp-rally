@@ -213,13 +213,17 @@ export function renderNewsBlocks(blocks, options = {}) {
       // 表として読み上げられるよう role を付ける
       const labels = block.head || [];
       const columns = Math.max(labels.length, ...(block.rows || []).map((row) => row.length), 0);
-      const cards = labels.length >= 3 && columns >= 3;
+      // 値が短い表（「510円」「830円」など）は、カードにせず1枚の表のまま見せる。全角1・半角0.55として、各列のいちばん長い文字数を足す
+      const em = (text) => [...String(text || "")].reduce((sum, ch) => sum + (ch.charCodeAt(0) < 0x2000 ? 0.55 : 1), 0);
+      const widths = Array.from({ length: columns }, (_, index) => Math.max(em(labels[index]), ...(block.rows || []).map((row) => em(row[index]))));
+      const compact = columns >= 3 && columns <= 4 && Math.min(widths[0], 8) + widths.slice(1).reduce((sum, w) => sum + w, 0) <= (columns === 3 ? 18 : 16.5) && widths[0] <= 16;
+      const cards = labels.length >= 3 && columns >= 3 && !compact;
       // カードの項目名は短く（「大晦日（12月31日）」→「大晦日」。省いた分は表の見出しに残る）
       const shortLabel = (label) => { const text = String(label || ""); const short = text.replace(/（[^（）]*）$/, ""); return text.length > 6 && short.length >= 2 ? short : text; };
       const role = (name) => (cards ? ` role="${name}"` : "");
       const head = labels.map((cell) => `<th scope="col"${role("columnheader")}>${escapeNewsHtml(cell)}</th>`).join("");
       const rows = (block.rows || []).map((row) => `<tr${role("row")}>${row.map((cell, index) => `<td${role("cell")}${cards && index ? ` data-label="${escapeNewsHtml(shortLabel(labels[index]))}"` : ""}>${escapeNewsHtml(cell)}</td>`).join("")}</tr>`).join("");
-      html.push(`<figure class="news-table-wrap">${block.caption ? `<figcaption>${escapeNewsHtml(block.caption)}</figcaption>` : ""}<table class="news-table news-table--c${columns}${cards ? " news-table--cards" : ""}"${role("table")}>${head ? `<thead${role("rowgroup")}><tr${role("row")}>${head}</tr></thead>` : ""}<tbody${role("rowgroup")}>${rows}</tbody></table></figure>`);
+      html.push(`<figure class="news-table-wrap">${block.caption ? `<figcaption>${escapeNewsHtml(block.caption)}</figcaption>` : ""}<table class="news-table news-table--c${columns}${cards ? " news-table--cards" : compact ? " news-table--compact" : ""}"${role("table")}>${head ? `<thead${role("rowgroup")}><tr${role("row")}>${head}</tr></thead>` : ""}<tbody${role("rowgroup")}>${rows}</tbody></table></figure>`);
     } else if (block.type === "factbox") {
       const rows = (block.rows || []).map((row) => `<div class="news-factbox-row"><dt>${escapeNewsHtml(row.label)}</dt><dd>${linkNewsText(row.value)}</dd></div>`).join("");
       html.push(`<aside class="news-factbox"><h3>${escapeNewsHtml(block.title)}</h3><dl>${rows}</dl></aside>`);

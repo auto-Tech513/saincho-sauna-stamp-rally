@@ -9591,6 +9591,9 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
   .news-table--cards:not(.news-table--c3) td:first-child { display: block; border-top: 0; font-weight: 800; background: var(--primary-soft); }
   .news-table--cards:not(.news-table--c3) td[data-label]::before { content: attr(data-label); color: #425551; font-weight: 700; }
 }
+/* 値が短い表は、列の幅を中身に合わせ、値は途中で折らない */
+.news-table--compact { table-layout: auto; }
+.news-table--compact th:not(:first-child), .news-table--compact td:not(:first-child) { white-space: nowrap; }
 @container news-table (max-width: 420px) {
   .news-table--cards.news-table--c3, .news-table--cards.news-table--c3 tbody { display: block; width: 100%; background: none; }
   .news-table--cards.news-table--c3 thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
