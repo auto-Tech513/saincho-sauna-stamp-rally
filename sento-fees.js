@@ -1,0 +1,58 @@
+// 銭湯（一般公衆浴場）の入浴料金の上限（統制額）。47都道府県（2027-01-01 に照合）。
+// 料金と施行日：全国公衆浴場業生活衛生同業組合連合会「入浴料金」。組合の表に無い秋田・山形・茨城・島根・佐賀は、高知県の全国一覧（2026年8月1日時点）と県の公式ページ。
+// before は1つ前の大人の料金（高知県の全国一覧・各県の発表）。baths は一般公衆浴場の数（2025年3月、千葉県の全国一覧）。
+// 改定があったら、この表だけを直す。/sento-ryokin/ と都道府県のページが一緒に変わる。
+export const SENTO_CHECKED = "2027-01-01";
+export const SENTO_FEES = [
+  {"name": "北海道", "area": "北海道・東北", "adult": 550, "child": 150, "infant": 80, "since": "2026-10-01", "before": 500, "baths": 188, "x": 12, "y": 0},
+  {"name": "青森", "area": "北海道・東北", "adult": 530, "child": 200, "infant": 100, "since": "2026-06-01", "before": 480, "baths": 261, "x": 12, "y": 1},
+  {"name": "岩手", "area": "北海道・東北", "adult": 480, "child": 170, "infant": 80, "since": "2020-04-01", "before": 430, "baths": 6, "x": 12, "y": 2},
+  {"name": "宮城", "area": "北海道・東北", "adult": 500, "child": 180, "infant": 100, "since": "2025-12-01", "before": 480, "baths": 6, "x": 12, "y": 3},
+  {"name": "秋田", "area": "北海道・東北", "adult": 460, "child": 130, "infant": 90, "since": "2019-01-01", "before": 0, "baths": 12, "x": 11, "y": 2},
+  {"name": "山形", "area": "北海道・東北", "adult": 300, "child": 120, "infant": 80, "since": "1995-04-01", "before": 0, "baths": 0, "x": 11, "y": 3},
+  {"name": "福島", "area": "北海道・東北", "adult": 500, "child": 150, "infant": 90, "since": "2026-04-01", "before": 450, "baths": 9, "x": 11, "y": 4},
+  {"name": "茨城", "area": "関東", "adult": 350, "child": 130, "infant": 70, "since": "1998-03-01", "before": 0, "baths": 1, "x": 12, "y": 5},
+  {"name": "栃木", "area": "関東", "adult": 550, "child": 200, "infant": 100, "since": "2026-10-01", "before": 460, "baths": 8, "x": 11, "y": 5},
+  {"name": "群馬", "area": "関東", "adult": 550, "child": 200, "infant": 100, "since": "2027-01-01", "before": 450, "baths": 12, "x": 10, "y": 5},
+  {"name": "埼玉", "area": "関東", "adult": 550, "child": 200, "infant": 100, "since": "2026-04-01", "before": 500, "baths": 30, "x": 10, "y": 6},
+  {"name": "千葉", "area": "関東", "adult": 550, "child": 200, "infant": 100, "since": "2026-01-30", "before": 500, "baths": 32, "x": 12, "y": 6},
+  {"name": "東京", "area": "関東", "adult": 600, "child": 200, "infant": 100, "since": "2026-08-01", "before": 550, "baths": 429, "x": 11, "y": 6},
+  {"name": "神奈川", "area": "関東", "adult": 570, "child": 250, "infant": 130, "since": "2026-03-01", "before": 550, "baths": 109, "x": 10, "y": 7},
+  {"name": "新潟", "area": "甲信越・北陸", "adult": 550, "child": 200, "infant": 100, "since": "2027-01-01", "before": 480, "baths": 24, "x": 10, "y": 4},
+  {"name": "富山", "area": "甲信越・北陸", "adult": 500, "child": 180, "infant": 100, "since": "2025-03-01", "before": 470, "baths": 65, "x": 9, "y": 4},
+  {"name": "石川", "area": "甲信越・北陸", "adult": 500, "child": 150, "infant": 70, "since": "2025-05-01", "before": 490, "baths": 59, "x": 8, "y": 4},
+  {"name": "福井", "area": "甲信越・北陸", "adult": 530, "child": 170, "infant": 80, "since": "2026-01-01", "before": 490, "baths": 14, "x": 7, "y": 5},
+  {"name": "山梨", "area": "甲信越・北陸", "adult": 470, "child": 170, "infant": 70, "since": "2025-04-01", "before": 430, "baths": 22, "x": 9, "y": 6},
+  {"name": "長野", "area": "甲信越・北陸", "adult": 500, "child": 170, "infant": 80, "since": "2024-04-01", "before": 440, "baths": 30, "x": 9, "y": 5},
+  {"name": "岐阜", "area": "東海", "adult": 530, "child": 180, "infant": 100, "since": "2026-04-01", "before": 500, "baths": 17, "x": 8, "y": 5},
+  {"name": "静岡", "area": "東海", "adult": 520, "child": 200, "infant": 100, "since": "2026-01-01", "before": 490, "baths": 9, "x": 8, "y": 7},
+  {"name": "愛知", "area": "東海", "adult": 550, "child": 200, "infant": 100, "since": "2026-04-01", "before": 530, "baths": 59, "x": 8, "y": 6},
+  {"name": "三重", "area": "東海", "adult": 500, "child": 200, "infant": 100, "since": "2026-01-10", "before": 470, "baths": 18, "x": 6, "y": 7},
+  {"name": "滋賀", "area": "近畿", "adult": 550, "child": 200, "infant": 100, "since": "2026-10-01", "before": 490, "baths": 22, "x": 7, "y": 6},
+  {"name": "京都", "area": "近畿", "adult": 580, "child": 200, "infant": 100, "since": "2027-01-01", "before": 550, "baths": 132, "x": 6, "y": 5},
+  {"name": "大阪", "area": "近畿", "adult": 600, "child": 200, "infant": 100, "since": "2025-04-01", "before": 520, "baths": 354, "x": 5, "y": 6},
+  {"name": "兵庫", "area": "近畿", "adult": 570, "child": 200, "infant": 100, "since": "2026-01-01", "before": 490, "baths": 138, "x": 5, "y": 5},
+  {"name": "奈良", "area": "近畿", "adult": 530, "child": 200, "infant": 100, "since": "2025-12-01", "before": 480, "baths": 15, "x": 6, "y": 6},
+  {"name": "和歌山", "area": "近畿", "adult": 490, "child": 170, "infant": 100, "since": "2024-04-01", "before": 440, "baths": 27, "x": 5, "y": 7},
+  {"name": "鳥取", "area": "中国・四国", "adult": 550, "child": 200, "infant": 100, "since": "2025-05-01", "before": 450, "baths": 16, "x": 4, "y": 5},
+  {"name": "島根", "area": "中国・四国", "adult": 430, "child": 160, "infant": 90, "since": "2023-05-01", "before": 350, "baths": 1, "x": 3, "y": 5},
+  {"name": "岡山", "area": "中国・四国", "adult": 480, "child": 200, "infant": 100, "since": "2025-08-01", "before": 450, "baths": 11, "x": 4, "y": 6},
+  {"name": "広島", "area": "中国・四国", "adult": 550, "child": 250, "infant": 150, "since": "2026-11-01", "before": 500, "baths": 42, "x": 3, "y": 6},
+  {"name": "山口", "area": "中国・四国", "adult": 520, "child": 180, "infant": 90, "since": "2026-10-01", "before": 480, "baths": 15, "x": 2, "y": 6},
+  {"name": "徳島", "area": "中国・四国", "adult": 500, "child": 200, "infant": 100, "since": "2027-01-01", "before": 450, "baths": 23, "x": 4, "y": 8},
+  {"name": "香川", "area": "中国・四国", "adult": 500, "child": 200, "infant": 100, "since": "2026-10-01", "before": 450, "baths": 14, "x": 4, "y": 7},
+  {"name": "愛媛", "area": "中国・四国", "adult": 500, "child": 200, "infant": 100, "since": "2026-04-01", "before": 450, "baths": 23, "x": 3, "y": 7},
+  {"name": "高知", "area": "中国・四国", "adult": 550, "child": 200, "infant": 100, "since": "2026-10-01", "before": 450, "baths": 7, "x": 3, "y": 8},
+  {"name": "福岡", "area": "九州・沖縄", "adult": 550, "child": 200, "infant": 100, "since": "2025-04-01", "before": 480, "baths": 23, "x": 2, "y": 7},
+  {"name": "佐賀", "area": "九州・沖縄", "adult": 450, "child": 150, "infant": 100, "since": "2024-03-01", "before": 280, "baths": 1, "x": 1, "y": 7},
+  {"name": "長崎", "area": "九州・沖縄", "adult": 400, "child": 150, "infant": 80, "since": "2023-04-01", "before": 350, "baths": 12, "x": 0, "y": 8},
+  {"name": "熊本", "area": "九州・沖縄", "adult": 550, "child": 200, "infant": 80, "since": "2026-02-16", "before": 450, "baths": 57, "x": 1, "y": 8},
+  {"name": "大分", "area": "九州・沖縄", "adult": 530, "child": 200, "infant": 100, "since": "2026-10-01", "before": 430, "baths": 125, "x": 2, "y": 8},
+  {"name": "宮崎", "area": "九州・沖縄", "adult": 450, "child": 160, "infant": 90, "since": "2026-04-01", "before": 350, "baths": 9, "x": 2, "y": 9},
+  {"name": "鹿児島", "area": "九州・沖縄", "adult": 500, "child": 150, "infant": 80, "since": "2026-11-01", "before": 460, "baths": 242, "x": 1, "y": 9},
+  {"name": "沖縄", "area": "九州・沖縄", "adult": 500, "child": 200, "infant": 100, "since": "2026-03-25", "before": 370, "baths": 1, "x": 0, "y": 10},
+];
+// 審議会・協議会で案がまとまり、まだ施行されていないもの
+export const SENTO_NEXT = [
+  { name: "神奈川", adult: 600, child: 250, infant: 150, text: "2026年11月5日の県の協議会で、大人600円・小人150円に上げる意見がまとまりました。いつからになるかは、県の告示で決まります。", url: "https://www.pref.kanagawa.jp/docs/e8z/cnt/f535589/r8shingikekka.html" },
+];
