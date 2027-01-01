@@ -5,7 +5,7 @@ import {
   haversineDistanceKm,
   isUsableNearbyPosition,
 } from "./nearby.js";
-import { applyFacilityEvidence, getFacilityEvidence, getVerifiedFeatures, getMissingEvidenceFields, isFitnessFacility, splitPostalCodeFromAddress } from "./facility-evidence.js";
+import { applyFacilityEvidence, getFacilityEvidence, getSameFacilityKey, getVerifiedFeatures, getMissingEvidenceFields, isFitnessFacility, splitPostalCodeFromAddress } from "./facility-evidence.js";
 import { phraseHtml, longestPhraseRun } from "./phrase.js";
 import { buildTourPlan } from "./tour-plan.js";
 import { goalProgress, clampGoalStamps, clampGoalPrefs } from "./my-goal.js";
@@ -1959,10 +1959,10 @@ function bindEvents() {
         el.main.scrollTo({ top: 0, behavior: "instant" });
       }
     }
-    if (button.dataset.action === "stamp") stampFacility(facility);
-    if (button.dataset.action === "unstamp") unstampFacility(facility);
-    if (button.dataset.action === "wishlist") toggleWishlist(facility);
-    if (button.dataset.action === "favorite") toggleFavorite(facility);
+    if (button.dataset.action === "stamp") keepListPlace(facility.id, () => stampFacility(facility), button);
+    if (button.dataset.action === "unstamp") keepListPlace(facility.id, () => unstampFacility(facility), button);
+    if (button.dataset.action === "wishlist") keepListPlace(facility.id, () => toggleWishlist(facility), button);
+    if (button.dataset.action === "favorite") keepListPlace(facility.id, () => toggleFavorite(facility), button);
     if (button.dataset.action === "compare-toggle") toggleCompareFacility(facility);
     if (button.dataset.action === "open-detail") openFacilityDetail(facility);
     if (button.dataset.action === "save-note") saveFacilityMemo(facility, button);
@@ -2833,6 +2833,7 @@ async function renderNewsArticle() {
     <button type="button" class="back-button" data-open-view="News">← サウニュ〜一覧</button>
     <p class="news-article-meta">${newsCategoryChip(article)}<time datetime="${article.publishedAt}">${formatDate(article.publishedAt)}公開</time>${article.updatedAt !== article.publishedAt ? `<span>最終更新 <time datetime="${article.updatedAt}">${formatDate(article.updatedAt)}</time></span>` : ""}</p>
     <h1 class="news-article-title">${escapeHtml(article.title)}</h1>
+    ${newsModule.renderFollowUp(article)}
     <img class="news-article-hero" src="/assets/news/${article.slug}-hero.webp" alt="${escapeAttr(article.heroAlt)}" width="1280" height="720" />
     <p class="news-article-lead">${escapeHtml(article.lead)}</p>
     ${ended ? `<p class="news-ended-note">この記事で紹介したイベント・期間は終了しました。</p>` : ""}
@@ -3306,7 +3307,7 @@ function renderExplore() {
   const prefPath = selectedPrefecture !== "全国" && !searchTerm.trim() && activeFilter === "all" && !selectedFeatureFilters.size ? getPrefecturePath(selectedPrefecture) : "";
   const cards = visibleFacilities.map(renderFacilityCard);
   if (prefPath && cards.length > 6) cards.splice(6, 0, `<div class="fi-slot" data-insight="${escapeAttr(`pref:${prefPath}`)}">${facilityInsight.get(`pref:${prefPath}`) || ""}</div>`);
-  el.facilityList.innerHTML = cards.join("") + moreButton;
+  setFacilityListHtml(cards.join("") + moreButton);
   if (prefPath && !facilityInsight.has(`pref:${prefPath}`)) fillFacilityInsight(`pref:${prefPath}`, prefPath);
 }
 
@@ -7984,6 +7985,74 @@ function renderStamp(facility, unlocked) {
 
 let justStampedId = null;
 
+// 押印などで画面を描き直しても、いま見ていた施設を同じ位置に保つ（2027-01-01）。
+// 一覧が消える絞り込み（「未訪問」など）では、次の施設を同じ位置に置く。
+function keepListPlace(facilityId, change, source = null) {
+  const main = el.main;
+  if (typeof main?.querySelectorAll !== "function" || typeof CSS === "undefined" || !CSS.escape) return change();
+  const selector = `[data-id="${CSS.escape(facilityId)}"]`;
+  const box = (node) => node.closest(".facility-card, .spotlight-card, .wishlist-panel-item, li, article") || node;
+  const shown = () => [...main.querySelectorAll(selector)].map(box).filter((node) => node.getClientRects().length);
+  const onScreen = (node) => { const rect = node.getBoundingClientRect(); return rect.bottom > 0 && rect.top < window.innerHeight; };
+  const before = shown();
+  const card = (source?.isConnected && main.contains(source) ? box(source) : null) || before.find(onScreen);
+  if (!card || !onScreen(card)) return change();
+  const order = before.indexOf(card);
+  const top = card.getBoundingClientRect().top;
+  const nextId = card.nextElementSibling?.querySelector?.("[data-id]")?.dataset.id;
+  // ブラウザ自身の位置合わせ（Chrome など）と二重に動かないよう、この間だけ止める
+  main.style.overflowAnchor = "none";
+  const result = change();
+  const settle = () => {
+    let target = card.isConnected && card.getClientRects().length ? card : shown()[Math.max(0, order)] || shown()[0];
+    if (!target && nextId) { const next = main.querySelector(`[data-id="${CSS.escape(nextId)}"]`); target = next && box(next); }
+    if (!target) return;
+    const delta = target.getBoundingClientRect().top - top;
+    if (Math.abs(delta) >= 1) main.scrollTo({ top: main.scrollTop + delta, behavior: "instant" });
+  };
+  settle();
+  // 遅れて高さが決まるカードの分を、次の描画でもう一度合わせる（指やホイールで動かし始めていたら触らない）
+  let moved = false;
+  const stop = () => { moved = true; };
+  for (const type of ["touchmove", "wheel"]) main.addEventListener(type, stop, { once: true, passive: true });
+  window.requestAnimationFrame(() => {
+    if (!moved) settle();
+    window.requestAnimationFrame(() => {
+      if (!moved) settle();
+      main.style.overflowAnchor = "";
+      for (const type of ["touchmove", "wheel"]) main.removeEventListener(type, stop);
+    });
+  });
+  return result;
+}
+
+// 一覧の描き直しで、中身が同じカードは作り直さずそのまま使う。
+// 全部作り直すと、カードの高さの控えが消えて画面の長さが一瞬で数千px変わり、スクロールの位置がずれていた（2027-01-01）
+function setFacilityListHtml(html) {
+  const list = el.facilityList;
+  if (!list.children?.length || typeof document.createElement !== "function") { list.innerHTML = html; return; }
+  const template = document.createElement("template");
+  template.innerHTML = html;
+  const fresh = template.content ? [...template.content.children] : [];
+  const keyOf = (node) => node.dataset?.insight ? `insight:${node.dataset.insight}` : node.querySelector?.("[data-id]")?.dataset.id || node.dataset?.id || node.className;
+  const current = new Map([...list.children].map((node) => [keyOf(node), node]));
+  const shared = fresh.filter((node) => current.has(keyOf(node))).length;
+  if (!fresh.length || shared < Math.min(fresh.length, current.size) / 2) { list.innerHTML = html; return; }
+  let cursor = list.firstElementChild;
+  for (const node of fresh) {
+    const key = keyOf(node);
+    const old = current.get(key);
+    current.delete(key);
+    if (old && cursor === old) cursor = old.nextElementSibling;
+    const keep = old && (old.outerHTML === node.outerHTML || (old.dataset.insight && !node.childElementCount));
+    if (keep) { if (old.nextElementSibling !== cursor) list.insertBefore(old, cursor); continue; }
+    if (old && old.nextElementSibling === cursor) old.replaceWith(node);
+    else { old?.remove(); list.insertBefore(node, cursor); }
+  }
+  for (const node of current.values()) node.remove();
+  while (cursor) { const next = cursor.nextElementSibling; if (!fresh.includes(cursor) && cursor.isConnected) cursor.remove(); cursor = next; }
+}
+
 function stampFacility(facility) {
   const status = getFacilityStatus(facility);
   if (state.visited[facility.id] || status) {
@@ -8010,7 +8079,7 @@ function stampFacility(facility) {
   const afterVisitedTotal = beforeVisitedTotal + 1;
   const afterTitle = getCurrentTitle(afterVisitedTotal);
   const prefMastered = !wasPrefMastered && isPrefectureMastered(facility.prefecture);
-  showToastWithAction(`${facility.name} を押印。今日の余韻は${aroma}`, "取り消す", () => unstampFacility(facility));
+  showToastWithAction(`${facility.name} を押印。今日の余韻は${aroma}`, "取り消す", () => keepListPlace(facility.id, () => unstampFacility(facility)));
   if (prefMastered) {
     // 県マスターのときだけ短い祝福を先に出し、既存の認定ダイアログはその後に続ける
     showCelebration({
@@ -8050,7 +8119,7 @@ function unstampFacility(facility) {
   track("stamp_remove", { facility_id: facility.id, prefecture: facility.prefecture || "", facility_name: facility.name });
   queueRankingSync();
   renderAll();
-  showToastWithAction(`${facility.name} の押印を取り消しました。サ活ログとメモは残ります`, "元に戻す", undoLastUnstamp);
+  showToastWithAction(`${facility.name} の押印を取り消しました。サ活ログとメモは残ります`, "元に戻す", () => keepListPlace(facility.id, undoLastUnstamp));
 }
 
 function undoLastUnstamp() {
@@ -11110,7 +11179,7 @@ function facilityDuplicateKeys(facility) {
     ...nameParts.map(normalizeFacilityName),
   ]).filter((value) => value.length >= 4);
   const identity = getFacilityEvidence(facility);
-  return [...normalizedNames.map((value) => `${pref}:${value}`), ...(identity?.ids.length > 1 ? [`official-identity:${identity.ids[0]}`] : [])];
+  return [...normalizedNames.map((value) => `${pref}:${value}`), ...(identity?.ids.length > 1 ? [`official-identity:${identity.ids[0]}`] : []), ...(getSameFacilityKey(facility) ? [getSameFacilityKey(facility)] : [])];
 }
 
 function mergeDuplicateFacility(current, incoming) {

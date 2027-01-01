@@ -10,9 +10,9 @@ import { promisify } from "node:util";
 import { fileURLToPath } from "node:url";
 import { DATASET_META, PREFECTURES, SEED_FACILITIES } from "../data.js";
 import { GEAR_PRODUCTS, GUIDE_FAQS, SAMESHI_SPOTS, SAUNA_ARTICLES, SAUNA_REFERENCES } from "../content.js";
-import { NEWS_CATEGORIES, SAUNA_GLOSSARY, SAUNA_NEWS, getPublishedNews, renderNewsBlocks, renderParagraph, renderSaunaTerms, renderSmartList, renderZukai } from "../news.js";
+import { renderFollowUp, NEWS_CATEGORIES, SAUNA_GLOSSARY, SAUNA_NEWS, getPublishedNews, renderNewsBlocks, renderParagraph, renderSaunaTerms, renderSmartList, renderZukai } from "../news.js";
 import { buildPriceIndex, groupInsightHtml, insightOf, insightHtml, isGym } from "./facility-insight.mjs";
-import { FACILITY_EVIDENCE, applyFacilityEvidence, getFacilityEvidence, getMissingEvidenceFields, getVerifiedFeatures, isFitnessFacility, splitPostalCodeFromAddress } from "../facility-evidence.js";
+import { getSameFacilityKey, FACILITY_EVIDENCE, applyFacilityEvidence, getFacilityEvidence, getMissingEvidenceFields, getVerifiedFeatures, isFitnessFacility, splitPostalCodeFromAddress } from "../facility-evidence.js";
 import { haversineDistanceKm } from "../nearby.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -643,7 +643,7 @@ const appSource = await squeeze((await read("app.js"))
   .replace('from "./sauna-calendar.js";', `from "./${saunaCalendarFile}";`)
   .replace('from "./recently-viewed.js";', `from "./${recentlyViewedFile}";`)
   .replace(/^import \{ ([^}]+) \} from "\.\/facility-evidence\.js";/m, (_, names) => {
-    const stubs = { applyFacilityEvidence: "(facility) => facility", getFacilityEvidence: "() => null", getVerifiedFeatures: "() => []", getMissingEvidenceFields: "() => []", isFitnessFacility: "() => false", splitPostalCodeFromAddress: "(address) => ({ streetAddress: address.trim() })" };
+    const stubs = { applyFacilityEvidence: "(facility) => facility", getFacilityEvidence: "() => null", getSameFacilityKey: "() => \"\"", getVerifiedFeatures: "() => []", getMissingEvidenceFields: "() => []", isFitnessFacility: "() => false", splitPostalCodeFromAddress: "(address) => ({ streetAddress: address.trim() })" };
     evidenceNames = names.split(",").map((name) => name.trim());
     return `let ${evidenceNames.map((name) => { if (!stubs[name]) throw new Error(`facility-evidence: ${name} の初期値がありません`); return `${name} = ${stubs[name]}`; }).join(", ")};`;
   })
@@ -1343,6 +1343,7 @@ function renderNewsArticleSsr(article, heroUrl) {
     <p class="eyebrow">サウニュ〜 ・ ${escapeHtml(NEWS_CATEGORIES[article.category] || "ニュース")}</p>
     <h1>${escapeHtml(article.title)}</h1>
     <p><small>公開 <time datetime="${article.publishedAt}">${formatJaDate(article.publishedAt)}</time>${article.updatedAt !== article.publishedAt ? `／最終更新 <time datetime="${article.updatedAt}">${formatJaDate(article.updatedAt)}</time>` : ""}</small></p>
+    ${renderFollowUp(article)}
     <p><img src="/assets/news/${article.slug}-hero.webp" alt="${escapeAttr(article.heroAlt)}" width="1280" height="720" /></p>
     ${renderParagraph(article.lead)}
     ${endedNote}
@@ -2720,7 +2721,7 @@ function facilityDuplicateKeys(facility) {
     ...name.split(/[\/／|｜]/).map(normalizeFacilityName),
   ]).filter((value) => value.length >= 4);
   const identity = getFacilityEvidence(facility);
-  return [...names.map((value) => `${facility.prefecture || ""}:${value}`), ...(identity?.ids.length > 1 ? [`official-identity:${identity.ids[0]}`] : [])];
+  return [...names.map((value) => `${facility.prefecture || ""}:${value}`), ...(identity?.ids.length > 1 ? [`official-identity:${identity.ids[0]}`] : []), ...(getSameFacilityKey(facility) ? [getSameFacilityKey(facility)] : [])];
 }
 
 function normalizeFacilityName(value) {

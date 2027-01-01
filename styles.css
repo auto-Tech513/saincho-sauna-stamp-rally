@@ -1307,8 +1307,10 @@ body.view-facility .summary-band {
 .review-card,
 .stamp-tile {
   content-visibility: auto;
-  contain-intrinsic-size: 220px;
+  contain-intrinsic-size: auto 220px;
 }
+/* 画面の外にあるカードの高さの見積もり。実際の高さ（中央値 約500〜560px）に近づけ、スクロール中に画面の長さが変わる量を減らす */
+.facility-card { contain-intrinsic-size: auto 540px; }
 
 .tool-band {
   position: sticky;
@@ -9556,6 +9558,9 @@ button:focus-visible, a:focus-visible, summary:focus-visible, select:focus-visib
 .news-article-title { margin: 0 2px 12px; font-size: 1.375rem; font-weight: 900; line-height: 1.45; }
 .news-article-hero { display: block; width: 100%; height: auto; border-radius: 8px; }
 .news-article-lead { margin: 12px 2px 0; font-size: 1rem; line-height: 1.8; }
+.news-followup { margin: 12px 2px 14px; padding: 12px 14px; background: var(--primary-soft); border: 1px solid var(--primary); border-radius: 8px; font-size: 0.95rem; line-height: 1.75; color: var(--ink); }
+.news-followup strong { display: inline-block; margin-right: 8px; padding: 1px 10px; border-radius: 999px; background: var(--primary); color: #fff; font-size: 0.8rem; }
+.news-followup a { display: table; min-height: 44px; padding: 10px 0 0; color: var(--primary); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
 .news-ended-note { margin: 12px 2px 0; padding: 10px 12px; background: rgb(255 255 255 / 0.78); border: 1px solid var(--line); border-radius: 8px; font-size: 0.85rem; font-weight: 700; }
 .news-points { margin: 14px 0 0; padding: 14px; background: rgb(255 255 255 / 0.78); border: 1px solid var(--line); border-radius: 8px; }
 .news-points h2 { margin: 0 0 8px; font-size: 1rem; font-weight: 800; }

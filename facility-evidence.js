@@ -1356,9 +1356,9 @@ export const CURATED_FACILITY_EVIDENCE = [
     facts: [{ label: "営業状況", value: "2026年12月15日にグランドオープン（2026年12月15日に公式サイトで当日の案内を確認し、延期・変更の告知はなかった）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-12-15" }, { label: "営業時間", value: "8:00〜24:00（最終入場23:30）、定休日は不定休（開業後の案内として公式サイトに掲載）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }, { label: "料金", value: "大人（中学生以上）平日880円／土日祝980円、小人（中学生未満）平日350円／土日祝450円、3歳未満は無料。カード式10回回数券8,000円（公式サイトに掲載の開業後の料金）", sourceUrl: "https://misato.cocofuro.com/", checkedAt: "2026-11-22" }, { label: "設備", value: "溶岩サウナ（蒸禅。ミストロウリュは毎時00・15・30・45分）と、音楽と連動してロウリュを行うミュージックロウリュサウナ（ミュージックロウリュは毎時00・30分、サイレントロウリュは毎時15・45分。レンガ製サウナストーンSAUNA BRICKを採用）。源泉は箕郷元湯（ナトリウム-塩化物・炭酸水素塩温泉、源泉温度47.4℃）", sourceUrl: "https://misato.cocofuro.com/ofuro/", checkedAt: "2026-12-17" }],
   },
   {
-    ids: ["manual-shimane-mimata-ururu"], name: "美又温泉うるる", status: "planned",
+    ids: ["manual-shimane-mimata-ururu"], name: "美又温泉うるる", officialUrl: "https://kankou-hamada.or.jp/guidepost/38270",
     features: ["温泉付き", "水風呂あり", "外気あり"],
-    facts: [{ label: "営業状況", value: "開業予定（令和8年12月開業予定。工事の進捗により遅れる可能性があると浜田市が案内。開業までは押印対象外）", sourceUrl: "https://www.city.hamada.shimane.jp/www/contents/1786521854127/simple/bosyuuyoukou.pdf", checkedAt: "2026-11-17" }, { label: "設備", value: "計画では男性内湯にサウナと水風呂、女性内湯に炭酸風呂。貸切風呂3室、露天風呂、外気浴スペース、無料休憩室（浜田市の実施計画）", sourceUrl: "https://www.city.hamada.shimane.jp/www/contents/1757406429878/simple/jisshikeikaku.pdf", checkedAt: "2026-11-17" }],
+    facts: [{"label": "営業状況", "value": "2026年12月20日にオープン（浜田市観光協会の公式サイトで確認）", "sourceUrl": "https://kankou-hamada.or.jp/guidepost/38270", "checkedAt": "2027-01-01"}, {"label": "料金", "value": "大人1,000円・小学生以下500円（MEGURU会員は大人800円・小学生以下400円）。土日祝日も同額。貸切風呂は1室2時間・入浴料込みで平日4,500円・土日祝日5,000円（サウナ付きは平日6,000円・土日祝日7,000円）", "sourceUrl": "https://kankou-hamada.or.jp/guidepost/38270", "checkedAt": "2027-01-01"}, {"label": "営業時間", "value": "10:00〜21:00（受付終了19:30）", "sourceUrl": "https://kankou-hamada.or.jp/guidepost/38270", "checkedAt": "2027-01-01"}, {"label": "定休日", "value": "水曜日", "sourceUrl": "https://kankou-hamada.or.jp/guidepost/38270", "checkedAt": "2027-01-01"}, {"label": "設備", "value": "露天風呂、サウナ、炭酸風呂（女湯）、貸切風呂3室（うち1室サウナ付き）、有料休憩室、パウダールーム（女湯）", "sourceUrl": "https://kankou-hamada.or.jp/guidepost/38270", "checkedAt": "2027-01-01"}, {"label": "水風呂", "value": "美又温泉の温泉水を使った水風呂あり", "sourceUrl": "https://kankou-hamada.or.jp/guidepost/38270", "checkedAt": "2027-01-01"}, {"label": "利用条件", "value": "貸切風呂と有料個室休憩室は、MEGURU会員（無料）の事前予約が必要", "sourceUrl": "https://kankou-hamada.or.jp/guidepost/38270", "checkedAt": "2027-01-01"}, {"label": "電話", "value": "0855-42-0353", "sourceUrl": "https://kankou-hamada.or.jp/guidepost/38270", "checkedAt": "2027-01-01"}],
   },
   {
     ids: ["st-shimane-3611"], name: "美又温泉国民保養センター", status: "closed",
@@ -10609,7 +10609,7 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     ids: ["manual-fukushima-anytime-sauna"], name: "いつでもサウナ", officialUrl: "https://anytime-sauna.com/",
     features: ["水風呂あり", "温泉付き"],
     facts: [
-      { label: "営業状況", value: "2026年秋オープン予定（開業準備中。以下は公式サイト掲載のオープン時の案内）", sourceUrl: "https://anytime-sauna.com/", checkedAt: "2026-11-26" },
+      { label: "営業状況", value: "2026年12月1日にオープン（福島経済新聞の2026年12月の記事で確認）", sourceUrl: "https://news.yahoo.co.jp/articles/1bc2a199062b97e10329bf10f4e99ce29c521524", checkedAt: "2027-01-01" },
       { label: "営業時間", value: "平日12:00–24:00／休日9:00–24:00", sourceUrl: "https://anytime-sauna.com/", checkedAt: "2026-11-26" },
       { label: "料金", value: "平日60分1,200円・90分1,500円・120分1,700円／土日・祝日60分1,300円・90分1,600円・120分1,800円（30分延長ごとに+300円）", sourceUrl: "https://anytime-sauna.com/", checkedAt: "2026-11-26" },
       { label: "設備", value: "金庫室を活かしたサウナ室（ペレットストーブ・HARVIAストーブ）、飯坂温泉の源泉を引く浴室、整い椅子約30脚、ヒーリングルーム、コミュニティルーム", sourceUrl: "https://anytime-sauna.com/", checkedAt: "2026-11-26" },
@@ -100038,6 +100038,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "officialUrl": "https://1010nerima.com/sengenyu",
     "features": [],
     "facts": [
+      {"label": "営業状況", "value": "2026年12月12日にリニューアルオープン（東京銭湯の公式ページで確認）", "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-625", "checkedAt": "2027-01-01"},
+      {"label": "設備", "value": "サウナはセルフロウリュ式。男女の洗い場の一部にリファのシャワーヘッドがある", "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-625", "checkedAt": "2027-01-01"},
       {
         "label": "設備",
         "value": "ジェット、バイブラ、水風呂、サウナ、立ちシャワーなどを設置している",
@@ -100046,15 +100048,15 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       },
       {
         "label": "営業時間",
-        "value": "16:00～23:30",
+        "value": "15:00～23:00",
         "sourceUrl": "https://1010nerima.com/sengenyu",
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2027-01-01"
       },
       {
         "label": "定休日",
-        "value": "毎週金曜日",
-        "sourceUrl": "https://1010nerima.com/sengenyu",
-        "checkedAt": "2026-11-30"
+        "value": "月曜日（東京銭湯の公式ページ。リニューアル前は金曜日）",
+        "sourceUrl": "https://www.1010.or.jp/map/item/item-cnt-625",
+        "checkedAt": "2027-01-01"
       },
       {
         "label": "料金",
@@ -158499,6 +158501,11 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "水風呂あり"
     ],
     "facts": [
+      {"label": "営業時間", "value": "平日（木曜を除く）14:00〜21:00（最終入場19:30、繁忙期は11:00から）／土曜・連休の初日と中日11:00〜21:00（最終入場19:30）／日曜・祝日11:00〜20:00（最終入場18:30）", "sourceUrl": "https://saden.jp/", "checkedAt": "2027-01-01"},
+      {"label": "料金", "value": "当日券は平日2,900円・土日祝3,300円、前売り券は平日2,700円・土日祝2,900円（120分制。タオル・ポンチョ・デトックスウォーター込み）", "sourceUrl": "https://saden.jp/", "checkedAt": "2027-01-01"},
+      {"label": "定休日", "value": "毎週木曜日（祝日・お盆・年末年始に重なる日は営業）", "sourceUrl": "https://saden.jp/", "checkedAt": "2027-01-01"},
+      {"label": "持ち物", "value": "水着（レンタルは500円）", "sourceUrl": "https://saden.jp/", "checkedAt": "2027-01-01"},
+      {"label": "水風呂", "value": "水風呂列車がある", "sourceUrl": "https://saden.jp/", "checkedAt": "2027-01-01"},
       {
         "label": "利用条件",
         "value": "水着着用で、男女一緒に利用できる",
@@ -158795,13 +158802,223 @@ function mergeDuplicateProfiles(profiles) {
   }
   return merged;
 }
-export const FACILITY_EVIDENCE = mergeDuplicateProfiles([...CURATED_FACILITY_EVIDENCE, ...OFFICIAL_PAGE_EVIDENCE.filter(profile => !profile.ids.some(id => curatedIds.has(id)))]);
+// 同じ施設なのに、取り込み元ごとに名前の書き方が違って2件になっていたもの（2027-01-01）。
+// 公式サイト・住所・電話のどれかが同じで、別館や系列店ではないことを見て決めた。押印の記録は、どちらの id でも引き継がれる。
+export const SAME_FACILITY_GROUPS = [
+  ["hyogo-user-1gm9be0", "si-2856"], // SAUNA & SPA 花の湯 HANAKITA
+  ["hyogo-user-1lou3ff", "si-80641"], // 美健SPA 湯櫻（SPAキセラ川西）
+  ["hyogo-user-46nfyf", "si-2894"], // ネスタリゾート神戸 天然温泉 十界の湯
+  ["hyogo-user-cz61n0", "si-2891"], // 名湯 宝乃湯
+  ["kyoto-user-6lj07l", "si-2638"], // 京都るり渓温泉 for REST RESORT
+  ["kyoto-user-b2tgx", "si-79410"], // ササウナ SASAUNA Sakura Sauna & Spa Kyoto
+  ["kyoto-user-ec5yho", "si-2845"], // 東宇治天然温泉 源氏の湯
+  ["kyoto-user-hdhyis", "si-5158"], // スパ＆ホテル水春 松井山手
+  ["manual-aichi-ryusenji-moriyama", "si-2456"], // 竜泉寺の湯 名古屋守山本店
+  ["manual-aichi-saunalab-nagoya", "si-2507"], // サウナラボ名古屋
+  ["manual-aomori-sarukura-onsen", "si-79797"], // 元湯 猿倉温泉
+  ["manual-aomori-shariki-onsen", "st-aomori-1230"], // つがる市車力ウェルネスセンター しゃりき温泉
+  ["manual-fukuoka-nagaoyu", "si-5047"], // 長尾湯
+  ["manual-fukushima-renaissance-fukushima24", "st-fukushima-4848"], // スポーツクラブ&サウナスパ ルネサンス 福島24
+  ["manual-fukushima-renaissance-koriyama24", "st-fukushima-4847"], // スポーツクラブ&サウナスパ ルネサンス 郡山24
+  ["manual-gifu-kanzaki-sanga-sauna", "si-gifu-92846"], // 神崎サンガサウナ
+  ["manual-gifu-meguminoyu", "si-gifu-2303"], // 恵みの湯
+  ["manual-gifu-tenko-no-yu", "si-gifu-2376"], // 天光の湯
+  ["manual-kumamoto-daifukuyu", "si-kumamoto-4034"], // 大福湯
+  ["manual-mie-ageki-onsen", "si-80942"], // おふろcafe あげき温泉
+  ["manual-mie-nabetagawa", "si-2565"], // 季の邸 鍋田川
+  ["manual-mie-yumoriza", "si-2734"], // おふろcafe 湯守座
+  ["manual-shiga-8seas-hira", "shiga-user-1a3j9be"], // 8Seas Sauna HIRA
+  ["manual-shizuoka-bijinyu", "si-2728"], // おふろcafe bijinyu
+  ["manual-shizuoka-chame-yudono", "si-2442"], // 茶目湯殿
+  ["manual-shizuoka-fujinokokoroyu", "si-9008"], // 富士の心湯
+  ["manual-tottori-ou-land", "st-tottori-3590"], // OUランド
+  ["osaka-user-1ggz25r", "si-3033"], // 天然温泉 ひなたの湯 新大阪店
+  ["osaka-user-1llt0xt", "si-3371"], // 天然温泉 延羽の湯 本店 (羽曳野店)
+  ["osaka-user-1vhar4s", "si-3103"], // サウナ＆スパ カプセルホテル DAITOYO LADIES
+  ["osaka-user-3fiqq5", "si-78928"], // 会員制プライベートサウナHAAAVE.
+  ["osaka-user-d9b62s", "si-3110"], // ニュージャパン梅田 (カプセルイン大阪)
+  ["shiga-user-140ucsy", "si-78949"], // 蒼の湖邸 BIWAFRONT HIKONE
+  ["shiga-user-19fsx83", "si-80356"], // おごと温泉 びわこ緑水亭
+  ["shiga-user-1m6zl2m", "si-5098"], // 都湯-ZEZE-
+  ["shiga-user-1ptudij", "si-2676"], // 十二坊温泉ゆらら
+  ["shiga-user-1tzv82a", "si-12359"], // おうみウェーブ
+  ["shiga-user-1vk2426", "si-56382"], // ワニベース 貸切りサウナ
+  ["shiga-user-wjp1yg", "si-2580"], // おごと温泉 湯元舘
+  ["si-7056", "si-yamagata-79069"], // KAMEYA HOTEL (旧屋号:湯野浜温泉亀や)
+  ["st-akita-1299", "si-511"], // 仙北市民浴場 東風の湯
+  ["st-akita-272", "si-493"], // 天王温泉くらら
+  ["st-akita-274", "si-akita-512"], // こまち健康ランド
+  ["st-aomori-4281", "si-419"], // 花の湯
+  ["st-chiba-367", "si-chiba-1708"], // カプセルホテルレインボー本八幡
+  ["st-chiba-76", "si-1995"], // 舞浜ユーラシア
+  ["st-ehime-3740", "si-ehime-3637"], // 潮の香りの天然温泉 シーパMAKOTO
+  ["st-fukui-2257", "si-4827"], // 九頭竜温泉
+  ["st-fukui-490", "fukui-kaihatsu-onsen-sauna-resort-2026", "si-1382"], // コミュニティリゾート リライム
+  ["st-fukui-491", "si-fukui-1397"], // たきのゆ
+  ["st-fukuoka-3841", "si-3660"], // もじ楽の湯
+  ["st-fukuoka-4778", "si-fukuoka-80161"], // SHIAGARU SAUNA
+  ["st-gumma-1633", "si-1261"], // アパホテル〈高崎駅前〉
+  ["st-gunma-1594", "si-1084"], // テルメテルメ
+  ["st-hiroshima-3509", "si-hiroshima-3424"], // 福山コロナの湯天然温泉
+  ["st-hiroshima-4655", "si-hiroshima-6042"], // CANDEO HOTELS 広島八丁堀
+  ["st-hiroshima-761", "si-hiroshima-3461"], // ニュージャパンＥＸ
+  ["st-hokkaido-15", "si-hokkaido-166"], // ニコーリフレ
+  ["st-ibaraki-4416", "si-4743"], // スパ＆サウナ ホテル日立プラザ
+  ["st-ishikawa-17", "si-ishikawa-1114"], // ドーミーイン金沢 加賀の湧泉
+  ["st-ishikawa-2193", "si-ishikawa-1150"], // オータム天然温泉しあわせの湯
+  ["st-ishikawa-453", "si-1208"], // アパホテル〈小松グランド〉
+  ["st-iwate-3881", "si-iwate-513"], // 開運の湯
+  ["st-iwate-65", "si-iwate-4353"], // ゆファミリーレストラン古戦場
+  ["st-kagawa-3715", "si-3550"], // カメリア温泉
+  ["st-kagoshima-4127", "si-4216"], // スパランドら・ら・ら
+  ["st-kagoshima-902", "si-kagoshima-4371"], // ホテルニューニシノ
+  ["st-kanagawa-4714", "si-2259"], // URBAN SPA
+  ["st-kanagawa-4736", "si-9824"], // プロスタイル旅館横濱馬車道
+  ["st-kochi-3459", "si-3807"], // メルキュール高知土佐リゾート＆スパ
+  ["st-kochi-741", "si-kochi-3891"], // シレスト室戸
+  ["st-kumamoto-4006", "si-kumamoto-88756"], // 熊本城温泉 城の湯
+  ["st-kumamoto-4546", "si-5544"], // 菊池温泉 薬師湯
+  ["st-kumamoto-832", "si-3977"], // どんぐり村温泉センター
+  ["st-kumamoto-839", "si-79169"], // 草枕温泉てんすい
+  ["st-kyoto-31", "si-2857"], // サウナの梅湯
+  ["st-mie-4604", "si-6992"], // スポーツマンハウス鈴鹿 天然温泉 天名乃湯
+  ["st-mie-4794", "si-79266"], // 987サウナ
+  ["st-miyagi-1409", "si-miyagi-671"], // ホテル瑞鳳
+  ["st-miyagi-276", "si-miyagi-640"], // 竜泉寺の湯 仙台泉店
+  ["st-miyagi-277", "si-miyagi-654"], // キュア国分町
+  ["st-miyagi-4331", "si-miyagi-657"], // カプセルホテル とぽす 仙台駅西口
+  ["st-miyazaki-25", "si-miyazaki-4154"], // 宮崎第一ホテル
+  ["st-miyazaki-2936", "si-miyazaki-4159"], // ドーミーイン宮崎
+  ["st-miyazaki-4088", "si-4182"], // 宮崎市自然休養村センター
+  ["st-nagasaki-3961", "si-3956"], // ホテルローレライ
+  ["st-nagasaki-3966", "si-4066"], // よしちょう
+  ["st-nagasaki-3978", "si-4063"], // 雲仙みかどホテル本館
+  ["st-nagasaki-801", "si-nagasaki-3941"], // サウナサン
+  ["st-nagasaki-840", "si-nagasaki-4048"], // ベストパワーランド御湯神指
+  ["st-niigata-203", "si-750"], // 弥彦温泉 さくらの湯
+  ["st-niigata-2078", "si-niigata-735"], // 福寿温泉じょんのび館
+  ["st-niigata-2095", "si-826"], // ゆーパーク薬師
+  ["st-oita-4512", "si-4637"], // 鶴崎ホテル
+  ["st-oita-821", "si-oita-3866"], // スーパー温泉やまなみの湯
+  ["st-okayama-4644", "si-okayama-5611"], // ホテルアベストグランデ岡山
+  ["st-okinawa-3986", "si-okinawa-4333"], // 天然温泉さしきの猿人の湯
+  ["st-okinawa-4735", "si-66445"], // PROSTYLE TERRACE NAHA
+  ["st-okinawa-935", "si-12414"], // EMウェルネス 暮らしの発酵ライフスタイルリゾート
+  ["st-okinawa-937", "si-4325"], // 浦添の湯
+  ["st-saga-3935", "si-3951"], // 祐徳温泉宝乃湯
+  ["st-saga-3939", "si-saga-3837"], // 古湯温泉 ONCRI
+  ["st-saga-3943", "si-saga-3929"], // うらり武雄 ガーデンテラス スパリゾート
+  ["st-saga-3945", "si-3952"], // 嬉野館
+  ["st-saga-796", "si-saga-3830"], // やまびこの湯
+  ["st-saitama-20", "si-saitama-1523"], // 草加健康センター
+  ["st-shimane-3605", "si-2551"], // 国民宿舎さんべ荘
+  ["st-shimane-3612", "si-shimane-3355"], // やすらぎの湯
+  ["st-shimane-3618", "si-5756"], // いわみ温泉 霧の湯
+  ["st-shimane-755", "si-shimane-2300"], // きまち湯治村大森の湯
+  ["st-tochigi-331", "si-tochigi-1281"], // 小山やすらぎの湯
+  ["st-tochigi-332", "si-tochigi-1242"], // 佐野やすらぎの湯
+  ["st-tokushima-3702", "si-3601"], // ホテルサンシャイン徳島
+  ["st-tokyo-3127", "si-1743"], // センチュリオンホテル＆スパ上野駅前
+  ["st-tottori-3594", "si-tottori-2313"], // パルプラスオン
+  ["st-tottori-3604", "si-tottori-2228"], // ベイサイドスクエア皆生ホテル
+  ["st-tottori-4713", "si-tottori-7260"], // GOOD BLESS GARDEN サウナ＆ステイ
+  ["st-toyama-2164", "si-1043"], // 剣の湯ドーミーイン富山
+  ["st-toyama-2168", "si-1203"], // 五箇山温泉 五箇山荘
+  ["st-toyama-2912", "si-toyama-1044"], // 天然温泉 富山 剱の湯 御宿 野乃
+  ["st-toyama-317", "si-978"], // スーパー銭湯 満天の湯 魚津店
+  ["st-wakayama-2860", "si-wakayama-3738"], // ホテル川久
+  ["st-yamagata-1388", "si-yamagata-611"], // ゆーＴｏｗｎ
+  ["st-yamagata-4845", "si-5837"], // ルネサンス山形24
+  ["st-yamaguchi-3652", "si-yamaguchi-3562"], // 道の駅 蛍街道西ノ市 蛍の湯
+  ["st-yamaguchi-3673", "si-3391"], // 日本海温泉・鹿島の湯
+  ["st-yamaguchi-4387", "si-4428"], // 海峡ビューしものせき
+  ["st-yamaguchi-4621", "si-yamaguchi-5765"], // 周防阿弥陀寺
+  ["st-yamaguchi-4920", "si-6504"], // ルネサンス徳山24
+];
+const sameFacilityIndex = new Map(SAME_FACILITY_GROUPS.flatMap((ids, index) => ids.map((id) => [id, index])));
+export function getSameFacilityKey(facility) {
+  const id = [facility.id, ...(facility.legacyIds || [])].find((key) => sameFacilityIndex.has(key));
+  return id ? `same-facility:${sameFacilityIndex.get(id)}` : "";
+}
+const SAME_FACILITY_NAMES = {
+  "si-miyagi-640": "スパメッツァ 仙台 竜泉寺の湯",
+  "manual-aichi-ryusenji-moriyama": "竜泉寺の湯 名古屋守山本店",
+};
+// 出典つきの情報も1件にまとめる。営業時間や料金は、確認日が新しいほうだけを残す
+function mergeSameFacilityProfiles(profiles) {
+  const taken = new Set();
+  const merged = [];
+  const indexById = new Map(profiles.flatMap((profile, index) => profile.ids.map((id) => [id, index])));
+  for (const ids of SAME_FACILITY_GROUPS) {
+    const members = [...new Set(ids.map((id) => indexById.get(id)).filter(Number.isInteger))].filter((index) => !taken.has(index));
+    if (!members.length) continue;
+    members.forEach((index) => taken.add(index));
+    const group = members.map((index) => profiles[index]);
+    const newest = (profile, label) => Math.max(0, ...profile.facts.filter((fact) => !label || fact.label === label).map((fact) => Date.parse(fact.checkedAt || "") || 0));
+    const ordered = [...group].sort((a, b) => newest(b) - newest(a));
+    const facts = [];
+    for (const profile of ordered) for (const fact of profile.facts) {
+      const single = ["営業状況", "営業時間", "料金", "定休日", "休館日", "住所", "電話"].includes(fact.label);
+      if (single && ordered.some((other) => other !== profile && (newest(other, fact.label) > newest(profile, fact.label) || (newest(other, fact.label) === newest(profile, fact.label) && ordered.indexOf(other) < ordered.indexOf(profile))))) continue;
+      if (!facts.some((item) => item.label === fact.label && item.value === fact.value)) facts.push(fact);
+    }
+    const allIds = [...new Set([...ids, ...group.flatMap((profile) => profile.ids)])];
+    const named = allIds.find((id) => SAME_FACILITY_NAMES[id]);
+    const open = group.filter((profile) => profile.status !== "closed");
+    const base = open.length ? ordered.find((profile) => profile.status !== "closed") : ordered[0];
+    const status = open.length ? open.find((profile) => profile.status)?.status : "closed";
+    merged.push({ ...base, ...(status ? { status } : {}), ...(named ? { name: SAME_FACILITY_NAMES[named] } : {}), ids: allIds, features: [...new Set(group.flatMap((profile) => profile.features || []))], facts });
+  }
+  return [...profiles.filter((_, index) => !taken.has(index)), ...merged];
+}
+export const FACILITY_EVIDENCE = mergeSameFacilityProfiles(mergeDuplicateProfiles([...CURATED_FACILITY_EVIDENCE, ...OFFICIAL_PAGE_EVIDENCE.filter(profile => !profile.ids.some(id => curatedIds.has(id)))]));
 const byId = new Map(FACILITY_EVIDENCE.flatMap(profile => profile.ids.map(id => [id, profile])));
 export function getFacilityEvidence(facility) {
   return byId.get(facility.id) || (facility.legacyIds || []).map(id => byId.get(id)).find(Boolean) || null;
 }
 export function getVerifiedFeatures(facility) { return getFacilityEvidence(facility)?.features || []; }
+// 開業日が発表されている施設。その日が来るまでは「開業予定」（押印の対象外）、来たら自動で営業中にする（2027-01-01）。
+// 値が空の施設は、時期だけ発表されていて日付が決まっていない施設。
+const OPENING_DATES = {
+  "manual-gunma-cocofuro-misato": "2026-12-15",
+  "manual-fukushima-anytime-sauna": "2026-12-01",
+  "manual-shimane-mimata-ururu": "2026-12-20",
+  "manual-saga-okuureshino-mumeidaki": "2026-11-24",
+  "manual-tokyo-centurion-edo-tokyo": "2026-12-12",
+  "manual-tokyo-sengenyu-ekoda": "2026-12-12",
+  "manual-yamanashi-saden": "2026-12-22",
+  "manual-yamagata-gachisauna": "2026-12-25",
+  "manual-shizuoka-fujisan-kuretake-so-seisui": "2027-01-01",
+  "manual-kanagawa-hotel-platanus-yokohama-nishiguchi": "2027-01-08",
+  "manual-chiba-bibury-sauna": "2027-01-10",
+  "manual-gunma-bells-inn-midori-iwajuku": "2027-01-15",
+  "manual-nagasaki-base-layer-hotel": "2027-02-01",
+  "manual-okinawa-dormy-inn-naha": "2027-02-03",
+  "manual-tokyo-hottayu-kamimeguro": "2027-02-14",
+  "manual-osaka-dormy-stay-umedahigashi": "2027-02-17",
+  "manual-iwate-dormy-inn-express-rikuzentakata": "2027-02-24",
+  "manual-yamagata-tabino-hotel-lit-sakata": "2027-02-25",
+  "manual-mie-apa-suzuka-shiroko": "2027-03-07",
+  "manual-akita-tabino-hotel-lit-ekimae": "2027-03-18",
+  "manual-ishikawa-hotel-zen-wakura": "",
+  "manual-tokyo-sugoi-magma-yoyogi": "",
+  "manual-tokyo-raku-spa-adachi-kohoku": "",
+};
+export function getOpeningStatus(facility, today = new Date(Date.now() + 9 * 3600000).toISOString().slice(0, 10)) {
+  const id = [facility.id, ...(facility.legacyIds || [])].find((key) => Object.hasOwn(OPENING_DATES, key));
+  if (!id) return null;
+  return OPENING_DATES[id] && OPENING_DATES[id] <= today ? "open" : "planned";
+}
+function applyOpeningDate(facility) {
+  const status = getOpeningStatus(facility);
+  if (!status) return facility;
+  return { ...facility, status, tags: (facility.tags || []).filter((tag) => tag !== "開業予定") };
+}
+
 export function applyFacilityEvidence(facility) {
+  return applyOpeningDate(applyEvidenceProfile(facility));
+}
+function applyEvidenceProfile(facility) {
   const evidence = getFacilityEvidence(facility);
   if (!evidence) return facility;
   const { name, city, status, trait } = evidence;
