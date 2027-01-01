@@ -1,3 +1,4 @@
+import { SENTO_CHECKED, SENTO_FEES, SENTO_NEXT } from "../sento-fees.js";
 import { createHash } from "node:crypto";
 import * as dataSource from "../data.js";
 import * as contentSource from "../content.js";
@@ -571,7 +572,7 @@ const LASTMOD = {
 };
 
 // app.js の isStaticContentPath と同じ範囲
-const STATIC_CONTENT_ROUTE = /^\/(?:(?:guide|news)\/[^/]+|area\/[^/]+\/[^/]+|new-saunas|nenmatsu-nenshi|calc|privacy)\/$/;
+const STATIC_CONTENT_ROUTE = /^\/(?:(?:guide|news)\/[^/]+|area\/[^/]+\/[^/]+|new-saunas|nenmatsu-nenshi|calc|sento-ryokin|privacy)\/$/;
 // 大きな配列は、JavaScript の式のままより JSON.parse の方が端末での読み取りが速い。値は変えない。
 function packArrays(source, values) {
   let out = source;
@@ -674,6 +675,7 @@ await write(officialEvidenceFile, sourceOfficialEvidence);
 await write(evidenceFile, sourceEvidence);
 await write(appFile, appSource);
 await write("sauna-calc.js", await read("sauna-calc.js"));
+await write("sento-calc.js", await read("sento-calc.js"));
 await write("net-search.js", await read("net-search.js"));
 await write("omikuji.js", await read("omikuji.js")); // 2027年元日だけのおみくじ
 await write("omakase.json", JSON.stringify([
@@ -706,6 +708,7 @@ for (const name of await fs.readdir(path.join(ROOT, "assets", "og", "facility"))
 // ガイドごとのOG画像（共通のOG部品で描いたもの）。無いガイドは共通画像のまま
 const GUIDE_OG_FILES = new Set(await fs.readdir(path.join(ROOT, "assets", "og", "guide")).catch(() => []));
 for (const name of GUIDE_OG_FILES) await copyFile(`assets/og/guide/${name}`);
+await copyFile("assets/og/sento-ryokin.png");
 await copyAssetFiles(ICON_FILES);
 await copyFile("_headers");
 await write("_redirects", [
@@ -767,6 +770,11 @@ await emitStaticRoute("/stay/", "サウナ付きの宿・サウナ合宿先を�
 await emitStaticRoute("/contact/", "掲載・お問い合わせ | サ印帳", "サウナ施設、旅館、民泊、飲食店の事業者向けに、広告バナー、プレミアム個別ページ、サ飯送客、サウナ合宿先掲載の相談を受け付けるサ印帳のお問い合わせページです。掲載内容の修正や権利に関する連絡もこちらからどうぞ。", renderGenericSsr("掲載・お問い合わせ", "広告掲載、プレミアム個別ページ、内容修正、権利連絡、サ飯掲載の相談窓口です。"), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["掲載・お問い合わせ", `${APP_URL}/contact/`]] });
 await emitStaticRoute("/about/", "運営・データ方針 | サ印帳", "サ印帳の施設データの確認基準と出典の扱い、更新方法、広告・アフィリエイトの方針、プライバシー、内容修正の窓口を公開しているページです。掲載施設の住所掲載率など、データの内訳も数字で示しています。施設情報は公式ページでの確認を基本とし、確認できない項目はその旨が分かる形で掲載しています。", renderAboutSsr(), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["運営・データ方針", `${APP_URL}/about/`]] });
 await emitStaticRoute("/calc/", "サウナの回数券・月会員は何回で得？元が取れる回数を計算 | サ印帳", "サウナや銭湯の回数券・月会員が、月に何回行けば得になるかを計算できます。1回の料金と月に行く回数を入れるだけで、毎回払う・回数券・月会員のうちいちばん安いものと、1年でいくら変わるかが分かります。料金と月会費から元が取れる回数の早見表つき。登録なし・無料で使えます。", renderCalcSsr(), "2026-12-31", { breadcrumb: [["サ印帳", APP_URL], ["回数券・月会員の計算", `${APP_URL}/calc/`]] });
+{
+  const s = sentoStats(), day = `${s.latestDay.slice(0, 4)}年${Number(s.latestDay.slice(5, 7))}月`;
+  const list = (items) => items.map((fee) => fee.name).join("・");
+  await emitStaticRoute("/sento-ryokin/", `銭湯の料金 47都道府県一覧【${day}】${list(s.latest)}が値上げ | サ印帳`, `銭湯の入浴料金を47都道府県の表と色分けの地図で見られます。大人がいちばん高いのは${list(s.top)}の${s.top[0].adult}円、安いのは${s.low.name}の${s.low.adult}円。${formatJaDate(s.latestDay)}に${list(s.latest)}で上がりました。中人・小人の料金、いつから変わったか、家族の人数での計算もできます。料金は全国の銭湯組合と県の公表で確認しています。`, renderSentoSsr(), SENTO_CHECKED, { image: `${APP_URL}/assets/og/sento-ryokin.png`, imageAlt: "銭湯の大人料金を47都道府県で色分けした地図", breadcrumb: [["サ印帳", APP_URL], ["銭湯の入浴料金", `${APP_URL}/sento-ryokin/`]] });
+}
 await emitStaticRoute("/privacy/", "プライバシーポリシー | サ印帳", "サ印帳のプライバシーポリシー。記録は端末内保存が基本であること、ランキング登録時の自動バックアップの仕組み、広告 Cookie と Google Analytics の利用、バックアップ削除と問い合わせの窓口を説明します。", renderPrivacySsr(), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["プライバシーポリシー", `${APP_URL}/privacy/`]] });
 
 for (const pref of PREFECTURES) {
@@ -1427,6 +1435,7 @@ function sharePanel(title, url, slug = "", label = "このページをシェア"
 }
 
 function renderPrefSsr(pref, facilities) {
+  const sento = SENTO_FEES.find((fee) => prefOfFee(fee)?.name === pref.name);
   const indexableFacilities = facilities.filter(isIndexableFacility);
   const withAddress = facilities.filter((facility) => getAddress(facility)).length;
   const withOfficial = facilities.filter((facility) => facility.officialUrl).length;
@@ -1469,6 +1478,10 @@ function renderPrefSsr(pref, facilities) {
     ...(topFeatures.length ? [{
       q: `${pref.name}の施設にはどんな特徴のものが多いですか？`,
       a: `${topFeatures.map(([feature, count]) => `「${feature}」（${count}件）`).join("、")}の特徴が付いた施設が多く掲載されています。`,
+    }] : []),
+    ...(sento ? [{
+      q: `${pref.name}の銭湯の入浴料金はいくらですか？`,
+      a: `${pref.name}の銭湯（一般公衆浴場）の上限は、大人${sento.adult}円、中人（6歳から11歳）${sento.child}円、小人（6歳未満）${sento.infant}円です。${Number(sento.since.slice(0, 4))}年${Number(sento.since.slice(5, 7))}月からの料金です。サウナの料金は別で、スーパー銭湯は対象外です。`,
     }] : []),
   ];
   const faqBlock = `
@@ -1519,6 +1532,7 @@ function renderPrefSsr(pref, facilities) {
     <p>未確認候補は検索画面で確認できます。番地、営業状況、料金は参照元または施設公式情報を訪問前に再確認してください。</p>
     <p>座標を確認できた施設は、<a href="/map/">ピン地図（サウナ地図）</a>でも探せます。</p>
     <p><a href="/sauna-stamp-rally/">行ったサウナは、サウナスタンプラリーとして押印して記録できます</a></p>
+    ${sento ? `<p>${escapeHtml(pref.name)}の銭湯の入浴料金は、大人${sento.adult}円までです。<a href="/sento-ryokin/#${pref.slug}">47都道府県の銭湯の料金を見比べる</a></p>` : ""}
     ${renderPrefEventBlock(pref)}
     ${renderPrefAwardBlock(pref, facilities)}
     ${renderSameshiBlock({ prefecture: pref.name, city: "" })}
@@ -1658,9 +1672,72 @@ function renderCalcSsr() {
     <h2>買う前に確かめること</h2>
     <ul class="ssr-list"><li><strong>有効期限</strong><br>期限が決まっている回数券は、過ぎると使えません。枚数と、行くペースが合うかを見ます。</li><li><strong>使えない日</strong><br>土日・祝日・年末年始は、追加料金がかかったり、使えなかったりすることがあります。</li><li><strong>別にかかるお金</strong><br>タオル・館内着・深夜料金が、回数券に入っているかを見ます。</li><li><strong>値上げの前後</strong><br>値上げの前に買った回数券が、差額なしで使えるかは施設によって違います。</li></ul>
     <h2>つぎに見るもの</h2>
-    <ul class="ssr-list"><li><a href="/">近くのサウナを探す</a></li><li><a href="/new-saunas/">新店・リニューアル・閉店の一覧</a></li><li><a href="/guide/">サウナの入り方・持ち物・マナー</a></li></ul>
+    <ul class="ssr-list"><li><a href="/">近くのサウナを探す</a></li><li><a href="/sento-ryokin/">銭湯の入浴料金 47都道府県一覧</a></li><li><a href="/new-saunas/">新店・リニューアル・閉店の一覧</a></li><li><a href="/guide/">サウナの入り方・持ち物・マナー</a></li></ul>
     ${sharePanel("サウナの回数券・月会員は、何回で得になる？", url)}
     <script src="/sauna-calc.js" defer></script>
+  `, { jsonLd });
+}
+
+/** 銭湯の入浴料金 47都道府県（/sento-ryokin/）。数字は sento-fees.js だけを直す */
+function prefOfFee(fee) { return PREFECTURES.find((pref) => pref.name.replace(/[都府県]$/, "") === fee.name || pref.name === fee.name); }
+function sentoStats() {
+  const year = jstToday().slice(0, 4);
+  const sorted = [...SENTO_FEES].sort((a, b) => b.adult - a.adult);
+  const latest = [...new Set(SENTO_FEES.map((fee) => fee.since))].sort().at(-1);
+  return { year, top: sorted.filter((fee) => fee.adult === sorted[0].adult), low: sorted.at(-1), latest: SENTO_FEES.filter((fee) => fee.since === latest), latestDay: latest, raised: SENTO_FEES.filter((fee) => fee.since >= "2026-01-01") };
+}
+function renderSentoSsr() {
+  const url = `${APP_URL}/sento-ryokin/`, s = sentoStats();
+  const full = (fee) => prefOfFee(fee)?.name || fee.name;
+  const ym = (day) => `${Number(day.slice(0, 4))}年${Number(day.slice(5, 7))}月`;
+  const step = (x) => (x >= 570 ? 5 : x >= 530 ? 4 : x >= 500 ? 3 : x >= 450 ? 2 : 1);
+  const names = (list) => list.map(full).join("・");
+  const areas = [...new Set(SENTO_FEES.map((fee) => fee.area))];
+  const waves = [...new Set(s.raised.map((fee) => fee.since.slice(0, 7)))].sort().reverse();
+  const option = (max, pick, unit = "人") => Array.from({ length: max + 1 }, (_, i) => `<option value="${i}"${i === pick ? " selected" : ""}>${i}${unit}</option>`).join("");
+  const jsonLd = JSON.stringify({ "@context": "https://schema.org", "@graph": [
+    { "@type": "Dataset", "@id": `${url}#data`, name: `銭湯の入浴料金（統制額）47都道府県一覧 ${s.year}年`, description: "一般公衆浴場（銭湯）の入浴料金の上限を、都道府県別に大人・中人・小人と施行日でまとめた表です。", url, inLanguage: "ja", isAccessibleForFree: true, dateModified: SENTO_CHECKED, creator: { "@type": "Organization", name: "サ印帳", url: APP_URL }, isBasedOn: "https://www.zenyoku.1010.or.jp/fee/", variableMeasured: ["大人の入浴料金", "中人の入浴料金", "小人の入浴料金", "施行日"] },
+  ] }, null, 2);
+  return wrapSsr(`
+    <nav aria-label="パンくず"><a href="/">サ印帳</a> › 銭湯の入浴料金</nav>
+    <h1>銭湯の入浴料金 47都道府県一覧（${ym(s.latestDay)}から）</h1>
+    <p>銭湯の大人料金がいちばん高いのは${names(s.top)}の${s.top[0].adult}円、いちばん安いのは${full(s.low)}の${s.low.adult}円です。${formatJaDate(s.latestDay)}に、${names(s.latest)}で上がりました。</p>
+    <p>銭湯の料金は、都道府県の知事が決めた上限の範囲で、店が決めます。スーパー銭湯や日帰り温泉は、この上限の対象ではありません。</p>
+    <h2>色で見る、銭湯の大人料金</h2>
+    <p>県を押すと、下の計算にその県の料金が入ります。</p>
+    <div class="sento-map" role="list" aria-label="都道府県ごとの大人の料金">${SENTO_FEES.map((fee) => `<a role="listitem" href="#sentoCalc" data-sento="${fee.name}" class="sento-t sento-c${step(fee.adult)}" style="grid-column:${fee.x + 1};grid-row:${fee.y + 1}" aria-label="${full(fee)} 大人${fee.adult}円">${fee.name.length > 2 ? `<b class="sento-w">${fee.name}</b><b class="sento-n" aria-hidden="true">${fee.name.slice(0, 2)}</b>` : `<b>${fee.name}</b>`}<span>${fee.adult}</span></a>`).join("")}</div>
+    <p class="sento-key"><span class="sento-c1">449円まで</span><span class="sento-c2">450〜499円</span><span class="sento-c3">500〜529円</span><span class="sento-c4">530〜569円</span><span class="sento-c5">570円から</span></p>
+    <h2>家族で入ると、いくら？</h2>
+    <form class="sauna-calc" id="sentoCalc"><div class="calc-form">
+      <label class="calc-field"><b>都道府県</b><select name="pref">${SENTO_FEES.map((fee) => `<option value="${fee.name}"${fee.name === "東京" ? " selected" : ""}>${full(fee)}</option>`).join("")}</select></label>
+      <div class="sento-people"><label class="calc-field"><b>大人<small>12歳から</small></b><select name="adult">${option(6, 2)}</select></label>
+      <label class="calc-field"><b>中人<small>6〜11歳</small></b><select name="child">${option(5, 1)}</select></label>
+      <label class="calc-field"><b>小人<small>5歳まで</small></b><select name="infant">${option(5, 0)}</select></label></div>
+      <label class="calc-field"><b>月に行く回数</b><select name="times">${[1, 2, 4, 8, 12, 20, 30].map((x) => `<option value="${x}"${x === 4 ? " selected" : ""}>${x}回</option>`).join("")}</select></label>
+    </div><div class="calc-out" data-out aria-live="polite"><p>計算しています</p></div></form>
+    <script type="application/json" id="sentoFees">${JSON.stringify(Object.fromEntries(SENTO_FEES.map((fee) => [fee.name, [fee.adult, fee.child, fee.infant, fee.before, ym(fee.since)]])))}</script>
+    <h2>47都道府県の入浴料金の表</h2>
+    <p>大人は12歳以上、中人は6歳から11歳、小人は6歳未満です。「前」は、1つ前の大人の料金です。単位は円です。</p>
+    ${areas.map((area) => `<h3>${area}</h3><div class="calc-table sento-table"><table><thead><tr><th scope="col">県名</th><th scope="col">大人</th><th scope="col">中人</th><th scope="col">小人</th><th scope="col">前</th><th scope="col">いつから</th></tr></thead><tbody>${SENTO_FEES.filter((fee) => fee.area === area).map((fee) => `<tr id="${prefOfFee(fee)?.slug}"><th scope="row"><a href="/pref/${prefOfFee(fee)?.slug}/">${fee.name}</a></th><td><strong>${fee.adult}</strong></td><td>${fee.child}</td><td>${fee.infant}</td><td>${fee.before || "—"}</td><td>${fee.since.slice(0, 4)}/${Number(fee.since.slice(5, 7))}</td></tr>`).join("")}</tbody></table></div>`).join("")}
+    <h2>2026年から上がったのは${s.raised.length}都道府県</h2>
+    <p>上がり幅がいちばん大きいのは、${(() => { const max = Math.max(...s.raised.map((fee) => fee.adult - fee.before)); return `${names(s.raised.filter((fee) => fee.adult - fee.before === max))}の${max}円`; })()}です。</p>
+    <div class="sento-waves">${waves.map((wave) => `<section><h3>${ym(wave)}</h3><ul>${s.raised.filter((fee) => fee.since.startsWith(wave)).sort((a, b) => (b.adult - b.before) - (a.adult - a.before)).map((fee) => `<li><span>${fee.name}</span><i style="width:${Math.round(((fee.adult - fee.before) / 130) * 100)}%"></i><b>+${fee.adult - fee.before}円</b><small>${fee.before}円→${fee.adult}円</small></li>`).join("")}</ul></section>`).join("")}</div>
+    ${SENTO_NEXT.length ? `<h2>次に上がりそうな県</h2><ul class="ssr-list">${SENTO_NEXT.map((next) => `<li><strong>${next.name}県：大人${next.adult}円の案</strong><br>${next.text}<br><a href="${next.url}" target="_blank" rel="noopener noreferrer">神奈川県の審議結果を見る</a></li>`).join("")}</ul>` : ""}
+    <h2>よくある疑問</h2>
+    <ul class="ssr-list">
+      <li><strong>銭湯の料金は、どこでも同じ？</strong><br>同じ県の中では、上限と同じ額にしている銭湯が多く見られます。上限より安くするのは自由なので、店によって違うこともあります。</li>
+      <li><strong>サウナの料金は入っている？</strong><br>入っていません。表は入浴だけの料金です。サウナの料金は銭湯ごとに決めるので、店の料金表で確かめてください。</li>
+      <li><strong>中学生は大人？</strong><br>12歳以上は大人の料金です。組合や店が中学生の割引をしている地域もあります。</li>
+      <li><strong>${full(s.low)}が安いのは、なぜ？</strong><br>${ym(s.low.since)}から上限が変わっていないためです。ただし、2025年3月の時点で県内の銭湯（一般公衆浴場）は${s.low.baths}軒でした。</li>
+      <li><strong>前に買った回数券は使える？</strong><br>差額がいるかどうかは、組合や店で違います。買った銭湯で確かめてください。</li>
+    </ul>
+    <h2>つぎに見るもの</h2>
+    <ul class="ssr-list"><li><a href="/news/sento-price-2027-kyoto-niigata-gunma/">2027年1月1日の値上げ：京都・新潟・群馬のくわしい内容</a></li><li><a href="/calc/">回数券・月会員は、何回で得になる？</a></li><li><a href="/pref/">都道府県からサウナを探す</a></li><li><a href="/new-saunas/">新店・リニューアル・閉店の一覧</a></li></ul>
+    <h2>数字の出典</h2>
+    <ul class="ssr-list"><li><a href="https://www.zenyoku.1010.or.jp/fee/" target="_blank" rel="noopener noreferrer">全国公衆浴場業生活衛生同業組合連合会「入浴料金」</a>（42都道府県の料金と施行日）</li><li><a href="https://www.pref.kochi.lg.jp/doc/2026091800136/file_contents/file_20269244142858_3.pdf" target="_blank" rel="noopener noreferrer">高知県「一般公衆浴場入浴料金統制額（全国一覧）」2026年8月1日時点</a>（秋田・山形・茨城・島根・佐賀と、前の料金）</li><li><a href="https://www.pref.chiba.lg.jp/eishi/press/2025/documents/r80101zenkokuryoukin.pdf" target="_blank" rel="noopener noreferrer">千葉県「全国公衆浴場料金」2026年1月1日現在</a>（銭湯の数）</li></ul>
+    <p>${formatJaDate(SENTO_CHECKED)}に照合しました。</p>
+    ${sharePanel(`銭湯の入浴料金 47都道府県一覧（${s.year}年）`, url)}
+    <script src="/sento-calc.js" defer></script>
   `, { jsonLd });
 }
 

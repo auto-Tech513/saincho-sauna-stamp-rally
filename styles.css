@@ -13236,3 +13236,20 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 /* 記録の引き継ぎ案内：端から出る長い面ではなく、文の長さに合わせて中央に出す */
 #handoverDialog { inset: 0; width: min(440px, calc(100% - 32px)); height: fit-content; max-height: 84dvh; margin: auto; border-radius: 16px; }
 #handoverDialog .app-update-actions { flex-wrap: wrap; }
+
+/* 銭湯の入浴料金 47都道府県（/sento-ryokin/） */
+.calc-field select { width: 100%; min-height: 48px; padding: 0 12px; border: 1.5px solid #1a1613; border-radius: 10px; background: #fff; color: #1a1613; font: inherit; font-size: 1.0625rem; font-weight: 700; }
+.sento-map { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 3px; margin: 14px 0 10px; }
+.sento-map .sento-t { display: grid; align-content: center; justify-items: center; min-width: 0; min-height: 44px; border-radius: 5px; line-height: 1.15; text-decoration: none; }
+.sento-map .sento-t b, .sento-map .sento-t span { color: inherit; } .sento-t b { font-size: clamp(.5625rem, 2.5vw, .9375rem); font-weight: 700; white-space: nowrap; } .sento-t span { font-size: clamp(.625rem, 2.7vw, 1.0625rem); font-weight: 800; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.sento-t:hover, .sento-t:focus-visible { outline: 3px solid #1a1613; outline-offset: 1px; z-index: 1; }
+.sento-map .sento-c1, .sento-key .sento-c1 { background: #f6e8cf; color: #1a1613; } .sento-map .sento-c2, .sento-key .sento-c2 { background: #f2cba6; color: #1a1613; } .sento-map .sento-c3, .sento-key .sento-c3 { background: #e9a07d; color: #1a1613; } .sento-map .sento-c4, .sento-key .sento-c4 { background: #b83d2b; color: #fff; } .sento-map .sento-c5, .sento-key .sento-c5 { background: #6d140d; color: #fff; }
+.sento-key { display: flex; flex-wrap: wrap; gap: 6px; } .sento-key span { padding: 4px 10px; border-radius: 5px; font-size: .875rem; font-weight: 700; }
+.sento-table th, .sento-table td { white-space: nowrap; } .sento-table tr:target { background: #f7e7e1; }
+.sento-waves { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 18px 28px; margin: 12px 0 24px; } .sento-waves h3 { margin: 0 0 6px; font-size: 1.125rem; }
+.sento-waves ul { margin: 0; padding: 0; list-style: none; } .sento-waves li { display: grid; grid-template-columns: 4em minmax(0, 1fr) 4.4em; align-items: center; gap: 2px 8px; margin: 0; padding: 7px 0; border-bottom: 1px solid #d8cfbe; font-size: 1rem; }
+.sento-waves li > span, .sento-waves li > b, .sento-waves li > small { color: #1a1613; } .sento-waves li > span { font-size: 1rem; font-weight: 700; } .sento-waves i { display: block; height: 12px; border-radius: 3px; background: #b83d2b; } .sento-waves b { text-align: right; font-variant-numeric: tabular-nums; } .sento-waves small { grid-column: 2 / -1; font-size: .875rem; }
+@media (max-width: 520px) { .sento-table table { font-size: .9375rem; } .sento-table th, .sento-table td { padding-left: 6px; padding-right: 6px; } }
+.sento-people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; } .sento-people .calc-field b small { display: block; font-size: .8125rem; font-weight: 600; } .sento-people select { padding: 0 6px; }
+.sento-n { display: none; } @media (max-width: 640px) { .sento-w { display: none; } .sento-n { display: block; } }
+.sento-map .sento-t .sento-w { font-size: .75rem; letter-spacing: -.03em; }
