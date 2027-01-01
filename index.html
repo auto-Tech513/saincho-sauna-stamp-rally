@@ -1096,6 +1096,20 @@
         <!-- フッター（FOOTER_SPEC の骨格：サイトの案内＋注記＋最下段。メルマガは無し、ネットワーク帯はサ印帳では省略）。
              本文は main.main の中だけがスクロールするため、フッターも main の末尾に置く（2026-11-18 監査 PC-H1・SP-M1） -->
         <footer class="site-foot" aria-label="サイトの案内">
+          <div class="site-foot-find">
+            <div class="site-foot-find-in">
+              <div>
+                <p class="site-foot-ask">次のサウナ、どこにする？</p>
+                <button type="button" class="site-foot-box" data-net-search=""><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span>施設も記事も、まとめて検索</span></button>
+              </div>
+              <ul aria-label="よく調べられているページ">
+                <li><a href="/sento-ryokin/"><b>銭湯の料金</b><span>47都道府県の大人・中人・小人</span></a></li>
+                <li><a href="/nenmatsu-nenshi/"><b>年末年始の営業時間</b><span>元日に開いている施設を探す</span></a></li>
+                <li><a href="/new-saunas/"><b>新店・リニューアル</b><span>開業日の順に見る</span></a></li>
+                <li><a href="/calc/"><b>回数券・月会員の計算</b><span>何回行けば元が取れる？</span></a></li>
+              </ul>
+            </div>
+          </div>
           <div class="site-foot-in">
             <div class="site-foot-grid">
               <div class="site-foot-brand">
@@ -1115,10 +1129,6 @@
                 <p class="site-foot-h">読む</p>
                 <ul>
                   <li><a href="/news/">サウニュ〜</a></li>
-                  <li><a href="/new-saunas/">新店・リニューアル一覧</a></li>
-                  <li><a href="/sento-ryokin/">銭湯の料金 47都道府県</a></li>
-                  <li><a href="/calc/">回数券・月会員の計算</a></li>
-                  <li><a href="/nenmatsu-nenshi/">年末年始の営業時間</a></li>
                   <li><a href="/guide/">サウナ入門</a></li>
                   <li><a href="/sauna-stamp-rally/">サウナスタンプラリーの始め方</a></li>
                   <li><a href="/sauna-goshuin/">サウナ御朱印とサ印の違い</a></li>
@@ -1134,6 +1144,29 @@
                 </ul>
               </div>
             </div>
+            <details class="site-foot-pref">
+              <summary>県からサウナを探す<i aria-hidden="true"></i></summary>
+              <dl>
+                <div><dt>北海道・東北</dt><dd><a href="/pref/hokkaido/">北海道</a><a href="/pref/aomori/">青森県</a><a href="/pref/iwate/">岩手県</a><a href="/pref/miyagi/">宮城県</a><a href="/pref/akita/">秋田県</a><a href="/pref/yamagata/">山形県</a><a href="/pref/fukushima/">福島県</a></dd></div>
+                <div><dt>関東</dt><dd><a href="/pref/ibaraki/">茨城県</a><a href="/pref/tochigi/">栃木県</a><a href="/pref/gunma/">群馬県</a><a href="/pref/saitama/">埼玉県</a><a href="/pref/chiba/">千葉県</a><a href="/pref/tokyo/">東京都</a><a href="/pref/kanagawa/">神奈川県</a></dd></div>
+                <div><dt>中部</dt><dd><a href="/pref/niigata/">新潟県</a><a href="/pref/toyama/">富山県</a><a href="/pref/ishikawa/">石川県</a><a href="/pref/fukui/">福井県</a><a href="/pref/yamanashi/">山梨県</a><a href="/pref/nagano/">長野県</a><a href="/pref/gifu/">岐阜県</a><a href="/pref/shizuoka/">静岡県</a><a href="/pref/aichi/">愛知県</a></dd></div>
+                <div><dt>近畿</dt><dd><a href="/pref/mie/">三重県</a><a href="/pref/shiga/">滋賀県</a><a href="/pref/kyoto/">京都府</a><a href="/pref/osaka/">大阪府</a><a href="/pref/hyogo/">兵庫県</a><a href="/pref/nara/">奈良県</a><a href="/pref/wakayama/">和歌山県</a></dd></div>
+                <div><dt>中国・四国</dt><dd><a href="/pref/tottori/">鳥取県</a><a href="/pref/shimane/">島根県</a><a href="/pref/okayama/">岡山県</a><a href="/pref/hiroshima/">広島県</a><a href="/pref/yamaguchi/">山口県</a><a href="/pref/tokushima/">徳島県</a><a href="/pref/kagawa/">香川県</a><a href="/pref/ehime/">愛媛県</a><a href="/pref/kochi/">高知県</a></dd></div>
+                <div><dt>九州・沖縄</dt><dd><a href="/pref/fukuoka/">福岡県</a><a href="/pref/saga/">佐賀県</a><a href="/pref/nagasaki/">長崎県</a><a href="/pref/kumamoto/">熊本県</a><a href="/pref/oita/">大分県</a><a href="/pref/miyazaki/">宮崎県</a><a href="/pref/kagoshima/">鹿児島県</a><a href="/pref/okinawa/">沖縄県</a></dd></div>
+              </dl>
+            </details>
+            <div class="site-foot-net" aria-label="manapickの7サイト">
+              <p class="site-foot-h">つながっている7サイト</p>
+              <ul>
+                <li><span aria-current="page"><i style="--dot:#d9402e" aria-hidden="true"></i>サ印帳</span></li>
+                <li><a href="https://manapick.app/" rel="noopener"><i style="--dot:#4f78e6" aria-hidden="true"></i>manapick<small>動画で学ぶ</small></a></li>
+                <li><a href="https://ai.manapick.app/" rel="noopener"><i style="--dot:#ff4438" aria-hidden="true"></i>manapick AI<small>AIを選ぶ</small></a></li>
+                <li><a href="https://license.manapick.app/" rel="noopener"><i style="--dot:#2fae60" aria-hidden="true"></i>manapick license<small>資格を選ぶ</small></a></li>
+                <li><a href="https://career.manapick.app/" rel="noopener"><i style="--dot:#ffd700" aria-hidden="true"></i>manapick career<small>仕事を知る</small></a></li>
+                <li><a href="https://company.manapick.app/" rel="noopener"><i style="--dot:#ee4f93" aria-hidden="true"></i>manapick company<small>企業を読む</small></a></li>
+                <li><a href="https://politics.manapick.app/" rel="noopener"><i style="--dot:#a277f5" aria-hidden="true"></i>manapick politics<small>政治と法律</small></a></li>
+              </ul>
+            </div>
             <p class="site-foot-note">営業時間・料金・休館日は、訪問前に公式ページで再確認してください。</p>
             <div class="site-foot-legal">
               <a href="/about/">運営・データ方針</a>
@@ -1141,7 +1174,7 @@
               <a href="/contact/">掲載・お問い合わせ</a>
               <a href="https://www.google.com/preferences/favorites?q=saincho.jp" target="_blank" rel="noopener noreferrer">Googleでお気に入りに追加</a>
               <button type="button" data-foot-install>ホーム画面に追加</button>
-              <span class="site-foot-copy">© 2026 サ印帳</span>
+              <span class="site-foot-copy">© 2026–2027 サ印帳</span>
             </div>
           </div>
         </footer>
@@ -1265,6 +1298,16 @@
             <li><button type="button" class="mb-mini" id="settingsNearbyButton"><svg class="mb-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM12 2v4M12 18v4M2 12h4M18 12h4M12 10.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg><span><b>近くを探す</b></span></button></li>
           </ul>
         <div class="mb-groups">
+        <details class="mb-group">
+          <summary><svg class="mb-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16zM8.5 8l3.5 4.5L15.5 8M12 12.5V17M9 13h6M9 15h6"/></svg><span>料金・営業時間・新店を調べる</span><i class="mb-chev" aria-hidden="true"></i></summary>
+          <ul class="mb-list">
+            <li><a class="mb-item" href="/sento-ryokin/"><span class="mb-item-name">銭湯の料金</span><span class="mb-item-desc">47都道府県の大人・中人・小人</span></a></li>
+            <li><a class="mb-item" href="/nenmatsu-nenshi/"><span class="mb-item-name">年末年始の営業時間</span><span class="mb-item-desc">元日に開いている施設を探す</span></a></li>
+            <li><a class="mb-item" href="/new-saunas/"><span class="mb-item-name">新店・リニューアル</span><span class="mb-item-desc">開業日の順に見る</span></a></li>
+            <li><a class="mb-item" href="/calc/"><span class="mb-item-name">回数券・月会員の計算</span><span class="mb-item-desc">何回行けば元が取れる？</span></a></li>
+            <li><a class="mb-item" href="/pref/"><span class="mb-item-name">県から探す</span><span class="mb-item-desc">47都道府県の施設一覧</span></a></li>
+          </ul>
+        </details>
         <details class="mb-group">
           <summary><svg class="mb-ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 20v-7h4v7M10 20V5h4v15M15 20v-10h4v10"/></svg><span>自分の記録を見る</span><i class="mb-chev" aria-hidden="true"></i></summary>
           <ul class="mb-list">
