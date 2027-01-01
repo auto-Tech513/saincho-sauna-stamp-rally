@@ -62,7 +62,9 @@ const manifestPath = path.join(OUT_DIR, "manifest.json");
 const manifest = existsSync(manifestPath) ? JSON.parse(await fs.readFile(manifestPath, "utf8")) : {};
 
 try {
-  for (const article of articles) {
+  // content/og-v3.json にあるOG画像は共通のOG部品が描いたもの。上書きしない（2027-01-01）
+const ogV3 = JSON.parse(await fs.readFile(path.join(OUT_DIR, "..", "..", "content", "og-v3.json"), "utf8").catch(() => "{}"));
+for (const article of articles) {
     const params = new URLSearchParams({
       title: article.title,
       category: NEWS_CATEGORIES[article.category] || "ニュース",
@@ -84,7 +86,7 @@ try {
 
     const ogPage = await browser.newPage({ viewport: { width: 1200, height: 630 } });
     await ogPage.goto(url, { waitUntil: "load" });
-    await ogPage.screenshot({ path: ogPng });
+    if (!ogV3[`assets/news/${article.slug}-og.png`]) await ogPage.screenshot({ path: ogPng });
     await ogPage.close();
 
     const thumbParams = new URLSearchParams(params);

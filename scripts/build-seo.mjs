@@ -703,6 +703,9 @@ for (const name of await fs.readdir(path.join(ROOT, "assets", "news")).catch(() 
 for (const name of await fs.readdir(path.join(ROOT, "assets", "og", "facility")).catch(() => [])) {
   if (name !== "manifest.json") await copyFile(`assets/og/facility/${name}`);
 }
+// ガイドごとのOG画像（共通のOG部品で描いたもの）。無いガイドは共通画像のまま
+const GUIDE_OG_FILES = new Set(await fs.readdir(path.join(ROOT, "assets", "og", "guide")).catch(() => []));
+for (const name of GUIDE_OG_FILES) await copyFile(`assets/og/guide/${name}`);
 await copyAssetFiles(ICON_FILES);
 await copyFile("_headers");
 await write("_redirects", [
@@ -797,7 +800,7 @@ if (SAUNA_GLOSSARY.length >= 30) {
 }
 
 for (const { article, route } of ARTICLE_ROUTES) {
-  await emitStaticRoute(route, guidePageTitle(article.title), guideDescription(article), renderArticleSsr(article, route), article.updated || LASTMOD.content);
+  await emitStaticRoute(route, guidePageTitle(article.title), guideDescription(article), renderArticleSsr(article, route), article.updated || LASTMOD.content, guideOg(route) ? { type: "article", image: guideOg(route), imageAlt: `${article.title} | サ印帳`, pageImage: guideOg(route) } : {});
 }
 
 const FACILITY_OG_FILES = new Set(await fs.readdir(path.join(ROOT, "assets", "og", "facility")).catch(() => []));
@@ -834,6 +837,11 @@ console.log(`Built ${generatedPages} pages (${urls.length} indexable) into ${pat
 console.log(`Canonical facilities: ${CANONICAL_FACILITIES.length}; aliases: ${FACILITY_ALIASES.size}`);
 console.log(`Assets: ${appFile}, ${nearbyFile}, ${dataFile}, ${contentFile}, ${stylesFile}`);
 console.log(`IndexNow key file: ${INDEXNOW_KEY}.txt`);
+
+function guideOg(route) {
+  const name = `${ARTICLE_ROUTES.findIndex((entry) => entry.route === route) + 1}.png`;
+  return GUIDE_OG_FILES.has(name) ? `${APP_URL}/assets/og/guide/${name}` : "";
+}
 
 async function emitStaticRoute(route, title, description, ssrHtml, lastmod = LASTMOD.site, extra = {}) {
   await emitPage(route, { ...pageMeta(title, description), lastmod, ...extra }, ssrHtml);
@@ -1152,7 +1160,7 @@ function renderArticleSsr(article, route) {
         inLanguage: "ja-JP",
         articleSection: article.category,
         description: article.lead,
-        image: [OG_IMAGE],
+        image: [guideOg(route) || OG_IMAGE],
         // datePublished は監査ルールで必須。本サイトの規約として、公開日は
         // content.js の実変更日（git由来）を使う。記事ごとの公開日データは持っていない。
         // dateModified は記事の updated（個別改訂日）があればそちらを優先する。
