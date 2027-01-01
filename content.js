@@ -4200,6 +4200,12 @@ export const SAUNA_ARTICLES = [
   {
     "category": "記録",
     "title": "記録するとサウナ選びが上達する",
+    "relatedPages": [
+      [
+        "https://psych.manapick.app/field/learning/",
+        "経験で行動が変わる「学習心理学」とは（manapick psych）"
+      ]
+    ],
     "lead": "サ印帳の価値は数だけでなく、自分の好みが分かることです。温度、水風呂、混雑、サ飯を一言ずつ残すだけでも、次の一湯の選び方が変わります。",
     "updated": "2026-11-09",
     "sourcesCheckedAt": "2026-11-09",
@@ -4228,6 +4234,12 @@ export const SAUNA_ARTICLES = [
   {
     "category": "用語",
     "title": "ととのうは目的ではなく結果",
+    "relatedPages": [
+      [
+        "https://psych.manapick.app/field/health/",
+        "体と気持ちのつながりを調べる健康心理学とは（manapick psych）"
+      ]
+    ],
     "lead": "毎回同じ感覚を狙うより、気持ちよく帰れることを基準にします。",
     "points": [
       "睡眠、食事、気温、混雑で体感は変わります。",
@@ -5175,6 +5187,12 @@ export const SAUNA_ARTICLES = [
   ],
   "sourcesCheckedAt": "2026-11-26",
   "title": "料金表の読み方：時間制・回数券・会員制、損しない選び方",
+    "relatedPages": [
+      [
+        "https://psych.manapick.app/field/consumer/",
+        "値段の見え方で選び方が変わる。消費者心理学とは（manapick psych）"
+      ]
+    ],
     "facilityIds": ["si-saitama-1523", "manual-aichi-fit-easy-okazakiminami"],
   "updated": "2026-11-26"
 },
@@ -6528,6 +6546,7 @@ export const SAUNA_ARTICLES = [
 {
   "category": "混雑",
   "title": "空いている時間帯は「公式の混雑情報」で読む：リアルタイム表示・予測・待ち情報の探し方",
+  "relatedPages": [["https://psych.manapick.app/field/environmental/", "混むと疲れるのはなぜ？環境心理学とは（manapick psych）"]],
     "facilityIds": ["si-5879"],
   "lead": "空いている時間帯は、施設の公式サイトにある混雑情報から読むのが確実です。リアルタイムの混雑表示や待ち人数、曜日×時間帯の利用状況予測、専用アカウントでの待ち情報を公式に公開している施設があります。なお、業界全体の時間帯別混雑データは公的機関・業界団体の一次情報では確認できなかったため、この記事は「公式情報の読み方」に絞ります。",
   "updated": "2026-12-06",
@@ -7030,6 +7049,12 @@ export const SAUNA_ARTICLES = [
 {
   "category": "チェック",
   "title": "口コミは「感想」として読み、事実は公式情報で確かめる",
+    "relatedPages": [
+      [
+        "https://psych.manapick.app/field/consumer/",
+        "「人気」「限定」に弱い理由。消費者心理学とは（manapick psych）"
+      ]
+    ],
   "lead": "サウナ施設の口コミの読み方は、口コミは感想として受け取り、営業時間・料金・利用条件などの事実は施設の公式情報で確かめる、という付き合わせが基本です。消費者庁は「口コミ主と商品・サービスの関係やその内容を十分見極め、それだけでは判断しないようにしましょう」と注意喚起しており、広告であることを隠すステルスマーケティングは2023年10月1日から景品表示法違反とされています。",
   "updated": "2026-12-06",
   "sourcesCheckedAt": "2026-12-06",
@@ -7206,6 +7231,7 @@ export const SAUNA_ARTICLES = [
   {
     category: "チェック",
     title: "温度計・湿度計の表示は「計器のある場所」の値：表示と体感のずれの読み方",
+    relatedPages: [["https://psych.manapick.app/field/perception/", "感じ方は「ものさし」ではない。知覚心理学とは（manapick psych）"]],
     facilityIds: ["st-kanagawa-4"],
     lead: "サウナ室の温度計の数字と自分の体感がずれるのには、計器側の理由があります。温湿度計メーカーの公式説明では、表示は設置場所の値であり、すべての計器には精度の幅があり、同じ部屋でも場所で温度は変わります。快適な範囲の数字を作らず、計器の読み方だけを整理します。",
     updated: "2026-12-06",
@@ -7265,6 +7291,7 @@ export const SAUNA_ARTICLES = [
   {
     category: "記録",
     title: "サウナログの付け方：残す項目と、続けるための記録術",
+    relatedPages: [["https://psych.manapick.app/field/behavioral/", "続くのは意志より「行動」。行動心理学とは（manapick psych）"]],
     lead: "サウナログは、行った施設とその日の入り方を残す訪問記録です。これから記録を始める人と、付け始めたけれど続かない人に向けて、残す項目の決め方と続け方を、サ印帳のサ活ログを例に解説します。",
     updated: "2026-12-07",
     sourcesCheckedAt: "2026-12-07",
@@ -7367,6 +7394,12 @@ export const SAUNA_ARTICLES = [
 {
   "category": "マナー",
   "title": "サウナ室では静かに過ごすのが基本：会話・黙浴・出入りの譲り合い",
+    "relatedPages": [
+      [
+        "https://psych.manapick.app/field/social/",
+        "まわりに合わせる理由。社会心理学とは（manapick psych）"
+      ]
+    ],
   "lead": "声の大きさと出入りの作法を先に決めておくと、自分も周りも落ち着いて過ごせます。",
   "updated": "2026-12-08",
   "sourcesCheckedAt": "2026-12-08",
