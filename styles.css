@@ -13289,3 +13289,6 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 /* スマホの右上にもメニュー（下のバーの「メニュー」と同じ） */
 @media (max-width: 1023px) { .topbar .topbar-actions { display: flex; margin: 0; } .topbar .topbar-actions .top-gear-button { display: none; } .app-shell .topbar .topbar-actions .icon-button.icon-button { display: grid; flex: none; place-items: center; width: 46px; height: 46px; min-height: 46px; padding: 0; border: 0; border-radius: 50%; background: #fffaf0; color: #1a1613; } }
 @media (max-width: 480px) { .topbar .brand-copy::after, .topbar .brand-name::after, .topbar .brand-lockup::after { content: none; } .app-shell .topbar { gap: 8px; } .topbar .net-search-open { margin-left: auto; } }
+
+/* 中身が届く前の画面が短く、フッターが一瞬見えてから飛んでいた（画面のずれ 0.5）→ 1画面分の高さを先に取る */
+.view.view-active { min-height: calc(100svh - 76px); }
