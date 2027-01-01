@@ -13226,3 +13226,13 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 .now-rail-list small { color: var(--ink-soft); font-size: 12px; }
 #viewExplore .now-rail { order: 7; flex: 1 1 100%; min-width: 0; }
 #viewExplore.is-pref-mode .now-rail, .has-search-query #viewExplore .now-rail { display: none; }
+
+/* 1年のまとめ（2027-01-01） */
+#viewExplore .year-card-home { order: 4; flex: 1 1 100%; min-width: 0; margin: 12px 0 14px; } .year-card-home[hidden] { display: none; }
+#viewExplore.is-pref-mode .year-card-home, .has-search-query #viewExplore .year-card-home { display: none; }
+.year-card-home button { display: grid; gap: 2px; width: 100%; padding: 14px 18px; border: 0; border-radius: 12px; background: var(--accent); color: #fff; font: inherit; text-align: left; cursor: pointer; }
+.year-card-home b { font-size: 24px; line-height: 1.35; font-weight: 900; } .year-card-home span { font-size: 14px; font-weight: 700; }
+.year-card-panel p { margin: 4px 0 12px; }
+/* 記録の引き継ぎ案内：端から出る長い面ではなく、文の長さに合わせて中央に出す */
+#handoverDialog { inset: 0; width: min(440px, calc(100% - 32px)); height: fit-content; max-height: 84dvh; margin: auto; border-radius: 16px; }
+#handoverDialog .app-update-actions { flex-wrap: wrap; }

@@ -1794,6 +1794,10 @@ function bindEvents() {
       openConquestShareCard();
       return;
     }
+    if (button.dataset.action === "share-year-card") {
+      openYearShareCard();
+      return;
+    }
     if (button.dataset.action === "share-month-card") {
       openMonthShareCard(button.dataset.month || "");
       return;
@@ -3243,6 +3247,7 @@ function openCompareDialog() {
 function renderExplore() {
   updateFirstStepsCard();
   renderBeginnerChecklist();
+  renderYearCardEntry();
   renderNewsRail();
   if (!nowRailRequested) { nowRailRequested = true; runWhenIdle(loadNowRail, 3000); }
   document.body.classList.toggle("has-search-query", Boolean(searchTerm.trim()));
@@ -5558,7 +5563,8 @@ async function openSummaryShare({ heading, fileName, shareTitle, shareText, trac
 
 async function shareSummaryImage() {
   if (!pendingSummaryShare) return;
-  const { blob, fileName, shareTitle, shareText, trackKind } = pendingSummaryShare;
+  const { blob, fileName, shareTitle, trackKind } = pendingSummaryShare;
+  const shareText = `${pendingSummaryShare.shareText}\n#サ印帳 https://saincho.jp/`;
   const file = new File([blob], fileName, { type: "image/png" });
   const shareData = { title: shareTitle, text: shareText, files: [file] };
   if (navigator.share && (!navigator.canShare || navigator.canShare({ files: [file] }))) {
@@ -5714,6 +5720,129 @@ function drawCanvasTile(context, x, y, size, radius, fillStyle, strokeStyle) {
   }
 }
 
+// 47都道府県のタイル。制覇カードと年間まとめカードで共用する
+function drawPrefectureTiles(context, data, originY) {
+  // タイルマップは制覇ビュー（renderConquest）と同じ配置・同じ3状態で描く
+  const grid = new Map(CONQUEST_TILE_LAYOUT.map(([name, x, y]) => [`${x},${y}`, name]));
+  const tile = 48;
+  const gap = 5;
+  const originX = Math.round((1080 - (13 * tile + 12 * gap)) / 2);
+  for (let y = 0; y <= 10; y++) {
+    for (let x = 0; x < 13; x++) {
+      const name = grid.get(`${x},${y}`);
+      if (!name) continue;
+      const fullName = tilePrefectureName(name);
+      const count = data.countsByPref[fullName] || 0;
+      const stamped = count > 0;
+      const wishlist = !stamped && data.wishlistPrefs.has(fullName);
+      const px = originX + x * (tile + gap);
+      const py = originY + y * (tile + gap);
+      drawCanvasTile(context, px, py, tile, 8, stamped ? "#D9402E" : wishlist ? "#DFF2EF" : "#EFE9DA", stamped ? null : wishlist ? "#007F77" : "#D9D2C2");
+      context.fillStyle = stamped ? "#FFFFFF" : wishlist ? "#0B5A52" : "#8A8378";
+      context.textAlign = "center";
+      if (stamped) {
+        context.font = '900 20px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+        context.fillText(name[0], px + tile / 2, py + 23);
+        context.font = '800 13px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+        context.fillText(String(count), px + tile / 2, py + 42);
+      } else {
+        context.font = '900 21px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
+        context.fillText(name[0], px + tile / 2, py + 31);
+      }
+      context.textAlign = "left";
+    }
+  }
+}
+
+// 年間まとめ：その年に押したサ印とサ活ログを1枚にする（2027-01-01）。押印の日付で数える
+function getYearData(year) {
+  const countsByPref = {};
+  const facilityIds = [];
+  for (const [id, visit] of Object.entries(state.visited)) {
+    const at = visit?.at ? new Date(visit.at) : null;
+    if (!at || at.getFullYear() !== year) continue;
+    facilityIds.push(id);
+    const pref = getFacilityById(id)?.prefecture;
+    if (pref) countsByPref[pref] = (countsByPref[pref] || 0) + 1;
+  }
+  const logs = getVisitLogEntries().filter((log) => log.date.startsWith(`${year}-`));
+  const top = Object.entries(countsByPref).sort((a, b) => b[1] - a[1])[0];
+  return { year, stamps: facilityIds.length, prefs: Object.keys(countsByPref).length, countsByPref, wishlistPrefs: new Set(), logs, sets: logs.reduce((sum, log) => sum + (Number(log.sets) || 0), 0), top };
+}
+
+// 1月は前の年、それ以外はその年をまとめる
+function yearCardTarget(now = new Date()) {
+  return now.getMonth() === 0 ? now.getFullYear() - 1 : now.getFullYear();
+}
+
+function renderYearCardEntry() {
+  const year = yearCardTarget();
+  const data = getYearData(year);
+  const ready = data.stamps > 0 || data.logs.length > 0;
+  const home = document.getElementById("yearCardHome");
+  if (home) {
+    home.hidden = !(ready && new Date().getMonth() === 0);
+    if (!home.hidden) home.innerHTML = `<button type="button" data-action="share-year-card"><b>${year}年は${data.stamps ? `${data.stamps}湯` : `${data.logs.length}回`}。</b><span>1年のサ活を1枚の画像に</span></button>`;
+  }
+  const panel = document.getElementById("yearCardPanel");
+  if (panel) panel.innerHTML = `<div class="panel-head"><div><p class="eyebrow">YEAR</p><h3>${year}年のまとめ</h3></div></div>${ready ? `<p>押したサ印 ${data.stamps}件、${data.prefs}都道府県。サ活ログ ${data.logs.length}回。</p><button class="primary-button" type="button" data-action="share-year-card">1年を画像で共有</button>` : `<p>${year}年の記録はまだありません。サ印を1つ押すと、まとめ画像を作れます。</p>`}`;
+}
+
+function openYearShareCard() {
+  const data = getYearData(yearCardTarget());
+  if (!data.stamps && !data.logs.length) { showToast("まとめる記録がまだありません"); return; }
+  openSummaryShare({
+    heading: `${data.year}年のまとめを画像で共有`,
+    fileName: `saincho-year-${data.year}.png`,
+    shareTitle: `${data.year}年のサ活まとめ | サ印帳`,
+    shareText: data.stamps ? `${data.year}年は${data.stamps}湯、${data.prefs}都道府県のサウナにサ印を押しました。` : `${data.year}年のサ活は${data.logs.length}回でした。`,
+    trackKind: "year",
+    createImage: () => createYearShareImage(data),
+  });
+}
+
+async function createYearShareImage(data) {
+  const canvas = document.createElement("canvas");
+  canvas.width = 1080;
+  canvas.height = 1350;
+  const context = canvas.getContext("2d");
+  if (!context) throw new Error("canvas-unavailable");
+  const font = (weight, size) => { context.font = `${weight} ${size}px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif`; };
+  await drawSummaryCardBase(context, "一年のサ活を、一枚に。");
+  context.fillStyle = "#12201E";
+  font(900, 46);
+  context.fillText(`${data.year}年、入ったサウナ`, 92, 352);
+  // いちばん大きく見せるのは湯数
+  const main = data.stamps ? String(data.stamps) : String(data.logs.length);
+  context.fillStyle = "#D9402E";
+  font(900, 190);
+  context.fillText(main, 84, 536);
+  const width = context.measureText(main).width;
+  font(900, 72);
+  context.fillText(data.stamps ? "湯" : "回", 84 + width + 14, 536);
+  const side = [
+    data.prefs ? ["行った都道府県", `${data.prefs} / 47`] : null,
+    data.top && data.top[1] > 1 ? ["いちばん通った県", `${data.top[0]} ${data.top[1]}湯`] : null,
+    data.sets ? ["サウナのセット数", `${data.sets}セット`] : null,
+  ].filter(Boolean).slice(0, 2);
+  side.forEach(([label, value], index) => {
+    const y = 396 + index * 90;
+    drawCanvasRoundedRect(context, 600, y, 388, 78, 16, index ? "#F2E5C9" : "#DFF2EF");
+    context.fillStyle = "#52615D";
+    font(800, 20);
+    context.fillText(label, 622, y + 29);
+    context.fillStyle = "#12201E";
+    font(900, 32);
+    context.fillText(value, 622, y + 65);
+  });
+  drawPrefectureTiles(context, data, 606);
+  context.fillStyle = "#52615D";
+  font(700, 20);
+  context.fillText("数字は、その年に押したサ印の数", 92, 1222);
+  drawSummaryCardFooter(context);
+  return canvasToPngBlob(canvas);
+}
+
 async function createConquestShareImage(data) {
   const canvas = document.createElement("canvas");
   canvas.width = 1080;
@@ -5744,37 +5873,7 @@ async function createConquestShareImage(data) {
     context.fillText(stat.value, x + 24, 528);
   });
 
-  // タイルマップは制覇ビュー（renderConquest）と同じ配置・同じ3状態で描く
-  const grid = new Map(CONQUEST_TILE_LAYOUT.map(([name, x, y]) => [`${x},${y}`, name]));
-  const tile = 48;
-  const gap = 5;
-  const originX = Math.round((1080 - (13 * tile + 12 * gap)) / 2);
-  const originY = 600;
-  for (let y = 0; y <= 10; y++) {
-    for (let x = 0; x < 13; x++) {
-      const name = grid.get(`${x},${y}`);
-      if (!name) continue;
-      const fullName = tilePrefectureName(name);
-      const count = data.countsByPref[fullName] || 0;
-      const stamped = count > 0;
-      const wishlist = !stamped && data.wishlistPrefs.has(fullName);
-      const px = originX + x * (tile + gap);
-      const py = originY + y * (tile + gap);
-      drawCanvasTile(context, px, py, tile, 8, stamped ? "#D9402E" : wishlist ? "#DFF2EF" : "#EFE9DA", stamped ? null : wishlist ? "#007F77" : "#D9D2C2");
-      context.fillStyle = stamped ? "#FFFFFF" : wishlist ? "#0B5A52" : "#8A8378";
-      context.textAlign = "center";
-      if (stamped) {
-        context.font = '900 20px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
-        context.fillText(name[0], px + tile / 2, py + 23);
-        context.font = '800 13px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
-        context.fillText(String(count), px + tile / 2, py + 42);
-      } else {
-        context.font = '900 21px -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif';
-        context.fillText(name[0], px + tile / 2, py + 31);
-      }
-      context.textAlign = "left";
-    }
-  }
+  drawPrefectureTiles(context, data, 600);
 
   const legend = [
     { fill: "#D9402E", stroke: null, label: "訪問済み" },
@@ -6349,6 +6448,7 @@ function renderRecentViews() {
 }
 
 function renderStats() {
+  renderYearCardEntry();
   renderMyGoal();
   renderRecentViews();
   renderSaunaCalendar();
