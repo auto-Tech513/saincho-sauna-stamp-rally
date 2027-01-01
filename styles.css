@@ -13292,3 +13292,4 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 
 /* 中身が届く前の画面が短く、フッターが一瞬見えてから飛んでいた（画面のずれ 0.5）→ 1画面分の高さを先に取る */
 .view.view-active { min-height: calc(100svh - 76px); }
+.is-booting #ssrContent { min-height: calc(100svh - 88px); align-content: start; }
