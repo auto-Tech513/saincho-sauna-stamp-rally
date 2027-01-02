@@ -5,7 +5,7 @@
   const M = matchMedia("(max-width: 767px)");
   // [一覧の入れ物, 最初に見せる数]
   const L = [
-    ["#articleList", 12], ["#guideFaq", 5], [".sauna-glossary", 6], [".link-index-wide", 10],
+    ["#articleList", 12], [".area-list", 6], ["#guideFaq", 5], [".sauna-glossary", 6], [".link-index-wide", 10],
     [".guide-index-list", 16], [".mp-shop-grid", 3], [".news-index-grid", 12], [".genre-hub-grid", 8], [".guide-pr-grid", 4],
     [".use-blocks", 3], [".hub-cards", 6], [".directory-link-list", 20],
     [".license-directory__list", 8], [".feature-grid", 12], [".guide-index-grid", 8], [".category-grid", 6], [".lb-res", 2], [".use-explorer-grid", 3], [".resource-card-grid", 3],

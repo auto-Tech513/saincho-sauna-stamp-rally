@@ -10637,7 +10637,7 @@ function showRouteNotFoundNotice() {
 
 // 配信したHTMLの本文をそのまま見せるページ（入門・ニュースの記事、市区ごとの一覧、プライバシーポリシー）
 function isStaticContentPath() {
-  return /^\/(?:guide|news)\/[^/]+\/$/.test(location.pathname) || /^\/area\/[^/]+\/[^/]+\/$/.test(location.pathname) || /^\/(?:new-saunas|nenmatsu-nenshi|calc|sento-ryokin|glossary)\/$/.test(location.pathname) || location.pathname === "/privacy/";
+  return /^\/(?:guide|news)\/[^/]+\/$/.test(location.pathname) || /^\/area\/[^/]+\/[^/]+\/$/.test(location.pathname) || /^\/find(?:\/[^/]+){0,2}\/$/.test(location.pathname) || /^\/(?:new-saunas|nenmatsu-nenshi|calc|sento-ryokin|glossary)\/$/.test(location.pathname) || location.pathname === "/privacy/";
 }
 
 function isArticleRoute() {
@@ -12097,7 +12097,7 @@ function placeInlineAds() {
     if (body.length >= 3) body[1].before(createInlineAd("article-mid"));
     if (endAt) endAt.before(createInlineAd("article-end"));
     // 市区ごとの一覧は、区切りの見出しの前だけに置く（一覧の途中には挟まない）
-    if (/^\/(?:area|new-saunas|nenmatsu-nenshi|calc|sento-ryokin)\//.test(location.pathname)) {
+    if (/^\/(?:area|find|new-saunas|nenmatsu-nenshi|calc|sento-ryokin)\//.test(location.pathname)) {
       if (heads.length >= 4) heads[2].before(createInlineAd("article-mid"));
       heads.at(-1)?.before(createInlineAd("article-end"));
     }

@@ -13024,7 +13024,7 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 .ssr-content .guide-do p + p, .ssr-content .guide-care p + p { margin-top: .7em; }
 
 /* 要点枠の項目名 */
-.news-factbox-row > dt { min-width: 0; white-space: normal; overflow-wrap: anywhere; word-break: auto-phrase; }
+.news-factbox-row > dt { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
 .news-factbox-row > dd { min-width: 0; overflow-wrap: anywhere; }
 
 /* 記事の終わりの「おまかせ3本」（2026-12-31） */
@@ -13313,3 +13313,27 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 .guide-ask { margin: 14px 0 18px; padding: 14px 16px; border-left: 4px solid var(--accent); background: #fff; border-radius: 0 12px 12px 0; }
 .guide-ask .guide-ask-q { margin: 0; color: var(--ink, #1c1c1c); font-weight: 700; font-size: 1.05rem; line-height: 1.55; }
 .guide-ask .guide-ask-a { margin: 8px 0 0; color: var(--ink, #1c1c1c); font-weight: 400; font-size: 1rem; line-height: 1.85; }
+
+/* 条件から探す（/find/。2027-01-02） */
+.ssr-content .find-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 22px; padding: 0; list-style: none; }
+.ssr-content .find-chips li { margin: 0; padding: 0; border: 0; }
+.ssr-content .find-chips a, .ssr-content .find-chips b { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 6px 14px; border: 1px solid rgba(17, 24, 23, .22); border-radius: 999px; background: #fff; color: var(--ink); font-weight: 700; font-size: .95rem; text-decoration: none; }
+.ssr-content .find-chips small { color: var(--accent); font-size: .85rem; font-weight: 700; }
+.ssr-content .find-chips a:hover { border-color: var(--accent); }
+.ssr-content .ssr-list .find-why { display: inline-block; margin: 4px 0; color: var(--ink); font-size: .95rem; font-weight: 400; line-height: 1.7; }
+.ssr-content .find-region { border-bottom: 1px solid rgba(17, 24, 23, .16); }
+.ssr-content .find-region summary { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; min-height: 52px; padding: 8px 0; font-weight: 700; cursor: pointer; }
+.ssr-content .find-region summary::before { content: "＋"; color: var(--accent); }
+.ssr-content .find-region[open] summary::before { content: "−"; }
+.ssr-content .find-region summary::-webkit-details-marker { display: none; }
+.ssr-content .find-region summary span { color: var(--ink-soft); font-size: .86rem; font-weight: 400; }
+.ssr-content .find-temp { display: inline-block; padding: 1px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); }
+.ssr-content .find-guide a { font-weight: 700; }
+.ssr-content .find-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 10px 0 24px; padding: 0; list-style: none; }
+.ssr-content .find-cards li { margin: 0; padding: 0; border: 0; }
+.ssr-content .find-cards a { display: flex; flex-direction: column; gap: 2px; height: 100%; padding: 14px 16px; border: 1px solid rgba(17, 24, 23, .18); border-radius: 12px; background: #fff; color: var(--ink); text-decoration: none; }
+.ssr-content .find-cards b { font-size: 1.02rem; line-height: 1.5; }
+.ssr-content .find-cards span { color: var(--accent); font-weight: 700; white-space: nowrap; }
+.ssr-content .find-cards b .find-nb { color: inherit; }
+.ssr-content .find-cards small { color: var(--ink-soft); font-size: .86rem; line-height: 1.6; }
+@media (max-width: 767px) { .ssr-content .find-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .ssr-content .find-cards a { padding: 12px; } .ssr-content .find-cards b { font-size: .96rem; letter-spacing: -.02em; } .ssr-content .find-cards small { display: none; } }

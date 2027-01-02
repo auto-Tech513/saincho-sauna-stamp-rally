@@ -518,6 +518,7 @@ for (const article of PUBLISHED_NEWS) {
 for (const list of NEWS_BY_FACILITY.values()) {
   list.sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")));
 }
+import { buildFindPages, FINDS } from "./find-pages.mjs";
 const GUIDE_SEARCH = JSON.parse(readFileSync(new URL("../content/guide-search.json", import.meta.url), "utf8"));
 const GUIDE_FACILITY_LINKS = JSON.parse(readFileSync(new URL("./guide-facility-links.json", import.meta.url), "utf8"));
 const GUIDES_BY_FACILITY = new Map();
@@ -573,7 +574,7 @@ const LASTMOD = {
 };
 
 // app.js の isStaticContentPath と同じ範囲
-const STATIC_CONTENT_ROUTE = /^\/(?:(?:guide|news)\/[^/]+|area\/[^/]+\/[^/]+|new-saunas|nenmatsu-nenshi|calc|sento-ryokin|privacy)\/$/;
+const STATIC_CONTENT_ROUTE = /^\/(?:(?:guide|news)\/[^/]+|area\/[^/]+\/[^/]+|find(?:\/[^/]+){0,2}|new-saunas|nenmatsu-nenshi|calc|sento-ryokin|privacy)\/$/;
 // 大きな配列は、JavaScript の式のままより JSON.parse の方が端末での読み取りが速い。値は変えない。
 function packArrays(source, values) {
   let out = source;
@@ -779,6 +780,12 @@ await emitStaticRoute("/calc/", "サウナの回数券・月会員は何回で�
 }
 await emitStaticRoute("/privacy/", "プライバシーポリシー | サ印帳", "サ印帳のプライバシーポリシー。記録は端末内保存が基本であること、ランキング登録時の自動バックアップの仕組み、広告 Cookie と Google Analytics の利用、バックアップ削除と問い合わせの窓口を説明します。", renderPrivacySsr(), LASTMOD.site, { breadcrumb: [["サ印帳", APP_URL], ["プライバシーポリシー", `${APP_URL}/privacy/`]] });
 
+// 条件から探す（/find/）。会員制のジムは、だれでも入れる施設と混ざると探しにくいので除く
+const FIND = buildFindPages({
+  facilities: INDEXABLE_FACILITIES.filter((facility) => !facility.status && !isFitnessFacility(facility) && !isGym(facility) && !/FIT-?EASY|フィットイージー|フィットネス|スポーツクラブ|ティップネス|コナミスポーツ|ジェクサー|ルネサンス|HOTTERS24/i.test(facility.name)),
+  prefs: PREFECTURES, evidenceOf: getFacilityEvidence, cityOf: areaCityOf, factsOf: areaFacts, addressOf: getAddress, appUrl: APP_URL,
+  breadcrumb: breadcrumbJsonLd, wrap: wrapSsr, share: (title, url) => sharePanel(title, url), guideRoute: (index) => ARTICLE_ROUTES[Number(index)]?.route,
+});
 for (const pref of PREFECTURES) {
   const facilities = CANONICAL_FACILITIES.filter((facility) => facility.prefecture === pref.name && !isFitnessFacility(facility));
   const checkedCount = facilities.filter((facility) => getFacilityEvidence(facility)).length;
@@ -796,6 +803,7 @@ for (const pref of PREFECTURES) {
   await emitStaticRoute(`/pref/${pref.slug}/`, prefTitle, prefDescription, renderPrefSsr(pref, facilities), LASTMOD.data);
 }
 
+for (const page of FIND.pages) await emitStaticRoute(page.route, page.title, page.description, page.html, LASTMOD.data);
 for (const area of AREA_PAGES) {
   const { title, description } = areaMeta(area);
   await emitStaticRoute(area.route, title, description, renderAreaSsr(area), LASTMOD.data);
@@ -1200,6 +1208,8 @@ function renderArticleSsr(article, route) {
   // 記事が明示した関連リンク（relatedTitles はタイトルで他記事を、relatedPages は
   // 意図ページ・県ページ等への導線を指定する）。自動の同カテゴリ/前後リンクより前に出す。
   const explicitRelated = [
+    // 入門記事から、その条件の施設一覧（/find/）へ
+    ...FINDS.filter((find) => Number(find.guide[0]) === index).map((find) => `<li><a href="/find/${find.key}/">${escapeHtml(find.ask)} 全国の一覧を見る</a> <span>条件から探す</span></li>`),
     ...(article.relatedTitles || []).map((title) => ARTICLE_ROUTES.find((entry) => entry.article.title === title)).filter(Boolean)
       .map((entry) => `<li><a href="${escapeAttr(entry.route)}">${escapeHtml(entry.article.title)}</a> <span>関連記事</span></li>`),
     ...(article.relatedPages || []).map(([url, label]) => `<li><a href="${escapeAttr(url)}">${escapeHtml(label)}</a></li>`),
@@ -1532,6 +1542,7 @@ function renderPrefSsr(pref, facilities) {
     <p>${escapeHtml(pref.name)}の候補${facilities.length}件をアプリ内で検索できます。この一覧では、番地住所・公式URL・固有の宿情報を確認できた${indexableFacilities.length}件を掲載しています。</p>
     <p>${escapeHtml(pref.name)}の掲載状況：候補${facilities.length}件のうち、番地住所まで確認できたもの${withAddress}件、公式URLがあるもの${withOfficial}件、料金・営業時間などを公式情報で照合したもの${withEvidence}件です。確認が進んだ候補から個別ページに掲載しています。</p>
     ${groupInsightHtml(pref.name, indexableFacilities, insightContext(), getVerifiedFeatures)}
+    ${findLinksHtml(pref)}
     ${facilityLinks}
     <p>未確認候補は検索画面で確認できます。番地、営業状況、料金は参照元または施設公式情報を訪問前に再確認してください。</p>
     <p>座標を確認できた施設は、<a href="/map/">ピン地図（サウナ地図）</a>でも探せます。</p>
@@ -1764,6 +1775,12 @@ function newYearHub() {
   });
 }
 
+// 条件から探すページ（/find/）への入口。その県にある条件だけを出す
+function findLinksHtml(pref) {
+  const rows = FIND.byPref.get(pref.name) || [];
+  return rows.length ? `<h2>${escapeHtml(pref.name)}のサウナを条件から探す</h2>${FIND.chips(rows.map((row) => [row.route, row.find.short || row.find.label, row.count]))}<p><a href="/find/">全国のサウナを条件から探す</a></p>` : "";
+}
+
 function renderAreaSsr(area) {
   const { city, pref, facilities, route } = area;
   const { checked, counts, wards } = areaMeta(area);
@@ -1803,6 +1820,7 @@ function renderAreaSsr(area) {
     <p>${escapeHtml(pref.name)}${escapeHtml(city)}で掲載しているサウナは${facilities.length}件です。${checked ? `うち${checked}件は、料金・営業時間・定休日のいずれかを公式情報で確認しています${latest ? `（最新の確認日は${latest}）` : ""}。` : ""}${wards.length ? `区ごとでは${wards.map(([key, count]) => `${escapeHtml(key.slice(city.length))}（${count}件）`).join("、")}の順に多くなっています。` : ""}</p>
     <p>料金と営業時間は変わることがあります。訪問前に、各施設のページにある公式サイトのリンクで確認してください。</p>
     ${groupInsightHtml(city, facilities.filter(isIndexableFacility), insightContext(), getVerifiedFeatures)}
+    ${findLinksHtml(pref)}
     ${features ? `<h2>特徴から選ぶ</h2><ul class="ssr-list">${features}</ul><p><small>特徴は登録を確認できた施設だけを数えています。記載がない施設に設備が無いという意味ではありません。</small></p>` : ""}
     ${lists}
     ${news.length ? `<h2>${escapeHtml(city)}のサウナのニュース</h2><ul class="ssr-list">${news.map((article) => `<li><a href="/news/${escapeAttr(article.slug)}/">${escapeHtml(article.title)}</a> <span>${article.publishedAt}</span></li>`).join("")}</ul>` : ""}
