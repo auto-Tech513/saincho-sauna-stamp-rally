@@ -13308,3 +13308,8 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
   #guideReferences { display: grid; grid-template-columns: minmax(0, 1fr); } #guideReferences a { width: 100%; max-width: none; }
   .fd-more.fd-more { border-color: #1a1613; background: #fffaf0; color: #1a1613; }
 }
+
+/* 入門記事の冒頭：調べた言葉での問いと、直接の答え（2027-01-02） */
+.guide-ask { margin: 14px 0 18px; padding: 14px 16px; border-left: 4px solid var(--accent); background: #fff; border-radius: 0 12px 12px 0; }
+.guide-ask .guide-ask-q { margin: 0; color: var(--ink, #1c1c1c); font-weight: 700; font-size: 1.05rem; line-height: 1.55; }
+.guide-ask .guide-ask-a { margin: 8px 0 0; color: var(--ink, #1c1c1c); font-weight: 400; font-size: 1rem; line-height: 1.85; }

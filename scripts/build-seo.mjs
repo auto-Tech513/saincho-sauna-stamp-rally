@@ -518,6 +518,7 @@ for (const article of PUBLISHED_NEWS) {
 for (const list of NEWS_BY_FACILITY.values()) {
   list.sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")));
 }
+const GUIDE_SEARCH = JSON.parse(readFileSync(new URL("../content/guide-search.json", import.meta.url), "utf8"));
 const GUIDE_FACILITY_LINKS = JSON.parse(readFileSync(new URL("./guide-facility-links.json", import.meta.url), "utf8"));
 const GUIDES_BY_FACILITY = new Map();
 for (const link of GUIDE_FACILITY_LINKS.links || []) {
@@ -809,7 +810,7 @@ if (SAUNA_GLOSSARY.length >= 30) {
 }
 
 for (const { article, route } of ARTICLE_ROUTES) {
-  await emitStaticRoute(route, guidePageTitle(article.title), guideDescription(article), renderArticleSsr(article, route), article.updated || LASTMOD.content, guideOg(route) ? { type: "article", image: guideOg(route), imageAlt: `${article.title} | サ印帳`, pageImage: guideOg(route) } : {});
+  await emitStaticRoute(route, guidePageTitle(article), guideDescription(article), renderArticleSsr(article, route), article.updated || LASTMOD.content, guideOg(route) ? { type: "article", image: guideOg(route), imageAlt: `${article.title} | サ印帳`, pageImage: guideOg(route) } : {});
 }
 
 const FACILITY_OG_FILES = new Set(await fs.readdir(path.join(ROOT, "assets", "og", "facility")).catch(() => []));
@@ -1099,7 +1100,7 @@ function renderGearSsr() {
 
 function renderGuideSsr(articles) {
   const articleLinks = ARTICLE_ROUTES
-    .map(({ article, route }) => `<li><a href="${escapeAttr(route)}">${escapeHtml(article.title)}</a> <span>${escapeHtml(article.category)}</span><br>${escapeHtml(article.lead)}</li>`)
+    .map(({ article, route }) => `<li><a href="${escapeAttr(route)}">${escapeHtml(article.title)}</a> <span>${escapeHtml(article.category)}</span><br>${guideAsk(article) ? `<b>${escapeHtml(guideAsk(article))}</b><br>` : ""}${escapeHtml(article.lead)}</li>`)
     .join("");
   const faqItems = GUIDE_FAQS
     .map((faq) => `<dt>${escapeHtml(faq.question)}</dt><dd>${escapeHtml(faq.answer)}</dd>`)
@@ -1166,6 +1167,7 @@ function renderArticleSsr(article, route) {
         "@type": "Article",
         "@id": `${APP_URL}${route}#article`,
         headline: article.title,
+        ...(guideAsk(article) ? { alternativeHeadline: guideAsk(article) } : {}),
         inLanguage: "ja-JP",
         articleSection: article.category,
         description: article.lead,
@@ -1208,9 +1210,9 @@ function renderArticleSsr(article, route) {
     <ul class="ssr-list">${guideFacilities.map((facility) => `<li><a href="/facility/${encodeURIComponent(facility.id)}/">${escapeHtml(facility.name)}</a> <span>${escapeHtml(facility.prefecture || "")}</span></li>`).join("")}</ul>` : "";
   const relatedItems = [
     ...explicitRelated,
-    ...siblings.map((entry) => `<li><a href="${escapeAttr(entry.route)}">${escapeHtml(entry.article.title)}</a> <span>同じ「${escapeHtml(article.category)}」の記事</span></li>`),
-    ...(prev ? [`<li><a href="${escapeAttr(prev.route)}">前の記事：${escapeHtml(prev.article.title)}</a></li>`] : []),
-    ...(next ? [`<li><a href="${escapeAttr(next.route)}">次の記事：${escapeHtml(next.article.title)}</a></li>`] : []),
+    ...siblings.map((entry) => `<li><a href="${escapeAttr(entry.route)}">${escapeHtml(guideAsk(entry.article) || entry.article.title)}</a> <span>同じ「${escapeHtml(article.category)}」の記事</span></li>`),
+    ...(prev ? [`<li><a href="${escapeAttr(prev.route)}">前の記事：${escapeHtml(guideAsk(prev.article) || prev.article.title)}</a></li>`] : []),
+    ...(next ? [`<li><a href="${escapeAttr(next.route)}">次の記事：${escapeHtml(guideAsk(next.article) || next.article.title)}</a></li>`] : []),
     ...(hub ? [`<li><a href="${hub[0]}">${hub[1]}</a></li>`] : []),
   ].join("");
   return wrapSsr(`
@@ -1218,6 +1220,7 @@ function renderArticleSsr(article, route) {
     <p class="eyebrow">${escapeHtml(article.category)}</p>
     <h1>${escapeHtml(article.title)}</h1>
     ${modifiedAt ? `<p><small>最終更新 <time datetime="${modifiedAt}">${modifiedAt}</time></small></p>` : ""}
+    ${guideAsk(article) ? `<div class="guide-ask"><p class="guide-ask-q">${escapeHtml(guideAsk(article))}</p>${guideAnswer(article) ? `<p class="guide-ask-a">${escapeHtml(guideAnswer(article))}</p>` : ""}</div>` : ""}
     ${renderParagraph(article.lead)}
     <h2>先に要点</h2>
     ${renderSmartList(article.points)}
@@ -2424,8 +2427,17 @@ function newsPageTitle(title) {
   return fitTitleWithin(title.split("――")[0], suffix);
 }
 
-function guidePageTitle(title) {
-  return fitTitleWithin(title, " | サウナ入門 | サ印帳");
+// 検索で実際に使われる言葉に合わせた題名（content/guide-search.json、または記事の searchTitle）。見出し（h1）は変えない。
+// a は、その問いへの直接の答え。記事の冒頭に置き、説明文の先頭にも使う。
+function guideAsk(article) {
+  return article.searchTitle || GUIDE_SEARCH[article.title]?.t || "";
+}
+function guideAnswer(article) {
+  return article.searchAnswer || GUIDE_SEARCH[article.title]?.a || "";
+}
+function guidePageTitle(article) {
+  const ask = guideAsk(article);
+  return ask ? fitTitleWithin(ask, " | サ印帳") : fitTitleWithin(article.title, " | サウナ入門 | サ印帳");
 }
 
 // description は160字以内に収める。文の区切りで落とし、区切りが無ければ末尾を省略する。
@@ -2440,7 +2452,8 @@ function shortenDescription(text, limit = 160) {
 // ガイドの description は、定型の末尾文を落としてから本文の区切りで160字以内に収める。
 // 100字未満の場合は、ガイド全記事の事実（記事数とテーマ別構成）の範囲で補足文を足して底上げする（指示259 P3, 2026-12-27）。
 function guideDescription(article) {
-  const base = `${article.title}。${article.lead}`;
+  const ask = guideAsk(article);
+  const base = ask ? `${ask}${/[？！]$/.test(ask) ? "" : "。"}${guideAnswer(article)}${article.lead}` : `${article.title}。${article.lead}`;
   const full = `${base} サ印帳のサウナ入門記事として、初心者が安全に楽しむための要点をまとめています。`;
   if (full.length < 100) {
     const extra = `入門ガイドは全${SAUNA_ARTICLES.length}記事あり、テーマごとに1記事ずつ読めます。`;
