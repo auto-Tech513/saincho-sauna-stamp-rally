@@ -95,8 +95,8 @@ const LISTED_FACILITIES_COUNT = SEED_FACILITIES.length;
 const VERIFIED_PROFILES_COUNT = FACILITY_EVIDENCE.length;
 function getFacilityLastmod(facility) {
   const dates = [facility.sourceCheckedAt, facility.addressCheckedAt, ...((getFacilityEvidence(facility)?.facts || []).map((fact) => fact.checkedAt))].filter(Boolean).sort();
-  // 施設ページに「図で見る」を足した日。ページの中身が変わったので、最終更新日もそれより前にはしない
-  const added = getFacilityEvidence(facility) || facility.lat ? "2026-12-31" : "";
+  // 施設ページに質問と答え・近くの施設を常に出すようにした日（2027-01-02。その前は「図で見る」を足した 2026-12-31）。ページの中身が変わったので、最終更新日もそれより前にはしない
+  const added = getFacilityEvidence(facility) || facility.lat ? "2027-01-02" : "";
   return [dates.at(-1) || LASTMOD.data, added].filter(Boolean).sort().at(-1);
 }
 // Relative labels ("確認からN日経過" / "本日確認") must NOT be baked in at build time:
