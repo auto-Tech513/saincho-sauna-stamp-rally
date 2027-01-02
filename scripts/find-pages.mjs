@@ -193,5 +193,8 @@ export function buildFindPages({ facilities, prefs, evidenceOf, cityOf, factsOf,
     ${[...new Set(prefs.map((pref) => pref.region))].map((region) => { const list = prefs.filter((pref) => pref.region === region && byPref.has(pref.name)); return list.length ? `<details class="find-region"><summary>${esc(region)}<span>${list.map((pref) => pref.name.replace(/[都府県]$/, "")).join("・")}</span></summary>${list.map((pref) => `<h3><a href="/pref/${pref.slug}/">${esc(pref.name)}</a></h3>${chips(byPref.get(pref.name).map((entry) => [entry.route, short(entry.find), entry.count]))}`).join("")}</details>` : ""; }).join("")}
     ${caution}
   `, { jsonLd: JSON.stringify({ "@context": "https://schema.org", "@graph": [breadcrumb([["サ印帳", `${appUrl}/`], ["条件から探す", `${appUrl}/find/`]])] }, null, 2) }) });
-  return { pages, byPref, chips, counts: data.map((entry) => ({ key: entry.find.key, name: short(entry.find), count: entry.usable.length })) };
+  // OG画像に描く材料（全国の一覧ごと。多い順に4つ。温度は施設名）
+  const og = data.map((entry) => ({ key: entry.find.key, title: entry.find.h.replace(/（[^）]*）/g, ""), total: entry.usable.length, rows: entry.find.temp ? [...entry.hits].sort((a, b) => (entry.find.temp === "cold" ? 1 : -1) * (a.hit.temp - b.hit.temp)).slice(0, 4).map((row) => [row.facility.name, `${row.hit.temp}℃`, entry.find.temp === "cold" ? 20 - row.hit.temp : row.hit.temp]) : tops(entry.usable, (row) => row.facility.prefecture, 4).map(([name, count]) => [name, `${count}件`, count]) }));
+  for (const page of pages) page.og = page.route.split("/")[2] || "index";
+  return { pages, og, byPref, chips, counts: data.map((entry) => ({ key: entry.find.key, name: short(entry.find), count: entry.usable.length })) };
 }

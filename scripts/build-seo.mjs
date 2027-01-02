@@ -808,7 +808,11 @@ for (const pref of PREFECTURES) {
   await emitStaticRoute(`/pref/${pref.slug}/`, prefTitle, prefDescription, renderPrefSsr(pref, facilities), LASTMOD.data);
 }
 
-for (const page of FIND.pages) await emitStaticRoute(page.route, page.title, page.description, page.html, LASTMOD.data);
+// 条件ごとのOG画像（材料は content/find-og.json。描くのは共通のOG部品）
+const FIND_OG_FILES = new Set(await fs.readdir(path.join(ROOT, "assets", "og", "find")).catch(() => []));
+for (const name of FIND_OG_FILES) await copyFile(`assets/og/find/${name}`);
+{ const file = path.join(ROOT, "content", "find-og.json"), text = `${JSON.stringify(FIND.og, null, 1)}\n`; if ((await fs.readFile(file, "utf8").catch(() => "")) !== text) await fs.writeFile(file, text); }
+for (const page of FIND.pages) await emitStaticRoute(page.route, page.title, page.description, page.html, LASTMOD.data, FIND_OG_FILES.has(`${page.og}.png`) ? { image: `${APP_URL}/assets/og/find/${page.og}.png`, imageAlt: page.title.replace(" | サ印帳", "") } : {});
 for (const area of AREA_PAGES) {
   const { title, description } = areaMeta(area);
   await emitStaticRoute(area.route, title, description, renderAreaSsr(area), LASTMOD.data);
