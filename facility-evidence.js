@@ -158702,7 +158702,8 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
         "checkedAt": "2026-12-25"
       }
     ]
-  }
+  },
+
 ];
 
 const curatedIds = new Set(CURATED_FACILITY_EVIDENCE.flatMap(profile => profile.ids));
@@ -158965,6 +158966,8 @@ const OPENING_DATES = {
   "manual-iwate-dormy-inn-express-rikuzentakata": "2027-02-24",
   "manual-yamagata-tabino-hotel-lit-sakata": "2027-02-25",
   "manual-mie-apa-suzuka-shiroko": "2027-03-07",
+  "manual-kanagawa-hotel-kamakurayu": "2027-03-17",
+  "manual-gunma-yuho-kusagi-lakeside-stay": "2027-03-27",
   "manual-akita-tabino-hotel-lit-ekimae": "2027-03-18",
   "manual-ishikawa-hotel-zen-wakura": "",
   "manual-tokyo-sugoi-magma-yoyogi": "",

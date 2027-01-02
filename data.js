@@ -106117,24 +106117,48 @@ export const SEED_FACILITIES = [
     "sourceUrl": "https://www.tomuraushionsen.com/",
     "officialUrl": "https://www.tomuraushionsen.com/"
   },
-{
-  "address": "北海道札幌市中央区南6条西4丁目3番",
-  "addressCheckedAt": "2027-01-02",
-  "addressSource": "公式サイト",
-  "city": "札幌市",
-  "features": [
-    "宿泊可",
-    "水風呂あり"
-  ],
-  "id": "manual-hokkaido-rembrandt-style-susukino",
-  "name": "レンブラントスタイルすすきの",
-  "officialUrl": "https://rembrandt-style.com/susukino",
-  "prefecture": "北海道",
-  "source": "公式",
-  "sourceUrl": "https://rembrandt-style.com/susukino",
-  "tags": [
-    "開業予定"
-  ],
-  "trait": "hotel"
-}
+  {
+    "address": "北海道札幌市中央区南6条西4丁目3番",
+    "addressCheckedAt": "2027-01-02",
+    "addressSource": "公式サイト",
+    "city": "札幌市",
+    "features": [
+      "宿泊可",
+      "水風呂あり"
+    ],
+    "id": "manual-hokkaido-rembrandt-style-susukino",
+    "name": "レンブラントスタイルすすきの",
+    "officialUrl": "https://rembrandt-style.com/susukino",
+    "prefecture": "北海道",
+    "source": "公式",
+    "sourceUrl": "https://rembrandt-style.com/susukino",
+    "tags": [
+      "開業予定"
+    ],
+    "trait": "hotel"
+  },
+  {
+    "id": "manual-gunma-yuho-kusagi-lakeside-stay",
+    "name": "YUHO Kusagi Lakeside Stay",
+    "officialUrl": "https://yuho-kusagi.com/teaser",
+    "prefecture": "群馬県",
+    "source": "公式",
+    "sourceUrl": "https://yuho-kusagi.com/teaser",
+    "tags": [
+      "開業予定"
+    ],
+    "trait": "hotel"
+  },
+  {
+    "id": "manual-kanagawa-hotel-kamakurayu",
+    "name": "HOTEL KAMAKURAYU",
+    "officialUrl": "https://kamakurayu.com",
+    "prefecture": "神奈川県",
+    "source": "公式",
+    "sourceUrl": "https://kamakurayu.com",
+    "tags": [
+      "開業予定"
+    ],
+    "trait": "hotel"
+  }
 ];
