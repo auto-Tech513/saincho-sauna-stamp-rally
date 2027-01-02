@@ -600,7 +600,12 @@ async function squeeze(source, loader) {
   }
 }
 
-const sourceIndex = await read("index.html");
+// フッターの「姉妹サイトで読まれているページ」（content/sister-picks.json を毎日作り直す）
+const SISTER_PICKS = JSON.parse(readFileSync(new URL("../content/sister-picks.json", import.meta.url), "utf8")).items;
+const sourceIndex = (await read("index.html")).replace("<!--SISTER_PICKS-->", () => `<details class="site-foot-pref site-foot-sis">
+              <summary>姉妹サイトで読まれているページ<i aria-hidden="true"></i></summary>
+              <dl>${SISTER_PICKS.map((item) => `<div><dt>${escapeHtml(item.site)}</dt><dd><a href="${escapeAttr(item.href)}">${escapeHtml(item.label)}</a></dd></div>`).join("")}</dl>
+            </details>`);
 const sourceStyles = await squeeze(await read("styles.css"), "css");
 const sourceData = packArrays(await read("data.js"), { PREFECTURES: dataSource.PREFECTURES, SEED_FACILITIES: dataSource.SEED_FACILITIES });
 const sourceContent = packArrays(await read("content.js"), { GEAR_PRODUCTS: contentSource.GEAR_PRODUCTS, SAMESHI_SPOTS: contentSource.SAMESHI_SPOTS, SAUNA_ARTICLES: contentSource.SAUNA_ARTICLES });

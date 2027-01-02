@@ -1,0 +1,45 @@
+{
+ "note": "~/llm-work/ops/bin/sister_picks.py が毎日作り直す。手で直さない。",
+ "items": [
+  {
+   "site": "動画",
+   "href": "https://manapick.app/genre/ai/Copilot/",
+   "label": "Copilotの無料動画12本"
+  },
+  {
+   "site": "AI",
+   "href": "https://ai.manapick.app/tool/ondoku/",
+   "label": "音読さんとは？料金・無料枠・始め方"
+  },
+  {
+   "site": "資格",
+   "href": "https://license.manapick.app/news/n-2026-11-06-eiken-2027-schedule/",
+   "label": "英検 2027年度の日程一覧"
+  },
+  {
+   "site": "仕事",
+   "href": "https://career.manapick.app/occupation/190/",
+   "label": "電車運転士の仕事内容と年収（目安719.2万円）"
+  },
+  {
+   "site": "企業",
+   "href": "https://company.manapick.app/directory/market/prime/",
+   "label": "東証プライムの上場企業一覧（1,552社）"
+  },
+  {
+   "site": "法律",
+   "href": "https://politics.manapick.app/law/adult-guardianship-promotion-act/",
+   "label": "成年後見が『使われていない』から生まれた法律！"
+  },
+  {
+   "site": "心理",
+   "href": "https://psych.manapick.app/field/cyber/",
+   "label": "サイバー心理学とは？"
+  },
+  {
+   "site": "心理",
+   "href": "https://psych.manapick.app/field/sexuality/",
+   "label": "性心理学とは？男女の心の違いは本当？研究でわかったこと"
+  }
+ ]
+}
