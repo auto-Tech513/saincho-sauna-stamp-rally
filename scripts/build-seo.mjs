@@ -518,7 +518,7 @@ for (const article of PUBLISHED_NEWS) {
 for (const list of NEWS_BY_FACILITY.values()) {
   list.sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")));
 }
-import { buildFindPages, FINDS } from "./find-pages.mjs";
+import { buildFindPages, FINDS, tattooRule } from "./find-pages.mjs";
 const GUIDE_SEARCH = JSON.parse(readFileSync(new URL("../content/guide-search.json", import.meta.url), "utf8"));
 const GUIDE_FACILITY_LINKS = JSON.parse(readFileSync(new URL("./guide-facility-links.json", import.meta.url), "utf8"));
 const GUIDES_BY_FACILITY = new Map();
@@ -1848,6 +1848,7 @@ function formatMonthDaySsr(dateText) {
 // 施設FAQは公式照合済みfactの範囲だけで組み立てる（憶測の質問・回答は作らない）。
 // カテゴリごとに最初に一致したfactを1件だけ採用し、2件以上そろった場合のみ出す。
 // FACILITY_FAQ_CATEGORIES はページ生成より前に初期化が要るため、ファイル冒頭側で宣言する。
+function clampText(value) { return String(value || "").replace(/[。\s]/g, ""); }
 function facilityFaqItems(facility, evidence, address) {
   const name = String(facility.name || "").trim();
   const facts = evidence?.facts || [];
@@ -1859,7 +1860,15 @@ function facilityFaqItems(facility, evidence, address) {
       : facts.find((row) => row.label.startsWith(category));
     if (fact?.value) items.push({ q: `${name}の${fact.label}は？`, a: fact.value });
   }
-  return items.length >= 2 ? items.slice(0, 6) : [];
+  // タトゥーは、いちばん多い尋ね方で質問を立て、はい・いいえから答える（公式の書き方が読み取れた施設だけ）
+  const rule = items.length ? tattooRule(facts) : null;
+  if (rule) {
+    const head = { ok: "はい、入れると案内しています。", cond: "条件つきで入れます。", ng: "いいえ、利用を断っています。" }[rule.kind];
+    const same = items.findIndex((item) => item.a === rule.fact.value && /利用条件は？$/.test(item.q) && clampText(item.a) === clampText(rule.text));
+    const entry = { q: `${name}はタトゥー・刺青があっても入れる？`, a: `${head}施設の案内：「${rule.text}」` };
+    if (same >= 0) items.splice(same, 1, entry); else items.splice(Math.min(4, items.length), 0, entry);
+  }
+  return items.length >= 2 ? items.slice(0, 7) : [];
 }
 
 var INSIGHT_CTX; // ページ生成が先に走るので var（let だと初期化前になる）
@@ -2542,19 +2551,26 @@ function facilityFact(facility, pattern) {
   return (getFacilityEvidence(facility)?.facts || []).find((row) => pattern.test(row.label) && String(row.value || "").trim());
 }
 
+// 検索で尋ねられている語（営業時間・料金・タトゥー・閉店。Search Console の実測 2027-01-02）のうち、答えを載せている項目だけを施設名のすぐ後ろに置く。
 function facilityTitle(facility) {
-  const area = [facility.prefecture, facility.city].filter(Boolean).join("・");
+  const area = [facility.prefecture, String(facility.city || "").split(/[\s　]/)[0]].filter(Boolean).join("・"); // 「会員のみ」などの但し書きは題名に出さない
   const place = area ? `（${area}）` : "";
-  const topics = facilityTopicRules().slice(0, 3).filter(([, pattern]) => facilityFact(facility, pattern)).map(([label]) => label);
-  const hasSauna = facilityFact(facility, /サウナ/) || /サウナ/.test(String(facilityFact(facility, /^設備/)?.value || ""));
-  if (hasSauna) topics.push("サウナ設備");
+  const fitTitle = (list) => list.find((title) => title.length <= 60);
+  if (["closed", "suspended"].includes(facility.status)) {
+    const word = facility.status === "closed" ? "【閉店】営業状況と近くのサウナ" : "【休業中】営業状況と近くのサウナ";
+    const title = fitTitle([`${facility.name}${word}${place} | サ印帳`, `${facility.name}${word} | サ印帳`]);
+    if (title) return title;
+  }
+  const topics = [["営業時間", /営業時間|利用時間/], ["料金", /料金/]].filter(([, pattern]) => facilityFact(facility, pattern)).map(([label]) => label);
+  if (tattooRule(getFacilityEvidence(facility)?.facts || [])) topics.push("タトゥー可否");
+  if (facilityFact(facility, /サウナ/) || /サウナ/.test(String(facilityFact(facility, /^設備/)?.value || ""))) topics.push("サウナ設備");
+  if (topics.length < 3 && facilityFact(facility, /定休日|休館日/)) topics.splice(Math.min(1, topics.length), 0, "定休日");
   // 60字に収める。項目を後ろから減らし、それでも長ければ地域表記→施設名の順に落とす（h1は不変）。
-  for (let count = Math.min(3, topics.length); count > 0; count -= 1) {
-    const title = `${facility.name}${place}の${topics.slice(0, count).join("・")} | サ印帳`;
+  for (let count = Math.min(4, topics.length); count > 0; count -= 1) {
+    const title = `${facility.name}の${topics.slice(0, count).join("・")}${place} | サ印帳`;
     if (title.length <= 60) return title;
   }
-  const plain = [`${facility.name}${place}の場所・サウナ情報 | サ印帳`, `${facility.name}${place} | サ印帳`, `${facility.name} | サ印帳`].find((title) => title.length <= 60);
-  return plain || `${Array.from(facility.name).slice(0, 53).join("")}… | サ印帳`;
+  return fitTitle([`${facility.name}の場所・サウナ情報${place} | サ印帳`, `${facility.name}${place} | サ印帳`, `${facility.name} | サ印帳`]) || `${Array.from(facility.name).slice(0, 53).join("")}… | サ印帳`;
 }
 
 // 長い値は「。／、」の切れ目で収め、切れ目が無ければ使わない（文の途中で切らない）。
