@@ -106116,5 +106116,25 @@ export const SEED_FACILITIES = [
     "source": "公式",
     "sourceUrl": "https://www.tomuraushionsen.com/",
     "officialUrl": "https://www.tomuraushionsen.com/"
-  }
+  },
+{
+  "address": "北海道札幌市中央区南6条西4丁目3番",
+  "addressCheckedAt": "2027-01-02",
+  "addressSource": "公式サイト",
+  "city": "札幌市",
+  "features": [
+    "宿泊可",
+    "水風呂あり"
+  ],
+  "id": "manual-hokkaido-rembrandt-style-susukino",
+  "name": "レンブラントスタイルすすきの",
+  "officialUrl": "https://rembrandt-style.com/susukino",
+  "prefecture": "北海道",
+  "source": "公式",
+  "sourceUrl": "https://rembrandt-style.com/susukino",
+  "tags": [
+    "開業予定"
+  ],
+  "trait": "hotel"
+}
 ];

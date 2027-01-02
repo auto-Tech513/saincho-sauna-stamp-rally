@@ -1288,5 +1288,23 @@
     "og": "/assets/news/tomuraushi-higashitaisetsuso-sauna-pause-2026-og.png",
     "thumb": "/assets/news/tomuraushi-higashitaisetsuso-sauna-pause-2026-thumb.webp",
     "generatedAt": "2027-01-01"
+  },
+  "nippon-sauna-award-2026": {
+    "hero": "/assets/news/nippon-sauna-award-2026-hero.webp",
+    "og": "/assets/news/nippon-sauna-award-2026-og.png",
+    "thumb": "/assets/news/nippon-sauna-award-2026-thumb.webp",
+    "generatedAt": "2027-01-02"
+  },
+  "rembrandt-style-susukino-opening-2027": {
+    "hero": "/assets/news/rembrandt-style-susukino-opening-2027-hero.webp",
+    "og": "/assets/news/rembrandt-style-susukino-opening-2027-og.png",
+    "thumb": "/assets/news/rembrandt-style-susukino-opening-2027-thumb.webp",
+    "generatedAt": "2027-01-02"
+  },
+  "sauna-monkey-oni-yuzu-2027": {
+    "hero": "/assets/news/sauna-monkey-oni-yuzu-2027-hero.webp",
+    "og": "/assets/news/sauna-monkey-oni-yuzu-2027-og.png",
+    "thumb": "/assets/news/sauna-monkey-oni-yuzu-2027-thumb.webp",
+    "generatedAt": "2027-01-02"
   }
 }
