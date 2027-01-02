@@ -13370,3 +13370,5 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 #rallyKeep, #goshuinKeep { padding-inline: 0; background: none; }
 .ssr-keep ol { margin: 8px 0; padding-left: 1.4em; line-height: 1.9; }
 .ssr-keep dl { display: grid; gap: 8px; margin: 10px 0; }
+/* 話し言葉・条件で探す入口 */
+.ask-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 12px}.ask-chips span{flex-basis:100%;font-size:14px;font-weight:700}.ask-chips button{min-height:44px;padding:7px 14px;border:1.5px solid currentColor;border-radius:8px;background:#fff;color:#17181d;font:inherit;font-size:14.5px;font-weight:700;line-height:1.35;text-align:left;cursor:pointer}.ask-chips button:focus-visible{outline:3px solid #17181d;outline-offset:2px}@media(max-width:767px){.ask-chips button{width:100%}}
