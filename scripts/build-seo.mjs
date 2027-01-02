@@ -750,8 +750,16 @@ const POPULAR_PAGES = (() => {
 const urls = [];
 let generatedPages = 0;
 await emitPage("/", { ...pageMeta("サ印帳 | 全国サウナスタンプラリー・サ活記録アプリ", `全国${SEARCHABLE_FACILITIES.length}件のサウナ候補（重複統合後・通常検索の対象）から行った施設を押印。サウナ検索、サウナ御朱印、サ活記録、県別マスター、ランキング、サ飯、Gearをスマホで使える無料PWAです。件数の内訳は運営・データ方針ページに掲載。`), lastmod: LASTMOD.site, breadcrumb: [["サ印帳", APP_URL]] }, renderHomeSsr());
-await emitStaticRoute("/sauna-stamp-rally/", "サウナスタンプラリーをスマホで楽しむ | サ印帳", "サウナスタンプラリーの始め方、紙との違い、押印・行きたい・県別マスター・サ活ログの使い分けを、無料Webアプリのサ印帳で具体的に確認できます。紙の台帳を持ち歩かなくても、行った施設の記録がそのまま県別の収集状況やランキングに反映される仕組みも分かります。", renderSearchIntentSsr("stamp-rally"), LASTMOD.content);
-await emitStaticRoute("/sauna-goshuin/", "サウナ御朱印帳のように訪問記録を集める | サ印帳", "サウナ御朱印のように訪問の証をスマホへ残す方法を解説。施設公式の御朱印や物理スタンプとの違い、サ印・メモ・サ活ログの使い方を確認できます。集めたサ印は県別マスターや称号にもつながり、御朱印帳を眺め返すようにコレクションを振り返れます。", renderSearchIntentSsr("goshuin"), LASTMOD.content);
+{
+  // 「サウナ スタンプラリー」「サウナ 御朱印」で探す人の知りたいこと＝いま参加できる企画。件数と期間はデータから出す
+  const today = jstToday();
+  const live = SAUNA_EVENTS.filter((event) => event.endDate >= today && (!event.startDate || event.startDate <= today)).sort((a, b) => a.endDate.localeCompare(b.endDate));
+  const until = (event) => `${event.name}（${Number(event.endDate.slice(0, 4))}年${Number(event.endDate.slice(5, 7))}月${Number(event.endDate.slice(8, 10))}日まで）`;
+  const month = `${Number(today.slice(0, 4))}年${Number(today.slice(5, 7))}月`;
+  await emitStaticRoute("/sauna-stamp-rally/", live.length ? `サウナスタンプラリー【${month}】開催中の企画${live.length}件と始め方 | サ印帳` : "サウナスタンプラリーをスマホで楽しむ | サ印帳", `${live.length ? `${month}に参加できるサウナのスタンプラリーは、${live.map(until).join("、")}。` : ""}対象・参加方法・特典を公式情報で確認して掲載。期間なしで続けられる無料のサ印帳の始め方も分かります。`, renderSearchIntentSsr("stamp-rally"), LASTMOD.content);
+  const seal = live.filter((event) => event.goshuin);
+  await emitStaticRoute("/sauna-goshuin/", "サウナの御朱印・湯朱印・御サ印帳とは？もらえる企画と集め方 | サ印帳", `サウナの御朱印（湯朱印・御サ印帳）は、施設や地域の企画で配られる訪問の印です。${seal.length ? `いま参加できるのは${seal.map(until).join("、")}。` : ""}もらえる場所、紙の御朱印帳との違い、スマホで残すサ印の使い方をまとめました。`, renderSearchIntentSsr("goshuin"), LASTMOD.content);
+}
 await emitStaticRoute("/gear/", "サウナグッズ30カテゴリを比較｜ハット・マット・水分補給 | サ印帳", "サウナハット、サウナマット、水分補給、サウナバッグなど、サウナ前後に役立つ30カテゴリのGearをAmazon・楽天のレビュー検索導線で比較できます。気になるカテゴリから各モールへ移動して、レビューや価格を見比べられます。", renderGearSsr(), LASTMOD.content, { breadcrumb: [["サ印帳", APP_URL], ["Gear", `${APP_URL}/gear/`]] });
 await emitStaticRoute("/guide/", `サウナの入り方・水風呂・持ち物・マナー｜初心者向け入門${SAUNA_ARTICLES.length}本 | サ印帳`, `初めてのサウナでも迷いにくい入り方、安全な入浴の目安、マナー、水分補給、持ち物、サ活メモの残し方まで、${SAUNA_ARTICLES.length}記事の入門ガイドで順番に確認できます。記事は1本ごとにテーマが完結しているので、知りたいところから読み始められます。`, renderGuideSsr(SAUNA_ARTICLES), LASTMOD.content, { breadcrumb: [["サ印帳", APP_URL], ["サウナ入門", `${APP_URL}/guide/`]] });
 await emitStaticRoute("/pref/", "都道府県からサウナを探す | サ印帳", "全国47都道府県のサウナを県ごとに整理した一覧ページです。各県のページでは市区町村別の施設一覧、公式情報で確認できた施設の個別ページ、県内のスタンプラリー企画を確認できます。県別の収集状況はサ印ページで確認でき、県マスターを目指す記録づくりにも使えます。", renderPrefIndexSsr(), LASTMOD.content, { breadcrumb: [["サ印帳", APP_URL], ["都道府県からサウナを探す", `${APP_URL}/pref/`]] });
@@ -1509,8 +1517,7 @@ function renderPrefSsr(pref, facilities) {
   ];
   const faqBlock = `
     <h2>${escapeHtml(pref.name)}のサウナに関するよくある質問</h2>
-    ${faqItems.map((item) => `<h3>${escapeHtml(item.q)}</h3>
-    <p>${escapeHtml(item.a)}</p>`).join("\n    ")}`;
+    ${foldedFaq(faqItems)}`;
   const regionLinks = regionPeers.length ? `
     <h2>${escapeHtml(pref.region)}地方のほかの県</h2>
     <ul class="ssr-list">${regionPeers.map((other) => `<li><a href="/pref/${other.slug}/">${escapeHtml(other.name)}のサウナ</a></li>`).join("")}</ul>` : "";
@@ -1551,8 +1558,11 @@ function renderPrefSsr(pref, facilities) {
     <p>${escapeHtml(pref.name)}の候補${facilities.length}件をアプリ内で検索できます。この一覧では、番地住所・公式URL・固有の宿情報を確認できた${indexableFacilities.length}件を掲載しています。</p>
     <p>${escapeHtml(pref.name)}の掲載状況：候補${facilities.length}件のうち、番地住所まで確認できたもの${withAddress}件、公式URLがあるもの${withOfficial}件、料金・営業時間などを公式情報で照合したもの${withEvidence}件です。確認が進んだ候補から個別ページに掲載しています。</p>
     ${groupInsightHtml(pref.name, indexableFacilities, insightContext(), getVerifiedFeatures)}
+    <section id="ssrKeep">
     ${findLinksHtml(pref)}
+    <details class="keep-fold" open><summary>${escapeHtml(pref.name)}の市区町村別一覧（${cityGroups.size}地域・${indexableFacilities.length}件）</summary>
     ${facilityLinks}
+    </details>
     <p>未確認候補は検索画面で確認できます。番地、営業状況、料金は参照元または施設公式情報を訪問前に再確認してください。</p>
     <p>座標を確認できた施設は、<a href="/map/">ピン地図（サウナ地図）</a>でも探せます。</p>
     <p><a href="/sauna-stamp-rally/">行ったサウナは、サウナスタンプラリーとして押印して記録できます</a></p>
@@ -1562,6 +1572,7 @@ function renderPrefSsr(pref, facilities) {
     ${renderSameshiBlock({ prefecture: pref.name, city: "" })}
     ${regionLinks}
     ${faqBlock}
+    </section>
     <p><a href="/">サ印帳トップへ戻る</a></p>
   `, { jsonLd });
 }
@@ -1848,6 +1859,11 @@ function formatMonthDaySsr(dateText) {
 // 施設FAQは公式照合済みfactの範囲だけで組み立てる（憶測の質問・回答は作らない）。
 // カテゴリごとに最初に一致したfactを1件だけ採用し、2件以上そろった場合のみ出す。
 // FACILITY_FAQ_CATEGORIES はページ生成より前に初期化が要るため、ファイル冒頭側で宣言する。
+// 質問は見出しのまま、答えを畳んで並べる（スマホで長くしない。畳んでいても HTML には全文がある）
+function foldedFaq(items) {
+  return items.map((item) => `<details class="keep-q"><summary><h3>${escapeHtml(item.q)}</h3></summary>
+    <p>${escapeHtml(item.a)}</p></details>`).join("\n    ");
+}
 function clampText(value) { return String(value || "").replace(/[。\s]/g, ""); }
 function facilityFaqItems(facility, evidence, address) {
   const name = String(facility.name || "").trim();
@@ -1976,9 +1992,9 @@ function renderFacilitySsr(facility) {
     </section>` : ""}
     ${insightBlock}
     <p>${escapeHtml(quality.description)}</p>
+    <section id="ssrKeep">
     ${faqItems.length ? `<h2>${escapeHtml(facility.name)}のよくある質問</h2>
-    ${faqItems.map((item) => `<h3>${escapeHtml(item.q)}</h3>
-    <p>${escapeHtml(item.a)}</p>`).join("\n    ")}
+    ${foldedFaq(faqItems)}
     <p>回答は施設の公式情報を確認した内容です。確認日は各項目の表示をご覧ください。最新の営業状況は公式ページでご確認ください。</p>` : ""}
     <p><a href="/contact/">情報修正を知らせる</a></p>
     ${renderFacilityRelatedArticles(facility)}
@@ -1986,6 +2002,7 @@ function renderFacilitySsr(facility) {
     ${renderSameshiBlock(facility)}
     ${areaPageOf(facility) ? `<p><a href="${areaPageOf(facility).route}">${escapeHtml(areaPageOf(facility).city)}のサウナ一覧で料金・営業時間を見比べる</a></p>` : ""}
     ${prefSlug ? `<p><a href="/pref/${prefSlug}/">${escapeHtml(facility.prefecture)}のサウナ一覧へ戻る</a></p>` : ""}
+    </section>
   `, { jsonLd });
 }
 
@@ -2248,8 +2265,8 @@ function isArchivedEvent(event, todayIso) {
 function renderEventsSection() {
   const today = jstToday();
   const byEnd = (a, b) => a.endDate.localeCompare(b.endDate);
-  const active = SAUNA_EVENTS.filter((event) => !isArchivedEvent(event, today)).sort(byEnd);
-  const archived = SAUNA_EVENTS.filter((event) => isArchivedEvent(event, today)).sort((a, b) => b.endDate.localeCompare(a.endDate));
+  const active = SAUNA_EVENTS.filter((event) => event.endDate >= today).sort(byEnd); // 期間が終わった企画は「開催中」に並べない
+  const archived = SAUNA_EVENTS.filter((event) => event.endDate < today).sort((a, b) => b.endDate.localeCompare(a.endDate));
   return `
     <h2>開催中のサウナスタンプラリー・御朱印企画一覧</h2>
     <p>期間限定のイベント型企画を探している方へ。主催者が公式に期間と対象を公開している主要な企画だけを、公式情報で確認して掲載しています。各企画の期間、対象、参加方法、特典は主催者の公式情報に基づきます。すべてのイベントを網羅するものではありません。開催状況や参加条件は各主催者の公式情報で確認してください。対象施設へ行った記録は、サ印帳の押印としても残せます。</p>
@@ -2376,14 +2393,16 @@ function renderSearchIntentSsr(kind) {
     ${modifiedAt ? `<p><small>最終更新 <time datetime="${modifiedAt}">${modifiedAt}</time></small></p>` : ""}
     <p>${escapeHtml(lead)}</p>
     <div class="ssr-grid">${sections.map(([heading, body]) => `<article><h2>${escapeHtml(heading)}</h2><p>${escapeHtml(body)}</p></article>`).join("")}</div>
-    ${extraSections.map(([heading, body]) => `<h2>${escapeHtml(heading)}</h2><p>${escapeHtml(body)}</p>`).join("")}
+    <section id="ssrKeep">
     ${isStampRally ? renderEventsSection() : renderGoshuinEventsBlock()}
+    ${extraSections.map(([heading, body]) => `<h2>${escapeHtml(heading)}</h2><p>${escapeHtml(body)}</p>`).join("")}
     <h2>3ステップで始める</h2>
     <ol><li>施設名、県、住所、特徴から候補を探す</li><li>訪問した施設だけを押印する</li><li>サ活ログを残し、次の一湯を選ぶ</li></ol>
     <p>都道府県から探す場合は「<a href="/pref/">都道府県からサウナを探す</a>」で、県ごとに候補と公式照合の状況を確認できます。</p>
     <h2>よくある質問</h2>
     <dl>${faqs.map(([question, answer]) => `<dt>${escapeHtml(question)}</dt><dd>${escapeHtml(answer)}</dd>`).join("")}</dl>
     <p><a href="/">全国のサウナを探して始める</a> / <a href="/guide/">安全な入り方を確認する</a> / <a href="${otherRoute}">${otherLabel}</a> / <a href="${guideRoute}">${guideLabel}</a> / <a href="${guide2Route}">${guide2Label}</a></p>
+    </section>
   `, { jsonLd });
 }
 

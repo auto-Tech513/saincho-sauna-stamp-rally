@@ -13341,3 +13341,32 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 /* 周辺の宿：注意書きがボタンの1列目に押し込まれて縦に伸びていたのを、下段いっぱいに置く（2027-01-02） */
 .lodging-search-card > div > :not(a) { grid-column: 1 / -1; }
 .facility-nearby { margin-bottom: 16px; }
+
+/* 起動後も残す、そのページだけの内容（よくある質問・市区町村別の一覧・近くのサウナ）（2027-01-02） */
+.ssr-keep { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 8px; padding: 0 13px 24px; color: var(--ink); background: #f8faf9; overflow-wrap: anywhere; }
+.ssr-keep[hidden] { display: none; }
+#prefKeep { padding-inline: 0; background: none; }
+.ssr-keep > h2, .ssr-keep > section > h2, .ssr-keep > div > h2 { margin: 30px 0 10px; padding-bottom: 8px; border-bottom: 1.5px solid currentColor; font-size: 1.2rem; line-height: 1.5; }
+.ssr-keep p { margin: 8px 0; font-size: 1rem; line-height: 1.8; }
+.ssr-keep a { color: #0a5f5b; text-underline-offset: 3px; }
+.ssr-keep ul { margin: 0; padding: 0; list-style: none; }
+.ssr-keep ul > li { padding: 10px 2px; border-bottom: 1px solid rgba(20, 40, 36, .14); font-size: 1rem; line-height: 1.6; }
+.ssr-keep ul > li > a { display: inline-block; min-height: 28px; font-weight: 700; }
+.ssr-keep ul > li > span { display: block; color: #4b5a56; font-size: .875rem; }
+.keep-q, .keep-fold { border-bottom: 1px solid rgba(20, 40, 36, .16); }
+.keep-q > summary, .keep-fold > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 10px 2px; cursor: pointer; list-style: none; font-weight: 700; line-height: 1.6; }
+.keep-q > summary::-webkit-details-marker, .keep-fold > summary::-webkit-details-marker { display: none; }
+.keep-q > summary::after, .keep-fold > summary::after { content: "＋"; flex: none; }
+.keep-q[open] > summary::after, .keep-fold[open] > summary::after { content: "−"; }
+.keep-q > summary h3 { margin: 0; font-size: 1rem; line-height: 1.6; }
+.keep-q > p { margin: 0 0 14px; }
+.keep-fold h2 { margin: 22px 0 4px; font-size: 1.05rem; }
+.keep-fold > summary h2 { margin: 0; font-size: 1rem; line-height: 1.6; }
+.ssr-keep .find-chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; }
+.ssr-keep .find-chips > li > a { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 32px; text-decoration: none; }
+@media (min-width: 720px) { .ssr-keep .find-chips { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.ssr-keep .find-chips small { flex: none; white-space: nowrap; }
+.ssr-keep .find-chips > li { font-size: .95rem; word-break: auto-phrase; }
+#rallyKeep, #goshuinKeep { padding-inline: 0; background: none; }
+.ssr-keep ol { margin: 8px 0; padding-left: 1.4em; line-height: 1.9; }
+.ssr-keep dl { display: grid; gap: 8px; margin: 10px 0; }

@@ -2999,7 +2999,8 @@ function renderAll() {
     renderCommunityPage();
     return;
   }
-  if (activeView === "StampRally" || activeView === "Goshuin") return;
+  if (activeView === "StampRally") { fillPageKeep("rallyKeep", "/sauna-stamp-rally/"); return; }
+  if (activeView === "Goshuin") { fillPageKeep("goshuinKeep", "/sauna-goshuin/"); return; }
 }
 
 // 開いている画面の大見出しだけを h1 にする。静的HTMLの h1（#ssrContent）は起動時に
@@ -3028,7 +3029,42 @@ function syncMainHeading() {
 // 施設ページの「図で見る」（2026-12-31）。配信したHTMLに入っている図を、そのまま画面へ移す。
 // 別の施設へ移ったときは、その施設のページから図だけを読む
 const facilityInsight = new Map();
+// 配信したHTMLの「よくある質問・市区町村別の一覧・近くのサウナ」も、起動時に消さずに画面へ残す（2027-01-02）。
+// 以前は消していたため、検索エンジンが見る画面から、そのページだけの内容が抜け落ちていた
+const pageKeep = new Map();
+function fillPageKeep(slotId, path) {
+  const slot = document.getElementById(slotId);
+  if (!slot) return;
+  if (!path) { slot.hidden = true; return; }
+  if (slot.dataset.path !== path || !slot.innerHTML) {
+    slot.dataset.path = path;
+    slot.innerHTML = pageKeep.get(path) || "";
+    slot.querySelectorAll(".keep-fold").forEach((node) => node.removeAttribute("open"));
+    foldPageKeep(slot);
+  }
+  slot.hidden = !slot.innerHTML;
+}
+// 見出しごとに畳む（よくある質問と「条件から探す」は開いたまま）。文章とリンクは減らさない
+function foldPageKeep(slot) {
+  for (const heading of [...slot.querySelectorAll(":scope > h2")]) {
+    if (/よくある質問|条件から探す|開催中|企画（期間つき）/.test(heading.textContent)) continue;
+    const box = document.createElement("details");
+    box.className = "keep-fold";
+    const summary = document.createElement("summary");
+    heading.before(box);
+    let node = heading.nextElementSibling;
+    summary.append(heading);
+    box.append(summary);
+    while (node && node.tagName !== "H2" && node.tagName !== "DETAILS") {
+      const next = node.nextElementSibling;
+      box.append(node);
+      node = next;
+    }
+  }
+}
 function keepFacilityInsight() {
+  const kept = document.querySelector("#ssrContent #ssrKeep");
+  if (kept) pageKeep.set(location.pathname, kept.innerHTML);
   const match = location.pathname.match(/^\/facility\/([^/]+)\/$/);
   const block = document.querySelector("#ssrContent .fi");
   if (match && document.getElementById("ssrContent")) facilityInsight.set(decodeURIComponent(match[1]), block ? block.outerHTML : "");
@@ -3044,6 +3080,9 @@ async function fillFacilityInsight(id, path = `/facility/${encodeURIComponent(id
       if (!response.ok) return;
       const page = new DOMParser().parseFromString(await response.text(), "text/html");
       facilityInsight.set(id, page.querySelector("#ssrContent .fi")?.outerHTML || "");
+      pageKeep.set(path, page.querySelector("#ssrKeep")?.innerHTML || "");
+      const keepId = path.startsWith("/pref/") ? "prefKeep" : "facilityKeep";
+      if (document.getElementById(keepId)?.dataset.path === path) { document.getElementById(keepId).dataset.path = ""; fillPageKeep(keepId, path); }
     } catch { return; }
   }
   if (slot()) slot().innerHTML = facilityInsight.get(id);
@@ -3323,6 +3362,8 @@ function renderExplore() {
   });
   if (prefPath && cards.length > 6) cards.splice(6, 0, `<div class="fi-slot" data-insight="${escapeAttr(`pref:${prefPath}`)}">${facilityInsight.get(`pref:${prefPath}`) || ""}</div>`);
   setFacilityListHtml(cards.join("") + moreButton);
+  fillPageKeep("prefKeep", prefPath);
+  document.querySelector(".seo-answer-panel")?.toggleAttribute("hidden", Boolean(prefPath)); // 全県に同じ文が並ばないように、県のページでは出さない
   if (prefPath && !facilityInsight.has(`pref:${prefPath}`)) fillFacilityInsight(`pref:${prefPath}`, prefPath);
 }
 
@@ -4406,6 +4447,7 @@ function renderFacilityDetail() {
     </article>`;
   loadFacilityReviews(facility.id);
   if (!status) loadNowReports(facility);
+  fillPageKeep("facilityKeep", `/facility/${encodeURIComponent(facility.id)}/`);
   if (!facilityInsight.has(facility.id)) fillFacilityInsight(facility.id);
 }
 
