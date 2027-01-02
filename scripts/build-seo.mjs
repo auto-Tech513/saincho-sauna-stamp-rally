@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 import { DATASET_META, PREFECTURES, SEED_FACILITIES } from "../data.js";
 import { GEAR_PRODUCTS, GUIDE_FAQS, SAMESHI_SPOTS, SAUNA_ARTICLES, SAUNA_REFERENCES } from "../content.js";
 import { renderFollowUp, NEWS_CATEGORIES, SAUNA_GLOSSARY, SAUNA_NEWS, getPublishedNews, renderNewsBlocks, renderParagraph, renderSaunaTerms, renderSmartList, renderZukai } from "../news.js";
-import { buildPriceIndex, groupInsightHtml, insightOf, insightHtml, isGym } from "./facility-insight.mjs";
+import { adultPrice, openHours, buildPriceIndex, groupInsightHtml, insightOf, insightHtml, isGym } from "./facility-insight.mjs";
 import { getSameFacilityKey, FACILITY_EVIDENCE, applyFacilityEvidence, getFacilityEvidence, getMissingEvidenceFields, getVerifiedFeatures, isFitnessFacility, splitPostalCodeFromAddress } from "../facility-evidence.js";
 import { haversineDistanceKm } from "../nearby.js";
 
@@ -811,8 +811,10 @@ for (const pref of PREFECTURES) {
   const topCities = [...cityCounts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ja")).slice(0, 3);
   const featureCount = (name) => facilities.filter((facility) => (facility.features || []).includes(name)).length;
   const featureText = ["温泉付き", "個室", "セルフロウリュ", "外気あり"].map((name) => [name, featureCount(name)]).filter(([, count]) => count > 0).map(([name, count]) => `${name}${count}件`).join("、");
-  const prefTitle = `${pref.name}のサウナ一覧【全${facilities.length}件】${topCities.slice(0, 2).map(([city]) => city).join("・")}など市区町村別 | サ印帳`;
-  const prefDescription = `${pref.name}のサウナ${facilities.length}件を市区町村別に掲載。多いのは${topCities.map(([city, count]) => `${city}${count}件`).join("、")}。${checkedCount}件は料金・営業時間などを公式情報と照合済みです。${featureText ? `特徴の登録は${featureText}。` : ""}各施設の住所と設備を個別ページで見比べられます。`;
+  const prefFacts = priceHourFacts(facilities.filter(isIndexableFacility));
+  const prefTitle = `${pref.name}のサウナ一覧【全${facilities.length}件】${prefFacts.words.length ? `${prefFacts.words.join("・")}・` : ""}${topCities.slice(0, prefFacts.words.length ? 1 : 2).map(([city]) => city).join("・")}など市区町村別 | サ印帳`;
+  const prefParts = [`${pref.name}のサウナ${facilities.length}件を市区町村別に掲載。`, prefFacts.text, `多いのは${topCities.map(([city, count]) => `${city}${count}件`).join("、")}。`, `${checkedCount}件は料金・営業時間などを公式情報と照合済みです。`, featureText ? `特徴の登録は${featureText}。` : "", "各施設の住所と設備を個別ページで見比べられます。"];
+  const prefDescription = prefParts.reduce((text, part) => (text + part).length <= 160 ? text + part : text, "");
   await emitStaticRoute(`/pref/${pref.slug}/`, prefTitle, prefDescription, renderPrefSsr(pref, facilities), LASTMOD.data);
 }
 
@@ -1585,11 +1587,22 @@ function areaFacts(facility) {
   return [["料金", pick(/料金/, 70)], ["営業時間", pick(/営業時間|利用時間/, 60)], ["定休日", pick(/定休日|休館日/, 40)]].filter(([, value]) => value);
 }
 
+// 「安い」「深夜」で探す人へ：図に出している答えを、題名と説明文でも名乗る（条件は図と同じ。5施設以上で確認できたときだけ）
+function priceHourFacts(facilities) {
+  const open = facilities.filter((facility) => !facility.status && !isGym(facility));
+  const priced = open.map((facility) => ({ facility, price: adultPrice(getFacilityEvidence(facility)) })).filter((row) => row.price !== null).sort((a, b) => a.price - b.price || a.facility.name.localeCompare(b.facility.name, "ja"));
+  const hours = open.map((facility) => openHours(getFacilityEvidence(facility))).filter(Boolean);
+  const late = hours.filter((row) => row.all || row.to >= 24).length;
+  const words = [priced.length >= 5 ? "安い順" : "", hours.length >= 5 && late ? "深夜営業" : ""].filter(Boolean);
+  const text = `${priced.length >= 5 ? `料金を確認できた中で大人料金がいちばん安いのは${priced[0].facility.name}（${priced[0].price.toLocaleString("ja-JP")}円）。` : ""}${hours.length >= 5 && late ? `深夜0時以降まで開いているのは${late}件。` : ""}`;
+  return { words, text };
+}
 function areaMeta({ city, pref, facilities }) {
+  const facts = priceHourFacts(facilities);
   const checked = facilities.filter((facility) => areaFacts(facility).length).length;
   const counts = AREA_FEATURES.slice(0, 3).map(([key]) => [key, facilities.filter((facility) => (facility.features || []).includes(key)).length]).filter(([, count]) => count >= 3);
-  const wards = [...facilities.reduce((map, facility) => map.set(cityKeyForPref(facility), (map.get(cityKeyForPref(facility)) || 0) + 1), new Map())].filter(([key]) => key.endsWith("区") && key !== city).sort((a, b) => b[1] - a[1]).slice(0, 3);
-  const base = `${pref.name}${city}のサウナ${facilities.length}件を一覧で掲載。${checked ? `${checked}件は公式情報で確認した料金・営業時間・定休日を並べて見比べられます。` : ""}${wards.length ? `多いのは${wards.map(([key, count]) => `${key.slice(city.length)}${count}件`).join("、")}。` : ""}${counts.length ? `特徴の登録は${counts.map(([key, count]) => `${key}${count}件`).join("、")}。` : ""}`;
+  const wards = [...facilities.reduce((map, facility) => map.set(cityKeyForPref(facility), (map.get(cityKeyForPref(facility)) || 0) + 1), new Map())].filter(([key]) => /^[^0-9０-９]{2,9}区$/.test(key) && key.startsWith(city) && key !== city).sort((a, b) => b[1] - a[1]).slice(0, 3);
+  const base = `${pref.name}${city}のサウナ${facilities.length}件を一覧で掲載。${facts.text}${checked ? `${checked}件は公式情報で確認した料金・営業時間・定休日を並べて見比べられます。` : ""}${wards.length ? `多いのは${wards.map(([key, count]) => `${key.slice(city.length)}${count}件`).join("、")}。` : ""}${counts.length ? `特徴の登録は${counts.map(([key, count]) => `${key}${count}件`).join("、")}。` : ""}`;
   const names = [...facilities].filter((facility) => !facility.status).sort((a, b) => areaFacts(b).length - areaFacts(a).length).map((facility) => facility.name);
   let shown = "";
   for (let count = 1; count <= Math.min(6, names.length); count += 1) {
@@ -1599,7 +1612,7 @@ function areaMeta({ city, pref, facilities }) {
   }
   return {
     checked, counts, wards,
-    title: `${city}のサウナ一覧【${facilities.length}件】料金・営業時間を比較 | サ印帳`,
+    title: `${city}のサウナ一覧【${facilities.length}件】${facts.words.length ? `${facts.words.join("・")}・` : ""}料金と営業時間を比較 | サ印帳`,
     description: base + shown,
   };
 }
