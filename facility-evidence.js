@@ -11155,36 +11155,6 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
       "sourceUrl": "https://www.city.tsugaru.aomori.jp/soshiki/keizai/kankouburando/kanko/hotel_hotspring/6793.html",
       "checkedAt": "2026-11-26"
     }
-  ,
-    {"label":"営業時間","value":"日帰り入浴は朝風呂6:00～9:00（8:30受付終了、サウナは運転なし）と昼～夜11:00～22:00（21:30受付終了）。宿泊者は24:00まで利用でき、サウナは23:00まで","sourceUrl":"http://www.hh-sunpia-iga.co.jp/onsen","checkedAt":"2026-11-29"},
-    {"label":"設備","value":"和風のドライサウナを備える","sourceUrl":"http://www.hh-sunpia-iga.co.jp/onsen","checkedAt":"2026-11-29"}
-  ,
-    {"label":"設備","value":"天然温泉ゾーンに広々スペースの室内大浴場・露天風呂・サウナがある","sourceUrl":"http://www.nakatsugawaonsen.com","checkedAt":"2026-11-29"},
-    {"label":"利用条件","value":"隣接するホテル花更紗の宿泊者は、クアリゾート湯舟沢を宿泊当日と翌日無料で利用できる","sourceUrl":"http://www.nakatsugawaonsen.com","checkedAt":"2026-11-29"}
-  ,
-    {"label":"営業時間","value":"11:00〜23:00（土日は23:30まで）","sourceUrl":"http://himawari-morinosato.com","checkedAt":"2026-11-29"},
-    {"label":"電話","value":"0155-48-4238","sourceUrl":"http://himawari-morinosato.com","checkedAt":"2026-11-29"}
-  ,
-    {"label":"利用条件","value":"完全会員制のサブスクサウナで、会員登録なしでの都度利用（単発ビジター利用）はできない","sourceUrl":"https://www.loylyland.com","checkedAt":"2026-11-29"}
-  ,
-    {"label":"住所","value":"山口県大島郡周防大島町大字平野1347-1","sourceUrl":"http://www.sunshine-jp.com","checkedAt":"2026-11-29"},
-    {"label":"電話","value":"0820-78-2121","sourceUrl":"http://www.sunshine-jp.com","checkedAt":"2026-11-29"}
-  ,
-    {"label":"住所","value":"宮崎県宮崎市橘通東5丁目4番14号","sourceUrl":"http://www.23-1111.com","checkedAt":"2026-11-29"},
-    {"label":"電話","value":"0985-23-1111","sourceUrl":"http://www.23-1111.com","checkedAt":"2026-11-29"}
-  ,
-    {"label":"住所","value":"〒002-8043 北海道札幌市北区東茨戸132番地","sourceUrl":"http://www.gateauxkingdom.com/pool-spa","checkedAt":"2026-11-29"},
-    {"label":"電話","value":"011-773-2211（ホテル代表）","sourceUrl":"http://www.gateauxkingdom.com/pool-spa","checkedAt":"2026-11-29"}
-  ,
-    {"label":"住所","value":"〒243-0018 神奈川県厚木市中町3-3-9","sourceUrl":"http://www.u-spa-sauna.com","checkedAt":"2026-11-29"},
-    {"label":"料金","value":"10時～18時 1,400円、18時～閉館（23時）は火～金曜日1,000円・土日祝1,100円（税込）","sourceUrl":"http://www.u-spa-sauna.com","checkedAt":"2026-11-29"}
-  ,
-    {"label":"住所","value":"〒869-1412 熊本県阿蘇郡南阿蘇村久石3160","sourceUrl":"http://www.aso-shikinomori.com","checkedAt":"2026-11-29"},
-    {"label":"電話","value":"0967-67-1390（温泉）","sourceUrl":"http://www.aso-shikinomori.com","checkedAt":"2026-11-29"},
-    {"label":"営業時間","value":"6:30～21:00（立ち寄り）","sourceUrl":"http://www.aso-shikinomori.com","checkedAt":"2026-11-29"},
-    {"label":"料金","value":"大人 村内500円・村外650円","sourceUrl":"http://www.aso-shikinomori.com","checkedAt":"2026-11-29"}
-  ,
-    {"label":"電話","value":"0833-76-0666","sourceUrl":"https://ppp.seika-spc.co.jp/upark-hikari","checkedAt":"2026-11-29"}
   ]
 },
 {
@@ -153248,33 +153218,14 @@ factNov14("臨時休業", "2026年11月30日〜12月4日は施設の点検工事
     "ids": [
       "st-ibaraki-1665"
     ],
-    "features": [
-      "水風呂あり"
-    ],
+    "status": "closed",
+    "features": [],
     "facts": [
       {
-        "label": "設備",
-        "value": "高温サウナ（男性のみ）：遠赤外線による温熱効果と発汗作用で体内の老廃物を洗い流し、新陳代謝がよくなります。低温サウナ、塩サウナ、水風呂もあります。",
-        "sourceUrl": "https://5650-sakai.jp/?page_id=879",
-        "checkedAt": "2026-12-04"
-      },
-      {
-        "label": "住所",
-        "value": "茨城県猿島郡境町1327-1",
-        "sourceUrl": "https://5650-sakai.jp/?page_id=88",
-        "checkedAt": "2026-12-04"
-      },
-      {
-        "label": "電話",
-        "value": "0280-33-4126",
-        "sourceUrl": "https://5650-sakai.jp/?page_id=88",
-        "checkedAt": "2026-12-04"
-      },
-      {
-        "label": "営業時間",
-        "value": "11:00～翌朝10:00",
-        "sourceUrl": "https://5650-sakai.jp/?page_id=879",
-        "checkedAt": "2026-12-04"
+        "label": "営業状況",
+        "value": "閉館。同じ場所に2023年11月17日、別の温浴施設「SPA&ごはん ゆるうむ」が開業した",
+        "sourceUrl": "https://sauna-ikitai.com/saunas/79238",
+        "checkedAt": "2027-01-02"
       }
     ]
   },
@@ -158934,6 +158885,15 @@ export const SAME_FACILITY_GROUPS = [
   ["st-yamaguchi-4387", "si-4428"], // 海峡ビューしものせき
   ["st-yamaguchi-4621", "si-yamaguchi-5765"], // 周防阿弥陀寺
   ["st-yamaguchi-4920", "si-6504"], // ルネサンス徳山24
+  // 2027-01-02 追加。公式サイトの住所・電話・転送先が同じことを確かめたもの
+  ["st-saitama-4838", "si-82009"], // KUUMA
+  ["st-tochigi-4834", "si-84083"], // COCO VILLA 那須白河温泉（公式の2つのURLは同じページへ転送される）
+  ["st-ishikawa-2192", "si-1149"], // 松任海浜温泉 おつかりさま
+  ["st-okayama-3648", "si-okayama-3305"], // SPA & Wellness ぽかぽか
+  ["st-hiroshima-760", "si-hiroshima-9711"], // SOLA SPA 呉 大和温泉
+  ["st-nagasaki-842", "si-nagasaki-4054"], // MINATO SAUNA（港洋館みなとサウナ）
+  ["st-yamaguchi-3672", "si-3576"], // かめ福オンプレイス ふくふくの湯
+  ["manual-mie-honzoyu", "si-79719"], // 本草湯（VISON）
 ];
 const sameFacilityIndex = new Map(SAME_FACILITY_GROUPS.flatMap((ids, index) => ids.map((id) => [id, index])));
 export function getSameFacilityKey(facility) {
@@ -158943,6 +158903,12 @@ export function getSameFacilityKey(facility) {
 const SAME_FACILITY_NAMES = {
   "si-miyagi-640": "スパメッツァ 仙台 竜泉寺の湯",
   "manual-aichi-ryusenji-moriyama": "竜泉寺の湯 名古屋守山本店",
+  "si-84083": "COCO VILLA 那須白河温泉",
+  "si-1149": "松任海浜温泉 おつかりさま",
+  "si-okayama-3305": "SPA & Wellness ぽかぽか",
+  "si-hiroshima-9711": "SOLA SPA 呉 大和温泉",
+  "si-nagasaki-4054": "MINATO SAUNA",
+  "si-3576": "かめ福オンプレイス ふくふくの湯(お宿Onn)",
 };
 // 出典つきの情報も1件にまとめる。営業時間や料金は、確認日が新しいほうだけを残す
 function mergeSameFacilityProfiles(profiles) {

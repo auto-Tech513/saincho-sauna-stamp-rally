@@ -4456,7 +4456,7 @@ function renderFacilityNearbySection(facility) {
       const mark = peerVisited ? "済" : peerWished ? "行" : "印";
       const markClass = peerVisited ? "is-done" : peerWished ? "is-wish" : "";
       const sub = peerVisited ? "押印済み" : peerWished ? "行きたい" : (peer.city || peer.prefecture || "");
-      return `<a class="facility-near-row" href="${escapeAttr(getFacilityDetailPath(peer))}" data-detail-card="${escapeAttr(peer.id)}"><span class="facility-near-mark ${markClass}" aria-hidden="true">${mark}</span><span class="facility-near-main"><strong${nameRunStyle(peer.name)}>${escapeHtml(peer.name)}</strong><small>${escapeHtml(sub)}</small></span><span class="facility-near-arrow" aria-hidden="true">→</span></button>`;
+      return `<a class="facility-near-row" href="${escapeAttr(getFacilityDetailPath(peer))}" data-detail-card="${escapeAttr(peer.id)}"><span class="facility-near-mark ${markClass}" aria-hidden="true">${mark}</span><span class="facility-near-main"><strong${nameRunStyle(peer.name)}>${escapeHtml(peer.name)}</strong><small>${escapeHtml(sub)}</small></span><span class="facility-near-arrow" aria-hidden="true">→</span></a>`;
     }).join("")}</div>
   </section>`;
 }
@@ -11364,7 +11364,7 @@ function dedupeFacilities(facilities) {
     // Keep separately saved records accessible until conflicts can be reconciled.
     const existingIds = new Set([result[existingIndex].id, ...(result[existingIndex].legacyIds || [])]);
     const sameRecord = [facility.id, ...(facility.legacyIds || [])].some((id) => existingIds.has(id));
-    if (!sameRecord && hasFacilityUserSignal(result[existingIndex]) && hasFacilityUserSignal(facility)) {
+    if (!sameRecord && hasFacilityUserSignal(result[existingIndex]) && hasFacilityUserSignal(facility) && !moveFacilityRecords(facility, result[existingIndex])) {
       const index = result.push({ ...facility }) - 1;
       keys.forEach((key) => { if (!keyToIndex.has(key)) keyToIndex.set(key, index); });
       return;
@@ -11374,6 +11374,56 @@ function dedupeFacilities(facilities) {
     keys.forEach((key) => keyToIndex.set(key, existingIndex));
   });
   return result;
+}
+
+// 重複していた施設の両方に押印・記録がある人の分を、残す方の施設へ移す（2027-01-02）。
+// 以前はここで統合を止めていたため、その人にだけ同じ施設が2件出続けていた。
+// 何も捨てない：押印は早い日付を残し、ノート・メモ・口コミは両方とも引き継ぐ。入りきらないときは移さず、これまでどおり2件のままにする。
+const MERGE_BACKUP_KEY = "saincho-state-before-merge";
+let recordsMoved = false;
+function moveFacilityRecords(from, to) {
+  const customIds = new Set(state.customFacilities.map((item) => item.id));
+  const target = to.id;
+  const sources = [from.id, ...(from.legacyIds || [])].filter((id) => id && id !== target);
+  if (customIds.has(target) || sources.some((id) => customIds.has(id))) return false;
+  const logs = [target, ...sources].flatMap((id) => state.visitLogs[id] || []);
+  const memos = uniqueStrings([target, ...sources].map((id) => state.facilityMemos[id]?.text).filter(Boolean));
+  const memoText = memos.filter((text, index) => !memos.some((other, at) => at !== index && other.includes(text))).join("\n");
+  if (new Set(logs.map((log) => log.id)).size > 24 || memoText.length > 280) return false;
+  if (!recordsMoved) {
+    try { if (!localStorage.getItem(MERGE_BACKUP_KEY)) localStorage.setItem(MERGE_BACKUP_KEY, JSON.stringify(state)); } catch { return false; }
+  }
+  const now = new Date().toISOString();
+  for (const id of sources) {
+    const stamp = state.visited[id];
+    if (stamp) {
+      const current = state.visited[target];
+      if (!current || String(stamp.at || "") < String(current.at || "")) state.visited[target] = stamp;
+      delete state.visited[id];
+      delete state.removedStamps[target];
+      state.removedStamps[id] = now; // 別の端末の控えから、古い番号の押印が戻らないようにする
+    }
+    for (const field of ["wishlist", "favorites"]) {
+      if (state[field][id]) { state[field][target] = state[field][target] || state[field][id]; delete state[field][id]; }
+    }
+    if (state.facilityReviews[id]) { const reviews = [...(state.facilityReviews[target] || []), ...state.facilityReviews[id]]; state.facilityReviews[target] = [...new Map(reviews.map((review) => [JSON.stringify(review), review])).values()]; delete state.facilityReviews[id]; }
+    if (state.activeCheckin?.facilityId === id) state.activeCheckin.facilityId = target;
+  }
+  if (state.visited[target]) delete state.wishlist[target];
+  if (logs.length) state.visitLogs[target] = [...new Map(logs.map((log) => [log.id, log])).values()].sort((a, b) => `${b.date} ${b.createdAt}`.localeCompare(`${a.date} ${a.createdAt}`));
+  if (memoText) state.facilityMemos[target] = { text: memoText, updatedAt: now };
+  for (const id of sources) { delete state.visitLogs[id]; delete state.facilityMemos[id]; }
+  if (!recordsMoved) {
+    recordsMoved = true;
+    setTimeout(() => {
+      recordsMoved = false;
+      try { saveState(); } catch { return; }
+      renderAll();
+      queueRankingSync();
+      showToast("重複していた施設の記録を、1つにまとめました");
+    }, 0);
+  }
+  return true;
 }
 
 function facilityDuplicateKeys(facility) {

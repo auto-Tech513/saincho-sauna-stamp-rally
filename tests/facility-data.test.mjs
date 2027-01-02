@@ -116,3 +116,46 @@ test("a pending search cannot redraw or scroll a facility page after navigation"
   run('activeView="Facility"; renderExplore=()=>{throw new Error("background result redraw");};');
   assert.equal(await run('applySearchValue("一宮")'), false);
 });
+
+test("同じ施設の両方に押印や記録がある人にも、1件にまとめて見せ、記録を残す", () => {
+  context.pair = SEED_FACILITIES.filter((f) => ["si-2456", "manual-aichi-ryusenji-moriyama"].includes(f.id));
+  const out = JSON.parse(run(`(() => {
+    const keep = state, seeds = SEED_FACILITIES;
+    SEED_FACILITIES = pair;
+    globalThis.setTimeout = () => 0; globalThis.localStorage.setItem = () => {};
+    state = normalizeState({
+      visited: { "si-2456": { at: "2026-10-01T00:00:00.000Z" }, "manual-aichi-ryusenji-moriyama": { at: "2026-12-01T00:00:00.000Z" } },
+      visitLogs: { "si-2456": [{ id: "a", date: "2026-10-01" }], "manual-aichi-ryusenji-moriyama": [{ id: "b", date: "2026-12-01" }] },
+      facilityMemos: { "si-2456": { text: "メモA" }, "manual-aichi-ryusenji-moriyama": { text: "メモB" } },
+      favorites: { "si-2456": { at: "2026-10-01T00:00:00.000Z" } },
+    });
+    invalidateFacilityCaches();
+    const rows = getFacilities().filter((f) => /竜泉寺の湯/.test(f.name) && /守山/.test(f.name));
+    const result = JSON.stringify({ rows: rows.map((f) => f.id), visited: state.visited, logs: state.visitLogs, memos: state.facilityMemos, favorites: state.favorites });
+    state = keep; SEED_FACILITIES = seeds; invalidateFacilityCaches();
+    return result;
+  })()`));
+  const id = "manual-aichi-ryusenji-moriyama";
+  assert.deepEqual(out.rows, [id]);
+  assert.deepEqual(Object.keys(out.visited), [id]);
+  assert.equal(out.visited[id].at, "2026-10-01T00:00:00.000Z");
+  assert.deepEqual(out.logs[id].map((log) => log.id), ["b", "a"]);
+  assert.match(out.memos[id].text, /メモA/); assert.match(out.memos[id].text, /メモB/);
+  assert.ok(out.favorites[id]);
+});
+
+test("近くのサウナの行は a で閉じる（間違えると後ろの欄が枠の中に入る）", () => {
+  const row = source.slice(source.indexOf('<a class="facility-near-row"'));
+  assert.ok(row.indexOf("</a>") < row.indexOf("</button>"));
+});
+
+test("出典つきの情報に、ほかの県の住所や3つ以上の電話が混ざっていない", () => {
+  const prefs = [...new Set(SEED_FACILITIES.map((f) => f.prefecture))];
+  const bad = SEED_FACILITIES.filter((f) => {
+    const facts = evidence.getFacilityEvidence(f)?.facts || [];
+    const wrong = facts.some((x) => /住所|所在地/.test(x.label) && prefs.some((p) => p !== f.prefecture && x.value.replace(/〒?\d{3}-?\d{4}/, "").trim().startsWith(p)));
+    const phones = new Set(facts.filter((x) => /^電話/.test(x.label)).map((x) => x.value.match(/0\d{1,4}-\d{1,4}-\d{3,4}/)?.[0]).filter(Boolean));
+    return wrong || phones.size >= 3;
+  });
+  assert.deepEqual(bad.map((f) => f.id), []);
+});

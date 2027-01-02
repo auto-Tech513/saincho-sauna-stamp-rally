@@ -13337,3 +13337,7 @@ a[data-affiliate-vendor]::after { content: ""; position: absolute; inset: calc((
 .ssr-content .find-cards b .find-nb { color: inherit; }
 .ssr-content .find-cards small { color: var(--ink-soft); font-size: .86rem; line-height: 1.6; }
 @media (max-width: 767px) { .ssr-content .find-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .ssr-content .find-cards a { padding: 12px; } .ssr-content .find-cards b { font-size: .96rem; letter-spacing: -.02em; } .ssr-content .find-cards small { display: none; } }
+
+/* 周辺の宿：注意書きがボタンの1列目に押し込まれて縦に伸びていたのを、下段いっぱいに置く（2027-01-02） */
+.lodging-search-card > div > :not(a) { grid-column: 1 / -1; }
+.facility-nearby { margin-bottom: 16px; }
