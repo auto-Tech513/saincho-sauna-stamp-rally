@@ -857,7 +857,7 @@ await emit404();
 await emitFeed();
 await emitNewsFeed();
 await emitSitemaps(urls);
-await write("robots.txt", `${["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "CCBot", "Meta-ExternalAgent", "YouBot", "cohere-ai"].map((agent) => `User-agent: ${agent}\nAllow: /`).join("\n\n")}\n\nUser-agent: *\nAllow: /\nSitemap: ${APP_URL}/sitemap.xml\n`);
+await write("robots.txt", `${["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "CCBot", "Meta-ExternalAgent", "YouBot", "cohere-ai"].map((agent) => `User-agent: ${agent}\nAllow: /`).join("\n\n")}\n\n# Googlebot と bingbot だけに向けた指定。画面の部品が使う通信（口コミの確認など。中身はHTMLにもある）を外し、ページの巡回へ回す（2027-01-02）\nUser-agent: Googlebot\nUser-agent: bingbot\nAllow: /\nDisallow: /api/\nDisallow: /version.json\nDisallow: /omakase.json\n\nUser-agent: *\nAllow: /\nSitemap: ${APP_URL}/sitemap.xml\n`);
 await pruneDuplicateOutputFiles();
 
 console.log(`Built ${generatedPages} pages (${urls.length} indexable) into ${path.relative(ROOT, OUT)}/`);

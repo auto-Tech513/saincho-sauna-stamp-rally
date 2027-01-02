@@ -8449,6 +8449,7 @@ async function loadNowRail() {
 }
 
 async function loadFacilityReviews(facilityId, { force = false } = {}) {
+  if (/Googlebot|bingbot/i.test(globalThis.navigator?.userAgent || "")) return; // 検索エンジンの巡回を、ページそのものへ回す（robots.txt でも /api/ を外している）
   if (!facilityId || IS_STATIC_LOCAL_PREVIEW || reviewRequests.has(facilityId) || (!force && facilityReviewLoadedIds.has(facilityId))) return;
   reviewRequests.add(facilityId);
   try {
